@@ -1,0 +1,127 @@
+{
+ "item_id": "M022",
+ "phase": "main",
+ "order": 22,
+ "ymd": "19840131",
+ "stablespeaker": "RICE",
+ "era": "pre1994",
+ "decisions": [
+  {
+   "id": "d005",
+   "adopted_direction": "tighter",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Asymmetric directive flexibility: lesser restraint acceptable on aggregate shortfall; greater restraint acceptable on more rapid expansion, viewed in context of business expansion strength and inflationary pressures",
+   "adopted_policy_evidence": "Lesser restraint would be acceptable in the context of a shortfall in monetary and credit growth from current expectations, while somewhat greater restraint might be acceptable with more rapid expansion of the aggregates, both viewed in the context of the strength of the business expansion and inflationary pressures."
+  },
+  {
+   "id": "d006",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Short-run M1 operating target: approximately 7 percent annual rate, December to March",
+   "adopted_policy_evidence": "M1 at an annual rate of about 7 percent during the period from December to March"
+  },
+  {
+   "id": "d007",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Short-run M2 operating target: approximately 8 percent annual rate, December to March",
+   "adopted_policy_evidence": "anticipating that approach will be consistent with growth of M2 and M3 each at annual rates of about 8 percent"
+  },
+  {
+   "id": "d008",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Short-run M3 operating target: approximately 8 percent annual rate, December to March",
+   "adopted_policy_evidence": "growth of M2 and M3 each at annual rates of about 8 percent"
+  },
+  {
+   "id": "d009",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Technical implementation proviso: account for uncertainties from introduction of contemporaneous reserve requirements, including possible elevated excess-reserve demand during transition",
+   "adopted_policy_evidence": "the Manager was instructed to take account of the uncertainties associated with the introduction of the system of more contemporaneous reserve requirements, particularly including the possibility that depository institutions, during a transition period, may desire to hold more excess reserves."
+  },
+  {
+   "id": "d010",
+   "adopted_direction": "neutral",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Federal funds rate formal consultation range: 6 to 10 percent",
+   "adopted_policy_evidence": "a federal funds rate persistently outside a range of 6 to 10 percent"
+  },
+  {
+   "id": "d011",
+   "adopted_direction": "neutral",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Maintain existing degree of pressure on bank reserve positions (short-run operating stance)",
+   "adopted_policy_evidence": "the Committee seeks to maintain the existing degree of pressure on bank reserve positions"
+  }
+ ],
+ "alternatives": [
+  {
+   "label": "Alternative A",
+   "description": "Short-run intermeeting alternative calling for more rapid money growth than Alternative B. Would bring M1 near the upper limit of, and M2 into the upper part of, their respective Alternative II longer-run ranges; more consistent with the more expansive longer-run growth rates of Alternative III. Would involve a decline of interest rates, with borrowing dropping to around $400 million and nonborrowed reserve growth accelerating to about 12 percent annual rate.",
+   "policy_statement": "",
+   "proposed_directive": "Growth from November to March: M2 8-1/2, M3 8-1/2, M1 7-1/2. Federal funds rate range: 6 to 9-1/2. Implied growth from January to March: M2 9-1/4, M3 8-1/2, M1 6-1/2."
+  },
+  {
+   "label": "Alternative B",
+   "description": "Short-run intermeeting alternative retaining the growth rate for the broad aggregates chosen by the Committee at its last meeting, with a somewhat higher growth for M1 in light of recent experience with the relationship between the narrow and broader aggregates. Expected to involve little change in money market conditions, with borrowing ranging around $650 million and federal funds remaining in the 9-1/4 to 9-1/2 percent area.",
+   "policy_statement": "",
+   "proposed_directive": "Growth from November to March: M2 8, M3 8, M1 6-3/4. Federal funds rate range: 6 to 10. Implied growth from January to March: M2 8-1/4, M3 7-1/2, M1 5."
+  },
+  {
+   "label": "Alternative C",
+   "description": "Short-run intermeeting alternative involving slower money growth, with M1 growing at the rate specified at the previous meeting. Would entail somewhat greater restraint on reserve positions, with borrowing rising to the neighborhood of $1 billion and nonborrowed reserves contracting slightly. A funds rate of around 10 percent might evolve; consistent with the slower annual growth rates of longer-run Alternative I.",
+   "policy_statement": "",
+   "proposed_directive": "Growth from November to March: M2 7-1/2, M3 7-1/2, M1 6. Federal funds rate range: 7 to 11. Implied growth from January to March: M2 7-1/4, M3 6-1/2, M1 3-1/2."
+  },
+  {
+   "label": "Directive Alternative 1 (No change in M1 emphasis)",
+   "description": "Alternative directive language retaining the present degree of emphasis on M1. Presents long-run targets in the same order and with essentially the same language as the current directive (paragraphs a and b), with an operational paragraph (c). Paragraph (b) is taken without change from the present directive.",
+   "policy_statement": "",
+   "proposed_directive": "(a) The Federal Open Market Committee seeks to foster monetary and financial conditions that will help to reduce inflation further, promote growth in output on a sustainable basis, and contribute to a sustainable pattern of international transactions. In furtherance of these objectives the Committee established growth ranges for the broader aggregates of ____ to ____ percent for M2 and ____ to ____ percent for M3 for the period from the fourth quarter of 1983 to the fourth quarter of 1984. The Committee considered that growth of M1 in a range of ____ to ____ percent from the fourth quarter of 1983 to the fourth quarter of 1984 would be consistent with the ranges for the broader aggregates. The associated range for total domestic nonfinancial debt was set at ____ to ____ percent for 1984. [The Committee recognized that the relationships between such ranges and ultimate economic goals MAY have become less predictable; that the impact of {DEL: new] DEREGULATED deposit accounts on [DEL: growth] ONGOING BEHAVIOR of monetary aggregates cannot YET be determined with a high degree of confidence; and that the availability of interest on large portions of transaction accounts may be reflected in some changes in the historical trends in velocity.] (b) In implementing monetary policy, the Committee agreed that substantial weight would continue to be placed on the behavior of the broader monetary aggregates. The behavior of M1 and total domestic nonfinancial debt would be monitored, with the degree of weight placed on M1 over time dependent on evidence that velocity characteristics are resuming more predictable patterns. The Committee understood that policy implementation would involve continuing appraisal of the relationships between the various measures of money and credit and nominal GNP, including evaluation of conditions in domestic credit and foreign exchange markets. (c) The Committee seeks in the short run to maintain at least (or MAINTAIN/INCREASE SLIGHTLY/DECREASE SLIGHTLY) the existing degree of reserve restraint, TAKING ACCOUNT OF EFFECTS OF THE SHIFT TO THE CONTEMPORANEOUS RESERVE REQUIREMENT SYSTEM, PARTICULARLY IN THE PERIOD IMMEDIATELY FOLLOWING IMPLEMENTATION, ON RESERVE MANAGEMENT BY DEPOSITORY INSTITUTIONS. The action is expected to be associated with growth of M2 and M3 at annual rates of around [DEL: 8] ____ AND ____ percent RESPECTIVELY from November to March. The Committee anticipates that M1 growth at an annual rate of around [DEL: 6] ____ percent from November to March will be consistent with its objectives for the broader aggregates, and that expansion in total domestic nonfinancial debt WILL BE WITHIN THE RANGE ESTABLISHED FOR THE YEAR [DEL: would continue at around its recent pace]. Depending on evidence about the continuing strength of economic recovery and other factors bearing on the business and inflation outlook, somewhat greater restraint would be acceptable should the aggregates expand more rapidly WHILE LESSER RESTRAINT MIGHT BE ACCEPTABLE IN THE CONTEXT OF A SIGNIFICANT SHORTFALL IN GROWTH OF THE AGGREGATES FROM CURRENT EXPECTATIONS. The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that pursuit of the monetary objectives and related reserve paths during the period before the next meeting is likely to be associated with a federal funds rate persistently outside a range of [DEL: 6 to 10] ____ TO ____ percent."
+  },
+  {
+   "label": "Directive Alternative 2 (Increased emphasis on M1)",
+   "description": "Alternative directive language that would give more emphasis to M1 as a long-run target, with conforming changes in the operational paragraph. Lists M1 first among the monetary aggregates in the long-run targets paragraph (d), and paragraph (e) explicitly states the Committee agreed to increase somewhat the weight on M1.",
+   "policy_statement": "",
+   "proposed_directive": "(d) The Federal Open Market Committee seeks to foster monetary and financial conditions that will help to reduce inflation further, promote growth in output on a sustainable basis, and contribute to a sustainable pattern of international transactions. In furtherance of these objectives the Committee established the following growth ranges for monetary and credit aggregates for the period from the fourth quarter of 1983 to the fourth quarter of 1984: ____ to ____ percent for M1, ____ to ____ percent for M2, and ____ to ____ percent for M3. The associated range for total domestic nonfinancial debt was set at ____ to ____ percent in 1984. (e) In implementing monetary policy the Committee agreed to increase somewhat the weight on M1 as behavior of its velocity has recently been broadly consistent with historical patterns. Still, uncertainties remain about the future behavior of M1 velocity, in view of the substantial changes in the composition of M1 and the characteristics of deposits in this aggregate; and the Committee will continue to place substantial weight on the behavior of the broader monetary aggregates and to monitor expansion in total domestic nonfinancial debt. In general, the Committee understood that policy implementation would involve continuing appraisal of the relationships between the various measures of money and credit and nominal GNP, including evaluation of conditions in domestic credit and foreign exchange markets. (f) The Committee seeks in the short run to maintain at least (or MAINTAIN/INCREASE SLIGHTLY/DECREASE SLIGHTLY) the existing degree of reserve restraint, TAKING ACCOUNT OF EFFECTS OF THE SHIFT TO THE CONTEMPORANEOUS RESERVE REQUIREMENT SYSTEM, PARTICULARLY IN THE PERIOD IMMEDIATELY FOLLOWING ITS IMPLEMENTATION, ON RESERVE MANAGEMENT BY DEPOSITORY INSTITUTIONS. THE ACTION IS EXPECTED TO BE ASSOCIATED WITH GROWTH OF M1, M2, AND M3 AT ANNUAL RATES OF AROUND ____ PERCENT, ____ PERCENT, AND ____ PERCENT RESPECTIVELY FROM NOVEMBER TO MARCH. EXPANSION OF NONFINANCIAL DEBT IS EXPECTED TO BE WITHIN THE RANGE ESTABLISHED FOR THE YEAR. Depending on evidence about the continuing strength of economic recovery and other factors bearing on the business and inflation outlook, somewhat greater restraint would be acceptable should the aggregates expand more rapidly WHILE LESSER RESTRAINT MIGHT BE ACCEPTABLE IN THE CONTEXT OF A SIGNIFICANT SHORTFALL IN GROWTH OF THE AGGREGATES FROM CURRENT EXPECTATIONS. The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that pursuit of the monetary objectives and related reserve paths during the period before the next meeting is likely to be associated with a federal funds rate persistently outside a range of [DEL: 6 to 10] ____ TO ____ percent."
+  },
+  {
+   "label": "Long-run Alternative I",
+   "description": "Annual 1984 long-run growth ranges contemplating somewhat less rapid growth in money and credit than the tentative ranges set in July 1983. Presented alongside Alternative II and III for Committee consideration of 1984 targets (Q4 1983 to Q4 1984).",
+   "policy_statement": "",
+   "proposed_directive": "Alt. I: M1 4 to 7, M2 5-1/2 to 8-1/2, M3 6 to 9, Debt 8 to 11"
+  },
+  {
+   "label": "Long-run Alternative II",
+   "description": "Annual 1984 long-run growth ranges corresponding to the tentative choices announced by the Committee in July 1983. Includes growth ranges for broad aggregates 1/2 point lower than 1983 ranges and M1 range one point lower than the range adopted for the second half of 1983.",
+   "policy_statement": "",
+   "proposed_directive": "Alt. II: M1 4 to 8, M2 6-1/2 to 9-1/2, M3 6 to 9, Debt 8 to 11"
+  },
+  {
+   "label": "Long-run Alternative III",
+   "description": "Annual 1984 long-run growth ranges continuing the ranges set for 1983 into 1984, allowing for more rapid growth in the aggregates. May not involve any rise of short-term interest rates over the course of next year, but at the risk of being more accommodative to upward price pressures.",
+   "policy_statement": "",
+   "proposed_directive": "Alt. III: M1 5 to 9, M2 7 to 10, M3 6-1/2 to 9-1/2, Debt 8-1/2 to 11-1/2"
+  }
+ ],
+ "alternatives_note": null,
+ "speeches": [
+  {
+   "idx": 1,
+   "speaker": "RICE",
+   "speechid": "19840131_3780",
+   "text": "Is it all over the South or is it restricted to--?"
+  }
+ ],
+ "speeches_note": null,
+ "packet_sha256": "8a9daad396e20bccf76215ab9fe33311a5e8415dcf4e61c127109cc270e3c765"
+}

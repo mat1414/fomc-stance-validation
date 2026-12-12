@@ -1,0 +1,67 @@
+{
+ "item_id": "M049",
+ "phase": "main",
+ "order": 49,
+ "ymd": "20051213",
+ "stablespeaker": "STERN",
+ "era": "post1994",
+ "decisions": [
+  {
+   "id": "d001",
+   "adopted_direction": "tighter",
+   "type": "communication",
+   "communication_subtype": "economic_assessment",
+   "description": "Economic assessment: solid expansion despite elevated energy prices and hurricane disruptions; core inflation relatively low and longer-term expectations contained; resource utilization and energy prices pose upside inflation risk; risks to growth and price stability roughly in balance",
+   "adopted_policy_evidence": "Despite elevated energy prices and hurricane-related disruptions, the expansion in economic activity appears solid. Core inflation has stayed relatively low in recent months and longer-term inflation expectations remain contained. Nevertheless, possible increases in resource utilization as well as elevated energy prices have the potential to add to inflation pressures."
+  },
+  {
+   "id": "d002",
+   "adopted_direction": "tighter",
+   "type": "communication",
+   "communication_subtype": "forward_guidance",
+   "description": "Forward guidance: some further measured policy firming is likely to be needed to keep risks to sustainable economic growth and price stability roughly in balance",
+   "adopted_policy_evidence": "The Committee judges that some further measured policy firming is likely to be needed to keep the risks to the attainment of both sustainable economic growth and price stability roughly in balance."
+  },
+  {
+   "id": "d003",
+   "adopted_direction": "neutral",
+   "type": "communication",
+   "communication_subtype": "reaction_function",
+   "description": "Reaction function: Committee will respond to changes in economic prospects as needed to foster sustainable economic growth and price stability",
+   "adopted_policy_evidence": "In any event, the Committee will respond to changes in economic prospects as needed to foster these objectives."
+  },
+  {
+   "id": "d004",
+   "adopted_direction": "tighter",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Federal funds rate target raised 25 basis points to 4-1/4 percent",
+   "adopted_policy_evidence": "The Federal Open Market Committee decided today to raise its target for the federal funds rate by 25 basis points to 4-1/4 percent."
+  }
+ ],
+ "alternatives": [
+  {
+   "label": "Alternative B",
+   "description": "25 basis point increase in the federal funds rate target to 4¼ percent, with modified statement language dropping references to \"policy accommodation\" and \"measured pace\" in favor of a forward-looking judgment that some further measured firming is likely needed.",
+   "policy_statement": "The Federal Open Market Committee decided today to raise its target for the federal funds rate by 25 basis points to 4¼ percent. Despite E elevated energy prices and hurricane-related disruptions, in the expansion in economic activity appears solid. have temporarily depressed output and employment. However, monetary policy accommodation, coupled with robust underlying growth in productivity, is providing ongoing support to economic activity that will likely be augmented by planned rebuilding in the hurricane-affected areas. The cumulative rise in energy and other costs has the potential to add to inflation pressures; however, c Core inflation has been stayed relatively low in recent months and longer-term inflation expectations remain contained. Nevertheless, possible increases in resource utilization as well as elevated energy prices have the potential to add to inflation pressures. The Committee judges that some further measured policy firming is likely to be needed to keep the risks to both price stability and sustainable economic growth roughly in balance. In any event, the Committee will respond to changes in economic prospects as needed to maintain price stability and foster sustainable economic growth.",
+   "proposed_directive": "The Federal Open Market Committee seeks monetary and financial conditions that will foster price stability and promote sustainable growth in output. To further its long-run objectives, the Committee in the immediate future seeks conditions in reserve markets consistent with MAINTAINING/increasing/REDUCING the federal funds rate AT/to an average of around ____________ 4 percent. B. The Committee judges that some further measured policy firming is likely to be needed to keep the risks to both price stability and sustainable economic growth roughly in balance. In any event, the Committee will respond to changes in economic prospects as needed to maintain price stability and foster sustainable economic growth."
+  },
+  {
+   "label": "Alternative C",
+   "description": "25 basis point increase in the federal funds rate target to 4¼ percent, retaining much of the form and content of the November FOMC statement including characterization of policy as accommodative and \"measured pace\" language, but with a rationale section conveying greater concerns about inflation through reference to \"relatively high levels of resource utilization.\"",
+   "policy_statement": "The Federal Open Market Committee decided today to raise its target for the federal funds rate by 25 basis points to 4¼ percent. Despite Eelevated energy prices and hurricane-related disruptions, in economic activity the expansion have temporarily depressed output and employment. remains vigorous, supported by However, monetary policy accommodation, coupled with and robust underlying growth in productivity. , is providing ongoing support to economic activity that will likely be augmented by planned rebuilding in the hurricane-affected areas. Core inflation has been relatively low in recent months and longer-term inflation expectations remain contained. Nevertheless, relatively high levels of resource utilization as well as elevated T the cumulative rise in energy prices have and other costs has the potential to add to inflation pressures. ; however, core inflation has been relatively low in recent months and longer-term inflation expectations remain contained. [Unchanged] [Unchanged]",
+   "proposed_directive": "The Federal Open Market Committee seeks monetary and financial conditions that will foster price stability and promote sustainable growth in output. To further its long-run objectives, the Committee in the immediate future seeks conditions in reserve markets consistent with MAINTAINING/increasing/REDUCING the federal funds rate AT/to an average of around ____________ 4 percent. C. The Committee perceives that, with appropriate monetary policy action, the upside and downside risks to the attainment of both sustainable growth and price stability should be kept roughly equal. With underlying inflation expected to be contained, the Committee believes that policy accommodation can be removed at a pace that is likely to be measured. Nonetheless, the Committee will respond to changes in economic prospects as needed to fulfill its obligation to maintain price stability."
+  }
+ ],
+ "alternatives_note": null,
+ "speeches": [
+  {
+   "idx": 1,
+   "speaker": "STERN",
+   "speechid": "20051213_1965",
+   "text": "Thank you, Mr. Chairman. I agree with the recommendation to raise the federal funds rate target by ¼ percentage point, and I can accept the language in alternative B as it is drafted here. If I were the policy czar on this, I would make an argument to take out “measured” on the grounds that we want to at least alert market participants to the prospect that we're getting close to ending the more or less automatic ¼ percentage point increases, because we're getting close to having removed all of the policy accommodation that we need to remove. President Moskow made the other side of the argument for removing “measured,” and I took your comments as implicitly working in the same direction. So I think “measured” ought to come out, if not at this meeting, soon; it seems to me that it certainly has about outlived its usefulness. I would also, if I had my druthers, replace “likely” with just “may” or “may well.” But as I said, I can accept this language as drafted, because I don't have any special insights as to whether market participants are going to like one word better than another. But of course, however the market happens to react, the relatively prompt release of the minutes will help because the market will get a more complete picture of our thinking within a relatively short period of time."
+  }
+ ],
+ "speeches_note": null,
+ "packet_sha256": "9534dbccf41db6fdb396b8200d29865050ee9675fd7c8072a734869b80842e76"
+}

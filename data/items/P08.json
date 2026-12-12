@@ -1,0 +1,83 @@
+{
+ "item_id": "P08",
+ "phase": "practice",
+ "order": 8,
+ "ymd": "19990824",
+ "stablespeaker": "FERGUSON",
+ "era": "post1994",
+ "decisions": [
+  {
+   "id": "d001",
+   "adopted_direction": "tighter",
+   "type": "communication",
+   "communication_subtype": "economic_assessment",
+   "description": "Economic assessment: financial markets functioning more normally, persistent domestic demand strength, foreign economies firming, tight labor markets, and diminished inflation risk from cumulative policy tightening",
+   "adopted_policy_evidence": "\"With financial markets functioning more normally, and with persistent strength in domestic demand, foreign economies firming and labor markets remaining very tight, the degree of monetary ease required to address the global financial market turmoil of last fall is no longer consistent with sustained, noninflationary, economic expansion.\""
+  },
+  {
+   "id": "d002",
+   "adopted_direction": "neutral",
+   "type": "communication",
+   "communication_subtype": "reaction_function",
+   "description": "Reaction function: symmetric directive adopted as a consequence of diminished inflation risk; no near-term policy predilection",
+   "adopted_policy_evidence": "\"As a consequence, the directive the Federal Open Market Committee adopted is symmetrical with regard to the outlook for policy over the near term.\""
+  },
+  {
+   "id": "d003",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Suspension of agency-issue transaction limits through April 30, 2000, and authorization to sell options on repos/reverse repos for Y2K transition",
+   "adopted_policy_evidence": "\"the Committee authorizes the Federal Reserve Bank of New York to sell options on repurchase agreements, reverse repurchase agreements, and matched sale purchase transactions for exercise no later than January 2000.\""
+  },
+  {
+   "id": "d004",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Symmetric directive adopted for the intermeeting period",
+   "adopted_policy_evidence": "\"the Committee believes that prospective developments are equally likely to warrant an increase or a decrease in the federal funds rate operating objective during the intermeeting period.\""
+  },
+  {
+   "id": "d005",
+   "adopted_direction": "tighter",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Discount rate increased 25 basis points to 4-3/4 percent, approved by Board of Governors",
+   "adopted_policy_evidence": "\"In a related action, the Board of Governors approved a 25 basis point increase in the discount rate to 4-3/4 percent.\""
+  },
+  {
+   "id": "d006",
+   "adopted_direction": "tighter",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Federal funds rate target raised 25 basis points to 5-1/4 percent",
+   "adopted_policy_evidence": "\"The Federal Open Market Committee today voted to raise its target for the federal funds rate by 25 basis points to 5-1/4 percent.\""
+  }
+ ],
+ "alternatives": [
+  {
+   "label": "Alternative B",
+   "description": "Maintain the federal funds rate unchanged at 5 percent. Discussed in paragraphs 8–9 and 13. The directive bias could be tilted toward restraint or retain a neutral/symmetric stance. No separate public policy statement is provided; only the common operational paragraph with applicable bracketed options.",
+   "policy_statement": "",
+   "proposed_directive": "To promote the Committee's long-run objectives of price stability and sustainable economic growth, the Committee in the immediate future seeks conditions in reserve markets consistent with MAINTAINING the federal funds rate to an average of around 5 percent. In view of the evidence currently available, the Committee believes that prospective developments are equally likely to warrant an increase or a decrease [MORE LIKELY TO WARRANT AN INCREASE/A DECREASE THAN A DECREASE/AN INCREASE] in the federal funds rate operating objective during the intermeeting period."
+  },
+  {
+   "label": "Alternative C",
+   "description": "Increase the federal funds rate by 1/4 percentage point (to approximately 5-1/4 percent). Discussed in paragraphs 10–11 and 13. The directive bias could be symmetric or tilted toward tightening. Paragraph 11 also discusses narratively a 50 basis point firming variant with a symmetric directive, but this is not presented as a separately labeled alternative. No separate public policy statement is provided; only the common operational paragraph with applicable bracketed options.",
+   "policy_statement": "",
+   "proposed_directive": "To promote the Committee's long-run objectives of price stability and sustainable economic growth, the Committee in the immediate future seeks conditions in reserve markets consistent with increasing the federal funds rate to an average of around ____ percent. In view of the evidence currently available, the Committee believes that prospective developments are equally likely to warrant an increase or a decrease [MORE LIKELY TO WARRANT AN INCREASE/A DECREASE THAN A DECREASE/AN INCREASE] in the federal funds rate operating objective during the intermeeting period."
+  }
+ ],
+ "alternatives_note": null,
+ "speeches": [
+  {
+   "idx": 1,
+   "speaker": "FERGUSON",
+   "speechid": "19990824_2677",
+   "text": "I have to endorse what Governor Gramlich said on all counts."
+  }
+ ],
+ "speeches_note": null,
+ "packet_sha256": "bf36ec23cf33400da1fe78a69b878606b317964b2dffa828757ad7c8f3684cce"
+}

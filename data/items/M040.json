@@ -1,0 +1,107 @@
+{
+ "item_id": "M040",
+ "phase": "main",
+ "order": 40,
+ "ymd": "19841002",
+ "stablespeaker": "RICE",
+ "era": "pre1994",
+ "decisions": [
+  {
+   "id": "d005",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Directive asymmetric flexibility: somewhat further lessening of restraint acceptable if monetary growth significantly slower; greater restraint acceptable if growth substantially more rapid with strengthening activity and inflationary pressures",
+   "adopted_policy_evidence": "A somewhat further lessening of restraint on reserve positions would be acceptable in the event of significantly slower growth in the monetary aggregates... Conversely, greater restraint might be acceptable in the event of substantially more rapid monetary growth and indications of significant strengthening of economic activity and inflationary pressures."
+  },
+  {
+   "id": "d006",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Short-run M1 operating target: growth at annual rate of around 6 percent, September to December 1984",
+   "adopted_policy_evidence": "growth in M1, M2, and M3 at annual rates of around 6, 7-1/2, and 9 percent, respectively, during the period from September to December"
+  },
+  {
+   "id": "d007",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Short-run M2 operating target: growth at annual rate of around 7-1/2 percent, September to December 1984",
+   "adopted_policy_evidence": "growth in M1, M2, and M3 at annual rates of around 6, 7-1/2, and 9 percent, respectively, during the period from September to December"
+  },
+  {
+   "id": "d008",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Short-run M3 operating target: growth at annual rate of around 9 percent, September to December 1984",
+   "adopted_policy_evidence": "growth in M1, M2, and M3 at annual rates of around 6, 7-1/2, and 9 percent, respectively, during the period from September to December"
+  },
+  {
+   "id": "d013",
+   "adopted_direction": "neutral",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Federal funds rate consultation range: 8 to 12 percent (unchanged, matching Alternative B)",
+   "adopted_policy_evidence": "federal funds rate persistently outside a range of 8 to 12 percent"
+  },
+  {
+   "id": "d014",
+   "adopted_direction": "easier",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Reserve-pressure stance: maintain lesser degree of restraint on reserve positions sought in recent weeks (easing from prior stance)",
+   "adopted_policy_evidence": "the Committee seeks to maintain the lesser degree of restraint on reserve positions sought in recent weeks"
+  }
+ ],
+ "alternatives": [
+  {
+   "label": "Alternative A",
+   "description": "Calls for somewhat faster money growth over the September-to-December period, consistent with an easing in reserve pressures. Discount window borrowing declining to around $500 million; federal funds rate expected to drop to 10-1/4 to 10-1/2 percent or possibly lower.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy in the short run, the Committee seeks to DECREASE SOMEWHAT (ALT. A) existing pressures on reserve positions. This action is expected to be consistent with growth in M1, M2, and M3 at annual rates of around ____, ____, AND ____ percent respectively during the period from September TO DECEMBER. Somewhat greater reserve restraint would be acceptable in the event of more substantial growth of the monetary aggregates, while somewhat lesser restraint would be acceptable in the event of significantly slower growth. In either case, such a change would be considered only in the context of appraisals of the continuing strength of the business expansion, inflationary pressures, financial market conditions, and the rate of credit growth. The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that pursuit of the monetary objectives and related reserve paths during the period before the next meeting is likely to be associated with a federal funds rate persistently outside a range of 7-1/2 TO 11-1/2 percent."
+  },
+  {
+   "label": "Alternative B",
+   "description": "Expected to involve continuation of roughly the current degree of pressure on bank reserve positions. Discount window borrowing remains around $750 million; federal funds rate expected to trade in the neighborhood of 11 percent. Calls for M1 growth that would keep this aggregate at the midpoint of the Committee's long-run range, with M2 moving a little higher in its range though remaining below the midpoint, and M3 continuing near the upper end of its range.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy in the short run, the Committee seeks to maintain (ALT. B) existing pressures on reserve positions. This action is expected to be consistent with growth in M1, M2, and M3 at annual rates of around ____, ____, AND ____ percent respectively during the period from September TO DECEMBER. Somewhat greater reserve restraint would be acceptable in the event of more substantial growth of the monetary aggregates, while somewhat lesser restraint would be acceptable in the event of significantly slower growth. In either case, such a change would be considered only in the context of appraisals of the continuing strength of the business expansion, inflationary pressures, financial market conditions, and the rate of credit growth. The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that pursuit of the monetary objectives and related reserve paths during the period before the next meeting is likely to be associated with a federal funds rate persistently outside a range of 8 TO 12 percent."
+  },
+  {
+   "label": "Alternative C",
+   "description": "Involves some tightening of money market conditions over the intermeeting period. Borrowing at the discount window would return to around the $1 billion level; federal funds rate expected to return to the 11-1/2 to 11-3/4 percent area or possibly a bit higher. Would restrain M1 growth over the balance of the year to a rate below the midpoint of its long-run range.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy in the short run, the Committee seeks to INCREASE SOMEWHAT (ALT. C) existing pressures on reserve positions. This action is expected to be consistent with growth in M1, M2, and M3 at annual rates of around ____, ____, AND ____ percent respectively during the period from September TO DECEMBER. Somewhat greater reserve restraint would be acceptable in the event of more substantial growth of the monetary aggregates, while somewhat lesser restraint would be acceptable in the event of significantly slower growth. In either case, such a change would be considered only in the context of appraisals of the continuing strength of the business expansion, inflationary pressures, financial market conditions, and the rate of credit growth. The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that pursuit of the monetary objectives and related reserve paths during the period before the next meeting is likely to be associated with a federal funds rate persistently outside a range of 8-1/2 TO 12-1/2 percent."
+  }
+ ],
+ "alternatives_note": null,
+ "speeches": [
+  {
+   "idx": 1,
+   "speaker": "RICE",
+   "speechid": "19841002_1703",
+   "text": "I would just like to point out that even alternative A contemplates a funds rate no lower than 10-1/4 percent."
+  },
+  {
+   "idx": 2,
+   "speaker": "RICE",
+   "speechid": "19841002_2015",
+   "text": "Well, Mr. Chairman, I agree pretty much with what Pres Martin said. It seems to me that all of the recent developments point to a need to ease monetary conditions somewhat--the behavior of the aggregates, the level of the exchange rate, the level of the dollar, and the outlook for inflation. Hardly anyone expects an inflation rate next year above 5 percent. The consensus outlook among economists, as I read it, is between 4 and 5 percent. We ourselves revised our inflation forecast down. So, from almost everybody's point of view, the outlook for inflation is improving and is much better than it was just a month or so ago. If you add to that the condition of the thrifts, I think this is a time when we could reasonably hope for a somewhat lower level of interest rates. I think the case is as strong as it has been in recent years for some easing. Call it a probing easing if you like, but I think we ought to try to ease some. Now, the good thing about the present combination of circumstances is--at least it seems so to me--that we can do it with very little risk. If the economy surges in the fourth quarter or early next year--we expect it will not, but if it does--we are in a very good position to reverse without any damage to the economy to speak of. So, it seems to me that we can at this time think very much in terms of reducing the reserve pressures somewhat. I would go for a position somewhere between alternatives A and B, although Governor Partee's specifications for alternative B are very close to what I would be willing to go along with. We could call it \"B\" with Governor Partee's specifications. But I would like to see a level of borrowing around $600 million and I'd leave the funds rate range pretty much where it is."
+  },
+  {
+   "idx": 3,
+   "speaker": "RICE",
+   "speechid": "19841002_2223",
+   "text": "The Association of Business Economists, an organization of 200 people, is looking for an inflation rate somewhere between 4 and 5 percent. I also noticed yesterday that our shadows expect an inflation rate between 3 and 4 percent."
+  },
+  {
+   "idx": 4,
+   "speaker": "RICE",
+   "speechid": "19841002_2631",
+   "text": "I don't have a pessimistic view."
+  }
+ ],
+ "speeches_note": null,
+ "packet_sha256": "fd0d4acbeec3162979cda12da09371f41588dc2e5dd80335ae321435f44d108f"
+}

@@ -1,0 +1,65 @@
+{
+ "item_id": "M029",
+ "phase": "main",
+ "order": 29,
+ "ymd": "20000321",
+ "stablespeaker": "GUYNN",
+ "era": "post1994",
+ "decisions": [
+  {
+   "id": "d001",
+   "adopted_direction": "tighter",
+   "type": "communication",
+   "communication_subtype": "economic_assessment",
+   "description": "Economic assessment: conditions essentially unchanged from February; demand growth continues to exceed potential supply, risking inflationary imbalances; risks weighted toward heightened inflation pressures",
+   "adopted_policy_evidence": "The Committee remains concerned that increases in demand will continue to exceed the growth in potential supply, which could foster inflationary imbalances that would undermine the economy's record economic expansion. Against the background of its long-run goals of price stability and sustainable economic growth and of the information currently available, the Committee believes the risks are weighted mainly toward conditions that may generate heightened inflation pressures in the foreseeable future."
+  },
+  {
+   "id": "d002",
+   "adopted_direction": "tighter",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Board of Governors approves 25 basis point increase in discount rate to 5-1/2 percent",
+   "adopted_policy_evidence": "the Board of Governors approved a 25 basis point increase in the discount rate to 5-1/2 percent"
+  },
+  {
+   "id": "d003",
+   "adopted_direction": "tighter",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "FOMC raises federal funds rate target by 25 basis points to 6 percent",
+   "adopted_policy_evidence": "voted today to raise its target for the federal funds rate by 25 basis points to 6 percent"
+  }
+ ],
+ "alternatives": [
+  {
+   "label": "Alternative B",
+   "description": "Maintain the federal funds rate unchanged at 5-3/4 percent. Discussed in paragraphs 7–8 as allowing the Committee to better judge whether more near-term tightening is needed or whether previous tightening actions will prove sufficient. No alternative-specific public policy statement is provided; the directive wording below is the common template from paragraph 14, applicable across alternatives.",
+   "policy_statement": "",
+   "proposed_directive": "The Federal Open Market Committee seeks monetary and financial conditions that will foster price stability and promote sustainable growth in output. To further its long-run objectives, the Committee in the immediate future seeks conditions in reserve markets consistent with MAINTAINING/increasing/DECREASING the federal funds rate AT/to an average of around ___ [DEL: 5-3/4] percent. Against the background of its long-run goals of price stability and sustainable economic growth and of the information currently available, the Committee believes that the risks are [balanced with respect to prospects for both goals] [weighted mainly toward conditions that may generate heightened inflation pressures] [weighted mainly toward conditions that may generate economic weakness] in the foreseeable future."
+  },
+  {
+   "label": "Alternative C",
+   "description": "Raise the federal funds rate 1/4 percentage point (25 basis points). Discussed in paragraphs 9–10 as an immediate tightening to provide continuing evidence of vigilance, consistent with a gradual approach given uncertainty about aggregate supply and the effects of prior rate increases. No alternative-specific public policy statement is provided; the directive wording below is the common template from paragraph 14, applicable across alternatives.",
+   "policy_statement": "",
+   "proposed_directive": "The Federal Open Market Committee seeks monetary and financial conditions that will foster price stability and promote sustainable growth in output. To further its long-run objectives, the Committee in the immediate future seeks conditions in reserve markets consistent with MAINTAINING/increasing/DECREASING the federal funds rate AT/to an average of around ___ [DEL: 5-3/4] percent. Against the background of its long-run goals of price stability and sustainable economic growth and of the information currently available, the Committee believes that the risks are [balanced with respect to prospects for both goals] [weighted mainly toward conditions that may generate heightened inflation pressures] [weighted mainly toward conditions that may generate economic weakness] in the foreseeable future."
+  },
+  {
+   "label": "Alternative D",
+   "description": "Raise the federal funds rate 50 basis points. Discussed in paragraph 11 as a more substantial tightening to prompt a realignment of financial prices more consistent with a sustainable trajectory of economic activity, and to counter the risk of a ratcheting up of longer-term inflation expectations owing to the recent surge in oil prices. No alternative-specific public policy statement is provided; the directive wording below is the common template from paragraph 14, applicable across alternatives.",
+   "policy_statement": "",
+   "proposed_directive": "The Federal Open Market Committee seeks monetary and financial conditions that will foster price stability and promote sustainable growth in output. To further its long-run objectives, the Committee in the immediate future seeks conditions in reserve markets consistent with MAINTAINING/increasing/DECREASING the federal funds rate AT/to an average of around ___ [DEL: 5-3/4] percent. Against the background of its long-run goals of price stability and sustainable economic growth and of the information currently available, the Committee believes that the risks are [balanced with respect to prospects for both goals] [weighted mainly toward conditions that may generate heightened inflation pressures] [weighted mainly toward conditions that may generate economic weakness] in the foreseeable future."
+  }
+ ],
+ "alternatives_note": null,
+ "speeches": [
+  {
+   "idx": 1,
+   "speaker": "GUYNN",
+   "speechid": "20000321_2214",
+   "text": "I support your recommendation, Mr. Chairman, but I would also like to see a 1/4 point increase in the discount rate as a way to reinforce the message that we are trying to send. Thank you."
+  }
+ ],
+ "speeches_note": null,
+ "packet_sha256": "2c2eb316aa51be1faed6a853d5db8bd9e79d66ad5c3381f8d7be9720a1f37ed4"
+}

@@ -1,0 +1,73 @@
+{
+ "item_id": "M070",
+ "phase": "main",
+ "order": 70,
+ "ymd": "19910326",
+ "stablespeaker": "MELZER",
+ "era": "pre1994",
+ "decisions": [
+  {
+   "id": "d004",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Intermeeting flexibility: somewhat greater or somewhat lesser reserve restraint acceptable depending on economic and financial developments",
+   "adopted_policy_evidence": "somewhat greater reserve restraint or somewhat lesser reserve restraint might be acceptable in the intermeeting period"
+  },
+  {
+   "id": "d005",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Short-run M2 operating target: growth at annual rate of about 5-1/2 percent over March–June 1991",
+   "adopted_policy_evidence": "growth of M2 and M3 over the period from March through June at annual rates of about 5-1/2 and 3-1/2 percent, respectively"
+  },
+  {
+   "id": "d006",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Short-run M3 operating target: growth at annual rate of about 3-1/2 percent over March–June 1991",
+   "adopted_policy_evidence": "growth of M2 and M3 over the period from March through June at annual rates of about 5-1/2 and 3-1/2 percent, respectively"
+  },
+  {
+   "id": "d007",
+   "adopted_direction": "neutral",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Maintain existing degree of pressure on reserve positions (funds rate ~6%, borrowing ~$125 million)",
+   "adopted_policy_evidence": "the Committee seeks to maintain the existing degree of pressure on reserve positions"
+  }
+ ],
+ "alternatives": [
+  {
+   "label": "Alternative A",
+   "description": "Federal funds rate decrease to 5-1/2 percent, effected either through a reduction in borrowing to $75 million or a 50 basis point cut in the discount rate with the same borrowing specification as Alternative B. Document notes it is technically feasible for federal funds to trade below the discount rate but that doing so may increase volatility and market uncertainty. M2 projected to grow at 6-1/2 percent rate over March-to-June period.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to DECREASE SLIGHTLY (SOMEWHAT)/ maintain/ INCREASE SLIGHTLY (SOMEWHAT) the existing degree of pressure on reserve positions. Depending upon progress toward price stability, trends in economic activity, the behavior of the monetary aggregates, and developments in foreign exchange and domestic financial markets, slightly (SOMEWHAT) greater reserve restraint (WOULD) might or (SLIGHTLY) somewhat lesser reserve restraint would (MIGHT) be acceptable in the intermeeting period. The contemplated reserve conditions are expected to be consistent with growth of [DEL: both] M2 and M3 over the period from [DEL: December through] March THROUGH JUNE at annual rates of about ___ AND ____ [DEL: 3-1/2 to 4] percent, RESPECTIVELY."
+  },
+  {
+   "label": "Alternative B",
+   "description": "Federal funds rate maintained around 6 percent, associated with adjustment plus seasonal borrowing initially of $125 million, with an increase to about $250 million over the intermeeting period as seasonal borrowing continues its normal climb. M2 projected to expand at about 5-1/2 percent rate over March-to-June period, placing it a little above the midpoint of its 1991 range.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to DECREASE SLIGHTLY (SOMEWHAT)/ maintain/ INCREASE SLIGHTLY (SOMEWHAT) the existing degree of pressure on reserve positions. Depending upon progress toward price stability, trends in economic activity, the behavior of the monetary aggregates, and developments in foreign exchange and domestic financial markets, slightly (SOMEWHAT) greater reserve restraint (WOULD) might or (SLIGHTLY) somewhat lesser reserve restraint would (MIGHT) be acceptable in the intermeeting period. The contemplated reserve conditions are expected to be consistent with growth of [DEL: both] M2 and M3 over the period from [DEL: December through] March THROUGH JUNE at annual rates of about ___ AND ____ [DEL: 3-1/2 to 4] percent, RESPECTIVELY."
+  },
+  {
+   "label": "Alternative C",
+   "description": "Federal funds rate increase to 6-1/2 percent, with the initial borrowing level increased to $175 million. Document notes this would surprise market participants coming on the heels of recent easing measures. M2 projected to slow to 4-1/2 percent rate over March-to-June period, holding this aggregate down to the midpoint of its 1991 range by June.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to DECREASE SLIGHTLY (SOMEWHAT)/ maintain/ INCREASE SLIGHTLY (SOMEWHAT) the existing degree of pressure on reserve positions. Depending upon progress toward price stability, trends in economic activity, the behavior of the monetary aggregates, and developments in foreign exchange and domestic financial markets, slightly (SOMEWHAT) greater reserve restraint (WOULD) might or (SLIGHTLY) somewhat lesser reserve restraint would (MIGHT) be acceptable in the intermeeting period. The contemplated reserve conditions are expected to be consistent with growth of [DEL: both] M2 and M3 over the period from [DEL: December through] March THROUGH JUNE at annual rates of about ___ AND ____ [DEL: 3-1/2 to 4] percent, RESPECTIVELY."
+  }
+ ],
+ "alternatives_note": null,
+ "speeches": [
+  {
+   "idx": 1,
+   "speaker": "MELZER",
+   "speechid": "19910326_2606",
+   "text": "Oh, I do get to go before Ed! Maybe I can be briefer: Yes."
+  }
+ ],
+ "speeches_note": null,
+ "packet_sha256": "a573e65d19de61c851c45f3df9bca476901c493ced4609fee6ea4bc2e430f268"
+}

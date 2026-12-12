@@ -1,0 +1,77 @@
+{
+ "item_id": "M073",
+ "phase": "main",
+ "order": 73,
+ "ymd": "20070807",
+ "stablespeaker": "GEITHNER",
+ "era": "post1994",
+ "decisions": [
+  {
+   "id": "d001",
+   "adopted_direction": "easier",
+   "type": "communication",
+   "communication_subtype": "economic_assessment",
+   "description": "Economic assessment: moderate growth in first half, volatile financial markets, tighter credit conditions, ongoing housing correction, improved core inflation readings but sustained moderation not yet convincingly demonstrated, high resource utilization, increased downside risks to growth",
+   "adopted_policy_evidence": "Financial markets have been volatile in recent weeks, credit conditions have become tighter for some households and businesses, and the housing correction is ongoing. Nevertheless, the economy seems likely to continue to expand at a moderate pace over coming quarters, supported by solid growth in employment and incomes and a robust global economy. Readings on core inflation have improved modestly in recent months. However, a sustained moderation in inflation pressures has yet to be convincingly demonstrated. Moreover, the high level of resource utilization has the potential to sustain those pressures. Although the downside risks to growth have increased somewhat, the Committee's predominant policy concern remains the risk that inflation will fail to moderate as expected."
+  },
+  {
+   "id": "d002",
+   "adopted_direction": "neutral",
+   "type": "communication",
+   "communication_subtype": "reaction_function",
+   "description": "Reaction function: future policy adjustments depend on the outlook for both inflation and economic growth as implied by incoming information",
+   "adopted_policy_evidence": "Future policy adjustments will depend on the outlook for both inflation and economic growth, as implied by incoming information."
+  },
+  {
+   "id": "d003",
+   "adopted_direction": "neutral",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Hold federal funds rate target at 5-1/4 percent",
+   "adopted_policy_evidence": "decided today to keep its target for the federal funds rate at 5-1/4 percent"
+  }
+ ],
+ "alternatives": [
+  {
+   "label": "Alternative A",
+   "description": "Would lower the target federal funds rate 25 basis points to 5 percent; presents more dovish language on growth risks and inflation outlook.",
+   "policy_statement": "The Federal Open Market Committee decided today to lower its target for the federal funds rate 25 basis points to 5 percent. Overall economic activity seems likely to continue to expand at a moderate pace over coming quarters. However, increased weakness in the housing sector, along with reduced availability and higher cost of credit to some households and businesses, has raised the risk that economic activity might grow less than anticipated. Readings on core inflation have been relatively subdued in recent months and core inflation is expected to be moderate over coming quarters. However, the high level of resource utilization has the potential to sustain inflation pressures. After this action, the Committee judges that the downside risk to economic growth is roughly balanced by the upside risk to inflation. Future policy adjustments will depend on the evolution of the outlook for both inflation and economic growth, as implied by incoming information.",
+   "proposed_directive": "The Federal Open Market Committee seeks monetary and financial conditions that will foster price stability and promote sustainable growth in output. To further its long-run objectives, the Committee in the immediate future seeks conditions in reserve markets consistent with REDUCING the federal funds rate TO an average of around 5 percent. A. After this action, the Committee judges that the downside risk to economic growth is roughly balanced by the upside risk to inflation. Future policy adjustments will depend on the evolution of the outlook for both inflation and economic growth, as implied by incoming information."
+  },
+  {
+   "label": "Alternative B",
+   "description": "Would maintain the target for the federal funds rate at 5¼ percent; acknowledges tighter credit conditions but retains predominant concern about inflation risk.",
+   "policy_statement": "The Federal Open Market Committee decided today to keep its target for the federal funds rate at 5¼ percent. Economic growth was moderate during the first half of this year. The adjustment in the housing sector is continuing, and credit conditions have become tighter for some households and businesses. Nonetheless, the economy seems likely to continue to expand at a moderate pace over coming quarters. Readings on core inflation have been relatively subdued in recent months. However, a sustained moderation in inflation pressures has yet to be convincingly demonstrated. Moreover, the high level of resource utilization has the potential to sustain those pressures. In these circumstances, the Committee's predominant policy concern remains the risk that inflation will fail to moderate as expected. Future policy adjustments will depend on the evolution of the outlook for both inflation and economic growth, as implied by incoming information.",
+   "proposed_directive": "The Federal Open Market Committee seeks monetary and financial conditions that will foster price stability and promote sustainable growth in output. To further its long-run objectives, the Committee in the immediate future seeks conditions in reserve markets consistent with maintaining the federal funds rate at an average of around 5¼ percent. B. In these circumstances, the Committee's predominant policy concern remains the risk that inflation will fail to moderate as expected. Future policy adjustments will depend on the evolution of the outlook for both inflation and economic growth, as implied by incoming information."
+  },
+  {
+   "label": "Alternative C",
+   "description": "Would raise the target for the federal funds rate 25 basis points to 5½ percent; emphasizes second-quarter rebound, elevated overall inflation, and continued predominant concern about inflation risk.",
+   "policy_statement": "The Federal Open Market Committee decided today to raise its target for the federal funds rate 25 basis points to 5½ percent. Economic growth picked up in the second quarter. The economy seems likely to expand at a moderate pace over coming quarters despite the ongoing adjustment in the housing sector. Readings on core inflation have been relatively subdued in recent months. However, a sustained moderation in inflation pressures has yet to be convincingly demonstrated. Overall inflation has been elevated, boosted by increases in the prices of energy and other commodities. The high level of resource utilization has the potential to sustain inflation pressures. Even after this action, the Committee's predominant policy concern remains the risk that inflation will fail to moderate as expected. Future policy adjustments will depend on the evolution of the outlook for both inflation and economic growth, as implied by incoming information.",
+   "proposed_directive": "The Federal Open Market Committee seeks monetary and financial conditions that will foster price stability and promote sustainable growth in output. To further its long-run objectives, the Committee in the immediate future seeks conditions in reserve markets consistent with INCREASING the federal funds rate TO an average of around 5½ percent. C. Even after this action, the Committee's predominant policy concern remains the risk that inflation will fail to moderate as expected. Future policy adjustments will depend on the evolution of the outlook for both inflation and economic growth, as implied by incoming information."
+  }
+ ],
+ "alternatives_note": null,
+ "speeches": [
+  {
+   "idx": 1,
+   "speaker": "GEITHNER",
+   "speechid": "20070807_2733",
+   "text": "Thank you, Mr. Chairman. Just quickly, I think we are actually all in a fairly similar place, not far apart in our basic diagnosis, and that's good, given the complexity of our decisions going forward in some sense. We want to soften slightly the asymmetry in our current statement to give us a bit more flexibility and to show some awareness of the change in the reality out there. Quickly on the statement, first, I agree that, on the question of how we characterize and how we display some recognition of financial market developments, the reference to volatility itself may not capture it. Somebody suggested that we say something instead about going to “risk premium” or something more generally, and I think that might be slightly better—a small point. The second question is whether we should revert to June on the inflation readings in response, I think, to the right observation by President Plosser that this does convey more comfort with a level than the previous wording did. So I would be fine going back to June, but I could also live with this because it conveys a sense that the readings have been and continue to be reasonably favorable. So I would be fine with the way it is, but I could go back to the June language. On the question about whether we refer explicitly to downside risks to growth, which we'll be doing for the first time—a sort of consequential act—and, if so, how we do it. I would have been fine leaving it implicit rather than introducing it explicitly. I think Don is right: If we're going to do it, unless we're going to change the structure of the statement significantly and put some risk assessment on growth in paragraph 2 and some risk assessment around inflation in paragraph 3, then we need to leave it in paragraph 4. So, again, on the risks to growth, I'm okay with putting that language in. I think it's consistent with the broad objectives. I guess my preference would have been to leave it implicit. Finally, on “predominant,” my own view is that we should not repeat “predominant” and that we would be better off simply stating that the Committee remains concerned about the risks or concerned that inflation will fail to moderate as expected. I don't think the arguments for sticking with “predominant” are that compelling. I don't think that taking it out constrains our options going forward. It is true that it's a shift in some broad sense, but I don't think we need to say so starkly now that we've looked at this set of risks—very different types of risk, some very fast moving, very uncertain, and some slower moving, probably manageable over time—and say that we weighed that balance and we think the latter risks continue to predominate. I think that's the substance of the argument we face. I think it would be better to slightly soften that further. Having said all of that, I can live with alternative B as drafted. [Laughter]"
+  },
+  {
+   "idx": 2,
+   "speaker": "GEITHNER",
+   "speechid": "20070807_2833",
+   "text": "Don't give up yet. “Risk premiums in financial markets have increased, credit conditions have tightened for some households”—it is true that you don't really know what the source of the increase in risk premiums is, but it is true that risk premiums have increased. Volatility itself is not particularly interesting from a policy perspective, and as many people have said, we're not here to damp volatility. The considerations relevant to the macroeconomy and to financial market stability in some sense are what happened—and that's a different way of saying it."
+  },
+  {
+   "idx": 3,
+   "speaker": "GEITHNER",
+   "speechid": "20070807_2868",
+   "text": "I am okay with that."
+  }
+ ],
+ "speeches_note": null,
+ "packet_sha256": "8ca45d234e52dd3d5e3642474815b2f6c8382447cb46affd42fe1ca1adb6680c"
+}

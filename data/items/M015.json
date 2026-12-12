@@ -1,0 +1,125 @@
+{
+ "item_id": "M015",
+ "phase": "main",
+ "order": 15,
+ "ymd": "19860819",
+ "stablespeaker": "CORRIGAN",
+ "era": "pre1994",
+ "decisions": [
+  {
+   "id": "d004",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Directive flexibility: somewhat greater or lesser reserve restraint acceptable depending on aggregates, business expansion, foreign exchange, inflation, and credit market conditions",
+   "adopted_policy_evidence": "Somewhat greater or lesser reserve restraint might be acceptable depending on the behavior of the aggregates, the strength of the business expansion, developments in foreign exchange markets, progress against inflation, and conditions in domestic and international credit markets"
+  },
+  {
+   "id": "d005",
+   "adopted_direction": "easier",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "M1 growth to be judged in light of M2, M3, and other factors; moderation from second-quarter pace expected but no fixed short-run target",
+   "adopted_policy_evidence": "growth in M1 is expected to moderate from the exceptionally large increase during the second quarter, that growth will continue to be judged in the light of the behavior of M2 and M3 and other factors"
+  },
+  {
+   "id": "d006",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Short-run M2 growth operating target of about 7 to 9 percent (annual rate, June to September)",
+   "adopted_policy_evidence": "growth in M2 and M3 over the period from June to September at annual rates of about 7 to 9 percent"
+  },
+  {
+   "id": "d007",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Short-run M3 growth operating target of about 7 to 9 percent (annual rate, June to September)",
+   "adopted_policy_evidence": "growth in M2 and M3 over the period from June to September at annual rates of about 7 to 9 percent"
+  },
+  {
+   "id": "d013",
+   "adopted_direction": "neutral",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Federal funds rate formal consultation/tolerance range of 4 to 8 percent",
+   "adopted_policy_evidence": "The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that reserve conditions during the period before the next meeting are likely to be associated with a federal funds rate persistently outside a range of 4 to 8 percent."
+  },
+  {
+   "id": "d014",
+   "adopted_direction": "easier",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Slight decrease in existing degree of pressure on reserve positions, with account taken of possible discount rate change",
+   "adopted_policy_evidence": "the Committee seeks to decrease slightly the existing degree of pressure on reserve positions, taking account of the possibility of a change in the discount rate"
+  }
+ ],
+ "alternatives": [
+  {
+   "label": "Alternative A",
+   "description": "Easing of reserve pressures, with adjustment plus seasonal borrowing reduced to a frictional level of perhaps $150 million or so, or a cut in the discount rate by 1/2 percentage point with discount borrowing maintained at $300 million. Federal funds rate expected to decline to 5-3/4 percent or a little above. Associated federal funds rate range: 3 to 7 percent. M2 growth June-to-September: ~10-1/4%; M3: ~9-1/2%; M1: ~16%.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to decrease somewhat the existing degree of pressure on reserve positions. This action is expected to be consistent with growth in M2 and M3 over the period from June to September at annual rates of about ____ TO ____ percent. While growth in M1 is expected to moderate from the exceptionally large increase during the second quarter, that growth will continue to be judged in the light of the behavior of M2 and M3 and other factors. Somewhat greater or lesser reserve restraint might (WOULD) be acceptable depending on the behavior of the aggregates, the strength of the business expansion, developments in foreign exchange markets, progress against inflation, and conditions in domestic and international credit markets. The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that reserve conditions during the period before the next meeting are likely to be associated with a federal funds rate persistently outside a range of ____ TO ____ percent."
+  },
+  {
+   "label": "Alternative B",
+   "description": "Maintenance of existing reserve pressures, with adjustment plus seasonal borrowing averaging around $300 million. Federal funds expected to continue trading in the 6-1/4 to 6-3/8 percent area. Associated federal funds rate range: 4 to 8 percent. M2 growth June-to-September: ~9-1/2%; M3: ~9%; M1: ~14-1/2%.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to MAINTAIN the existing degree of pressure on reserve positions. This action is expected to be consistent with growth in M2 and M3 over the period from June to September at annual rates of about ____ TO ____ percent. While growth in M1 is expected to moderate from the exceptionally large increase during the second quarter, that growth will continue to be judged in the light of the behavior of M2 and M3 and other factors. Somewhat greater or lesser reserve restraint might (WOULD) be acceptable depending on the behavior of the aggregates, the strength of the business expansion, developments in foreign exchange markets, progress against inflation, and conditions in domestic and international credit markets. The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that reserve conditions during the period before the next meeting are likely to be associated with a federal funds rate persistently outside a range of ____ TO ____ percent."
+  },
+  {
+   "label": "Alternative C",
+   "description": "Tightening of reserve positions, with borrowing from the discount window rising to around $500 million and the federal funds rate backing up to the 6-3/4 to 6-7/8 percent area. Associated federal funds rate range: 5 to 9 percent. M2 growth June-to-September: ~8-3/4%; M3: ~8-1/2%; M1: ~13%.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to INCREASE SOMEWHAT the existing degree of pressure on reserve positions. This action is expected to be consistent with growth in M2 and M3 over the period from June to September at annual rates of about ____ TO ____ percent. While growth in M1 is expected to moderate from the exceptionally large increase during the second quarter, that growth will continue to be judged in the light of the behavior of M2 and M3 and other factors. Somewhat greater or lesser reserve restraint might (WOULD) be acceptable depending on the behavior of the aggregates, the strength of the business expansion, developments in foreign exchange markets, progress against inflation, and conditions in domestic and international credit markets. The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that reserve conditions during the period before the next meeting are likely to be associated with a federal funds rate persistently outside a range of ____ TO ____ percent."
+  }
+ ],
+ "alternatives_note": null,
+ "speeches": [
+  {
+   "idx": 1,
+   "speaker": "CORRIGAN",
+   "speechid": "19860819_2481",
+   "text": "You kind of stretch out the J-curve in the process."
+  },
+  {
+   "idx": 2,
+   "speaker": "CORRIGAN",
+   "speechid": "19860819_3048",
+   "text": "I support alternative B with borrowing at $300 million. But along with all the other worries that I have I must say that I also have the worry that there is at least some danger that we could be sowing the seeds for a greater inflationary problem down the road. It appears to me that at least in terms of the price effects, the beneficial effects of the oil situation may already be behind us. Import prices are rising and are certainly going to rise more. Indeed, if they don't rise more the chances of getting a correction in the trade balance are diminished. The service sector doesn't look all that hot from a price and wage performance [perspective]. And like Frank, I am not very slavish on any of the Ms but I can't completely disregard the pace at which all of them seem to be growing, at least at the moment. Partly for that reason, I am not so keen at this precise moment on the discount rate part of the package either. I certainly would be keen on it in a context in which I felt some greater assurance that we might get some support abroad. Even aside from that, I guess I am not quite sure what a discount rate cut does now. Clearly, it reduces debt service burdens--not just for LDCs, but for everybody. That is good, if it doesn't have the perverse effect of encouraging still more debt. But the effects of lower interest rates in the short run in terms of the exchange rate, in terms of the trade account, and in terms of stalling the prospects for growth in Japan and elsewhere, are really big question marks to me. It is just not clear, aside from that debt servicing aspect of it, what a lower discount rate is going to do. And ironically, I suppose, I see some danger that it could have some perverse effects. Now, I think those perverse effects would be greatly minimized in the context in which there was some greater prospect for movements elsewhere. Unfortunately, that doesn't look so good. In that setting, if the discount rate has to come down, I probably would be inclined to tilt open market operations and borrowings on the up side. We have been rather systematically tilting operations on the side of ease and tilting borrowings on the low side. In a setting in which the discount rate were reduced, absent moves abroad, I would be inclined to reverse the tilts."
+  },
+  {
+   "idx": 3,
+   "speaker": "CORRIGAN",
+   "speechid": "19860819_3405",
+   "text": "Without getting into a great [debate on] semantics here, when you talk about your formulation I interpret your shadings on the sides of $300 million as what I would think of as tilt. It's hard to capture what you are really saying here."
+  },
+  {
+   "idx": 4,
+   "speaker": "CORRIGAN",
+   "speechid": "19860819_3414",
+   "text": "You are putting them in a context in which both are obviously conditional on a matrix of other things."
+  },
+  {
+   "idx": 5,
+   "speaker": "CORRIGAN",
+   "speechid": "19860819_3476",
+   "text": "I'd lean on the side of borrowing being higher rather than lower."
+  },
+  {
+   "idx": 6,
+   "speaker": "CORRIGAN",
+   "speechid": "19860819_3483",
+   "text": "The alternative \"around $200 to $400 million,\" just hang around--"
+  },
+  {
+   "idx": 7,
+   "speaker": "CORRIGAN",
+   "speechid": "19860819_3500",
+   "text": "In some ways I would."
+  }
+ ],
+ "speeches_note": null,
+ "packet_sha256": "31aea402ba96adddfaa6be857747b0c2df00468f595de8930620a852676e89d6"
+}

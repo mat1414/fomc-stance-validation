@@ -1,0 +1,79 @@
+{
+ "item_id": "M082",
+ "phase": "main",
+ "order": 82,
+ "ymd": "19990630",
+ "stablespeaker": "MCTEER",
+ "era": "post1994",
+ "decisions": [
+  {
+   "id": "d001",
+   "adopted_direction": "tighter",
+   "type": "communication",
+   "communication_subtype": "economic_assessment",
+   "description": "Economic assessment: vigorous expansion, tight labor markets, productivity containing inflation, financial strain eased, foreign economies firmed, balanced risks from conflicting forces",
+   "adopted_policy_evidence": "Labor markets have continued to tighten over recent quarters, but strengthening productivity growth has contained inflationary pressures. … Since then much of the financial strain has eased, foreign economies have firmed, and economic activity in the United States has moved forward at a brisk pace."
+  },
+  {
+   "id": "d002",
+   "adopted_direction": "tighter",
+   "type": "communication",
+   "communication_subtype": "reaction_function",
+   "description": "Reaction function: Committee must be especially alert to emergence or potential emergence of inflationary forces that could undermine economic growth, given uncertain resolution of conflicting forces",
+   "adopted_policy_evidence": "the FOMC has chosen to adopt a directive that includes no predilection about near-term policy action. The Committee, nonetheless, recognizes that in the current dynamic environment it must be especially alert to the emergence, or potential emergence, of inflationary forces that could undermine economic growth."
+  },
+  {
+   "id": "d004",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Symmetric/balanced intermeeting directive with no predilection about near-term policy action",
+   "adopted_policy_evidence": "the Committee believes that prospective developments are equally likely to warrant an increase or a decrease in the federal funds rate operating objective during the intermeeting period"
+  },
+  {
+   "id": "d005",
+   "adopted_direction": "tighter",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Raise federal funds rate target 25 basis points to 5 percent",
+   "adopted_policy_evidence": "today voted to raise its target for the federal funds rate 25 basis points to 5 percent"
+  }
+ ],
+ "alternatives": [
+  {
+   "label": "Alternative B",
+   "description": "Maintain the federal funds rate unchanged at around 4-3/4 percent; discussed in paragraphs 22–23 as the option for the Committee if it did not view inflation prospects as having increased since the last meeting.",
+   "policy_statement": "The Committee might nonetheless favor the unchanged federal funds rate of alternative B if it did not view the prospects for a rise in inflation as having increased since the last meeting, when it saw the risks as tilted, but not enough to tighten. The staff sees the growth of GDP slowing in the second and third quarters to about the pace of its potential. This slowing presumably does not owe in any appreciable way to the firming of financial conditions over May and June and could reflect more fundamental tendencies of aggregate demand. If so, a partial reversal of that financial market firming, which would occur under this alternative, would not lead to tauter labor markets, especially if continued rapid growth in productivity were viewed as a reasonable prospect. Furthermore, CPI data that have become available since the last Committee meeting have extended the downward trend in the twelve-month change in core prices, underlining uncertainties about the supply side of the economy. In these circumstances, before tightening policy, the Committee may want to see more concrete evidence that the economy was growing faster than its potential or that upward pressures in costs and prices were emerging.",
+   "proposed_directive": "To promote the Committee's long-run objectives of price stability and sustainable economic growth, the Committee in the immediate future seeks conditions in reserve markets consistent with maintaining/INCREASING/DECREASING the federal funds rate at/TO an average of around ____ [DEL: 4-3/4] percent. In view of the evidence currently available, the Committee believes that prospective developments are [EQUALLY LIKELY TO WARRANT AN INCREASE OR A DECREASE] more likely to warrant an increase/A DECREASE than a decrease /AN INCREASE in the federal funds rate operating objective during the intermeeting period."
+  },
+  {
+   "label": "Alternative C",
+   "description": "Increase the federal funds rate by 25 basis points; discussed in paragraphs 24–25 as the option for the Committee if it agreed with the staff forecast that risks were decidedly on the side of an upward tilt to inflation and wished to take preemptive action.",
+   "policy_statement": "The Committee might choose the 25 basis-point increase in the federal funds rate under alternative C if it agreed with the staffs forecast that the risks were decidedly on the side of an upward tilt to inflation and wished to take preemptive action now. Although inflation remains subdued, as yet signs that economic expansion will moderate to a pace that will avoid added strains in labor markets are tentative. With foreign economies continuing to recover and the real federal funds rate appreciably below its level of a year ago, the Committee may desire some added assurance that the economy will slow to trend. Validating at least the initial step of the sequence of expected policy moves now embedded in financial prices would help to preserve the recent firming in financial conditions. Grounds for tightening would be even stronger if the Committee saw, as the staff does, the unchanged unemployment rate in the Greenbook forecast as too low to forestall an upward trend in inflation. The Committee, in this case, might even want to consider a 50 basis point firming; in the extended baseline strategy, a 150 basis point tightening over the next three years is needed to cap PCE inflation at 2-1/2 percent.",
+   "proposed_directive": "To promote the Committee's long-run objectives of price stability and sustainable economic growth, the Committee in the immediate future seeks conditions in reserve markets consistent with maintaining/INCREASING/DECREASING the federal funds rate at/TO an average of around ____ [DEL: 4-3/4] percent. In view of the evidence currently available, the Committee believes that prospective developments are [EQUALLY LIKELY TO WARRANT AN INCREASE OR A DECREASE] more likely to warrant an increase/A DECREASE than a decrease /AN INCREASE in the federal funds rate operating objective during the intermeeting period."
+  },
+  {
+   "label": "Alternative I",
+   "description": "Maintain current money and debt ranges for 1999 and carry them over to 2000 (M2: 1–5%, M3: 2–6%, Debt: 3–7% for 1999; same monetary ranges for 2000 with Debt lowered to 2–6%); discussed in paragraphs 17–18 as appropriate if the Committee is not confident that faster trend potential output growth would persist.",
+   "policy_statement": "",
+   "proposed_directive": "The Federal Open Market Committee seeks monetary and financial conditions that will foster price stability and promote sustainable growth in output. In furtherance of these objectives, the Committee REAFFIRMED at THIS its meeting THE RANGES IT HAD ESTABLISHED in February [DEL: established ranges] for growth of M2 and M3 of 1 to 5 percent and 2 to 6 percent respectively, measured from the fourth quarter of 1998 to the fourth quarter of 1999. The range for growth of total domestic nonfinancial debt was MAINTAINED set at 3 to 7 percent (RAISED/LOWERED TO ____ TO ____ PERCENT) for the year. FOR 2000, THE COMMITTEE AGREED ON A TENTATIVE BASIS TO SET THE SAME RANGES FOR GROWTH OF THE MONETARY AGGREGATES AND DEBT, MEASURED FROM THE FOURTH QUARTER OF 1999 TO THE FOURTH QUARTER OF 2000. [FOR 2000, THE COMMITTEE AGREED ON TENTATIVE RANGES FOR MONETARY GROWTH, MEASURED FROM THE FOURTH QUARTER OF 1999 TO THE FOURTH QUARTER OF 2000, OF ____ TO ____ PERCENT FOR M2 AND ____ TO ____ PERCENT FOR M3. THE COMMITTEE PROVISIONALLY SET THE ASSOCIATED RANGE FOR GROWTH OF TOTAL DOMESTIC NONFINANCIAL DEBT AT ____ TO ____ PERCENT FOR 2000.] The behavior of the monetary aggregates will continue to be evaluated in the light of progress toward price level stability, movements in their velocities, and developments in the economy and financial markets."
+  },
+  {
+   "label": "Alternative II",
+   "description": "Raise monetary ranges for 1999 and 2000 to reflect improved long-term productivity trends (M2: 2–6%, M3: 3–7%, Debt: 3–7% for 1999; same monetary ranges for 2000 with Debt 2–6%); discussed in paragraphs 17 and 19 as appropriate if the Committee believed long-term productivity trends had improved significantly.",
+   "policy_statement": "",
+   "proposed_directive": "The Federal Open Market Committee seeks monetary and financial conditions that will foster price stability and promote sustainable growth in output. [IN FURTHERANCE OF THESE OBJECTIVES, THE COMMITTEE AT THIS MEETING RAISED/LOWERED THE RANGES IT HAD ESTABLISHED IN FEBRUARY FOR GROWTH OF M2 AND M3 TO RANGES OF ____ TO ____ PERCENT AND ____ TO ____ PERCENT RESPECTIVELY, MEASURED FROM THE FOURTH QUARTER OF 1998 TO THE FOURTH QUARTER OF 2000.] The range for growth of total domestic nonfinancial debt was MAINTAINED set at 3 to 7 percent (RAISED/LOWERED TO ____ TO ____ PERCENT) for the year. FOR 2000, THE COMMITTEE AGREED ON A TENTATIVE BASIS TO SET THE SAME RANGES FOR GROWTH OF THE MONETARY AGGREGATES AND DEBT, MEASURED FROM THE FOURTH QUARTER OF 1999 TO THE FOURTH QUARTER OF 2000. [FOR 2000, THE COMMITTEE AGREED ON TENTATIVE RANGES FOR MONETARY GROWTH, MEASURED FROM THE FOURTH QUARTER OF 1999 TO THE FOURTH QUARTER OF 2000, OF ____ TO ____ PERCENT FOR M2 AND ____ TO ____ PERCENT FOR M3. THE COMMITTEE PROVISIONALLY SET THE ASSOCIATED RANGE FOR GROWTH OF TOTAL DOMESTIC NONFINANCIAL DEBT AT ____ TO ____ PERCENT FOR 2000.] The behavior of the monetary aggregates will continue to be evaluated in the light of progress toward price level stability, movements in their velocities, and developments in the economy and financial markets."
+  }
+ ],
+ "alternatives_note": null,
+ "speeches": [
+  {
+   "idx": 1,
+   "speaker": "MCTEER",
+   "speechid": "19990630_3675",
+   "text": "We don't know and can't know what is over the horizon. Inflation may be on the verge of accelerating or it may not be. Certainly a strong case can be made that it is. But a similarly strong case could have been made this time last year and this time the year before. Had we tried to enforce the speed limit based on contemporaneous estimates of NAIRU over these last few years, we would most likely not today have inflation under 2 percent and unemployment near 4 percent. I'd hate to see us lose our nerve at this point and risk bringing the experiment to a premature end. I'd rather continue to test the growth limits of the new economy unmodified. But if we have to have a modest tightening, I hope it can be accompanied by a return to a neutral bias to take some of the nervousness out of financial markets. That was the statement I wrote just before you talked earlier, Mr. Chairman. Here's what I wrote afterwards. [Laughter] This is just a shorter version of the same thing: For reasons that you described so eloquently a while ago, I would prefer to keep our foot off the brake and continue to test the limits of the new economy that you described. Your comments led me to believe that if the Committee were not boxed in, you would have recommended at this meeting no change in the fed funds rate. Therefore, to get out of the box, we should adopt an unbiased directive at this meeting and, as Ed Boehne put it, calm things down. Longer term we may want to revisit my earlier suggestion that we stop voting on a directive bias or Jerry Jordan's alternative that we make a permanent move to a symmetric directive."
+  }
+ ],
+ "speeches_note": null,
+ "packet_sha256": "ef88e19be06bff3528eae652bd0485a638f3f2bbc2c7195dc8f15dce83e1c509"
+}

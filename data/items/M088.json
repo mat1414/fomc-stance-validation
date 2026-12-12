@@ -1,0 +1,121 @@
+{
+ "item_id": "M088",
+ "phase": "main",
+ "order": 88,
+ "ymd": "19821116",
+ "stablespeaker": "MARTIN",
+ "era": "pre1994",
+ "decisions": [
+  {
+   "id": "d006",
+   "adopted_direction": "easier",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Directive flexibility: tolerance for somewhat more rapid M2/M3 growth if exceptional liquidity demands emerge",
+   "adopted_policy_evidence": "Should economic and financial uncertainties lead to exceptional liquidity demands, somewhat more rapid growth in the broader aggregates would be tolerated."
+  },
+  {
+   "id": "d007",
+   "adopted_direction": "easier",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Short-run M2 (and M3) operating target: growth of around 9½ percent at an annual rate, September to December 1982",
+   "adopted_policy_evidence": "consistent with growth of M2 (and M3) of around 9-1/2 percent at an annual rate from September to December"
+  },
+  {
+   "id": "d008",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Tentative continuation of current annual ranges for 1983, subject to review",
+   "adopted_policy_evidence": "tentatively planning to continue the current ranges for 1983 but that it would review that decision carefully in the light of developments over the remainder of 1982"
+  },
+  {
+   "id": "d010",
+   "adopted_direction": "easier",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Federal funds rate consultation range: 6 to 10 percent",
+   "adopted_policy_evidence": "federal funds rate persistently outside a range of 6 to 10 percent"
+  }
+ ],
+ "alternatives": [
+  {
+   "label": "Alternative A",
+   "description": "Calls for M2 growth of 10 percent (Sept. to Dec.) and approximately 11 percent (Oct. to Dec.), associated with a federal funds rate declining to around 8½ percent and a funds rate range of 6 to 9½ percent. Adjustment borrowing would be at minimal levels ($150 million or less). Nonborrowed reserves would rise at about an 11½ percent annual rate over the balance of the year. The common directive language below applies to all alternatives; the blanks for M2 growth range and funds rate range would be filled with Alternative A's parameters.",
+   "policy_statement": "",
+   "proposed_directive": "Specification of the behavior of M1 over the balance of the year [DEL: is] REMAINS subject to unusually great uncertainties because [DEL: it will be substantially affected by] OF special circumstances [DEL: in-the-very-near-term-by] THE reinvestment of funds from maturing all savers certificates and [DEL: later by] the public's response to the new account directly competitive with money market funds mandated by recent legislation. The [DEL: probable] difficulties in interpretation of M1 [DEL: during the period] suggest THAT much less than usual weight be placed on movements in that aggregate during the current quarter. These developments are expected to affect M2 and other broader aggregates to a much smaller extent. In all the circumstances, the Committee seeks to maintain expansion in bank reserves needed for an orderly and sustained flow of money and credit, consistent with growth of M2 (and M3) in a range of around [DEL: 8½ to 9½] ____ TO ____ percent at an annual rate from September to December, and taking account of the desirability of somewhat reduced pressures in private credit markets in the light of current economic conditions. Somewhat slower growth, bringing those aggregates around the upper part of the ranges set for the year, would be acceptable and desirable in a context of declining interest rates. Should economic and financial uncertainties lead to exceptional liquidity demands, somewhat more rapid growth in the broader aggregates would be tolerated. The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that pursuit of the monetary objectives and related reserve paths during the period before the next meeting is likely to be associated with a federal funds rate persistently outside a range of [DEL: 7 to 10½] ____ TO ____ percent."
+  },
+  {
+   "label": "Alternative B",
+   "description": "Calls for M2 growth at the upper end of the 8½ to 9½ percent range (Sept. to Dec.), associated with a federal funds rate fluctuating around the present 9½ percent discount rate, borrowing at the discount window ranging around $350 million, and a funds rate range of 7 to 10½ percent. Total reserves would increase at about a 6¾ percent annual rate over the last two months of the year. The common directive language below applies to all alternatives; the blanks for M2 growth range and funds rate range would be filled with Alternative B's parameters.",
+   "policy_statement": "",
+   "proposed_directive": "Specification of the behavior of M1 over the balance of the year [DEL: is] REMAINS subject to unusually great uncertainties because [DEL: it will be substantially affected by] OF special circumstances [DEL: in-the-very-near-term-by] THE reinvestment of funds from maturing all savers certificates and [DEL: later by] the public's response to the new account directly competitive with money market funds mandated by recent legislation. The [DEL: probable] difficulties in interpretation of M1 [DEL: during the period] suggest THAT much less than usual weight be placed on movements in that aggregate during the current quarter. These developments are expected to affect M2 and other broader aggregates to a much smaller extent. In all the circumstances, the Committee seeks to maintain expansion in bank reserves needed for an orderly and sustained flow of money and credit, consistent with growth of M2 (and M3) in a range of around [DEL: 8½ to 9½] ____ TO ____ percent at an annual rate from September to December, and taking account of the desirability of somewhat reduced pressures in private credit markets in the light of current economic conditions. Somewhat slower growth, bringing those aggregates around the upper part of the ranges set for the year, would be acceptable and desirable in a context of declining interest rates. Should economic and financial uncertainties lead to exceptional liquidity demands, somewhat more rapid growth in the broader aggregates would be tolerated. The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that pursuit of the monetary objectives and related reserve paths during the period before the next meeting is likely to be associated with a federal funds rate persistently outside a range of [DEL: 7 to 10½] ____ TO ____ percent."
+  },
+  {
+   "label": "Alternative C",
+   "description": "Calls for M2 growth over the fourth quarter at a 9 percent annual rate, with constraint on reserve provision that would probably lead to a federal funds rate of 10 percent or somewhat higher, and a funds rate range of 8 to 11½ percent. Total reserves would expand at a 5 percent annual rate over the last two months of the year. With the discount rate unchanged at 9 percent, borrowings would likely be in the area of $600 million, and nonborrowed reserves would rise at only a 1 percent annual rate. The common directive language below applies to all alternatives; the blanks for M2 growth range and funds rate range would be filled with Alternative C's parameters.",
+   "policy_statement": "",
+   "proposed_directive": "Specification of the behavior of M1 over the balance of the year [DEL: is] REMAINS subject to unusually great uncertainties because [DEL: it will be substantially affected by] OF special circumstances [DEL: in-the-very-near-term-by] THE reinvestment of funds from maturing all savers certificates and [DEL: later by] the public's response to the new account directly competitive with money market funds mandated by recent legislation. The [DEL: probable] difficulties in interpretation of M1 [DEL: during the period] suggest THAT much less than usual weight be placed on movements in that aggregate during the current quarter. These developments are expected to affect M2 and other broader aggregates to a much smaller extent. In all the circumstances, the Committee seeks to maintain expansion in bank reserves needed for an orderly and sustained flow of money and credit, consistent with growth of M2 (and M3) in a range of around [DEL: 8½ to 9½] ____ TO ____ percent at an annual rate from September to December, and taking account of the desirability of somewhat reduced pressures in private credit markets in the light of current economic conditions. Somewhat slower growth, bringing those aggregates around the upper part of the ranges set for the year, would be acceptable and desirable in a context of declining interest rates. Should economic and financial uncertainties lead to exceptional liquidity demands, somewhat more rapid growth in the broader aggregates would be tolerated. The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that pursuit of the monetary objectives and related reserve paths during the period before the next meeting is likely to be associated with a federal funds rate persistently outside a range of [DEL: 7 to 10½] ____ TO ____ percent."
+  }
+ ],
+ "alternatives_note": null,
+ "speeches": [
+  {
+   "idx": 1,
+   "speaker": "MARTIN",
+   "speechid": "19821116_1571",
+   "text": "Would you?"
+  },
+  {
+   "idx": 2,
+   "speaker": "MARTIN",
+   "speechid": "19821116_2414",
+   "text": "I think the case for saying that we are in a period of discontinuity is a mixed one. I don't think any of us can sit here and say that indeed the liquidity preference schedule has shifted--that the employment of liquidity and debt by the corporate sector or the private sector has really changed. But certainly there are a number of indications that indeed this may have taken place. To the extent there is credibility in the argument, one can look at the past two or three years and see two recessions back-to-back, with really no recovery. My colleague, Governor Teeters, occasionally asks: If one discounts the pseudo-recovery, isn't this the longest period ever of depressed growth? It's an intriguing idea. Obviously, there are many things to go by. That's the trouble. We know so many things that aren't [typical]: this very recent experience in the holding of liquidity; the recent experience of business firms restructuring themselves in terms of employment and outlook on markets; and the apparent significant change in the international situation. Those are facts that can be considered cumulative and they make the discontinuity argument. I am not impressed by the current jargon on how narrow the opening of the window is--that it's only seven months or 19-1/2 days or whatever--because there is an awareness in the markets, as distinct from the flow of articles, Larry. I read all those articles and newsletters and whatnot, too. That is a cottage industry. I'm glad we have nearly full employment there! But I do believe there is a significant difference between what traders and portfolio managers do in the markets and what some very interesting people write in the newsletters and in the financial press. I'm relatively unimpressed by the flow of articles, although I'm vastly entertained by them. Looking at the recent experience of nonrecovery over more than a 2-year period, looking at the benign effect of lower interest rates, if you will, what has been the effect of the decline of 150 or 200 basis points in short and long rates in terms of the international situation, in terms of the amelioration of the fragility of our own economy? People are still failing there. I have major mortgage lenders who come in here and tell me that \"they are still putting our friends out of business,\" a [reference] I take it to adhering to supervisory pressures to clean up the loan portfolio. The down side is still a specter that must be contended with and, therefore, I am an A\" to \"B\" person. I am bothered by a target of borrowing of $150 million; it seems to me too low. I can live with $200 million. I certainly can accept $250 million in the short run. I am greatly bothered by the alternative B notion that we might behave in such a way as to produce a 10-1/2 percent federal funds rate."
+  },
+  {
+   "idx": 3,
+   "speaker": "MARTIN",
+   "speechid": "19821116_2482",
+   "text": "I think a 10-1/2 percent federal funds rate would be a significant negative in the markets. They would understand that. They might not pay attention to 19 articles in that direction, but get that funds rate to 10-1/2 percent and I think we will continue to do damage to the economy. We have done damage to it. We, fiscal and monetary [policy] both, had to do damage. But there comes a point where the battering must stop. And 10-1/2 percent to me is cruel and unusual punishment. So, I'm an \"A\" to \"B\" person. I would hope to see $200 to $250 million as the borrowing target."
+  },
+  {
+   "idx": 4,
+   "speaker": "MARTIN",
+   "speechid": "19821116_2999",
+   "text": "They are holding their breath."
+  },
+  {
+   "idx": 5,
+   "speaker": "MARTIN",
+   "speechid": "19821116_3048",
+   "text": "6 to 9-1/2 percent?"
+  },
+  {
+   "idx": 6,
+   "speaker": "MARTIN",
+   "speechid": "19821116_4340",
+   "text": "No, anything about the Fed is a continuing story. This is a continuing saga of the mysterious--"
+  },
+  {
+   "idx": 7,
+   "speaker": "MARTIN",
+   "speechid": "19821116_4351",
+   "text": "Yes, but by that time we've had another meeting."
+  },
+  {
+   "idx": 8,
+   "speaker": "MARTIN",
+   "speechid": "19821116_4513",
+   "text": "I don't believe that the extreme public scrutiny of our every word and our every action and the pseudo-actions that are attributed to us has made us a better functioning organization. I agree with those of you who say that immediate publication of this mysterious [document] would heighten the tension. The staff's memo indicates that the actual individual votes would be recited, and that would focus attention on individual differences. These are operating statements; they attempt to be helpful operationally. The public's right to know, I think, extends to our objectives, our performance, our structure, our composition as individuals here, and our backgrounds. The public interest is not endowed in the operational aspects of the organization. That's a different category. The approaches that we are taking to reduce leaks of information are separate topics from this release [and putting us] in the spotlight. I would lean against the immediate release."
+  },
+  {
+   "idx": 9,
+   "speaker": "MARTIN",
+   "speechid": "19821116_4537",
+   "text": "Is that good?"
+  }
+ ],
+ "speeches_note": null,
+ "packet_sha256": "22f946fa7894a29e5116726800642f6a4280fd40ead8477248c0be014b608ba1"
+}

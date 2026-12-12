@@ -1,0 +1,57 @@
+{
+ "item_id": "M089",
+ "phase": "main",
+ "order": 89,
+ "ymd": "19930921",
+ "stablespeaker": "PARRY",
+ "era": "pre1994",
+ "decisions": [
+  {
+   "id": "d005",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Symmetric intermeeting flexibility: slightly greater or slightly lesser reserve restraint acceptable",
+   "adopted_policy_evidence": "slightly greater reserve restraint or slightly lesser reserve restraint might be acceptable in the intermeeting period"
+  },
+  {
+   "id": "d008",
+   "adopted_direction": "neutral",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Maintain existing degree of pressure on reserve positions (funds rate ~3%, borrowing allowance ~$250 million)",
+   "adopted_policy_evidence": "the Committee seeks to maintain the existing degree of pressure on reserve positions"
+  }
+ ],
+ "alternatives": [
+  {
+   "label": "Alternative A",
+   "description": "Federal funds rate would decline to 2-1/2 percent, either through a reduction in the initial borrowing allowance or a cut in the discount rate by 50 basis points and an unchanged initial borrowing allowance. Might be chosen if the Committee saw lack of progress toward full employment as unsatisfactory or saw economic activity and inflation as possibly coming in below the staff forecast.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to DECREASE SOMEWHAT the existing degree of pressure on reserve positions. In the context of the Committee's long-run objectives for price stability and sustainable economic growth, and giving careful consideration to economic, financial, and monetary developments, slightly (SOMEWHAT) greater reserve restraint (WOULD/MIGHT) or slightly (SOMEWHAT) lesser reserve restraint (WOULD) might be acceptable in the intermeeting period. The contemplated reserve conditions are expected to be consistent with modest growth in M2 and M3 over the balance of the YEAR."
+  },
+  {
+   "label": "Alternative B",
+   "description": "Federal funds would continue to trade around 3 percent in combination with an initial allowance for adjustment plus seasonal borrowing of $250 million. Consistent with the staff's economic forecast, with short-term rates assumed to remain at current levels through the end of 1994.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to maintain the existing degree of pressure on reserve positions. In the context of the Committee's long-run objectives for price stability and sustainable economic growth, and giving careful consideration to economic, financial, and monetary developments, slightly (SOMEWHAT) greater reserve restraint (WOULD/MIGHT) or slightly (SOMEWHAT) lesser reserve restraint (WOULD) might be acceptable in the intermeeting period. The contemplated reserve conditions are expected to be consistent with modest growth in M2 and M3 over the balance of the YEAR."
+  },
+  {
+   "label": "Alternative C",
+   "description": "Federal funds rate would rise to 3-1/2 percent in association with a boost in the initial borrowing allowance. Might be favored if the modest degree of price deceleration in the staff forecast were viewed as unsatisfactory, or if the Committee were concerned that low nominal and real short-term rates were fostering unsustainable runups in capital market prices.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to INCREASE SOMEWHAT the existing degree of pressure on reserve positions. In the context of the Committee's long-run objectives for price stability and sustainable economic growth, and giving careful consideration to economic, financial, and monetary developments, slightly (SOMEWHAT) greater reserve restraint (WOULD/MIGHT) or slightly (SOMEWHAT) lesser reserve restraint (WOULD) might be acceptable in the intermeeting period. The contemplated reserve conditions are expected to be consistent with modest growth in M2 and M3 over the balance of the YEAR."
+  }
+ ],
+ "alternatives_note": null,
+ "speeches": [
+  {
+   "idx": 1,
+   "speaker": "PARRY",
+   "speechid": "19930921_2355",
+   "text": "Agree."
+  }
+ ],
+ "speeches_note": null,
+ "packet_sha256": "ba769220018261f1f6ce1808ed8cbf6143d7e150cb41a3ea7f556a617bb8e99b"
+}

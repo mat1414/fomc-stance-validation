@@ -1,0 +1,313 @@
+{
+ "item_id": "P07",
+ "phase": "practice",
+ "order": 7,
+ "ymd": "19830524",
+ "stablespeaker": "TEETERS",
+ "era": "pre1994",
+ "decisions": [
+  {
+   "id": "d005",
+   "adopted_direction": "easier",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Asymmetric directive flexibility: lesser restraint appropriate if broader aggregates slow more or economic recovery weakens",
+   "adopted_policy_evidence": "Lesser restraint would be appropriate in the context of more pronounced slowing of growth in the broader monetary aggregates relative to the paths implied by the long-term ranges and deceleration of M1, or indications of a weakening in the pace of economic recovery."
+  },
+  {
+   "id": "d006",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Operating instruction: substantial weight on broader monetary aggregates; M1 monitored with weight dependent on velocity predictability; debt evaluated in judging aggregate responses",
+   "adopted_policy_evidence": "substantial weight would continue to be placed on behavior of the broader monetary aggregates … The behavior of M1 will continue to be monitored, with the degree of weight placed on that aggregate over time dependent on evidence that velocity characteristics are resuming more predictable patterns."
+  },
+  {
+   "id": "d007",
+   "adopted_direction": "neutral",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Federal funds rate consultation/tolerance range: 6 to 10 percent",
+   "adopted_policy_evidence": "a federal funds rate persistently outside a range of 6 to 10 percent"
+  },
+  {
+   "id": "d008",
+   "adopted_direction": "tighter",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Short-run reserve restraint: increase slightly the degree of reserve restraint",
+   "adopted_policy_evidence": "The Committee seeks in the short run to increase only slightly the degree of reserve restraint."
+  }
+ ],
+ "alternatives": [
+  {
+   "label": "Alternative A",
+   "description": "Easing of bank reserve positions; borrowing near minimal levels (~$100 million); federal funds rate down to ~8 percent; broader aggregates moved more toward short-run path expected at last meeting; M1 likely to move further above Committee expectations for Q2.",
+   "policy_statement": "",
+   "proposed_directive": "Alternative A envisions an easing in bank reserve positions that would help move the broader aggregates more in the direction of the short-run path expected at the last Committee meeting, but at the same time would probably cause M1 to move even further above the Committee's previously held expectations for the second quarter. The alternative envisions a drop in borrowing to near minimal levels--perhaps $100 million, which would bring the federal funds rate down to around 8 percent. A similar easing of money market conditions could be attained with a drop in the discount rate to 8 percent, and borrowing to about $200 million. Growth from April to June: M2 9; M3 7; M1 15½; Federal funds rate range 5 to 9. Implied March to June growth: M2 7½; M3 6¼; M1 9¼."
+  },
+  {
+   "label": "Alternative B",
+   "description": "Status quo — little change in current degree of restraint on bank reserve positions; borrowing fluctuating around $250 million; federal funds rate generally just above current 8½ percent discount rate.",
+   "policy_statement": "",
+   "proposed_directive": "While estimates of the relationship between the aggregates and bank reserve positions are subject to considerable uncertainty, the money supply specifications of alternative B are expected to be consistent with little change in the current degree of restraint on bank reserve positions--that is, with borrowing at the discount window fluctuating around $250 million, associated with a federal funds rate generally just above the current 8½ percent discount rate. Nonborrowed reserves in June would be expected to expand at about a 9 percent annual rate, and total reserves by about 6 percent. Growth from April to June: M2 9; M3 6½; M1 14½; Federal funds rate range 6 to 10. Implied March to June growth: M2 7; M3 5¾; M1 8½."
+  },
+  {
+   "label": "Alternative C",
+   "description": "Tightening — increase in federal funds rate to 9 to 9½ percent area; adjustment borrowing between $500 and $700 million; nonborrowed reserves declining; aimed at ensuring M1 growth moves back closer to Committee's longer-run target.",
+   "policy_statement": "",
+   "proposed_directive": "Alternative C, which contemplates an increase in the federal funds rate to the 9 to 9½ percent area, would imply a level of adjustment borrowing between $500 and $700 million at the current discount rate. With an increasing amount of reserve demands met at the discount window, nonborrowed reserves over the next month would decline at an annual rate of around 2 percent. The 3-month bill rate would probably rise into the 8½ to 9 percent area, and the prime rate would come under upward pressure. Bond rates, too, would rise, perhaps sharply initially, but subsequent investor willingness to acquire long-term assets in light of improved inflationary expectations would tend to blunt such increases. Growth from April to June: M2 8½; M3 6; M1 13½; Federal funds rate range 7 to 11. Implied March to June growth: M2 6¾; M3 5½; M1 8."
+  },
+  {
+   "label": "Directive Alternative I",
+   "description": "Current directive with updated quantitative specifications; strikethroughs indicate previous meeting's figures to be replaced; bracketed language indicates possible deletion; presented as one of two directive formulations for Committee consideration.",
+   "policy_statement": "",
+   "proposed_directive": "For the short run, the Committee seeks to maintain generally the existing degree of restraint on reserve positions, anticipating that would be consistent with a slowing from March to June in growth of M2 and M3 to annual rates of about [DEL: 9] ____ and 8 ____ percent, respectively. The Committee expects that M1 growth at an annual rate of about [DEL: 6] ____ to [DEL: 7] ____ percent would be consistent with its objectives for the broader aggregates. [Lesser restraint would be acceptable in the context of more pronounced slowing of growth in the monetary aggregates relative to the paths implied by the long-term ranges (taking account of the distortions relating to the introduction of new accounts), or indications of a weakening in the the pace of economic recovery.] The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that pursuit of the monetary objectives and related reserve paths during the period before the next meeting is likely to be associated with a federal funds rate persistently outside a range of [DEL: 6] ____ to [DEL: 10] ____ percent."
+  },
+  {
+   "label": "Directive Alternative II",
+   "description": "Alternative directive formulation without fixed numerical specifications for M2 and M3 (with optional bracketed language for rates); acknowledges M1 will remain above longer-run range but anticipates substantially reduced growth; presented as a somewhat different approach to the current directive.",
+   "policy_statement": "",
+   "proposed_directive": "For the short-run, the Committee seeks to (maintain generally/ increase/decrease) the existing degree of reserve restraint, anticipating that growth rates of M2 and M3 over May and June will accelerate from their reduced April pace [to annual rates of ____ and ____ percent, respectively] while remaining in conformance with their longer-run ranges. Consistent with these objectives, the Committee anticipates that M1 would remain above its longer-run range, but that its growth would be substantially reduced in the period immediately ahead. The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that pursuit of the monetary objectives and related reserve paths during the period before the next meeting is likely to be associated with a federal funds rate persistently outside a range of [DEL: 6] ____ to [DEL: 10] ____ percent."
+  }
+ ],
+ "alternatives_note": null,
+ "speeches": [
+  {
+   "idx": 1,
+   "speaker": "TEETERS",
+   "speechid": "19830524_1618",
+   "text": "I would tend to go along with $250 million in borrowings, which presumably would keep the interest rate where it is. I have many of the [worries] that have been expressed, particularly in the international scene. And I don't think we can get a sustained recovery with 8-1/2 percent rates of interest and 10-1/2 per cent in long-term rates. I think rates should be lowered in order to sustain the recovery; I can stay where we are at least until July, but my presumption is that sometime over the next several months we are going to have to lower the rates in order to keep the economy going. The other thing that I think is probably going to happen is that with the reduction in the first-quarter GNP we are going to have a quarter-- probably the second or third, as Chuck said--in which the inventories will go in the other direction, and we could get a very strong one- quarter [expansion]. If that happens, I hope that we won't panic and then raise the rates in order to offset something which is a perfectly natural development. If anything, I would like to see the borrowings around $200 million rather than $250 million."
+  },
+  {
+   "idx": 2,
+   "speaker": "TEETERS",
+   "speechid": "19830524_2098",
+   "text": "What interest rate are you aiming for? If you snug up, where do you want the rate to go?"
+  },
+  {
+   "idx": 3,
+   "speaker": "TEETERS",
+   "speechid": "19830524_2103",
+   "text": "That's too much."
+  },
+  {
+   "idx": 4,
+   "speaker": "TEETERS",
+   "speechid": "19830524_2141",
+   "text": "I thought the $250 million was associated with 8-3/4 percent. You're definitely pushing it over 8-3/4 percent, it seems to me."
+  },
+  {
+   "idx": 5,
+   "speaker": "TEETERS",
+   "speechid": "19830524_2397",
+   "text": "I think you're pushing them up a quarter at a time."
+  },
+  {
+   "idx": 6,
+   "speaker": "TEETERS",
+   "speechid": "19830524_2433",
+   "text": "I have never seen the short-term rates go up without the long-term rates going up. I've heard your argument many times around this table and it has never happened."
+  },
+  {
+   "idx": 7,
+   "speaker": "TEETERS",
+   "speechid": "19830524_2443",
+   "text": "If we want the long rate down at this point in time, we need to lower the federal funds rate, not increase it."
+  },
+  {
+   "idx": 8,
+   "speaker": "TEETERS",
+   "speechid": "19830524_2640",
+   "text": "I'll go for that too; it's not saying--"
+  },
+  {
+   "idx": 9,
+   "speaker": "TEETERS",
+   "speechid": "19830524_2646",
+   "text": "No, we don't want to do that. At one point it was $1-1/2 billion."
+  },
+  {
+   "idx": 10,
+   "speaker": "TEETERS",
+   "speechid": "19830524_2649",
+   "text": "It still would average out well above where we are now."
+  },
+  {
+   "idx": 11,
+   "speaker": "TEETERS",
+   "speechid": "19830524_2698",
+   "text": "And what's the rest of it?"
+  },
+  {
+   "idx": 12,
+   "speaker": "TEETERS",
+   "speechid": "19830524_2701",
+   "text": "What's the first one?"
+  },
+  {
+   "idx": 13,
+   "speaker": "TEETERS",
+   "speechid": "19830524_2710",
+   "text": "Don't forget they keep revising the GNP down."
+  },
+  {
+   "idx": 14,
+   "speaker": "TEETERS",
+   "speechid": "19830524_2725",
+   "text": "Well, if they are expected to remain somewhat below their rates, why are we raising interest rates?"
+  },
+  {
+   "idx": 15,
+   "speaker": "TEETERS",
+   "speechid": "19830524_2732",
+   "text": "Yes."
+  },
+  {
+   "idx": 16,
+   "speaker": "TEETERS",
+   "speechid": "19830524_2809",
+   "text": "Yes."
+  },
+  {
+   "idx": 17,
+   "speaker": "TEETERS",
+   "speechid": "19830524_2815",
+   "text": "It's time for me to have--"
+  },
+  {
+   "idx": 18,
+   "speaker": "TEETERS",
+   "speechid": "19830524_2821",
+   "text": "If you put in the first week of April, the funds rate averages out to exactly 8.75 percent. And if you put in the borrowing--"
+  },
+  {
+   "idx": 19,
+   "speaker": "TEETERS",
+   "speechid": "19830524_2828",
+   "text": "That's right."
+  },
+  {
+   "idx": 20,
+   "speaker": "TEETERS",
+   "speechid": "19830524_2900",
+   "text": "Well, where are you going to start our arguing: between increase or existing? Isn't that just--"
+  },
+  {
+   "idx": 21,
+   "speaker": "TEETERS",
+   "speechid": "19830524_3176",
+   "text": "That's right."
+  },
+  {
+   "idx": 22,
+   "speaker": "TEETERS",
+   "speechid": "19830524_3203",
+   "text": "Slightly marginally?"
+  },
+  {
+   "idx": 23,
+   "speaker": "TEETERS",
+   "speechid": "19830524_3239",
+   "text": "A more honest way of saying it is when the economy shows some--"
+  },
+  {
+   "idx": 24,
+   "speaker": "TEETERS",
+   "speechid": "19830524_3269",
+   "text": "That's what we're really talking about; that's right."
+  },
+  {
+   "idx": 25,
+   "speaker": "TEETERS",
+   "speechid": "19830524_3275",
+   "text": "That is a 1/2 point increase in the funds rate over what we thought we had."
+  },
+  {
+   "idx": 26,
+   "speaker": "TEETERS",
+   "speechid": "19830524_3289",
+   "text": "But the decision is whether to raise the interest rate or not."
+  },
+  {
+   "idx": 27,
+   "speaker": "TEETERS",
+   "speechid": "19830524_3294",
+   "text": "That's raising the interest rate."
+  },
+  {
+   "idx": 28,
+   "speaker": "TEETERS",
+   "speechid": "19830524_3301",
+   "text": "Henry, it was clear last time--"
+  },
+  {
+   "idx": 29,
+   "speaker": "TEETERS",
+   "speechid": "19830524_3304",
+   "text": "--that we were to go to an 8-3/4 percent interest rate. We made that decision 6 weeks ago; now we're going to go to 9 percent."
+  },
+  {
+   "idx": 30,
+   "speaker": "TEETERS",
+   "speechid": "19830524_3322",
+   "text": "But interest rates went up. If the two of them are below and we raise interest rates because they're below, and when one goes up we raise interest rates--"
+  },
+  {
+   "idx": 31,
+   "speaker": "TEETERS",
+   "speechid": "19830524_3332",
+   "text": "So we raise the interest rates."
+  },
+  {
+   "idx": 32,
+   "speaker": "TEETERS",
+   "speechid": "19830524_3367",
+   "text": "Statistically insignificant."
+  },
+  {
+   "idx": 33,
+   "speaker": "TEETERS",
+   "speechid": "19830524_3437",
+   "text": "I think you contradicted yourself in the last sentence."
+  },
+  {
+   "idx": 34,
+   "speaker": "TEETERS",
+   "speechid": "19830524_3447",
+   "text": "It sounds as if you're heading for the bottom of the range."
+  },
+  {
+   "idx": 35,
+   "speaker": "TEETERS",
+   "speechid": "19830524_3505",
+   "text": "In a split, do we have any change from the last policy?"
+  },
+  {
+   "idx": 36,
+   "speaker": "TEETERS",
+   "speechid": "19830524_3575",
+   "text": "I don't think so; there's only one on the other side."
+  },
+  {
+   "idx": 37,
+   "speaker": "TEETERS",
+   "speechid": "19830524_3599",
+   "text": "Six [to six] leaves it where it was the last time."
+  },
+  {
+   "idx": 38,
+   "speaker": "TEETERS",
+   "speechid": "19830524_3604",
+   "text": "That's not what [I'm] against. That's not what we're voting for; we're voting to raise the interest rates or not to raise them."
+  },
+  {
+   "idx": 39,
+   "speaker": "TEETERS",
+   "speechid": "19830524_3611",
+   "text": "That's what you told me last time too."
+  }
+ ],
+ "speeches_note": null,
+ "packet_sha256": "1c71d1dc1ddff279bc3575665d417be0f69a2768a9b6cfff845ffc92fa812406"
+}

@@ -1,0 +1,239 @@
+{
+ "item_id": "M004",
+ "phase": "main",
+ "order": 4,
+ "ymd": "19860819",
+ "stablespeaker": "JOHNSON",
+ "era": "pre1994",
+ "decisions": [
+  {
+   "id": "d004",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Directive flexibility: somewhat greater or lesser reserve restraint acceptable depending on aggregates, business expansion, foreign exchange, inflation, and credit market conditions",
+   "adopted_policy_evidence": "Somewhat greater or lesser reserve restraint might be acceptable depending on the behavior of the aggregates, the strength of the business expansion, developments in foreign exchange markets, progress against inflation, and conditions in domestic and international credit markets"
+  },
+  {
+   "id": "d005",
+   "adopted_direction": "easier",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "M1 growth to be judged in light of M2, M3, and other factors; moderation from second-quarter pace expected but no fixed short-run target",
+   "adopted_policy_evidence": "growth in M1 is expected to moderate from the exceptionally large increase during the second quarter, that growth will continue to be judged in the light of the behavior of M2 and M3 and other factors"
+  },
+  {
+   "id": "d006",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Short-run M2 growth operating target of about 7 to 9 percent (annual rate, June to September)",
+   "adopted_policy_evidence": "growth in M2 and M3 over the period from June to September at annual rates of about 7 to 9 percent"
+  },
+  {
+   "id": "d007",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Short-run M3 growth operating target of about 7 to 9 percent (annual rate, June to September)",
+   "adopted_policy_evidence": "growth in M2 and M3 over the period from June to September at annual rates of about 7 to 9 percent"
+  },
+  {
+   "id": "d013",
+   "adopted_direction": "neutral",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Federal funds rate formal consultation/tolerance range of 4 to 8 percent",
+   "adopted_policy_evidence": "The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that reserve conditions during the period before the next meeting are likely to be associated with a federal funds rate persistently outside a range of 4 to 8 percent."
+  },
+  {
+   "id": "d014",
+   "adopted_direction": "easier",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Slight decrease in existing degree of pressure on reserve positions, with account taken of possible discount rate change",
+   "adopted_policy_evidence": "the Committee seeks to decrease slightly the existing degree of pressure on reserve positions, taking account of the possibility of a change in the discount rate"
+  }
+ ],
+ "alternatives": [
+  {
+   "label": "Alternative A",
+   "description": "Easing of reserve pressures, with adjustment plus seasonal borrowing reduced to a frictional level of perhaps $150 million or so, or a cut in the discount rate by 1/2 percentage point with discount borrowing maintained at $300 million. Federal funds rate expected to decline to 5-3/4 percent or a little above. Associated federal funds rate range: 3 to 7 percent. M2 growth June-to-September: ~10-1/4%; M3: ~9-1/2%; M1: ~16%.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to decrease somewhat the existing degree of pressure on reserve positions. This action is expected to be consistent with growth in M2 and M3 over the period from June to September at annual rates of about ____ TO ____ percent. While growth in M1 is expected to moderate from the exceptionally large increase during the second quarter, that growth will continue to be judged in the light of the behavior of M2 and M3 and other factors. Somewhat greater or lesser reserve restraint might (WOULD) be acceptable depending on the behavior of the aggregates, the strength of the business expansion, developments in foreign exchange markets, progress against inflation, and conditions in domestic and international credit markets. The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that reserve conditions during the period before the next meeting are likely to be associated with a federal funds rate persistently outside a range of ____ TO ____ percent."
+  },
+  {
+   "label": "Alternative B",
+   "description": "Maintenance of existing reserve pressures, with adjustment plus seasonal borrowing averaging around $300 million. Federal funds expected to continue trading in the 6-1/4 to 6-3/8 percent area. Associated federal funds rate range: 4 to 8 percent. M2 growth June-to-September: ~9-1/2%; M3: ~9%; M1: ~14-1/2%.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to MAINTAIN the existing degree of pressure on reserve positions. This action is expected to be consistent with growth in M2 and M3 over the period from June to September at annual rates of about ____ TO ____ percent. While growth in M1 is expected to moderate from the exceptionally large increase during the second quarter, that growth will continue to be judged in the light of the behavior of M2 and M3 and other factors. Somewhat greater or lesser reserve restraint might (WOULD) be acceptable depending on the behavior of the aggregates, the strength of the business expansion, developments in foreign exchange markets, progress against inflation, and conditions in domestic and international credit markets. The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that reserve conditions during the period before the next meeting are likely to be associated with a federal funds rate persistently outside a range of ____ TO ____ percent."
+  },
+  {
+   "label": "Alternative C",
+   "description": "Tightening of reserve positions, with borrowing from the discount window rising to around $500 million and the federal funds rate backing up to the 6-3/4 to 6-7/8 percent area. Associated federal funds rate range: 5 to 9 percent. M2 growth June-to-September: ~8-3/4%; M3: ~8-1/2%; M1: ~13%.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to INCREASE SOMEWHAT the existing degree of pressure on reserve positions. This action is expected to be consistent with growth in M2 and M3 over the period from June to September at annual rates of about ____ TO ____ percent. While growth in M1 is expected to moderate from the exceptionally large increase during the second quarter, that growth will continue to be judged in the light of the behavior of M2 and M3 and other factors. Somewhat greater or lesser reserve restraint might (WOULD) be acceptable depending on the behavior of the aggregates, the strength of the business expansion, developments in foreign exchange markets, progress against inflation, and conditions in domestic and international credit markets. The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that reserve conditions during the period before the next meeting are likely to be associated with a federal funds rate persistently outside a range of ____ TO ____ percent."
+  }
+ ],
+ "alternatives_note": null,
+ "speeches": [
+  {
+   "idx": 1,
+   "speaker": "JOHNSON",
+   "speechid": "19860819_2486",
+   "text": "That is one of the problems if they just continue to resist on their discount rate."
+  },
+  {
+   "idx": 2,
+   "speaker": "JOHNSON",
+   "speechid": "19860819_2553",
+   "text": "I don't think we want to create a psychology that would lead to a real impression that we were aggressively pursuing a lower dollar policy. I think that is something we should try to avoid at all costs; at the same time, I wouldn't be that upset by some sort of symbolic intervention--because I think that is what it would be, basically."
+  },
+  {
+   "idx": 3,
+   "speaker": "JOHNSON",
+   "speechid": "19860819_2638",
+   "text": "If we did that, that would put us in a posture like the last time: the same borrowed reserve target and a lower discount rate and a lower funds rate."
+  },
+  {
+   "idx": 4,
+   "speaker": "JOHNSON",
+   "speechid": "19860819_2669",
+   "text": "One-time adjustment to the change."
+  },
+  {
+   "idx": 5,
+   "speaker": "JOHNSON",
+   "speechid": "19860819_2703",
+   "text": "Reduced interest rates--"
+  },
+  {
+   "idx": 6,
+   "speaker": "JOHNSON",
+   "speechid": "19860819_2706",
+   "text": "We are following the market."
+  },
+  {
+   "idx": 7,
+   "speaker": "JOHNSON",
+   "speechid": "19860819_2728",
+   "text": "Your target here does not assume anything on the discount rate?"
+  },
+  {
+   "idx": 8,
+   "speaker": "JOHNSON",
+   "speechid": "19860819_2733",
+   "text": "Okay."
+  },
+  {
+   "idx": 9,
+   "speaker": "JOHNSON",
+   "speechid": "19860819_2761",
+   "text": "I think you want to do something to the midpoint to reflect the discount rate change, not the funds rate range."
+  },
+  {
+   "idx": 10,
+   "speaker": "JOHNSON",
+   "speechid": "19860819_2765",
+   "text": "Yes, okay."
+  },
+  {
+   "idx": 11,
+   "speaker": "JOHNSON",
+   "speechid": "19860819_2776",
+   "text": "Wait. Do you mean by that, Bob, that you are just interpreting \"B\" as consistent with $300 million of borrowing?"
+  },
+  {
+   "idx": 12,
+   "speaker": "JOHNSON",
+   "speechid": "19860819_2784",
+   "text": "Well, that is what I think Don was--"
+  },
+  {
+   "idx": 13,
+   "speaker": "JOHNSON",
+   "speechid": "19860819_2843",
+   "text": "That's my same sense except that I prefer to keep the borrowing level about where it is, at about $300 million. And, I think something like a half point on the discount rate might be pretty good."
+  },
+  {
+   "idx": 14,
+   "speaker": "JOHNSON",
+   "speechid": "19860819_3220",
+   "text": "Some people said alternative B without specifying a borrowing target. I am a little confused--"
+  },
+  {
+   "idx": 15,
+   "speaker": "JOHNSON",
+   "speechid": "19860819_3316",
+   "text": "I guess we could be very careful on the open market side but I am a little concerned that we could end up getting a pretty nasty effect in the bond market if we were to cut the discount rate and raise the borrowing level--maybe not, if we did it just a little around the edges in a way. I think we might get a steepening of the yield curve from an attempt to raise the borrowing level at the same time we cut the discount rate. I'd hate to see that."
+  },
+  {
+   "idx": 16,
+   "speaker": "JOHNSON",
+   "speechid": "19860819_3334",
+   "text": "Well, you might."
+  },
+  {
+   "idx": 17,
+   "speaker": "JOHNSON",
+   "speechid": "19860819_3338",
+   "text": "I would like to see at least what happens to the yield curve independent of any changes in borrowing. Maybe if we think things are a little too aggressive as a result of that, we might want to change--"
+  },
+  {
+   "idx": 18,
+   "speaker": "JOHNSON",
+   "speechid": "19860819_3485",
+   "text": "One other alternative is to just leave it at $300 million."
+  },
+  {
+   "idx": 19,
+   "speaker": "JOHNSON",
+   "speechid": "19860819_3490",
+   "text": "Well, that's the alternative."
+  },
+  {
+   "idx": 20,
+   "speaker": "JOHNSON",
+   "speechid": "19860819_3502",
+   "text": "Yes, I would sort of prefer that."
+  },
+  {
+   "idx": 21,
+   "speaker": "JOHNSON",
+   "speechid": "19860819_3506",
+   "text": "Yes, just leave borrowing at $300 million whether we cut the discount rate or not."
+  },
+  {
+   "idx": 22,
+   "speaker": "JOHNSON",
+   "speechid": "19860819_3517",
+   "text": "No, it's saying that you're willing to accept $300 million on borrowing regardless of what the discount rate--"
+  },
+  {
+   "idx": 23,
+   "speaker": "JOHNSON",
+   "speechid": "19860819_3529",
+   "text": "What you're really saying is that there's not a whole lot of difference between $300 million borrowing and no discount rate cut and $300 million borrowing with a 1/2 point cut."
+  },
+  {
+   "idx": 24,
+   "speaker": "JOHNSON",
+   "speechid": "19860819_3535",
+   "text": "I know. I'm just saying that you would have to believe that that margin didn't mean a lot."
+  },
+  {
+   "idx": 25,
+   "speaker": "JOHNSON",
+   "speechid": "19860819_3597",
+   "text": "Okay, I could see that. That's fine."
+  },
+  {
+   "idx": 26,
+   "speaker": "JOHNSON",
+   "speechid": "19860819_3615",
+   "text": "Yes, I would just leave that."
+  }
+ ],
+ "speeches_note": null,
+ "packet_sha256": "469bb350c24722fcd07c5e8370060faa7d7b23cc004425d1e7728d7f3853aa56"
+}

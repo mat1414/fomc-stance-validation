@@ -1,0 +1,83 @@
+{
+ "item_id": "M052",
+ "phase": "main",
+ "order": 52,
+ "ymd": "20001003",
+ "stablespeaker": "MCDONOUGH",
+ "era": "post1994",
+ "decisions": [
+  {
+   "id": "d001",
+   "adopted_direction": "tighter",
+   "type": "communication",
+   "communication_subtype": "reaction_function",
+   "description": "Balance-of-risks assessment: risks continue to be weighted mainly toward conditions that may generate heightened inflation pressures in the future",
+   "adopted_policy_evidence": "the Committee believes the risks continue to be weighted mainly toward conditions that may generate heightened inflation pressures in the future"
+  },
+  {
+   "id": "d002",
+   "adopted_direction": "tighter",
+   "type": "communication",
+   "communication_subtype": "economic_assessment",
+   "description": "Economic assessment: aggregate demand growth has moderated toward potential, productivity gains contain costs and price pressures, but labor utilization remains unusually high and energy price increases pose a risk of raising inflation expectations, with subdued inflation expectations so far supporting sustainable growth",
+   "adopted_policy_evidence": "the expansion of aggregate demand has moderated to a pace closer to the enhanced rate of growth of the economy's potential to produce. The more rapid advances in productivity also continue to help contain costs and hold down underlying price pressures. However, the utilization of the pool of available workers remains at an unusually high level. Moreover, the increase in energy prices, though having limited effect on core measures of prices to date, poses a risk of raising inflation expectations. The subdued behavior of those expectations so far has contributed importantly to maintaining an environment conducive to maximum sustainable growth."
+  },
+  {
+   "id": "d003",
+   "adopted_direction": "neutral",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Hold federal funds rate target at 6-1/2 percent",
+   "adopted_policy_evidence": "decided to maintain the existing stance of monetary policy, keeping its target for the federal funds rate at 6-1/2 percent"
+  }
+ ],
+ "alternatives": [
+  {
+   "label": "Alternative A",
+   "description": "Implied by the directive's DECREASING option; not narratively discussed in the document but present in the directive wording template.",
+   "policy_statement": "",
+   "proposed_directive": "The Federal Open Market Committee seeks monetary and financial conditions that will foster price stability and promote sustainable growth in output. To further its long-run objectives, the Committee in the immediate future seeks conditions in reserve markets consistent with maintaining/INCREASING/DECREASING the federal funds rate at/TO an average of around ___ [DEL: 6-1/2] percent. Against the background of its long-run goals of price stability and sustainable economic growth and of the information currently available, the Committee believes that the risks are [balanced with respect to prospects for both goals] [weighted mainly toward conditions that may generate heightened inflation pressures] [weighted mainly toward conditions that may generate economic weakness] in the foreseeable future."
+  },
+  {
+   "label": "Alternative B",
+   "description": "Maintain the federal funds rate unchanged at 6-1/2 percent. The Committee may favor this given that aggregate demand growth has likely slowed to below potential, equity prices have slipped, and oil price risks are not all in one direction. Market participants expect no change at this meeting.",
+   "policy_statement": "",
+   "proposed_directive": "The Federal Open Market Committee seeks monetary and financial conditions that will foster price stability and promote sustainable growth in output. To further its long-run objectives, the Committee in the immediate future seeks conditions in reserve markets consistent with maintaining/INCREASING/DECREASING the federal funds rate at/TO an average of around ___ [DEL: 6-1/2] percent. Against the background of its long-run goals of price stability and sustainable economic growth and of the information currently available, the Committee believes that the risks are [balanced with respect to prospects for both goals] [weighted mainly toward conditions that may generate heightened inflation pressures] [weighted mainly toward conditions that may generate economic weakness] in the foreseeable future."
+  },
+  {
+   "label": "Alternative C",
+   "description": "Increase the federal funds rate by 25 basis points. Core inflation has risen and may already be above acceptable long-run rates; current and projected resource utilization may imply continued increases in core inflation; upside risks to inflation exist relative to the staff forecast.",
+   "policy_statement": "",
+   "proposed_directive": "The Federal Open Market Committee seeks monetary and financial conditions that will foster price stability and promote sustainable growth in output. To further its long-run objectives, the Committee in the immediate future seeks conditions in reserve markets consistent with maintaining/INCREASING/DECREASING the federal funds rate at/TO an average of around ___ [DEL: 6-1/2] percent. Against the background of its long-run goals of price stability and sustainable economic growth and of the information currently available, the Committee believes that the risks are [balanced with respect to prospects for both goals] [weighted mainly toward conditions that may generate heightened inflation pressures] [weighted mainly toward conditions that may generate economic weakness] in the foreseeable future."
+  }
+ ],
+ "alternatives_note": null,
+ "speeches": [
+  {
+   "idx": 1,
+   "speaker": "MCDONOUGH",
+   "speechid": "20001003_2079",
+   "text": "I concur with your recommendation, Mr. Chairman, to keep the fed funds at its current level and to retain the statement that the balance of risks is on the inflation side."
+  },
+  {
+   "idx": 2,
+   "speaker": "MCDONOUGH",
+   "speechid": "20001003_2185",
+   "text": "Bravo!"
+  },
+  {
+   "idx": 3,
+   "speaker": "MCDONOUGH",
+   "speechid": "20001003_2187",
+   "text": "Approved by silence it appears!"
+  },
+  {
+   "idx": 4,
+   "speaker": "MCDONOUGH",
+   "speechid": "20001003_2360",
+   "text": "It's a very low interest rate."
+  }
+ ],
+ "speeches_note": null,
+ "packet_sha256": "60ccc1b47feb50a1e217f4bf40663f8689cf3352a0b6932aa63cdfa8e7e73462"
+}

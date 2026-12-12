@@ -1,0 +1,127 @@
+{
+ "item_id": "M059",
+ "phase": "main",
+ "order": 59,
+ "ymd": "19880517",
+ "stablespeaker": "MORRIS",
+ "era": "pre1994",
+ "decisions": [
+  {
+   "id": "d005",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Short-run M2 growth operating guide of about 6 to 7 percent annual rate, March through June 1988",
+   "adopted_policy_evidence": "growth in M2 and M3 over the period from March through June at annual rates of about 6 to 7 percent"
+  },
+  {
+   "id": "d006",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Short-run M3 growth operating guide of about 6 to 7 percent annual rate, March through June 1988",
+   "adopted_policy_evidence": "growth in M2 and M3 over the period from March through June at annual rates of about 6 to 7 percent"
+  },
+  {
+   "id": "d007",
+   "adopted_direction": "neutral",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Federal funds rate consultation range of 5 to 9 percent",
+   "adopted_policy_evidence": "The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that reserve conditions during the period before the next meeting are likely to be associated with a federal funds rate persistently outside a range of 5 to 9 percent."
+  },
+  {
+   "id": "d008",
+   "adopted_direction": "tighter",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Maintain existing degree of pressure on reserve positions initially, with asymmetric bias toward slight increase in reserve pressure",
+   "adopted_policy_evidence": "the Committee seeks to maintain the existing degree of pressure on reserve positions... a slight increase in the degree of pressure on reserve positions would be appropriate in the weeks ahead. Depending on further developments in these factors, somewhat greater reserve restraint would, or slightly lesser reserve restraint might, also be acceptable later in the intermeeting period."
+  }
+ ],
+ "alternatives": [
+  {
+   "label": "Alternative A",
+   "description": "Decrease slightly the degree of pressure on reserve positions; borrowing assumption lowered to $200 million; federal funds rate expected around 6½ percent; M2 growth March-to-June projected at 7¾ percent, M3 at 6¾ percent.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to DECREASE SLIGHTLY (SOMEWHAT) (Alt. A)/MAINTAIN (Alt. B)/increase slightly (SOMEWHAT) (Alt. C) the degree of pressure on reserve positions. [The Committee agrees that the current more normal approach to open market operations remains appropriate; still sensitive conditions in financial markets and uncertainties in the economic outlook may continue to call for some flexibility in operations.] Taking account of conditions in financial markets, somewhat (SLIGHTLY) greater reserve restraint WOULD (MIGHT) or somewhat (SLIGHTLY) lesser reserve restraint would (MIGHT) be acceptable depending on the strength of the business expansion, indications of inflationary pressures, developments in foreign exchange markets, as well as the behavior of the monetary aggregates. The contemplated reserve conditions are expected to be consistent with growth in M2 and M3 over the period from March through June at annual rates of about [DEL:6-to-7] ___ PERCENT AND ____ percent-, RESPECTIVELY. The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that reserve conditions during the period before the next meeting are likely to be associated with a federal funds rate persistently outside a range of [DEL: 4-to-8] ____ TO ____ percent."
+  },
+  {
+   "label": "Alternative B",
+   "description": "Maintain the degree of pressure on reserve positions; borrowing assumption kept at $400 million; federal funds rate expected around 7 percent; M2 growth March-to-June projected at 7 percent, M3 at 6½ percent. Intermeeting consultation range for federal funds rate suggested at 5 to 9 percent. This is the status quo/current operating objective alternative.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to DECREASE SLIGHTLY (SOMEWHAT) (Alt. A)/MAINTAIN (Alt. B)/increase slightly (SOMEWHAT) (Alt. C) the degree of pressure on reserve positions. [The Committee agrees that the current more normal approach to open market operations remains appropriate; still sensitive conditions in financial markets and uncertainties in the economic outlook may continue to call for some flexibility in operations.] Taking account of conditions in financial markets, somewhat (SLIGHTLY) greater reserve restraint WOULD (MIGHT) or somewhat (SLIGHTLY) lesser reserve restraint would (MIGHT) be acceptable depending on the strength of the business expansion, indications of inflationary pressures, developments in foreign exchange markets, as well as the behavior of the monetary aggregates. The contemplated reserve conditions are expected to be consistent with growth in M2 and M3 over the period from March through June at annual rates of about [DEL:6-to-7] ___ PERCENT AND ____ percent-, RESPECTIVELY. The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that reserve conditions during the period before the next meeting are likely to be associated with a federal funds rate persistently outside a range of [DEL: 4-to-8] ____ TO ____ percent."
+  },
+  {
+   "label": "Alternative C",
+   "description": "Increase slightly/somewhat the degree of pressure on reserve positions; borrowing assumption raised to $600 million; federal funds rate expected around 7½ percent; M2 growth March-to-June projected at 6¼ percent, M3 at 6¼ percent. Intermeeting consultation range for federal funds rate suggested at 5 to 9 percent.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to DECREASE SLIGHTLY (SOMEWHAT) (Alt. A)/MAINTAIN (Alt. B)/increase slightly (SOMEWHAT) (Alt. C) the degree of pressure on reserve positions. [The Committee agrees that the current more normal approach to open market operations remains appropriate; still sensitive conditions in financial markets and uncertainties in the economic outlook may continue to call for some flexibility in operations.] Taking account of conditions in financial markets, somewhat (SLIGHTLY) greater reserve restraint WOULD (MIGHT) or somewhat (SLIGHTLY) lesser reserve restraint would (MIGHT) be acceptable depending on the strength of the business expansion, indications of inflationary pressures, developments in foreign exchange markets, as well as the behavior of the monetary aggregates. The contemplated reserve conditions are expected to be consistent with growth in M2 and M3 over the period from March through June at annual rates of about [DEL:6-to-7] ___ PERCENT AND ____ percent-, RESPECTIVELY. The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that reserve conditions during the period before the next meeting are likely to be associated with a federal funds rate persistently outside a range of [DEL: 4-to-8] ____ TO ____ percent."
+  }
+ ],
+ "alternatives_note": null,
+ "speeches": [
+  {
+   "idx": 1,
+   "speaker": "MORRIS",
+   "speechid": "19880517_1315",
+   "text": "Well, I have a contrary opinion. I think what we have learned in our adventures with M1 is that, if a monetary aggregate is not predictably related to nominal GNP, it is not a useful indicator for monetary policy. We went through a number of years with M1 in which the Committee had to set aside M1 as a target, then later reinstate it, hoping that it would again become a predictable indicator of nominal GNP. And then we finally removed it entirely. I think if you look at Tom's chart at the back of his memo, it's pretty clear to me that, if we had had a monetary base target in 1980, we would have had to get rid of the monetary base for the precise reasons we had to get rid of M1 as a target. If you look at the growth rate of the monetary base in the fourth quarter of 1982 and the first quarter of 1983, you'll see that it was running around 12 percent--3 percentage points above the top of the limit. Given the fact that the ratio of currency to reserves is about 2-1/2 to 1, it would have taken an extremely tight monetary policy to push that rate of growth back within the 9 percent ceiling. And I would point out that the fourth quarter of 1982 was the bottom of the worst recession we've had in this country since the 1930s. It's inconceivable to me that this FOMC, or any other FOMC, would have thought it sensible to have followed a much more restrictive policy in the fourth quarter of 1982 and the first quarter of 1983. We already had classically high interest rates. I don't know what federal funds rate would have been required to push the monetary base growth back to 9 percent, but it obviously would have been a lot higher than 20 percent, because 20 percent was not doing it."
+  },
+  {
+   "idx": 2,
+   "speaker": "MORRIS",
+   "speechid": "19880517_1353",
+   "text": "All right; but your system would require us to react at this particular time."
+  },
+  {
+   "idx": 3,
+   "speaker": "MORRIS",
+   "speechid": "19880517_1363",
+   "text": "Well, let's take a look at 1986 then. In the years immediately preceding it, we were within the band; we weren't way below except for one point in 1984. So, you can't argue in the case of 1986 that we would have been making up for a big shortfall, because there wasn't a shortfall. Yet, here again, this constraint would have required us in 1986 to have followed a substantially more restrictive monetary policy. Now, 1986 was the year in which the average unemployment rate was 7 percent; the rate of growth of nominal GNP was 2.2 percent; the rate of growth of the GNP deflator was 2.2 percent. I submit that anything that indicates that we should have followed a severely more restrictive monetary policy in 1986 does not meet my requirements for a common sense monetary policy. And I think the Committee would have abandoned it again in 1986."
+  },
+  {
+   "idx": 4,
+   "speaker": "MORRIS",
+   "speechid": "19880517_1393",
+   "text": "And that is because M1 was growing very rapidly. These two are closely related indicators and they have the same components. You have currency plus the reserves against transactions deposits as against currency plus transactions deposits. And they're going to tend to move in a fairly similar fashion. The weight of currency is different. But, as you argue, where the base departs is typically where you have unusual growth in deposits. So, you can't expect M1 to be something we had to get rid of as a target, and the monetary base, which is so closely related, to be something that would have given us a good guide to monetary policy during this period. It's hard for me to conceive that we would have gone through this period and not have been faced with a situation of either discounting the base as an indicator, or following a policy which, given the economic conditions, would have been a policy that was much too restrictive for the situation."
+  },
+  {
+   "idx": 5,
+   "speaker": "MORRIS",
+   "speechid": "19880517_1423",
+   "text": "But doesn't your system require that you try to get below 9 percent once you get above it?"
+  },
+  {
+   "idx": 6,
+   "speaker": "MORRIS",
+   "speechid": "19880517_1427",
+   "text": "Well, I just think your own evidence suggests that it's not a workable guide to monetary policy."
+  },
+  {
+   "idx": 7,
+   "speaker": "MORRIS",
+   "speechid": "19880517_1739",
+   "text": "We would have voted differently today."
+  },
+  {
+   "idx": 8,
+   "speaker": "MORRIS",
+   "speechid": "19880517_2263",
+   "text": "But the problem is that the character of M2 has changed quite dramatically in recent years."
+  },
+  {
+   "idx": 9,
+   "speaker": "MORRIS",
+   "speechid": "19880517_2267",
+   "text": "It used to be that M2 paid a below-market rate. Now it pays a market rate. And there is no way that you can take the old data on M2 and come up with any conclusions that will permit you to forecast the M2/GNP relationship in the future."
+  },
+  {
+   "idx": 10,
+   "speaker": "MORRIS",
+   "speechid": "19880517_2310",
+   "text": "I'd say we won't break 1979, Mr. Chairman."
+  }
+ ],
+ "speeches_note": null,
+ "packet_sha256": "ff0d137c6acc2339169fc1a4a7b9da2462f9a2eaa5eec9b77587ce3620449cc0"
+}

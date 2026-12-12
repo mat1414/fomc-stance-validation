@@ -1,0 +1,213 @@
+{
+ "P01": {
+  "d004": {
+   "label": "same",
+   "evidence": "That would lead me to come out for \"B\" asymmetrical towards tightness.",
+   "comparison": "adopted: M2 growth of about 3 percent, which is Alternative B's M2 figure; favored: Alternative B, so the same M2 target"
+  },
+  "d005": {
+   "label": "same",
+   "evidence": "That would lead me to come out for \"B\" asymmetrical towards tightness.",
+   "comparison": "adopted: M3 growth of about 5 percent, which is Alternative B's M3 figure; favored: Alternative B, so the same M3 target"
+  },
+  "d006": {
+   "label": "same",
+   "evidence": "That would lead me to come out for \"B\" asymmetrical towards tightness.",
+   "comparison": "adopted: consultation range of 8 to 12 percent, which is Alternative B's range; favored: Alternative B, so the same range"
+  },
+  "d007": {
+   "label": "same",
+   "evidence": "That would lead me to come out for \"B\" asymmetrical towards tightness.",
+   "comparison": "adopted: maintain the existing degree of reserve pressure with an asymmetric bias toward greater restraint; favored: B with asymmetric language toward tightness, so the same"
+  }
+ },
+ "P02": {
+  "d001": {
+   "label": "same",
+   "evidence": "If we go 50 at this point, I believe it's still necessary to leave the tilt.",
+   "comparison": "adopted: risks weighted mainly toward economic weakness; favored: keeps the tilt toward economic weakness, same as adopted (his extra wording about having eased a lot concerns the press release and does not change the risk assessment)"
+  },
+  "d002": {
+   "label": "na",
+   "evidence": "No explicit statement found.",
+   "comparison": "adopted: 50 bp discount rate cut to 3-1/2 percent; favored: no statement on the discount rate itself. He concurs with the Chair's recommendation, but only the funds rate action is clearly in that recommendation, and he said he would prefer a 25 bp cut for the funds rate. The discount rate reveals no clear first choice."
+  },
+  "d003": {
+   "label": "tighter",
+   "evidence": "If I had my druthers, I'd probably go 25 basis points today with the tilt toward economic weakness",
+   "comparison": "adopted: 50 bp cut in the funds rate target to 4 percent; favored: 25 bp cut, which is a smaller cut and therefore tighter"
+  }
+ },
+ "P03": {
+  "d001": {
+   "label": "same",
+   "evidence": "I support alternative B today.",
+   "comparison": "adopted: economic assessment close to Alternative B, with moderated growth wording; favored: supports Alternative B as a whole, which includes its assessment wording; she names no different assessment wording. Adopted differs in details from B, but she backs B and objects to none of it. Same."
+  },
+  "d002": {
+   "label": "easier",
+   "evidence": "I actually would have a slight preference for it more closely echoing the language that the Chair has used before, because any difference might be viewed by the public as meaning something different and perhaps raising the bar for liftoff, which I don't think is the intention.",
+   "comparison": "adopted: Alternative B forward guidance (April increase unlikely, raise when further improvement and reasonable confidence); favored: supports B, but has a slight preference for wording that echoes the Chair's earlier language more closely, so as not to raise the bar for liftoff. That would be slightly easier than B's wording, since it avoids any perceived higher bar."
+  },
+  "d003": {
+   "label": "same",
+   "evidence": "I support alternative B today.",
+   "comparison": "adopted: Alternative B reaction function, assessment language and balanced approach; favored: supports B as a whole, with no objection to this wording. Same."
+  },
+  "d004": {
+   "label": "na",
+   "evidence": "No explicit statement found.",
+   "comparison": "adopted: normalization principles augmentation (IOER, ON RRP); favored: she does not address this routine implementation setting."
+  },
+  "d005": {
+   "label": "same",
+   "evidence": "I support alternative B today.",
+   "comparison": "adopted: reinvestment maintained, in all alternatives and in B; favored: supports B, which maintains reinvestment. Same."
+  },
+  "d006": {
+   "label": "na",
+   "evidence": "No explicit statement found.",
+   "comparison": "adopted: term RRP testing resolution; favored: she does not address this routine implementation setting."
+  },
+  "d007": {
+   "label": "same",
+   "evidence": "I support alternative B today.",
+   "comparison": "adopted: hold at 0 to 1/4 percent; favored: supports B, which holds at 0 to 1/4 percent. Same."
+  }
+ },
+ "P04": {
+  "d005": {
+   "label": "na",
+   "evidence": "No explicit statement found.",
+   "comparison": "adopted: M2 growth of about 2-1/2 percent; favored: Hoskins says the staff's year-end M2 growth is probably an appropriate rate, which matches the adopted figure, but he only says he \"can live with\" the proposal, so his first choice on the M2 target is not clear"
+  },
+  "d006": {
+   "label": "na",
+   "evidence": "No explicit statement found.",
+   "comparison": "adopted: M3 growth of about 6 percent; favored: Hoskins says nothing about M3, and \"can live with\" is only acceptance"
+  },
+  "d010": {
+   "label": "na",
+   "evidence": "No explicit statement found.",
+   "comparison": "adopted: consultation range of 6 to 10 percent; favored: Hoskins does not address the range"
+  },
+  "d011": {
+   "label": "na",
+   "evidence": "No explicit statement found.",
+   "comparison": "adopted: maintain existing reserve pressure with an asymmetric bias toward restraint; favored: Hoskins only says he can live with the proposal, which is acceptance, and he states no preference of his own"
+  }
+ },
+ "P05": {
+  "d001": {
+   "label": "same",
+   "evidence": "I support the statement as written.",
+   "comparison": "adopted: economic assessment wording as drafted; favored: the statement as written, which is the adopted wording"
+  },
+  "d002": {
+   "label": "same",
+   "evidence": "I support the statement as written.",
+   "comparison": "adopted: forward guidance and purchases at least at the current pace, as drafted; favored: the statement as written, which is the adopted wording"
+  },
+  "d003": {
+   "label": "same",
+   "evidence": "I support the statement as written.",
+   "comparison": "adopted: full-range-of-tools commitment and data-dependent monitoring, as drafted; favored: the statement as written, which is the adopted wording"
+  },
+  "d004": {
+   "label": "same",
+   "evidence": "I support the statement as written.",
+   "comparison": "adopted: continue purchases at least at the current pace, reinvest, and run repo operations; favored: the statement as written, plus the view that current asset purchases are effective"
+  },
+  "d005": {
+   "label": "same",
+   "evidence": "I support the statement as written.",
+   "comparison": "adopted: hold the range at 0 to 1/4 percent; favored: the statement as written, which holds the range, and policy to stay accommodative"
+  }
+ },
+ "P06": {
+  "d005": {
+   "label": "na",
+   "evidence": "No explicit statement found.",
+   "comparison": "adopted: symmetric flexibility wording (Variant II style \"greater or lesser\" restraint); favored: Balles argues for Variant I, the traditional language, to avoid signaling an easier stance or being precluded from tightening. Variant I has a different structure but is symmetric, so the direction is unclear; he does not address the flexibility clause itself."
+  },
+  "d006": {
+   "label": "tighter",
+   "evidence": "That leaves me, net, a bit nervous about the continuing strength of M1 that we have seen and I hope that we can slow it down a little before it translates into some sort of resurgence of inflationary expectations in the market.",
+   "comparison": "adopted: M1 marked slowing to about 6-7 percent; favored: Balles wants M1 slowed down (\"a little\") and favors B tilted tighter, but names no figure. B's M1 is 6-1/2 percent, inside the adopted 6-7 range, with a tighter lean, so the direction is slightly tighter."
+  },
+  "d007": {
+   "label": "na",
+   "evidence": "No explicit statement found.",
+   "comparison": "adopted: M2 growth of 6-7 percent; favored: nothing stated on M2."
+  },
+  "d008": {
+   "label": "na",
+   "evidence": "No explicit statement found.",
+   "comparison": "adopted: M3 growth of 6-7 percent; favored: nothing stated on M3."
+  },
+  "d013": {
+   "label": "na",
+   "evidence": "No explicit statement found.",
+   "comparison": "adopted: funds rate consultation range of 6-10 percent; favored: Balles comments that the range is wide but states no preferred range."
+  },
+  "d014": {
+   "label": "tighter",
+   "evidence": "Thus, I favor alternative B but tilting a little toward the tighter end of the specifications--going up to the maximum level of about $550 million on the borrowing range specified there and wanting to keep that federal funds rate up to about 8 percent.",
+   "comparison": "adopted: maintain the existing degree of reserve pressure; favored: B tilted tighter, with borrowing at the $550 million maximum and the funds rate near 8 percent or above, which is tighter than unchanged."
+  }
+ },
+ "P07": {
+  "d005": {
+   "label": "na",
+   "evidence": "No explicit statement found.",
+   "comparison": "adopted: asymmetric wording allowing lesser restraint if aggregates slow or recovery weakens; favored: no statement about this wording (NA)"
+  },
+  "d006": {
+   "label": "na",
+   "evidence": "No explicit statement found.",
+   "comparison": "adopted: substantial weight on broader aggregates, M1 monitored; favored: no statement (NA)"
+  },
+  "d007": {
+   "label": "na",
+   "evidence": "No explicit statement found.",
+   "comparison": "adopted: consultation range 6 to 10 percent; favored: no statement about the range (NA)"
+  },
+  "d008": {
+   "label": "easier",
+   "evidence": "If anything, I would like to see the borrowings around $200 million rather than $250 million.",
+   "comparison": "adopted: increase reserve restraint slightly (about $350-ish borrowing, funds rate up a bit); favored: borrowing around $200 million, rates lowered, opposes raising rates, so easier than adopted"
+  }
+ },
+ "P08": {
+  "d001": {
+   "label": "na",
+   "evidence": "No explicit statement found.",
+   "comparison": "adopted: assessment that ease is no longer consistent with sustained expansion (tighter-leaning wording); favored: NA, because Gramlich's views are not in the packet and Ferguson's words do not make the policy clear"
+  },
+  "d002": {
+   "label": "na",
+   "evidence": "No explicit statement found.",
+   "comparison": "adopted: symmetric directive wording; favored: NA, because the content of Gramlich's view is not in the packet"
+  },
+  "d003": {
+   "label": "na",
+   "evidence": "No explicit statement found.",
+   "comparison": "adopted: Y2K options authorization and suspension of transaction limits; favored: NA, because Ferguson does not address it"
+  },
+  "d004": {
+   "label": "na",
+   "evidence": "No explicit statement found.",
+   "comparison": "adopted: symmetric directive; favored: NA, because Gramlich's position is not shown in the packet"
+  },
+  "d005": {
+   "label": "na",
+   "evidence": "No explicit statement found.",
+   "comparison": "adopted: discount rate raised 25bp; favored: NA, because Ferguson does not say what Gramlich's view was"
+  },
+  "d006": {
+   "label": "na",
+   "evidence": "No explicit statement found.",
+   "comparison": "adopted: fed funds target raised 25bp to 5-1/4; favored: NA, because endorsing Gramlich does not reveal the policy without his words in the packet"
+  }
+ }
+}

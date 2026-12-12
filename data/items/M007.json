@@ -1,0 +1,81 @@
+{
+ "item_id": "M007",
+ "phase": "main",
+ "order": 7,
+ "ymd": "20021210",
+ "stablespeaker": "PARRY",
+ "era": "post1994",
+ "decisions": [
+  {
+   "id": "d001",
+   "adopted_direction": "easier",
+   "type": "communication",
+   "communication_subtype": "economic_assessment",
+   "description": "Economic assessment: accommodative policy stance providing ongoing support; economy working through soft spot; risks balanced for both price stability and growth goals for the foreseeable future",
+   "adopted_policy_evidence": "this accommodative stance of monetary policy, coupled with still robust underlying growth in productivity, is providing important ongoing support to economic activity. The limited number of incoming economic indicators since the November meeting, taken together, are not inconsistent with the economy working its way through its current soft spot. In these circumstances, the Committee believes that, against the background of its long-run goals of price stability and sustainable economic growth and of the information currently available, the risks are balanced with respect to the prospects for both goals for the foreseeable future."
+  },
+  {
+   "id": "d002",
+   "adopted_direction": "neutral",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Hold federal funds rate target unchanged at 1-1/4 percent",
+   "adopted_policy_evidence": "decided today to keep its target for the federal funds rate unchanged at 1-1/4 percent"
+  }
+ ],
+ "alternatives": [
+  {
+   "label": "Ease 25 Basis Points",
+   "description": "Described in paragraph 8. The Committee reduces the funds rate target 25 basis points to 1 percent while maintaining an assessment of balanced risks, as insurance against excessive disinflation and economic weakness. This alternative would surprise market participants.",
+   "policy_statement": "If the Committee sees a need for additional insurance against excessive disinflation and economic weakness, it may want to implement a further 25 basis point reduction in its funds rate target at this meeting while maintaining an assessment of balanced risks. The available evidence suggests only a small increase in real GDP this quarter, and the recovery in GDP growth from the current \"soft spot\" is still largely a forecast, so that a much weaker outcome cannot be ruled out. Some combination of anemic real growth and a more favorable inflation-output tradeoff could cause the inflation rate over the next couple of years to run noticeably below the staff projection, potentially constraining the Committee's ability to lower real interest rates if the need were to arise. Even abstracting from uncertainties, the Committee might concur with the Greenbook's revised projections for output and resource use under the policy assumption of that forecast but still regard them to be unacceptably weak and to warrant further stimulus, as in the policymaker perfect foresight simulations portrayed in chart 4. Should the further policy easing eventually prove to have been unnecessary, the likely persistence of some economic slack for at least the next several quarters suggests that the move could probably be reversed before any damage was done to the Committee's longer-run inflation objectives.",
+   "proposed_directive": "The Federal Open Market Committee seeks monetary and financial conditions that will foster price stability and promote sustainable growth in output. To further its long-run objectives, the Committee in the immediate future seeks conditions in reserve markets consistent with reducing the federal funds rate to an average of around ___1-1/4 percent. Against the background of its long-run goals of price stability and sustainable economic growth and of the information currently available, the Committee believes that the risks [are balanced with respect to prospects for both goals] in the foreseeable future."
+  },
+  {
+   "label": "No Change (Maintain Current Stance)",
+   "description": "Described in paragraph 7. The Committee stands pat on both the funds rate target (1-1/4 percent) and the risk assessment, on the view that monetary stimulus already in the pipeline is adequate to support satisfactory economic growth with low inflation, and that balanced risks assessment is appropriate. Market participants widely expect this outcome.",
+   "policy_statement": "Should the Committee share the staff's assessment of the underlying forces shaping the economy and be of the view that the monetary stimulus in the pipeline is adequate to support satisfactory economic growth with low inflation, it may want to stand pat at this meeting on both the funds rate target and the risk assessment. Standard relationships suggest that, given the lags in the effects of monetary policy, last year's easings are still supporting growth in aggregate demand, and November's action, which moved the real federal funds rate more distinctly into negative territory, created a larger gap below the band of estimated equilibrium real rates. In view of the stimulus that is already in place, the Committee may wish to await the arrival of more information, possibly including the economic implications of any military conflict, before adjusting its policy stance. The Committee may believe that, given the current stance of policy, the low odds but high costs of marked further disinflation (or even outright deflation) and the economic weakness that presumably would attend such a development roughly balance the arguably higher odds but lower costs of increased inflation and an unsustainable pace of growth. Thus, the Committee may believe that retaining the current degree of policy accommodation would be consistent with an assessment of balanced risks.",
+   "proposed_directive": "The Federal Open Market Committee seeks monetary and financial conditions that will foster price stability and promote sustainable growth in output. To further its long-run objectives, the Committee in the immediate future seeks conditions in reserve markets consistent with MAINTAINING the federal funds rate AT an average of around 1-1/4 percent. Against the background of its long-run goals of price stability and sustainable economic growth and of the information currently available, the Committee believes that the risks [are balanced with respect to prospects for both goals] in the foreseeable future."
+  }
+ ],
+ "alternatives_note": null,
+ "speeches": [
+  {
+   "idx": 1,
+   "speaker": "PARRY",
+   "speechid": "20021210_1774",
+   "text": "Brian, I'd like to ask you a question about the path for monetary policy in chart 4 in the Bluebook, which is right before page 9. The chart in question is at the upper left. The Greenbook path for the funds rate is above the perfect foresight alternative for about a year and then falls below it. I have two questions about that. First, could you talk a little about why that path was chosen? And second, if we go for a period of a year, say, where the path is above the perfect foresight alternatives, is there a risk that markets might begin to think that our inflation objective is below 1 percent?"
+  },
+  {
+   "idx": 2,
+   "speaker": "PARRY",
+   "speechid": "20021210_1792",
+   "text": "But there is an implied view about policy."
+  },
+  {
+   "idx": 3,
+   "speaker": "PARRY",
+   "speechid": "20021210_1802",
+   "text": "And that's better because?"
+  },
+  {
+   "idx": 4,
+   "speaker": "PARRY",
+   "speechid": "20021210_1834",
+   "text": "I agree, but there is an implied objective function in what does get put into the baseline, and I think it had some interesting characteristics this time."
+  },
+  {
+   "idx": 5,
+   "speaker": "PARRY",
+   "speechid": "20021210_1897",
+   "text": "I agree."
+  },
+  {
+   "idx": 6,
+   "speaker": "PARRY",
+   "speechid": "20021210_1905",
+   "text": "I agree again. [Laughter]"
+  }
+ ],
+ "speeches_note": null,
+ "packet_sha256": "b524833539e4d40cea15a7b0ae13c41422105b88e786213737888313f65cb420"
+}

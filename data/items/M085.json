@@ -1,0 +1,121 @@
+{
+ "item_id": "M085",
+ "phase": "main",
+ "order": 85,
+ "ymd": "19970819",
+ "stablespeaker": "BROADDUS",
+ "era": "post1994",
+ "decisions": [
+  {
+   "id": "d001",
+   "adopted_direction": "neutral",
+   "type": "communication",
+   "communication_subtype": "economic_assessment",
+   "description": "Economic assessment: moderate economic expansion, robust labor markets with unemployment at 4.8%, subdued price inflation, moderate labor compensation gains, declining market interest rates, rising equity prices, stronger dollar, and moderate M2/M3 growth",
+   "adopted_policy_evidence": "economic activity is expanding at a moderate pace … civilian unemployment rate, at 4.8 percent in July, matched its low for the current economic expansion … Price inflation has remained subdued and increases in labor compensation have been moderate … Market interest rates generally have declined somewhat further … Share prices in equity markets have increased on balance"
+  },
+  {
+   "id": "d002",
+   "adopted_direction": "neutral",
+   "type": "communication",
+   "communication_subtype": "reaction_function",
+   "description": "Reaction function: monetary aggregate behavior to be evaluated in light of progress toward price stability, velocity movements, and economic and financial market developments; reserve conditions expected consistent with moderate M2 and M3 growth",
+   "adopted_policy_evidence": "The behavior of the monetary aggregates will continue to be evaluated in the light of progress toward price level stability, movements in their velocities, and developments in the economy and financial markets … The contemplated reserve conditions are expected to be consistent with moderate growth in M2 and M3 over coming months"
+  },
+  {
+   "id": "d003",
+   "adopted_direction": "tighter",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Asymmetric directive bias: somewhat higher funds rate acceptable, slightly lower funds rate only might be acceptable in the intermeeting period",
+   "adopted_policy_evidence": "a somewhat higher federal funds rate would or a slightly lower federal funds rate might be acceptable in the intermeeting period"
+  },
+  {
+   "id": "d005",
+   "adopted_direction": "neutral",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Federal funds rate held at 5-1/2 percent; reserve conditions maintained consistent with that target",
+   "adopted_policy_evidence": "the Committee seeks conditions in reserve markets consistent with maintaining the federal funds rate at an average of around 5-1/2 percent"
+  }
+ ],
+ "alternatives": [
+  {
+   "label": "Alternative B",
+   "description": "Maintain the intended federal funds rate at its current level of 5-1/2 percent. No change in policy stance. The document presents no alternative-specific directive for this option; directive language is presented separately as a distinct choice set.",
+   "policy_statement": "Under alternative B, the intended federal funds rate would be kept at its current level of 5-1/2 percent.",
+   "proposed_directive": ""
+  },
+  {
+   "label": "Alternative C",
+   "description": "Raise the intended federal funds rate by 25 basis points to 5-3/4 percent, either through reduced provision of nonborrowed reserves or a hike in the discount rate. The document presents no alternative-specific directive for this option; directive language is presented separately as a distinct choice set.",
+   "policy_statement": "Under alternative C, it would be boosted to 5-3/4 percent, either through reduced provision of nonborrowed reserves or a hike in the discount rate.",
+   "proposed_directive": ""
+  },
+  {
+   "label": "Directive Language - Alternate Wording, First Sentence: Current Wording",
+   "description": "The existing first-sentence wording of the operational paragraph, presented in paragraph 12 as one of three options for the first sentence under the Alternate Wording section.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to maintain/decrease/increase (somewhat/slightly) the existing degree of pressure on reserve positions."
+  },
+  {
+   "label": "Directive Language - Alternate Wording, First Sentence: June Bluebook Proposal",
+   "description": "The June Bluebook proposed first-sentence wording, presented in paragraph 12 as one of three options for the first sentence under the Alternate Wording section, explicitly referencing the federal funds rate.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to maintain current/tighten/ease (somewhat/slightly) conditions in reserve markets consistent with the federal funds rate remaining/increasing/decreasing at/to an average of around _ percent."
+  },
+  {
+   "label": "Directive Language - Alternate Wording, First Sentence: New Alternative",
+   "description": "A newly proposed first-sentence wording, presented in paragraph 12 as one of three options for the first sentence under the Alternate Wording section, framing policy in terms of the federal funds rate level directly.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks conditions in reserve markets consistent with maintaining/raising/lowering the federal funds rate at/to an average of around ___ percent."
+  },
+  {
+   "label": "Directive Language - Alternate Wording, Second Sentence: Current Wording",
+   "description": "The existing second-sentence wording of the operational paragraph, presented in paragraph 12 as one of four options for the second sentence under the Alternate Wording section.",
+   "policy_statement": "",
+   "proposed_directive": "In the context of the Committee's long-run objectives for price stability and sustainable economic growth and giving careful consideration to economic, financial, and monetary developments, (somewhat/slightly) greater reserve restraint would/might or (somewhat/slightly) lesser reserve restraint would/might be acceptable in the intermeeting period."
+  },
+  {
+   "label": "Directive Language - Alternate Wording, Second Sentence: June Bluebook Proposal",
+   "description": "The June Bluebook proposed second-sentence wording, presented in paragraph 12 as one of four options for the second sentence under the Alternate Wording section, framing intermeeting adjustments in terms of the federal funds rate stance.",
+   "policy_statement": "",
+   "proposed_directive": "In the context of the Committee's long-run objectives for price stability and sustainable economic growth and giving careful consideration to economic, financial, and monetary developments, decisions regarding the desirability of adjusting the federal funds rate during the intermeeting period should give: (1) equal weight to developments indicating a need to tighten or ease the stance of policy; (2) greater weight to developments indicating a need to tighten/ease the stance of policy."
+  },
+  {
+   "label": "Directive Language - Alternate Wording, Second Sentence: New Alternative 1",
+   "description": "A newly proposed second-sentence wording (New Alternative 1), presented in paragraph 12 as one of four options for the second sentence under the Alternate Wording section, framing intermeeting decisions in terms of raising or lowering the federal funds rate.",
+   "policy_statement": "",
+   "proposed_directive": "In the context of the Committee's long-run objectives for price stability and sustainable economic growth and giving careful consideration to economic, financial, and monetary developments, decisions regarding the desirability of adjusting reserve conditions during the intermeeting period should give: (1) equal weight to developments indicating a need to raise or lower the federal funds rate; (2) greater weight to developments indicating a need to (raise than to lower) (lower than to raise) the federal funds rate."
+  },
+  {
+   "label": "Directive Language - Alternate Wording, Second Sentence: New Alternative 2",
+   "description": "A newly proposed second-sentence wording (New Alternative 2), presented in paragraph 12 as one of four options for the second sentence under the Alternate Wording section, explicitly stating the Committee's assessment of the likelihood of tightening versus easing.",
+   "policy_statement": "",
+   "proposed_directive": "In the context of the Committee's long-run objectives for price stability and sustainable economic growth and giving careful consideration to economic, financial, and monetary developments, the Committee believes that (1) incoming information is equally likely to warrant a tightening as an easing of reserve conditions. Accordingly, decisions regarding the desirability of adjustments to policy during the intermeeting period should give equal weight to developments indicating a need to raise or lower the federal funds rate; (2) incoming information is more likely to warrant (a tightening rather than an easing) (an easing rather than a tightening) of reserve conditions. Accordingly, decisions regarding the desirability of adjustments to policy during the intermeeting period should give greater weight to developments indicating a need to (raise than to lower) (lower than to raise) the federal funds rate."
+  },
+  {
+   "label": "Directive Language - Standard Version",
+   "description": "Standard draft wording for the operational paragraph of the directive, incorporating the usual bracketed options for Committee consideration. Presented in paragraph 12 as a separate directive language choice set, not tied to a specific A/B/C alternative.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to INCREASE (SLIGHTLY/SOMEWHAT)/maintain/DECREASE (SLIGHTLY/SOMEWHAT) the existing degree of pressure on reserve positions. In the context of the Committee's long-run objectives for price stability and sustainable economic growth, and giving careful consideration to economic, financial, and monetary developments, somewhat (SLIGHTLY) greater reserve restraint would (MIGHT) or (SOMEWHAT) slightly lesser reserve restraint (WOULD) might be acceptable in the intermeeting period. The contemplated reserve conditions are expected to be consistent with moderate growth in M2 and M3 over coming months."
+  }
+ ],
+ "alternatives_note": null,
+ "speeches": [
+  {
+   "idx": 1,
+   "speaker": "BROADDUS",
+   "speechid": "19970819_1707",
+   "text": "Mr. Chairman, just a comment here: The only thing that bothers me about making these changes--and I think I made this comment at the meeting last time--is that what we are doing here is to be clearer about our operating instrument without making corresponding changes with respect to the language on our longer-term goals. That worries me because I think it is going to increase the already intense focus on the funds rate, and that, I think, is one of the principal difficulties we face currently in conducting monetary policy in the short run. I don't know how far I'll get with this, but I would like to make this suggestion concerning the lead clause in the second sentence. There are no suggestions on the table now for changing it, but it currently reads: \"In the context of the Committee's long-run objectives for price stability and sustainable economic growth...\". Is it possible to consider changing that to: \"In the context of the Committee's long-run objectives, which assign priority to price stability as a prerequisite for achieving sustainable economic growth...\"?"
+  },
+  {
+   "idx": 2,
+   "speaker": "BROADDUS",
+   "speechid": "19970819_1997",
+   "text": "I accept your recommendation."
+  }
+ ],
+ "speeches_note": null,
+ "packet_sha256": "7db35aaa7820ea82e7ae4ed776f93da6baa6e9fc0894add564d7e7c003d18b3b"
+}

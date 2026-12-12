@@ -1,0 +1,89 @@
+{
+ "item_id": "M064",
+ "phase": "main",
+ "order": 64,
+ "ymd": "19851217",
+ "stablespeaker": "BOYKIN",
+ "era": "pre1994",
+ "decisions": [
+  {
+   "id": "d005",
+   "adopted_direction": "easier",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Asymmetric directive flexibility: somewhat greater reserve restraint might be acceptable; somewhat lesser reserve restraint would be acceptable, conditioned on aggregates, business expansion, foreign exchange, inflation, and credit markets",
+   "adopted_policy_evidence": "Somewhat greater reserve restraint might, and somewhat lesser reserve restraint would, be acceptable depending on behavior of the aggregates"
+  },
+  {
+   "id": "d006",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Short-run M1 operating path: growth at annual rate of 7 to 9 percent from November to March (subject to unusual uncertainty)",
+   "adopted_policy_evidence": "growth at an annual rate of 7 to 9 percent over the period is anticipated"
+  },
+  {
+   "id": "d007",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Short-run M2 operating path: growth at annual rate of about 6 to 8 percent from November to March",
+   "adopted_policy_evidence": "growth in M2 and M3 over the period from November to March at annual rates of about 6 to 8 percent"
+  },
+  {
+   "id": "d008",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Short-run M3 operating path: growth at annual rate of about 6 to 8 percent from November to March",
+   "adopted_policy_evidence": "growth in M2 and M3 over the period from November to March at annual rates of about 6 to 8 percent"
+  },
+  {
+   "id": "d013",
+   "adopted_direction": "easier",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Decrease somewhat the existing degree of pressure on reserve positions (reserve-pressure/restraint stance eased)",
+   "adopted_policy_evidence": "the Committee seeks to decrease somewhat the existing degree of pressure on reserve positions"
+  },
+  {
+   "id": "d014",
+   "adopted_direction": "easier",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Federal funds rate formal consultation/tolerance range of 6 to 10 percent",
+   "adopted_policy_evidence": "federal funds rate persistently outside a range of 6 to 10 percent"
+  }
+ ],
+ "alternatives": [
+  {
+   "label": "Alternative A",
+   "description": "Decrease somewhat the existing degree of pressure on reserve positions; discount window borrowing around $200 to $250 million; federal funds rate expected near the current 7-1/2 percent discount rate; associated federal funds rate range 5 to 9 percent. M1 growth November to March at 9-1/2 percent, M2 at 8 percent, M3 at 6-1/2 percent.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to DECREASE SOMEWHAT the existing degree of pressure on reserve positions. This action is expected to be consistent with growth in M1, M2, and M3 over the period from NOVEMBER TO MARCH at annual rates of about ____, ____, AND ____ percent, RESPECTIVELY, ASSUMING LITTLE NET IMPACT ON THE AGGREGATES FROM THE FURTHER DEPOSIT DEREGULATION AT THE START OF 1986. Somewhat greater reserve restraint might, and somewhat lesser reserve restraint would, be acceptable depending on behavior of the aggregates, taking account of appraisals of the strength of the business expansion, developments in foreign exchange markets, progress against inflation, and conditions in domestic and international credit markets. The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that reserve conditions during the period before the next meeting are likely to be associated with a federal funds rate persistently outside a range of 5 TO 9 percent."
+  },
+  {
+   "label": "Alternative B",
+   "description": "Maintain the existing degree of pressure on reserve positions; discount window borrowing around $400 to $450 million; federal funds rate likely to average just below 8 percent; associated federal funds rate range 6 to 10 percent. M1 growth November to March at 8-1/2 percent, M2 at 7-1/4 percent, M3 at 6 percent.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to maintain the existing degree of pressure on reserve positions. This action is expected to be consistent with growth in M1, M2, and M3 over the period from NOVEMBER TO MARCH at annual rates of about ____, ____, AND ____ percent, RESPECTIVELY, ASSUMING LITTLE NET IMPACT ON THE AGGREGATES FROM THE FURTHER DEPOSIT DEREGULATION AT THE START OF 1986. Somewhat greater reserve restraint might, and somewhat lesser reserve restraint would, be acceptable depending on behavior of the aggregates, taking account of appraisals of the strength of the business expansion, developments in foreign exchange markets, progress against inflation, and conditions in domestic and international credit markets. The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that reserve conditions during the period before the next meeting are likely to be associated with a federal funds rate persistently outside a range of 6 TO 10 percent."
+  },
+  {
+   "label": "Alternative C",
+   "description": "Increase slightly the existing degree of pressure on reserve positions; discount window borrowing around $550 to $600 million; federal funds rate likely to trade in the neighborhood of 8-1/8 percent; associated federal funds rate range 6-1/2 to 10-1/2 percent. M1 growth November to March at 7-3/4 percent, M2 at 6-3/4 percent, M3 at 5-1/2 percent.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to INCREASE SLIGHTLY the existing degree of pressure on reserve positions. This action is expected to be consistent with growth in M1, M2, and M3 over the period from NOVEMBER TO MARCH at annual rates of about ____, ____, AND ____ percent, RESPECTIVELY, ASSUMING LITTLE NET IMPACT ON THE AGGREGATES FROM THE FURTHER DEPOSIT DEREGULATION AT THE START OF 1986. Somewhat greater reserve restraint WOULD, and somewhat lesser reserve restraint MIGHT, be acceptable depending on behavior of the aggregates, taking account of appraisals of the strength of the business expansion, developments in foreign exchange markets, progress against inflation, and conditions in domestic and international credit markets. The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that reserve conditions during the period before the next meeting are likely to be associated with a federal funds rate persistently outside a range of 6-1/2 TO 10-1/2 percent."
+  }
+ ],
+ "alternatives_note": null,
+ "speeches": [
+  {
+   "idx": 1,
+   "speaker": "BOYKIN",
+   "speechid": "19851217_3517",
+   "text": "Well, Mr. Chairman, just briefly going back to the recitation you made in your opening comments, they indicated to me at least that we certainly have been accommodative any way you want to look at it. In terms of what is going on now--speculation, if you will--in the stock market and possibly some other areas, I would be very concerned to further fuel what [seem] to be the excesses. Certainly the debt side of it is excessive, from my view point at least. Every meeting is a critical meeting, but it seems to me this is probably one of the more critical meetings because the wrong turn right now could have very far reaching consequences. My view, as I expressed earlier, in terms of what I see for the economy for 1986 is slightly more optimistic than the Board staff's forecast. Having said all that, I would much prefer to stay right where we are which, if I read it right, would be alternative B. The ability to bring the discount rate down, if that should work out, I would find acceptable provided that that type of action wouldn't lead to too much euphoria otherwise. But I think that's manageable from the Desk side. So I would stay right where we are; I would stay with \"B.\""
+  }
+ ],
+ "speeches_note": null,
+ "packet_sha256": "bc64c8aadd6cf56f97e29acc205c059e98355aec72c3a9ddc5f43f680e4e136b"
+}

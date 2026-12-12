@@ -1,0 +1,109 @@
+{
+ "item_id": "M023",
+ "phase": "main",
+ "order": 23,
+ "ymd": "19880517",
+ "stablespeaker": "SEGER",
+ "era": "pre1994",
+ "decisions": [
+  {
+   "id": "d005",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Short-run M2 growth operating guide of about 6 to 7 percent annual rate, March through June 1988",
+   "adopted_policy_evidence": "growth in M2 and M3 over the period from March through June at annual rates of about 6 to 7 percent"
+  },
+  {
+   "id": "d006",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Short-run M3 growth operating guide of about 6 to 7 percent annual rate, March through June 1988",
+   "adopted_policy_evidence": "growth in M2 and M3 over the period from March through June at annual rates of about 6 to 7 percent"
+  },
+  {
+   "id": "d007",
+   "adopted_direction": "neutral",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Federal funds rate consultation range of 5 to 9 percent",
+   "adopted_policy_evidence": "The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that reserve conditions during the period before the next meeting are likely to be associated with a federal funds rate persistently outside a range of 5 to 9 percent."
+  },
+  {
+   "id": "d008",
+   "adopted_direction": "tighter",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Maintain existing degree of pressure on reserve positions initially, with asymmetric bias toward slight increase in reserve pressure",
+   "adopted_policy_evidence": "the Committee seeks to maintain the existing degree of pressure on reserve positions... a slight increase in the degree of pressure on reserve positions would be appropriate in the weeks ahead. Depending on further developments in these factors, somewhat greater reserve restraint would, or slightly lesser reserve restraint might, also be acceptable later in the intermeeting period."
+  }
+ ],
+ "alternatives": [
+  {
+   "label": "Alternative A",
+   "description": "Decrease slightly the degree of pressure on reserve positions; borrowing assumption lowered to $200 million; federal funds rate expected around 6½ percent; M2 growth March-to-June projected at 7¾ percent, M3 at 6¾ percent.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to DECREASE SLIGHTLY (SOMEWHAT) (Alt. A)/MAINTAIN (Alt. B)/increase slightly (SOMEWHAT) (Alt. C) the degree of pressure on reserve positions. [The Committee agrees that the current more normal approach to open market operations remains appropriate; still sensitive conditions in financial markets and uncertainties in the economic outlook may continue to call for some flexibility in operations.] Taking account of conditions in financial markets, somewhat (SLIGHTLY) greater reserve restraint WOULD (MIGHT) or somewhat (SLIGHTLY) lesser reserve restraint would (MIGHT) be acceptable depending on the strength of the business expansion, indications of inflationary pressures, developments in foreign exchange markets, as well as the behavior of the monetary aggregates. The contemplated reserve conditions are expected to be consistent with growth in M2 and M3 over the period from March through June at annual rates of about [DEL:6-to-7] ___ PERCENT AND ____ percent-, RESPECTIVELY. The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that reserve conditions during the period before the next meeting are likely to be associated with a federal funds rate persistently outside a range of [DEL: 4-to-8] ____ TO ____ percent."
+  },
+  {
+   "label": "Alternative B",
+   "description": "Maintain the degree of pressure on reserve positions; borrowing assumption kept at $400 million; federal funds rate expected around 7 percent; M2 growth March-to-June projected at 7 percent, M3 at 6½ percent. Intermeeting consultation range for federal funds rate suggested at 5 to 9 percent. This is the status quo/current operating objective alternative.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to DECREASE SLIGHTLY (SOMEWHAT) (Alt. A)/MAINTAIN (Alt. B)/increase slightly (SOMEWHAT) (Alt. C) the degree of pressure on reserve positions. [The Committee agrees that the current more normal approach to open market operations remains appropriate; still sensitive conditions in financial markets and uncertainties in the economic outlook may continue to call for some flexibility in operations.] Taking account of conditions in financial markets, somewhat (SLIGHTLY) greater reserve restraint WOULD (MIGHT) or somewhat (SLIGHTLY) lesser reserve restraint would (MIGHT) be acceptable depending on the strength of the business expansion, indications of inflationary pressures, developments in foreign exchange markets, as well as the behavior of the monetary aggregates. The contemplated reserve conditions are expected to be consistent with growth in M2 and M3 over the period from March through June at annual rates of about [DEL:6-to-7] ___ PERCENT AND ____ percent-, RESPECTIVELY. The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that reserve conditions during the period before the next meeting are likely to be associated with a federal funds rate persistently outside a range of [DEL: 4-to-8] ____ TO ____ percent."
+  },
+  {
+   "label": "Alternative C",
+   "description": "Increase slightly/somewhat the degree of pressure on reserve positions; borrowing assumption raised to $600 million; federal funds rate expected around 7½ percent; M2 growth March-to-June projected at 6¼ percent, M3 at 6¼ percent. Intermeeting consultation range for federal funds rate suggested at 5 to 9 percent.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to DECREASE SLIGHTLY (SOMEWHAT) (Alt. A)/MAINTAIN (Alt. B)/increase slightly (SOMEWHAT) (Alt. C) the degree of pressure on reserve positions. [The Committee agrees that the current more normal approach to open market operations remains appropriate; still sensitive conditions in financial markets and uncertainties in the economic outlook may continue to call for some flexibility in operations.] Taking account of conditions in financial markets, somewhat (SLIGHTLY) greater reserve restraint WOULD (MIGHT) or somewhat (SLIGHTLY) lesser reserve restraint would (MIGHT) be acceptable depending on the strength of the business expansion, indications of inflationary pressures, developments in foreign exchange markets, as well as the behavior of the monetary aggregates. The contemplated reserve conditions are expected to be consistent with growth in M2 and M3 over the period from March through June at annual rates of about [DEL:6-to-7] ___ PERCENT AND ____ percent-, RESPECTIVELY. The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that reserve conditions during the period before the next meeting are likely to be associated with a federal funds rate persistently outside a range of [DEL: 4-to-8] ____ TO ____ percent."
+  }
+ ],
+ "alternatives_note": null,
+ "speeches": [
+  {
+   "idx": 1,
+   "speaker": "SEGER",
+   "speechid": "19880517_2101",
+   "text": "I just have one question."
+  },
+  {
+   "idx": 2,
+   "speaker": "SEGER",
+   "speechid": "19880517_2104",
+   "text": "I read these papers with great interest. Would it be possible to run something like this off the shelf? In other words, not publicly announce that we're going to change, but act internally here as if we were trying it for six months, and just sort of simulate what the decision-making process would be?"
+  },
+  {
+   "idx": 3,
+   "speaker": "SEGER",
+   "speechid": "19880517_2117",
+   "text": "[We could try it] between now and, say, the end of the year or something like that; and if it did turn out to have real working potential, then put it in the Humphrey-Hawkins [report] next February."
+  },
+  {
+   "idx": 4,
+   "speaker": "SEGER",
+   "speechid": "19880517_2132",
+   "text": "It's better than looking backwards, which is what you're doing statistically"
+  },
+  {
+   "idx": 5,
+   "speaker": "SEGER",
+   "speechid": "19880517_2138",
+   "text": "Yes."
+  },
+  {
+   "idx": 6,
+   "speaker": "SEGER",
+   "speechid": "19880517_2149",
+   "text": "Well, it's just an idea."
+  },
+  {
+   "idx": 7,
+   "speaker": "SEGER",
+   "speechid": "19880517_2314",
+   "text": "Probably three days."
+  }
+ ],
+ "speeches_note": null,
+ "packet_sha256": "b0f5b6f7baed278479917baaff1305bf2c41252b56e2de7a3f27d0176669de7a"
+}

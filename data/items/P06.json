@@ -1,0 +1,125 @@
+{
+ "item_id": "P06",
+ "phase": "practice",
+ "order": 6,
+ "ymd": "19851001",
+ "stablespeaker": "BALLES",
+ "era": "pre1994",
+ "decisions": [
+  {
+   "id": "d005",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Directive flexibility: somewhat greater or lesser reserve restraint acceptable depending on aggregates, business expansion, foreign exchange markets, inflation progress, and credit market conditions",
+   "adopted_policy_evidence": "Somewhat greater or lesser reserve restraint would be acceptable depending on behavior of the aggregates, taking account of appraisals of the strength of the business expansion, developments in foreign exchange markets, progress against inflation, and conditions in domestic and international credit markets."
+  },
+  {
+   "id": "d006",
+   "adopted_direction": "tighter",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Short-run M1 operating target: marked slowing to annual rate of around 6 to 7 percent from September to December 1985; slower growth acceptable given recent very rapid M1 expansion",
+   "adopted_policy_evidence": "A marked slowing of Ml growth over the period to an annual rate of around 6 to 7 percent is also anticipated; slower growth over the next three months would be acceptable in the context of satisfactory economic performance, given recent very rapid growth in M1."
+  },
+  {
+   "id": "d007",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Short-run M2 operating target: growth of about 6 to 7 percent annual rate from September to December 1985",
+   "adopted_policy_evidence": "growth in M2 and M3 over the period from September to December at annual rates of about 6 to 7 percent"
+  },
+  {
+   "id": "d008",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Short-run M3 operating target: growth of about 6 to 7 percent annual rate from September to December 1985",
+   "adopted_policy_evidence": "growth in M2 and M3 over the period from September to December at annual rates of about 6 to 7 percent"
+  },
+  {
+   "id": "d013",
+   "adopted_direction": "neutral",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Federal funds rate consultation range of 6 to 10 percent",
+   "adopted_policy_evidence": "federal funds rate persistently outside a range of 6 to 10 percent"
+  },
+  {
+   "id": "d014",
+   "adopted_direction": "neutral",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Maintain existing degree of pressure on reserve positions (unchanged reserve restraint)",
+   "adopted_policy_evidence": "the Committee seeks to maintain the degree of pressure on reserve positions sought in recent weeks"
+  }
+ ],
+ "alternatives": [
+  {
+   "label": "Alternative A",
+   "description": "Ease reserve conditions. Assumes a reduction of adjustment plus seasonal borrowings to a $250 to $350 million range, or a cut in the discount rate. The federal funds rate would drop to around 7-1/2 percent. M1 growth from September to December anticipated at 7-1/2 percent annual rate; associated federal funds rate range 5 to 9 percent.",
+   "policy_statement": "",
+   "proposed_directive": "Variant I: In the implementation of policy for the immediate future, the Committee seeks to DECREASE SOMEWHAT (Alt. A) the EXISTING degree of pressure on reserve positions. This action is expected to be consistent with growth in M2 and M3 at annual rates of around ____ AND ____ percent, respectively, during the period from September TO DECEMBER. M1 growth is expected to slow from its THIRD-QUARTER pace, TO AN ANNUAL RATE OF AROUND ____ PERCENT September TO DECEMBER period; [EVEN SLOWER GROWTH OVER THE NEXT THREE MONTHS WOULD BE APPROPRIATE IN THE CONTEXT OF SATISFACTORY ECONOMIC PERFORMANCE AND GIVEN RECENT VERY RAPID GROWTH IN M1] Somewhat greater restraint would be acceptable in the event of substantially higher growth in the monetary aggregates. Somewhat lesser restraint would be acceptable in the event of substantially slower growth. In either case such a change would be considered in the context of appraisals of the strength of the business expansion, developments in foreign exchange markets, progress against inflation, and conditions in domestic and international credit markets. The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that pursuit of the monetary objectives and related reserve paths during the period before the next meeting is likely to be associated with a federal funds rate persistently outside a range of ____ TO ____ percent. Variant II: In the implementation of policy for the immediate future, the Committee seeks to decrease somewhat the existing degree of pressure on reserve positions. This action is expected to be consistent with growth in M2 and M3 over the period from September to December at annual rates of ____ and ____ percent, respectively. A marked slowing of M1 growth over the period to a ____ percent annual rate is also anticipated. Somewhat greater or lesser reserve restraint [somewhat greater or possibly somewhat lesser/ somewhat lesser or possibly somewhat greater] would be acceptable depending on behavior of the aggregates, appraisals of the strength of the business expansion, developments in foreign exchange markets, progress against inflation, and conditions in domestic and international credit markets. The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that reserve conditions during the period before the next meeting are likely to be associated with a federal funds rate persistently outside a range of ____ to ____ percent."
+  },
+  {
+   "label": "Alternative B",
+   "description": "Maintain unchanged pressures on reserve positions. Adjustment plus seasonal borrowing at the discount window between $450 and $550 million; federal funds trading around 8 percent, or a bit higher. M1 growth anticipated to slow to a 6-1/2 percent annual rate from September to December; associated federal funds rate range 6 to 10 percent.",
+   "policy_statement": "",
+   "proposed_directive": "Variant I: In the implementation of policy for the immediate future, the Committee seeks to maintain the EXISTING degree of pressure on reserve positions. This action is expected to be consistent with growth in M2 and M3 at annual rates of around ____ AND ____ percent, respectively, during the period from September TO DECEMBER. M1 growth is expected to slow from its THIRD-QUARTER pace, TO AN ANNUAL RATE OF AROUND ____ PERCENT September TO DECEMBER period; [EVEN SLOWER GROWTH OVER THE NEXT THREE MONTHS WOULD BE APPROPRIATE IN THE CONTEXT OF SATISFACTORY ECONOMIC PERFORMANCE AND GIVEN RECENT VERY RAPID GROWTH IN M1] Somewhat greater restraint would be acceptable in the event of substantially higher growth in the monetary aggregates. Somewhat lesser restraint would be acceptable in the event of substantially slower growth. In either case such a change would be considered in the context of appraisals of the strength of the business expansion, developments in foreign exchange markets, progress against inflation, and conditions in domestic and international credit markets. The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that pursuit of the monetary objectives and related reserve paths during the period before the next meeting is likely to be associated with a federal funds rate persistently outside a range of ____ TO ____ percent. Variant II: In the implementation of policy for the immediate future, the Committee seeks to maintain the existing degree of pressure on reserve positions. This action is expected to be consistent with growth in M2 and M3 over the period from September to December at annual rates of ____ and ____ percent, respectively. A marked slowing of M1 growth over the period to a ____ percent annual rate is also anticipated. Somewhat greater or lesser reserve restraint [somewhat greater or possibly somewhat lesser/ somewhat lesser or possibly somewhat greater] would be acceptable depending on behavior of the aggregates, appraisals of the strength of the business expansion, developments in foreign exchange markets, progress against inflation, and conditions in domestic and international credit markets. The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that reserve conditions during the period before the next meeting are likely to be associated with a federal funds rate persistently outside a range of ____ to ____ percent."
+  },
+  {
+   "label": "Alternative C",
+   "description": "Tighten reserve conditions. Borrowing assumed to average $650 to $750 million; federal funds moving up to around 8-1/2 percent. M1 growth from September to December anticipated at 5-1/2 percent annual rate; associated federal funds rate range 7 to 11 percent.",
+   "policy_statement": "",
+   "proposed_directive": "Variant I: In the implementation of policy for the immediate future, the Committee seeks to INCREASE SOMEWHAT (Alt. C) the EXISTING degree of pressure on reserve positions. This action is expected to be consistent with growth in M2 and M3 at annual rates of around ____ AND ____ percent, respectively, during the period from September TO DECEMBER. M1 growth is expected to slow from its THIRD-QUARTER pace, TO AN ANNUAL RATE OF AROUND ____ PERCENT September TO DECEMBER period; [EVEN SLOWER GROWTH OVER THE NEXT THREE MONTHS WOULD BE APPROPRIATE IN THE CONTEXT OF SATISFACTORY ECONOMIC PERFORMANCE AND GIVEN RECENT VERY RAPID GROWTH IN M1] Somewhat greater restraint would be acceptable in the event of substantially higher growth in the monetary aggregates. Somewhat lesser restraint would be acceptable in the event of substantially slower growth. In either case such a change would be considered in the context of appraisals of the strength of the business expansion, developments in foreign exchange markets, progress against inflation, and conditions in domestic and international credit markets. The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that pursuit of the monetary objectives and related reserve paths during the period before the next meeting is likely to be associated with a federal funds rate persistently outside a range of ____ TO ____ percent. Variant II: In the implementation of policy for the immediate future, the Committee seeks to increase somewhat the existing degree of pressure on reserve positions. This action is expected to be consistent with growth in M2 and M3 over the period from September to December at annual rates of ____ and ____ percent, respectively. A marked slowing of M1 growth over the period to a ____ percent annual rate is also anticipated. Somewhat greater or lesser reserve restraint [somewhat greater or possibly somewhat lesser/ somewhat lesser or possibly somewhat greater] would be acceptable depending on behavior of the aggregates, appraisals of the strength of the business expansion, developments in foreign exchange markets, progress against inflation, and conditions in domestic and international credit markets. The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that reserve conditions during the period before the next meeting are likely to be associated with a federal funds rate persistently outside a range of ____ to ____ percent."
+  },
+  {
+   "label": "Proposed Additional Paragraph on 1985 Ranges",
+   "description": "A proposed additional paragraph for the directive on long-run ranges for 1985, offered for Committee consideration regardless of which operational alternative is chosen. Presented before the operational paragraph alternatives.",
+   "policy_statement": "",
+   "proposed_directive": "At its October meeting the Committee reviewed the long-run ranges for the monetary aggregates for 1985, particularly the range for M1 established in July. Taking account of the further sharp drop in M1 velocity in the third quarter, and evidence of a shift in preferences by the public toward highly liquid assets, the Committee agreed that growth of M1 above the 3 to 8 percent range covering the period from the second quarter to the fourth quarter of 1985 would be appropriate [acceptable]. The Committee reaffirmed its earlier views with respect to the other aggregates."
+  }
+ ],
+ "alternatives_note": null,
+ "speeches": [
+  {
+   "idx": 1,
+   "speaker": "BALLES",
+   "speechid": "19851001_1066",
+   "text": "In terms of the business situation, both around the country and around the West, it appears to us that it's a touch better than the last time we met. I would say that the risk of recession--which I never judged to be very big in any event, but it was a risk--if anything, has receded since the time of our last meeting. Having said that, there is nothing that has changed fundamentally in the fabric of the economy, certainly not in the West. We have this big contrast between things that are going well, like defense and aerospace and most services, and weakness in the fields we all know about, such as agriculture, lumber, and many lines of manufacturing. Translating that into policy, we like many others are puzzled by the behavior of M1. The bottom line is that we, at least, can't explain it satisfactorily by any different hypothesis--that it's an increase in the demand for money and a shift in the demand function for money upward, or simply money demand moving downward along a given demand function as interest rates have come down. While you can explain some of it possibly by portfolio shifts, that does not get the whole answer either. That leaves me, net, a bit nervous about the continuing strength of M1 that we have seen and I hope that we can slow it down a little before it translates into some sort of resurgence of inflationary expectations in the market. I don't know how long market participants and investors will go along, seeing virtually an unprecedented surge in money, without beginning to wonder what lies down the road in a couple of years in terms of the inflation rate. So it is really a matter of the feedback and the impact that is having on investor expectations. So far it has been quiescent, but I wouldn't bet on that continuing too long. Were it not for the G-5 program, I would be between \"B\" and \"C;\" but given the G-5 program, I suppose the better part of wisdom is to aim for something of an even keel right now. Thus, I favor alternative B but tilting a little toward the tighter end of the specifications--going up to the maximum level of about $550 million on the borrowing range specified there and wanting to keep that federal funds rate up to about 8 percent."
+  },
+  {
+   "idx": 2,
+   "speaker": "BALLES",
+   "speechid": "19851001_1790",
+   "text": "There is going to be quite a bit of difference, Mr. Chairman, between the lower end and the upper end of that range in terms of the tone of the markets."
+  },
+  {
+   "idx": 3,
+   "speaker": "BALLES",
+   "speechid": "19851001_1797",
+   "text": "It's a pretty wide range."
+  },
+  {
+   "idx": 4,
+   "speaker": "BALLES",
+   "speechid": "19851001_1851",
+   "text": "I for one would agree that this would be a bad time to make an announcement."
+  },
+  {
+   "idx": 5,
+   "speaker": "BALLES",
+   "speechid": "19851001_2087",
+   "text": "Mr. Chairman, one reason for taking variant I is that the Fed watchers are going to be looking for the slightest clue that we're somehow stuck or are precluded from tightening up or even are on an easier money kick. For the very reason that you didn't want to change the announced ranges for the second half of the year, I would argue against moving away from that traditional language, even though there may be a more accurate [description] of what we're doing."
+  },
+  {
+   "idx": 6,
+   "speaker": "BALLES",
+   "speechid": "19851001_2225",
+   "text": "That would be better."
+  }
+ ],
+ "speeches_note": null,
+ "packet_sha256": "1f5c56ab461ae724670ba8d63666db46952a0d580f6e0cea72cf531bcffed97c"
+}

@@ -1,0 +1,87 @@
+{
+ "item_id": "M069",
+ "phase": "main",
+ "order": 69,
+ "ymd": "20100623",
+ "stablespeaker": "DUKE",
+ "era": "post1994",
+ "decisions": [
+  {
+   "id": "d001",
+   "adopted_direction": "easier",
+   "type": "communication",
+   "communication_subtype": "economic_assessment",
+   "description": "Economic assessment: recovery proceeding gradually, labor market improving slowly, household and business spending mixed, financial conditions less supportive, bank lending contracting, inflation subdued with downward trend in commodity prices and underlying inflation",
+   "adopted_policy_evidence": "Financial conditions have become less supportive of economic growth on balance, largely reflecting developments abroad. Bank lending has continued to contract in recent months. Nonetheless, the Committee anticipates a gradual return to higher levels of resource utilization in a context of price stability, although the pace of economic recovery is likely to be moderate for a time. Prices of energy and other commodities have declined somewhat in recent months, and underlying inflation has trended lower. With substantial resource slack continuing to restrain cost pressures and longer-term inflation expectations stable, inflation is likely to be subdued for some time."
+  },
+  {
+   "id": "d002",
+   "adopted_direction": "easier",
+   "type": "communication",
+   "communication_subtype": "forward_guidance",
+   "description": "Forward guidance: economic conditions including low resource utilization, subdued inflation trends, and stable inflation expectations are likely to warrant exceptionally low levels of the federal funds rate for an extended period",
+   "adopted_policy_evidence": "continues to anticipate that economic conditions, including low rates of resource utilization, subdued inflation trends, and stable inflation expectations, are likely to warrant exceptionally low levels of the federal funds rate for an extended period"
+  },
+  {
+   "id": "d003",
+   "adopted_direction": "easier",
+   "type": "communication",
+   "communication_subtype": "reaction_function",
+   "description": "Reaction function: Committee will continue to monitor economic outlook and financial developments and employ policy tools as necessary to promote economic recovery and price stability",
+   "adopted_policy_evidence": "The Committee will continue to monitor the economic outlook and financial developments and will employ its policy tools as necessary to promote economic recovery and price stability."
+  },
+  {
+   "id": "d004",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Desk directed to engage in dollar roll and coupon swap transactions to facilitate settlement of agency MBS transactions",
+   "adopted_policy_evidence": "The Committee directs the Desk to engage in dollar roll and coupon swap transactions as necessary to facilitate settlement of the Federal Reserve's agency MBS transactions."
+  },
+  {
+   "id": "d005",
+   "adopted_direction": "easier",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Federal funds rate target range maintained at 0 to 1/4 percent",
+   "adopted_policy_evidence": "the Committee seeks conditions in reserve markets consistent with federal funds trading in a range from 0 to ¼ percent"
+  }
+ ],
+ "alternatives": [
+  {
+   "label": "Alternative A",
+   "description": "Under Alternative A, the statement would indicate that the Committee would maintain agency MBS in the SOMA at approximately their current level rather than continuing to allow them to run off; the statement would also suggest that the federal funds rate was likely to remain near zero for a longer period than anticipated in April. The Committee would maintain the 0 to ¼ percent target range for the federal funds rate.",
+   "policy_statement": "JUNE FOMC STATEMENT—ALTERNATIVE A 1. Information received since the Federal Open Market Committee met in {April} suggests that economic activity has continued to strengthen {gradually} and that the labor market is {improving slowly}. Household spending {is increasing} but remains constrained by high unemployment, modest income growth, lower housing wealth, and tight credit. Business spending on equipment and software {appears to be rising at a robust pace}; however, investment in nonresidential structures {continues to be weak} and employers remain reluctant to add to payrolls. Housing starts remain at a depressed level. Financial conditions {have become less} supportive of economic growth {on balance, largely reflecting developments abroad, and} bank lending continues to contract. {Although} the Committee {still} anticipates a gradual return to higher levels of resource utilization in a context of price stability, {the near-term outlook for economic activity has weakened somewhat}. 2. {Prices of energy and other commodities have declined somewhat in recent months, and underlying inflation has trended lower.} With substantial resource slack continuing to restrain cost pressures and longer-term inflation expectations stable, inflation is likely to be {quite} subdued for some time, {remaining below rates that would be consistent over the longer run with the Federal Reserve's dual mandate to promote maximum employment and stable prices}. 3. The Committee will maintain the target range for the federal funds rate at 0 to ¼ percent and continues to anticipate that economic conditions, including low rates of resource utilization, subdued inflation trends, and stable inflation expectations, {will} warrant exceptionally low levels of the federal funds rate for an extended period. {The Committee expects to maintain the current range for the federal funds rate until resource utilization and underlying inflation are clearly moving toward rates consistent with the dual mandate. In addition, to provide continued support to mortgage lending and housing markets and to aid overall conditions in private credit markets, the Committee will maintain holdings of agency mortgage-backed securities in the System Open Market Account at approximately their current level rather than allowing them to run off. The Committee will also continue to roll over maturing Treasury securities.} 4. The Committee will continue to {evaluate its holdings of securities in light of the evolving} economic outlook and {conditions in} financial {markets} and will employ its policy tools as necessary to promote economic recovery and price stability.",
+   "proposed_directive": "June 2010 FOMC Directive — Alternative A The Federal Open Market Committee seeks monetary and financial conditions that will foster price stability and promote sustainable growth in output. To further its long-run objectives, the Committee seeks conditions in reserve markets consistent with federal funds trading in a range from 0 to ¼ percent. {The Committee directs the Desk to purchase agency mortgage-backed securities during the intermeeting period to maintain the total face value of the System Open Market Account's holdings of such securities at approximately its current level, with the aim of providing support to private credit markets and economic activity.} The Committee directs the Desk to engage in dollar roll {and coupon swap} transactions as necessary to facilitate settlement of the Federal Reserve's agency MBS transactions. {The Committee directs the Desk to maintain its practice of allowing all maturing agency debt to be redeemed without replacement.} The System Open Market Account Manager and the Secretary will keep the Committee informed of ongoing developments regarding the System's balance sheet that could affect the attainment over time of the Committee's objectives of maximum employment and price stability."
+  },
+  {
+   "label": "Alternative B",
+   "description": "Apart from updating the characterization of the incoming data, the statement under Alternative B would be unchanged from the one released at the conclusion of the April meeting. The Committee would maintain the 0 to ¼ percent target range for the federal funds rate and continue essentially its current practices with respect to outright purchases, sales, and redemptions of securities in the SOMA. This alternative corresponds to the baseline balance sheet scenario.",
+   "policy_statement": "JUNE FOMC STATEMENT—ALTERNATIVE B 1. Information received since the Federal Open Market Committee met in {April} suggests that economic activity has continued to strengthen and that the labor market is {improving gradually}. Household spending {is increasing} but remains constrained by high unemployment, modest income growth, lower housing wealth, and tight credit. Business spending on equipment and software {appears to be rising at a robust pace}; however, investment in nonresidential structures {continues to be weak} and employers remain reluctant to add to payrolls. Housing starts remain at a depressed level. Financial conditions {have become less} supportive of economic growth {on balance, largely reflecting developments abroad}. Bank lending has continued to contract {in recent months}. {Nonetheless}, the Committee anticipates a gradual return to higher levels of resource utilization in a context of price stability, although the pace of economic recovery is likely to be moderate for a time. 2. {Prices of energy and other commodities have declined somewhat in recent months, and underlying inflation has trended lower.} With substantial resource slack continuing to restrain cost pressures and longer-term inflation expectations stable, inflation is likely to be subdued for some time. 3. The Committee will maintain the target range for the federal funds rate at 0 to ¼ percent and continues to anticipate that economic conditions, including low rates of resource utilization, subdued inflation trends, and stable inflation expectations, are likely to warrant exceptionally low levels of the federal funds rate for an extended period. 4. The Committee will continue to monitor the economic outlook and financial developments and will employ its policy tools as necessary to promote economic recovery and price stability.",
+   "proposed_directive": "June 2010 FOMC Directive — Alternative B The Federal Open Market Committee seeks monetary and financial conditions that will foster price stability and promote sustainable growth in output. To further its long-run objectives, the Committee seeks conditions in reserve markets consistent with federal funds trading in a range from 0 to ¼ percent. The Committee directs the Desk to engage in dollar roll {and coupon swap} transactions as necessary to facilitate settlement of the Federal Reserve's agency MBS transactions. The System Open Market Account Manager and the Secretary will keep the Committee informed of ongoing developments regarding the System's balance sheet that could affect the attainment over time of the Committee's objectives of maximum employment and price stability."
+  },
+  {
+   "label": "Alternative C",
+   "description": "Under Alternative C, the Committee would indicate that it anticipated that economic conditions would warrant a \"low,\" rather than \"exceptionally low,\" target range for the federal funds rate for \"some time\" rather than \"an extended period;\" the Committee would also begin to allow Treasury securities to roll off as they mature. The Committee would maintain the 0 to ¼ percent target range for the federal funds rate.",
+   "policy_statement": "JUNE FOMC STATEMENT—ALTERNATIVE C 1. Information received since the Federal Open Market Committee met in {April} suggests that economic activity has continued to strengthen and that the labor market {has continued} to improve. Household spending is {increasing, and} business spending on equipment and software {is rising at a robust pace}. {Underlying inflation has trended lower, but longer-term inflation expectations have remained stable. Although financial market conditions have become somewhat less supportive of growth on balance in recent weeks, the Committee believes that a sustainable economic recovery is under way and anticipates a gradual return to higher levels of resource utilization with subdued rates of inflation.} 2. The Committee {decided to} maintain the target range for the federal funds rate at 0 to ¼ percent and anticipate{s} that economic conditions, including low rates of resource utilization, subdued inflation trends, and stable inflation expectations, are likely to warrant low levels of the federal funds rate for {some time}. {As a step toward normalizing the size of the Federal Reserve's balance sheet and the level of reserves in the banking system, on August 3 the Committee will stop reinvesting the proceeds of maturing Treasury securities; the Committee will maintain its approach of not reinvesting the proceeds of maturing agency debt and payments on mortgage-backed securities held by the System Open Market Account.} The Committee will continue to monitor the economic outlook and financial developments and will employ its policy tools as necessary to promote economic recovery and price stability.",
+   "proposed_directive": "June 2010 FOMC Directive — Alternative C The Federal Open Market Committee seeks monetary and financial conditions that will foster price stability and promote sustainable growth in output. To further its long-run objectives, the Committee seeks conditions in reserve markets consistent with federal funds trading in a range from 0 to ¼ percent. The Committee directs the Desk to engage in dollar roll {and coupon swap} transactions as necessary to facilitate settlement of the Federal Reserve's agency MBS transactions. {To gradually reduce the size of the Federal Reserve's balance sheet over time, the Committee directs the Desk to not reinvest the proceeds of maturing Treasury securities held by the System Open Market Account, effective August 3, 2010, and to maintain its practice of not reinvesting the proceeds of maturing agency debt and payments on agency mortgage-backed securities held by the System Open Market Account.} The System Open Market Account Manager and the Secretary will keep the Committee informed of ongoing developments regarding the System's balance sheet that could affect the attainment over time of the Committee's objectives of maximum employment and price stability."
+  },
+  {
+   "label": "Variant of Alternative B",
+   "description": "Described in narrative form only; no separate draft statement or directive is provided. This variant would combine the language about the economic situation and guidance about the target federal funds rate of Alternative B with an announcement—as in Alternative C—that the Committee would begin to redeem maturing Treasury securities. Policymakers might believe that economic conditions are likely to warrant exceptionally low short-term rates for an extended period but also believe that it would be appropriate soon to begin to allow the SOMA portfolio to shrink through redemptions of Treasury securities.",
+   "policy_statement": "Policymakers might believe that economic conditions are likely to warrant exceptionally low short-term rates for an extended period but also believe that it would be appropriate soon to begin to allow the SOMA portfolio to shrink through redemptions of Treasury securities. If so, they may prefer to combine the language about the economic situation and guidance about the target federal funds rate of Alternative B with an announcement—as in Alternative C—that the Committee would begin to redeem maturing Treasury securities. Redeeming Treasury securities would reduce the Federal Reserve's balance sheet and reserve balances by about $200 billion over the next two years. That reduction could facilitate an eventual increase in the target federal funds rate. Participants also may wish to commence steps toward normalizing the size of the balance sheet in order to reduce the risk that inflation expectations might become unmoored. A possible disadvantage of this approach, however, is that redeeming all maturing Treasury securities in addition to allowing agency debt and MBS to run off is that the Committee would not make progress toward its long-run objective of normalizing the composition of the balance sheet.",
+   "proposed_directive": ""
+  }
+ ],
+ "alternatives_note": null,
+ "speeches": [
+  {
+   "idx": 1,
+   "speaker": "DUKE",
+   "speechid": "20100623_4020",
+   "text": "Thank you, Mr. Chairman. I favor alternative B and the coupon swap. I'd still like to see us normalize our balance sheet, including the duration of the Treasury portfolio, but I recognize that this is not the time to do so, and I'm cautioned by the potential that our next move would be further accommodation. I'm actually frightened about the idea of getting memos from 12 different Reserve Banks. [Laughter] But the staff's work has been incredibly helpful. Thank you, Mr. Chairman."
+  }
+ ],
+ "speeches_note": null,
+ "packet_sha256": "b86c0691f3e3202c75c0504adc50e686ab4aa4a9080aa3736273f7922bca6947"
+}

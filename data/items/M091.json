@@ -1,0 +1,73 @@
+{
+ "item_id": "M091",
+ "phase": "main",
+ "order": 91,
+ "ymd": "19891114",
+ "stablespeaker": "MELZER",
+ "era": "pre1994",
+ "decisions": [
+  {
+   "id": "d004",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Short-run M2 growth target: approximately 7-1/2 percent annual rate, September through December 1989",
+   "adopted_policy_evidence": "growth of M2 and M3 over the period from September through December at annual rates of about 7-1/2 and 4-1/2 percent, respectively"
+  },
+  {
+   "id": "d005",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Short-run M3 growth target: approximately 4-1/2 percent annual rate, September through December 1989",
+   "adopted_policy_evidence": "growth of M2 and M3 over the period from September through December at annual rates of about 7-1/2 and 4-1/2 percent, respectively"
+  },
+  {
+   "id": "d009",
+   "adopted_direction": "neutral",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Federal funds rate consultation range of 7 to 11 percent",
+   "adopted_policy_evidence": "The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that reserve conditions during the period before the next meeting are likely to be associated with a federal funds rate persistently outside a range of 7 to 11 percent."
+  },
+  {
+   "id": "d010",
+   "adopted_direction": "easier",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Maintain existing degree of pressure on reserve positions; asymmetric bias toward lesser restraint",
+   "adopted_policy_evidence": "the Committee seeks to maintain the existing degree of pressure on reserve positions. Taking account of progress toward price stability, the strength of the business expansion, the behavior of the monetary aggregates, and developments in foreign exchange and domestic financial markets, slightly greater reserve restraint might or slightly lesser reserve restraint would be acceptable in the intermeeting period."
+  }
+ ],
+ "alternatives": [
+  {
+   "label": "Alternative A",
+   "description": "Easing alternative: federal funds rate around 8 percent with a borrowing assumption of $100 million; a 1/2 percentage point reduction from current levels, larger and sooner than market participants expect. M2 growth September to December at 8 percent, M3 at 4-3/4 percent; associated federal funds rate range 6 to 10 percent.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to DECREASE SOMEWHAT(SLIGHTLY)/ maintain/ INCREASE SOMEWHAT (SLIGHTLY) the existing degree of pressure on reserve positions. Taking account of progress toward price stability, the strength of the business expansion, the behavior of the monetary aggregates, and developments in foreign exchange and domestic financial markets, slightly (SOMEWHAT) greater reserve restraint might (WOULD) or slightly (SOMEWHAT) lesser reserve restraint (MIGHT) would be acceptable in the intermeeting period. The contemplated reserve conditions are expected to be consistent with growth of M2 and M3 over the period from September through December at annual rates of about ____ [DEL: 6-1/2] and ____ [DEL: 4-1/2] percent, respectively. The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that reserve conditions during the period before the next meeting are likely to be associated with a federal funds rate persistently outside a range of ____ TO ____ [DEL: 7 to 11] percent."
+  },
+  {
+   "label": "Alternative B",
+   "description": "Unchanged reserve market conditions: federal funds rate continues to trade around 8-1/2 percent with a borrowing assumption of $200 million. M2 growth September to December at 7-1/2 percent, M3 at 4-1/2 percent; associated federal funds rate range 7 to 11 percent.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to DECREASE SOMEWHAT(SLIGHTLY)/ maintain/ INCREASE SOMEWHAT (SLIGHTLY) the existing degree of pressure on reserve positions. Taking account of progress toward price stability, the strength of the business expansion, the behavior of the monetary aggregates, and developments in foreign exchange and domestic financial markets, slightly (SOMEWHAT) greater reserve restraint might (WOULD) or slightly (SOMEWHAT) lesser reserve restraint (MIGHT) would be acceptable in the intermeeting period. The contemplated reserve conditions are expected to be consistent with growth of M2 and M3 over the period from September through December at annual rates of about ____ [DEL: 6-1/2] and ____ [DEL: 4-1/2] percent, respectively. The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that reserve conditions during the period before the next meeting are likely to be associated with a federal funds rate persistently outside a range of ____ TO ____ [DEL: 7 to 11] percent."
+  }
+ ],
+ "alternatives_note": null,
+ "speeches": [
+  {
+   "idx": 1,
+   "speaker": "MELZER",
+   "speechid": "19891114_1719",
+   "text": "Don, this is unrelated to the presentation that you just made, but I wanted to ask you what you thought the frictional level of borrowing was. If it were necessary to inject more reserves, would you view it as a problem if the funds rate actually dropped below the discount rate?"
+  },
+  {
+   "idx": 2,
+   "speaker": "MELZER",
+   "speechid": "19891114_1904",
+   "text": "I would favor \"B\" symmetric as well. I could live with \"B\" asymmetric, as you suggested. I have thoughts that I think are quite similar to those Wayne expressed. First of all--and I mentioned this on the \"Call\"--we've got to be careful in the short run about not overreacting to the current data. We've been on the move for some months now with policy. And if we made a mistake with policy I don't think we're making it now; we probably made it last winter or early spring. But we certainly have taken the steps over the last five or six months, as I view it, to put policy back on an appropriate longer-term course. The second point I would make relates to this longer-term view of what we've achieved over not quite a three-year period. If you go back to early '87, we were looking at 12 quarters of trend growth of money that was almost 12 percent and we brought that down over this period of time to a little less than 5 percent. That's reflected in the P* model. It's very consistent with our longer-term goals and I would just hate to see us trade all that progress away by overreacting. My final point is that, to some extent, I think we have to be careful about how we characterize what we are doing. Even though we all believe in it and understand the benefits of zero inflation, however defined, I'm not so sure how broadly supported that would be. I've heard comments--not today, but around this table--about businessmen thinking the environment we have been in is just fine and why not just continue that, with inflation running 4 to 5 percent. So I think it's important [to recognize] as we look at what's going on here that there are some forces operating that are much bigger than we are in this sense. Now, it's not totally unrelated to monetary policy, but we've got this external imbalance situation that we're living with and that's imposing certain things on the economy. If we don't run the type of policy we've been running, which is consistent with that, there will be a much more drastic adjustment imposed on the economy. I suppose people could come up with a longer list, but to cite another example: we also have an adjustment going on to the unsustainable credit growth that we have observed, really, throughout this recovery. There are a lot of situations where people have geared their plans toward an economy growing much more rapidly than potential. To the extent that we can lay out a broader set of issues -- that it's not just the Fed single-mindedly pursuing this price stability objective and ignoring all else--I think it would be to our benefit. I'm not sure how to do that. But I think that's a risk of where we are right now."
+  }
+ ],
+ "speeches_note": null,
+ "packet_sha256": "0e677beef3af88b14b8c605cd3fb04e767e9885c474636cff509587c4fe775e6"
+}

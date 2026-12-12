@@ -1,0 +1,65 @@
+{
+ "item_id": "M036",
+ "phase": "main",
+ "order": 36,
+ "ymd": "19911105",
+ "stablespeaker": "LAWARE",
+ "era": "pre1994",
+ "decisions": [
+  {
+   "id": "d004",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Short-run M2 growth target of approximately 3 percent (annual rate, September–December 1991)",
+   "adopted_policy_evidence": "growth of M2 and M3 over the period from September through December at annual rates of about 3 and 1 percent, respectively"
+  },
+  {
+   "id": "d005",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Short-run M3 growth target of approximately 1 percent (annual rate, September–December 1991)",
+   "adopted_policy_evidence": "growth of M2 and M3 over the period from September through December at annual rates of about 3 and 1 percent, respectively"
+  },
+  {
+   "id": "d009",
+   "adopted_direction": "easier",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Decrease somewhat the existing degree of pressure on reserve positions, with asymmetric bias toward lesser restraint",
+   "adopted_policy_evidence": "the Committee seeks to decrease somewhat the existing degree of pressure on reserve positions. Depending upon progress toward price stability, trends in economic activity, the behavior of the monetary aggregates, and developments in foreign exchange and domestic financial markets, slightly greater reserve restraint might or slightly lesser reserve restraint would be acceptable in the intermeeting period."
+  }
+ ],
+ "alternatives": [
+  {
+   "label": "Alternative A",
+   "description": "Federal funds rate moved down to 4-1/2 percent, achieved either through a 1/2 percentage point cut in the discount rate with borrowing at $175 million or through open market operations lowering the borrowing level to $125 million. M2 and M3 growth rates for the directive would be approximately 3-1/2 and 1-1/4 percent, respectively. The common operational paragraph directive applies; the \"DECREASE SOMEWHAT\" option and the higher monetary aggregate growth figures correspond to this alternative.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to DECREASE SOMEWHAT/maintain/INCREASE SOMEWHAT the existing degree of pressure on reserve positions. Depending upon progress toward price stability, trends in economic activity, the behavior of the monetary aggregates, and developments in foreign exchange and domestic financial markets, slightly (SOMEWHAT) greater reserve restraint might (WOULD) or slightly (SOMEWHAT) lesser reserve restraint (MIGHT) would be acceptable in the intermeeting period. The contemplated reserve conditions are expected to be consistent with growth of M2 and M3 over the period from September through December at annual rates of about ____ AND ____ [DEL: 3 and 1-1/2] percent, respectively."
+  },
+  {
+   "label": "Alternative B",
+   "description": "Federal funds would continue to trade around 5 percent in combination with adjustment plus seasonal borrowing of $175 million, maintaining the existing degree of pressure on reserve positions. M2 and M3 growth rates for the directive would be approximately 3 and 1 percent, respectively. The common operational paragraph directive applies; the \"maintain\" option and the lower monetary aggregate growth figures correspond to this alternative.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to DECREASE SOMEWHAT/maintain/INCREASE SOMEWHAT the existing degree of pressure on reserve positions. Depending upon progress toward price stability, trends in economic activity, the behavior of the monetary aggregates, and developments in foreign exchange and domestic financial markets, slightly (SOMEWHAT) greater reserve restraint might (WOULD) or slightly (SOMEWHAT) lesser reserve restraint (MIGHT) would be acceptable in the intermeeting period. The contemplated reserve conditions are expected to be consistent with growth of M2 and M3 over the period from September through December at annual rates of about ____ AND ____ [DEL: 3 and 1-1/2] percent, respectively."
+  }
+ ],
+ "alternatives_note": null,
+ "speeches": [
+  {
+   "idx": 1,
+   "speaker": "LAWARE",
+   "speechid": "19911105_2346",
+   "text": "Well, I must say that I feel like the person who is lost in the woods who as a boy scout was told that if you get lost in the woods find a stream and follow the stream downstream and you'll eventually come out. It may be a long trek if you're somewhere near the Continental Divide! But I sense that there's a stream going along here, and I guess I'm persuaded that the downside risks are not material. So, I will vote reluctantly for \"A\" symmetrical."
+  },
+  {
+   "idx": 2,
+   "speaker": "LAWARE",
+   "speechid": "19911105_2358",
+   "text": "Yes, 25 basis points down but symmetrical language."
+  }
+ ],
+ "speeches_note": null,
+ "packet_sha256": "6fb9f144ee2c17d76d1b95b8a214018e293568d6a3e4a581d3de91f5bc672573"
+}

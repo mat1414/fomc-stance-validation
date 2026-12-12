@@ -1,0 +1,81 @@
+{
+ "item_id": "M076",
+ "phase": "main",
+ "order": 76,
+ "ymd": "19880329",
+ "stablespeaker": "KEEHN",
+ "era": "pre1994",
+ "decisions": [
+  {
+   "id": "d004",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Directive flexibility: somewhat greater or lesser reserve restraint acceptable depending on business expansion, inflationary pressures, foreign exchange developments, and monetary aggregate behavior",
+   "adopted_policy_evidence": "somewhat greater reserve restraint or somewhat lesser reserve restraint would be acceptable depending on the strength of the business expansion, indications of inflationary pressures, developments in foreign exchange markets, as well as the behavior of the monetary aggregates"
+  },
+  {
+   "id": "d006",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Short-run M2 operating range: growth of about 6 to 7 percent at annual rates from March through June 1988",
+   "adopted_policy_evidence": "growth in M2 and M3 over the period from March through June at annual rates of about 6 to 7 percent"
+  },
+  {
+   "id": "d007",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Short-run M3 operating range: growth of about 6 to 7 percent at annual rates from March through June 1988",
+   "adopted_policy_evidence": "growth in M2 and M3 over the period from March through June at annual rates of about 6 to 7 percent"
+  },
+  {
+   "id": "d008",
+   "adopted_direction": "neutral",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Federal funds rate consultation range of 4 to 8 percent retained",
+   "adopted_policy_evidence": "federal funds rate persistently outside a range of 4 to 8 percent"
+  },
+  {
+   "id": "d009",
+   "adopted_direction": "tighter",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Increase slightly the degree of pressure on reserve positions (tightening bias, consistent with Alternative C direction but described as \"slightly\" rather than \"somewhat\")",
+   "adopted_policy_evidence": "the Committee seeks to increase slightly the degree of pressure on reserve positions"
+  }
+ ],
+ "alternatives": [
+  {
+   "label": "Alternative A",
+   "description": "Decrease somewhat the degree of pressure on reserve positions; federal funds expected to trade around the current 6 percent discount rate, accomplished either by reducing the discount rate by 1/2 point while keeping the $200 million borrowing objective, or by decreasing the borrowing objective to approximately $100 million.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to DECREASE SOMEWHAT the degree of pressure on reserve positions. [The Committee agrees that the current more normal approach to open market operations remains appropriate; still sensitive conditions in financial markets and uncertainties in the economic outlook may continue to call for some flexibility in operations.] Taking account of conditions in financial markets, somewhat lesser reserve restraint WOULD, or somewhat greater reserve restraint would be acceptable depending on the strength of the business expansion, indications of inflationary pressures, developments in foreign exchange markets, as well as the behavior of the monetary aggregates. The contemplated reserve conditions are expected to be consistent with growth in M2 and M3 over the period from March THROUGH JUNE at annual rates of about ____ PERCENT AND ____ percent, RESPECTIVELY. The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that reserve conditions during the period before the next meeting are likely to be associated with a federal funds rate persistently outside a range of ____ TO ____."
+  },
+  {
+   "label": "Alternative B",
+   "description": "Maintain the current slightly reduced degree of pressure on reserve positions; borrowing assumption of $200 million, with federal funds rates remaining generally in the 6-1/2 percent area once any quarter-end pressures were past.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to maintain the degree of pressure on reserve positions. [The Committee agrees that the current more normal approach to open market operations remains appropriate; still sensitive conditions in financial markets and uncertainties in the economic outlook may continue to call for some flexibility in operations.] Taking account of conditions in financial markets, somewhat (SLIGHTLY) lesser reserve restraint would (MIGHT), or somewhat (SLIGHTLY) greater reserve restraint would (MIGHT) be acceptable depending on the strength of the business expansion, indications of inflationary pressures, developments in foreign exchange markets, as well as the behavior of the monetary aggregates. The contemplated reserve conditions are expected to be consistent with growth in M2 and M3 over the period from March THROUGH JUNE at annual rates of about ____ PERCENT AND ____ percent, RESPECTIVELY. The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that reserve conditions during the period before the next meeting are likely to be associated with a federal funds rate persistently outside a range of ____ TO ____ [DEL: 4-to-8 percent]."
+  },
+  {
+   "label": "Alternative C",
+   "description": "Increase somewhat the degree of pressure on reserve positions; borrowing objective raised to $400 million with the funds rate moving up to the vicinity of 7 percent.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to INCREASE SOMEWHAT the degree of pressure on reserve positions. [The Committee agrees that the current more normal approach to open market operations remains appropriate; still sensitive conditions in financial markets and uncertainties in the economic outlook may continue to call for some flexibility in operations.] Taking account of conditions in financial markets, somewhat lesser reserve restraint would, or somewhat greater reserve restraint would be acceptable depending on the strength of the business expansion, indications of inflationary pressures, developments in foreign exchange markets, as well as the behavior of the monetary aggregates. The contemplated reserve conditions are expected to be consistent with growth in M2 and M3 over the period from March THROUGH JUNE at annual rates of about ____ PERCENT AND ____ percent, RESPECTIVELY. The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that reserve conditions during the period before the next meeting are likely to be associated with a federal funds rate persistently outside a range of ____ TO ____."
+  }
+ ],
+ "alternatives_note": null,
+ "speeches": [
+  {
+   "idx": 1,
+   "speaker": "KEEHN",
+   "speechid": "19880329_3383",
+   "text": "Don, back on seasonal borrowings--a question related to what I asked Peter at the outset this morning. Doesn't a $200 million borrowing level, now that seasonal borrowing is going up, really represent, in a slight sense at least, an easing of policy?"
+  }
+ ],
+ "speeches_note": null,
+ "packet_sha256": "9f48e5b8de3435ab532e8afc794c4d859ab6a49bcb7ad7eca01e386bc578bfff"
+}

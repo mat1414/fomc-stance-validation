@@ -1,0 +1,113 @@
+{
+ "item_id": "M079",
+ "phase": "main",
+ "order": 79,
+ "ymd": "20100127",
+ "stablespeaker": "DUKE",
+ "era": "post1994",
+ "decisions": [
+  {
+   "id": "d001",
+   "adopted_direction": "easier",
+   "type": "communication",
+   "communication_subtype": "economic_assessment",
+   "description": "Economic assessment: activity continuing to strengthen, labor market deterioration abating, household spending expanding moderately but constrained, business equipment spending picking up while structures still contracting, bank lending contracting but financial conditions supportive, recovery pace likely moderate, resource utilization to gradually return higher, inflation subdued with substantial resource slack and stable inflation expectations",
+   "adopted_policy_evidence": "economic activity has continued to strengthen and that the deterioration in the labor market is abating... the pace of economic recovery is likely to be moderate for a time... With substantial resource slack continuing to restrain cost pressures and with longer-term inflation expectations stable, inflation is likely to be subdued for some time."
+  },
+  {
+   "id": "d002",
+   "adopted_direction": "easier",
+   "type": "communication",
+   "communication_subtype": "forward_guidance",
+   "description": "Forward guidance: economic conditions including low resource utilization, subdued inflation trends, and stable inflation expectations are likely to warrant exceptionally low levels of the federal funds rate for an extended period",
+   "adopted_policy_evidence": "continues to anticipate that economic conditions, including low rates of resource utilization, subdued inflation trends, and stable inflation expectations, are likely to warrant exceptionally low levels of the federal funds rate for an extended period."
+  },
+  {
+   "id": "d003",
+   "adopted_direction": "easier",
+   "type": "communication",
+   "communication_subtype": "reaction_function",
+   "description": "Reaction function: Committee will continue to evaluate purchases of securities in light of evolving economic outlook and financial market conditions; Federal Reserve prepared to modify facility wind-down plans if necessary to support financial stability and economic growth",
+   "adopted_policy_evidence": "The Committee will continue to evaluate its purchases of securities in light of the evolving economic outlook and conditions in financial markets... The Federal Reserve is prepared to modify these plans if necessary to support financial stability and economic growth."
+  },
+  {
+   "id": "d004",
+   "adopted_direction": "tighter",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Closure of AMLF, CPFF, PDCF, and TSLF on February 1 as previously announced",
+   "adopted_policy_evidence": "the Federal Reserve will be closing the Asset-Backed Commercial Paper Money Market Mutual Fund Liquidity Facility, the Commercial Paper Funding Facility, the Primary Dealer Credit Facility, and the Term Securities Lending Facility on February 1, as previously announced."
+  },
+  {
+   "id": "d005",
+   "adopted_direction": "easier",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Continue purchasing $1.25 trillion of agency MBS and approximately $175 billion of agency debt, gradually slowing pace, with completion anticipated by end of first quarter",
+   "adopted_policy_evidence": "the Federal Reserve is in the process of purchasing $1.25 trillion of agency mortgage-backed securities and about $175 billion of agency debt. In order to promote a smooth transition in markets, the Committee is gradually slowing the pace of these purchases, and it anticipates that these transactions will be executed by the end of the first quarter."
+  },
+  {
+   "id": "d006",
+   "adopted_direction": "tighter",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Expiration of temporary liquidity swap arrangements between the Federal Reserve and other central banks on February 1",
+   "adopted_policy_evidence": "the temporary liquidity swap arrangements between the Federal Reserve and other central banks will expire on February 1."
+  },
+  {
+   "id": "d007",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "TALF expiration dates maintained: June 30 for new-issue CMBS-backed loans and March 31 for all other collateral",
+   "adopted_policy_evidence": "The anticipated expiration dates for the Term Asset-Backed Securities Loan Facility remain set at June 30 for loans backed by new-issue commercial mortgage-backed securities and March 31 for loans backed by all other types of collateral."
+  },
+  {
+   "id": "d008",
+   "adopted_direction": "tighter",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Wind-down of Term Auction Facility: $50 billion in 28-day credit on February 8 and final $25 billion auction on March 8",
+   "adopted_policy_evidence": "The Federal Reserve is in the process of winding down its Term Auction Facility: $50 billion in 28-day credit will be offered on February 8 and $25 billion in 28-day credit will be offered at the final auction on March 8."
+  },
+  {
+   "id": "d009",
+   "adopted_direction": "easier",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Maintain federal funds rate target range at 0 to 1/4 percent",
+   "adopted_policy_evidence": "The Committee will maintain the target range for the federal funds rate at 0 to 1/4 percent"
+  }
+ ],
+ "alternatives": [
+  {
+   "label": "Alternative A",
+   "description": "Expands agency MBS purchases by $250 billion to $1.5 trillion total, extends purchases through end of Q3 2010, retains \"exceptionally low...for an extended period\" forward guidance, and judges further monetary stimulus warranted by prospects for subpar recovery. Has a distinct proposed directive.",
+   "policy_statement": "1. Information received since the Federal Open Market Committee met in {December} suggests that economic activity has continued to pick up and that the deterioration in the labor market is abating. Household spending {is} expanding at a moderate rate {but} remains constrained by a weak labor market, modest income growth, lower housing wealth, and tight credit. {Business spending on equipment and software appears to be picking up, but investment in structures is still contracting and firms} remain reluctant to add to payrolls. {Recent data indicate that} housing {activity remains sluggish and the level of foreclosures continues to be elevated. In light of the weakness in labor markets and prospects for a subpar economic recovery, the Committee judges that further monetary stimulus is warranted.} 2. {Energy prices have risen in recent months, but core inflation has remained low.} With substantial resource slack continuing to {restrain} cost pressures and longer-term inflation expectations stable, inflation {is likely to be} subdued for some time. 3. To provide {further} support to mortgage lending and housing markets and to {promote a more robust economic recovery in a context of price stability, the Committee decided to expand its purchases} of agency mortgage-backed securities {to a total of $1.5 trillion, up from the previously announced amount of} $1.25 trillion; the Committee anticipates that these transactions will be executed by the end of the {third} quarter. The Federal Reserve is {also} in the process of purchasing about $175 billion of agency debt, {and} the Committee anticipates that {those} transactions will be executed by the end of the first quarter. The Committee will continue to evaluate the timing and overall amounts of its purchases of securities in light of the evolving economic outlook and conditions in financial markets. The Committee will maintain the target range for the federal funds rate at 0 to ¼ percent and continues to anticipate that economic conditions, including low rates of resource utilization, subdued inflation trends, and stable inflation expectations, are likely to warrant exceptionally low levels of the federal funds rate for an extended period. 4. In light of Improve{d} functioning of financial markets, the Federal Reserve {will be closing} the Asset-Backed Commercial Paper Money Market Mutual Fund Liquidity Facility, the Commercial Paper Funding Facility, the Primary Dealer Credit Facility, and the Term Securities Lending Facility on February 1, {as previously announced}. {In addition, the} temporary liquidity swap arrangements {between} the Federal Reserve {and other} central bank{s will expire on} February 1. {The} amounts provided under the Term Auction Facility will continue to be scaled back, {with $50 billion in 28-day credit to be offered at the next auction on February 8; the Federal Reserve expects to offer $25 billion in 28-day credit on March 8 and will consider whether to conduct further auctions beyond that date}. The anticipated expiration dates for the Term Asset-Backed Securities Loan Facility remain set at June 30 for loans backed by new-issue commercial mortgage-backed securities and March 31 for loans backed by all other types of collateral. The Federal Reserve is prepared to modify these plans if necessary to support financial stability and economic growth.",
+   "proposed_directive": "The Federal Open Market Committee seeks monetary and financial conditions that will foster price stability and promote sustainable growth in output. To further its long-run objectives, the Committee seeks conditions in reserve markets consistent with federal funds trading in a range from 0 to ¼ percent. The Committee directs the Desk to purchase agency debt and agency MBS during the intermeeting period with the aim of providing support to private credit markets and economic activity. The timing and pace of these purchases should depend on conditions in the markets for such securities and on a broader assessment of private credit market conditions. The Desk is expected to execute purchases of about $175 billion in housing-related agency debt by the end of the first quarter and to execute purchases of about $1.5 trillion of agency MBS by the end of the third quarter. The Desk is expected to gradually slow the pace of these purchases as they near completion. The Committee anticipates that outright purchases of securities will cause the size of the Federal Reserve's balance sheet to expand significantly in coming months. The Committee directs the Desk to engage in dollar roll transactions as necessary to facilitate settlement of the Federal Reserve's agency MBS transactions to be conducted through the end of the third quarter, as directed above. The System Open Market Account Manager and the Secretary will keep the Committee informed of ongoing developments regarding the System's balance sheet that could affect the attainment over time of the Committee's objectives of maximum employment and price stability."
+  },
+  {
+   "label": "Alternative B",
+   "description": "Maintains previously announced $1.25 trillion agency MBS purchases through end of Q1 2010, retains \"exceptionally low...for an extended period\" forward guidance, and continues to evaluate \"purchases [or holdings]\" of securities. The bracketed variant \"holdings\" instead of \"purchases\" is presented within this alternative's statement. The proposed directive is shared with Alternative C.",
+   "policy_statement": "1. Information received since the Federal Open Market Committee met in {December} suggests that economic activity has continued to {strengthen} and that the deterioration in the labor market is abating. Household spending {is} expanding at a moderate rate {but} remains constrained by a weak labor market, modest income growth, lower housing wealth, and tight credit. {Business spending on equipment and software appears to be picking up, but investment in structures is still contracting and employers} remain reluctant to add to payrolls. {Firms have brought} inventory stocks into better alignment with sales. {While bank lending continues to contract,} financial market conditions {remain} supportive of economic growth. Although {the pace of} economic {recovery} is likely to {be moderate} for a time, the Committee anticipates a gradual return to higher levels of resource utilization in a context of price stability. 2. {Energy prices have risen in recent months. However,} with substantial resource slack continuing to {restrain} cost pressures and with longer-term inflation expectations stable, inflation {is likely to be} subdued for some time. 3. The Committee will maintain the target range for the federal funds rate at 0 to ¼ percent and continues to anticipate that economic conditions, including low rates of resource utilization, subdued inflation trends, and stable inflation expectations, are likely to warrant exceptionally low levels of the federal funds rate for an extended period. To provide support to mortgage lending and housing markets and to improve overall conditions in private credit markets, the Federal Reserve is in the process of purchasing $1.25 trillion of agency mortgage-backed securities and about $175 billion of agency debt. In order to promote a smooth transition in markets, the Committee is gradually slowing the pace of these purchases, and it anticipates that these transactions will be executed by the end of the first quarter. The Committee will continue to evaluate its purchases [or {holdings}] of securities in light of the evolving economic outlook and conditions in financial markets. 4. In light of improve{d} functioning of financial markets, the Federal Reserve {will be closing} the Asset-Backed Commercial Paper Money Market Mutual Fund Liquidity Facility, the Commercial Paper Funding Facility, the Primary Dealer Credit Facility, and the Term Securities Lending Facility on February 1, {as previously announced}. {In addition, the} temporary liquidity swap arrangements {between} the Federal Reserve {and other} central bank{s will expire on} February 1. {The} amounts provided under the Term Auction Facility will continue to be scaled back, {with $50 billion in 28-day credit to be offered at the next auction on February 8; the Federal Reserve expects to offer $25 billion in 28-day credit on March 8 and will consider whether to conduct further auctions beyond that date}. The anticipated expiration dates for the Term Asset-Backed Securities Loan Facility remain set at June 30 for loans backed by new-issue commercial mortgage-backed securities and March 31 for loans backed by all other types of collateral. The Federal Reserve is prepared to modify these plans if necessary to support financial stability and economic growth.",
+   "proposed_directive": "The Federal Open Market Committee seeks monetary and financial conditions that will foster price stability and promote sustainable growth in output. To further its long-run objectives, the Committee seeks conditions in reserve markets consistent with federal funds trading in a range from 0 to ¼ percent. The Committee directs the Desk to purchase agency debt and agency MBS during the intermeeting period with the aim of providing support to private credit markets and economic activity. The timing and pace of these purchases should depend on conditions in the markets for such securities and on a broader assessment of private credit market conditions. The Desk is expected to execute purchases of about $175 billion in housing-related agency debt and about $1.25 trillion of agency MBS by the end of the first quarter. The Desk is expected to gradually slow the pace of these purchases as they near completion. The Committee anticipates that outright purchases of securities will cause the size of the Federal Reserve's balance sheet to expand significantly in coming months. The Committee directs the Desk to engage in dollar roll transactions as necessary to facilitate settlement of the Federal Reserve's agency MBS transactions to be conducted through the end of the first quarter, as directed above. The System Open Market Account Manager and the Secretary will keep the Committee informed of ongoing developments regarding the System's balance sheet that could affect the attainment over time of the Committee's objectives of maximum employment and price stability."
+  },
+  {
+   "label": "Alternative C",
+   "description": "Maintains previously announced $1.25 trillion agency MBS purchases through end of Q1 2010, shortens forward guidance to \"low...for some time,\" characterizes economy as growing at a solid rate with sustainable recovery underway, and signals possible asset sales by evaluating \"size and composition\" of securities \"holdings.\" The proposed directive is shared with Alternative B.",
+   "policy_statement": "1. Information received since the Federal Open Market Committee met in {December} suggests that economic activity {is increasing at a solid rate} and that the labor market {is stabilizing}. Financial market conditions have {continued to} become more supportive of economic growth. Household spending {is} expanding at a moderate rate. {Business spending on equipment and software appears to be picking up, and firms have brought} inventory stocks into better alignment with sales. {With a sustainable} economic {recovery now under way,} the Committee anticipates a gradual return to higher levels of resource utilization. 2. {Inflation has been somewhat elevated recently, reflecting a pickup in energy prices, but} longer-term inflation expectations {have remained} stable. The Committee expects that, {with appropriate monetary policy adjustments,} inflation will {be at levels consistent with price stability}. 3. The Committee will maintain the target range for the federal funds rate at 0 to ¼ percent and continues to anticipate that economic conditions, including low rates of resource utilization, subdued inflation trends, and stable inflation expectations, are likely to warrant low levels of the federal funds rate for {some time}. The Federal Reserve is in the process of purchasing $1.25 trillion of agency mortgage-backed securities and about $175 billion of agency debt. In order to promote a smooth transition in markets, the Committee is gradually slowing the pace of these purchases and anticipates that these transactions will be executed by the end of the first quarter. The Committee will continue to evaluate the {size and composition} of its securities {holdings} in light of the evolving economic outlook and conditions in financial markets. 4. In light of improve{d} functioning of financial markets, the Federal Reserve {will be closing} the Asset-Backed Commercial Paper Money Market Mutual Fund Liquidity Facility, the Commercial Paper Funding Facility, the Primary Dealer Credit Facility, and the Term Securities Lending Facility on February 1, {as previously announced}. {In addition, the} temporary liquidity swap arrangements {between} the Federal Reserve {and other} central bank{s will expire on} February 1. {The} amounts provided under the Term Auction Facility will continue to be scaled back, {with $50 billion in 28-day credit to be offered at the next auction on February 8; the Federal Reserve expects to offer $25 billion in 28-day credit on March 8 and will consider whether to conduct further auctions beyond that date}. The anticipated expiration dates for the Term Asset-Backed Securities Loan Facility remain set at June 30 for loans backed by new-issue commercial mortgage-backed securities and March 31 for loans backed by all other types of collateral. The Federal Reserve is prepared to modify these plans if necessary to support financial stability and economic growth.",
+   "proposed_directive": "The Federal Open Market Committee seeks monetary and financial conditions that will foster price stability and promote sustainable growth in output. To further its long-run objectives, the Committee seeks conditions in reserve markets consistent with federal funds trading in a range from 0 to ¼ percent. The Committee directs the Desk to purchase agency debt and agency MBS during the intermeeting period with the aim of providing support to private credit markets and economic activity. The timing and pace of these purchases should depend on conditions in the markets for such securities and on a broader assessment of private credit market conditions. The Desk is expected to execute purchases of about $175 billion in housing-related agency debt and about $1.25 trillion of agency MBS by the end of the first quarter. The Desk is expected to gradually slow the pace of these purchases as they near completion. The Committee anticipates that outright purchases of securities will cause the size of the Federal Reserve's balance sheet to expand significantly in coming months. The Committee directs the Desk to engage in dollar roll transactions as necessary to facilitate settlement of the Federal Reserve's agency MBS transactions to be conducted through the end of the first quarter, as directed above. The System Open Market Account Manager and the Secretary will keep the Committee informed of ongoing developments regarding the System's balance sheet that could affect the attainment over time of the Committee's objectives of maximum employment and price stability."
+  }
+ ],
+ "alternatives_note": null,
+ "speeches": [
+  {
+   "idx": 1,
+   "speaker": "DUKE",
+   "speechid": "20100127_5052",
+   "text": "Thank you, Mr. Chairman. I also am in favor of alternative B with the “purchases” rather than the “holdings” language. Once we have completed our purchases, I do think it's going to be important to communicate our intention regarding our holdings, but I think changing the language now would be confusing. And I prefer the final auction alternative in paragraph 4. I think that will make our explanation of changes to primary credit easier to explain. Thank you."
+  }
+ ],
+ "speeches_note": null,
+ "packet_sha256": "d93cfbbfec52a3324e404f6cc0b28aee2f1fb53842cb17b4ec9ba0803a4aa40e"
+}

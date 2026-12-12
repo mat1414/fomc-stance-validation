@@ -1,0 +1,42 @@
+{
+ "tool": "member_stance",
+ "data_version": "bb6c510f46a6",
+ "built_at": "2026-12-12T20:24:13Z",
+ "measure": {
+  "step": 13,
+  "prompt": "C5",
+  "version": "v5.35",
+  "model": "claude-sonnet-5-5",
+  "effort": "low"
+ },
+ "sources": {
+  "requests": "kv_analysis/output_v7/claude_output/13_member_stance_v535/cli_run/requests",
+  "instruction_sha256": {
+   "pre1994": "7feada39a78081c1958c1078da9f782b3c7bb29407b0f78cbc688513ea7834de",
+   "post1994": "94d314ca9012b6c30ba8478304f741df7b7c011c83574f979c1596ae55cfcf19"
+  },
+  "frozen_outputs_match_C5_manifest": true
+ },
+ "population": {
+  "member_meetings": 6417,
+  "member_decisions": 28742,
+  "meetings": 372,
+  "first_meeting": "19760420",
+  "last_meeting": "20201216"
+ },
+ "sample": {
+  "unit": "member-meeting (every decision in the model's packet is coded)",
+  "window_start": "19821005",
+  "eligible_member_meetings": 4625,
+  "main_items": 100,
+  "main_decisions": 470,
+  "practice_items": 8,
+  "main_words_total": 56202,
+  "salt_sha256": "e3dbffdac8b5241bc5af5d370e7ba6f2d81553d4f0f176412f9ad8315ff55f8a"
+ },
+ "checks": {
+  "all_request_packets_rebuild_exactly": true,
+  "request_packets_checked": 6417,
+  "raw_replies_parse_to_scores": true
+ }
+}

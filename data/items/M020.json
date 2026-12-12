@@ -1,0 +1,123 @@
+{
+ "item_id": "M020",
+ "phase": "main",
+ "order": 20,
+ "ymd": "19900821",
+ "stablespeaker": "PARRY",
+ "era": "pre1994",
+ "decisions": [
+  {
+   "id": "d004",
+   "adopted_direction": "tighter",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Intermeeting asymmetric bias: slightly greater restraint might or somewhat lesser restraint would be acceptable",
+   "adopted_policy_evidence": "slightly greater reserve restraint might or somewhat lesser reserve restraint would be acceptable in the intermeeting period"
+  },
+  {
+   "id": "d007",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Short-run M2 operating target: growth of about 4 percent at annual rate from June through September 1990",
+   "adopted_policy_evidence": "growth of M2 and M3 over the period from June through September at annual rates of about 4 and 2-1/2 percent respectively"
+  },
+  {
+   "id": "d008",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Short-run M3 operating target: growth of about 2-1/2 percent at annual rate from June through September 1990",
+   "adopted_policy_evidence": "growth of M2 and M3 over the period from June through September at annual rates of about 4 and 2-1/2 percent respectively"
+  },
+  {
+   "id": "d010",
+   "adopted_direction": "neutral",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Federal funds rate consultation range of 6 to 10 percent",
+   "adopted_policy_evidence": "federal funds rate persistently outside a range of 6 to 10 percent"
+  },
+  {
+   "id": "d011",
+   "adopted_direction": "neutral",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Maintain existing degree of pressure on reserve positions (Alternative B)",
+   "adopted_policy_evidence": "the Committee seeks to maintain the existing degree of pressure on reserve positions"
+  }
+ ],
+ "alternatives": [
+  {
+   "label": "Alternative A",
+   "description": "Decrease somewhat the existing degree of pressure on reserve positions; federal funds rate targeted near 7-1/2 percent with borrowed reserves of roughly $450 million. M2 and M3 projected to grow at 4-1/2 and 2-3/4 percent respectively from June to September. The proposed directive below is common across all three alternatives with alternative-specific language embedded; for Alternative A the operative choice is \"DECREASE SOMEWHAT.\"",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to DECREASE SOMEWHAT/maintain/INCREASE SOMEWHAT the existing degree of pressure on reserve positions. Taking account of progress toward price stability, the strength of the business expansion, the behavior of the monetary aggregates, and developments in foreign exchange and domestic financial markets, (SOMEWHAT) slightly greater reserve restraint (WOULD) might or somewhat (SLIGHTLY) lesser reserve restraint would (MIGHT) be acceptable in the intermeeting period. The contemplated reserve conditions are expected to be consistent with growth of M2 and M3 over the period from June through September at annual rates of about ___ AND ____ [DEL: 3 and 1] percent respectively. The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that reserve conditions during the period before the next meeting are likely to be associated with a federal funds rate persistently outside a range of ____ TO ____ [DEL: 6 to 10] percent."
+  },
+  {
+   "label": "Alternative B",
+   "description": "Maintain the existing degree of pressure on reserve positions; federal funds rate targeted near 8 percent with an initial borrowing specification of $500 million. M2 and M3 projected to grow at 4 and 2-1/2 percent respectively from June to September. The proposed directive below is common across all three alternatives with alternative-specific language embedded; for Alternative B the operative choice is \"maintain.\"",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to DECREASE SOMEWHAT/maintain/INCREASE SOMEWHAT the existing degree of pressure on reserve positions. Taking account of progress toward price stability, the strength of the business expansion, the behavior of the monetary aggregates, and developments in foreign exchange and domestic financial markets, (SOMEWHAT) slightly greater reserve restraint (WOULD) might or somewhat (SLIGHTLY) lesser reserve restraint would (MIGHT) be acceptable in the intermeeting period. The contemplated reserve conditions are expected to be consistent with growth of M2 and M3 over the period from June through September at annual rates of about ___ AND ____ [DEL: 3 and 1] percent respectively. The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that reserve conditions during the period before the next meeting are likely to be associated with a federal funds rate persistently outside a range of ____ TO ____ [DEL: 6 to 10] percent."
+  },
+  {
+   "label": "Alternative C",
+   "description": "Increase somewhat the existing degree of pressure on reserve positions; federal funds rate targeted near 8-1/2 percent with borrowed reserves of about $550 million. M2 and M3 projected to grow at 3-1/2 and 2-1/4 percent respectively from June to September. The proposed directive below is common across all three alternatives with alternative-specific language embedded; for Alternative C the operative choice is \"INCREASE SOMEWHAT.\"",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to DECREASE SOMEWHAT/maintain/INCREASE SOMEWHAT the existing degree of pressure on reserve positions. Taking account of progress toward price stability, the strength of the business expansion, the behavior of the monetary aggregates, and developments in foreign exchange and domestic financial markets, (SOMEWHAT) slightly greater reserve restraint (WOULD) might or somewhat (SLIGHTLY) lesser reserve restraint would (MIGHT) be acceptable in the intermeeting period. The contemplated reserve conditions are expected to be consistent with growth of M2 and M3 over the period from June through September at annual rates of about ___ AND ____ [DEL: 3 and 1] percent respectively. The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that reserve conditions during the period before the next meeting are likely to be associated with a federal funds rate persistently outside a range of ____ TO ____ [DEL: 6 to 10] percent."
+  }
+ ],
+ "alternatives_note": null,
+ "speeches": [
+  {
+   "idx": 1,
+   "speaker": "PARRY",
+   "speechid": "19900821_2146",
+   "text": "I'd like to ask a question about what you referred to as the \"felicitous\" outcome involving an unchanged [nominal] income path after the shock which, of course, leads to an [un]changed interest rate path and M2 path. To me that has critical implications for the policy decision we make here. What bothers me a little is that it seems to me a bit counter-intuitive; also, I know a couple of models at least where there are different results. It would seem more likely, with an oil shock of the magnitude we're talking about, that in the first year we probably are going to see more of the impact on higher prices than on the real side. That would suggest that in order to get the same path for nominal income growth we would need higher interest rates and somewhat slower growth of M2. And if indeed the same nominal income path is what we want now, this is a very critical difference. I don't know how much effort was spent in trying to verify this or to look at it in different ways, but assuming an unchanged nominal path is what we want, it's critical which interest rate path is consistent."
+  },
+  {
+   "idx": 2,
+   "speaker": "PARRY",
+   "speechid": "19900821_2175",
+   "text": "Yes."
+  },
+  {
+   "idx": 3,
+   "speaker": "PARRY",
+   "speechid": "19900821_2190",
+   "text": "Well, we had price controls."
+  },
+  {
+   "idx": 4,
+   "speaker": "PARRY",
+   "speechid": "19900821_2209",
+   "text": "It seems to me that we made one major judgment that interest rates should be the same or lower, but I have a feeling that we shouldn't take too much confidence in that result. It seems to me quite likely that if we make that judgment then we're probably, in effect, going to see higher nominal income and it's probably going to be primarily as a result of greater inflation. I think the risk is there and it's a significant risk."
+  },
+  {
+   "idx": 5,
+   "speaker": "PARRY",
+   "speechid": "19900821_2221",
+   "text": "Right."
+  },
+  {
+   "idx": 6,
+   "speaker": "PARRY",
+   "speechid": "19900821_2229",
+   "text": "Oh, that's true."
+  },
+  {
+   "idx": 7,
+   "speaker": "PARRY",
+   "speechid": "19900821_2233",
+   "text": "But it may cast it in a somewhat more [unintelligible] way if indeed the underlying relationships are different than as portrayed by that model. But you're right: It depends on what you want to set as your objective."
+  },
+  {
+   "idx": 8,
+   "speaker": "PARRY",
+   "speechid": "19900821_2484",
+   "text": "Mr. Chairman, in light of the uncertainties and concerns that you mentioned, I certainly would be supportive of Bluebook alternative B. In terms of my own viewpoint, though, my concerns about higher inflation are equal to my concerns about recession. Consequently, if I had my druthers, I'd prefer symmetric language as well."
+  }
+ ],
+ "speeches_note": null,
+ "packet_sha256": "ac13ab3649ab924dd8de2d93ec9a87aaeb07ebc61acda9bca03d18558ea3993c"
+}

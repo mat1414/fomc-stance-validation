@@ -1,0 +1,19 @@
+[theme]
+base = "light"
+primaryColor = "#1f6feb"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f3f4f6"
+textColor = "#1f2328"
+
+[client]
+toolbarMode = "minimal"
+
+[server]
+maxUploadSize = 20
+# Keep a coder's session for four hours after the connection drops (a closed
+# laptop lid, a lost network), instead of the default two minutes. If the
+# session is gone anyway, the browser backup restores the saved answers.
+disconnectedSessionTTL = 14400
+
+[browser]
+gatherUsageStats = false

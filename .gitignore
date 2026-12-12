@@ -1,0 +1,19 @@
+# Never publish: the model's answers for the main sample, the sampling frame,
+# and the coders' returned files.
+private/
+coded/
+
+# Local tooling
+.claude/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# OS / sync noise
+.DS_Store
+desktop.ini
+Thumbs.db
+*.tmp.*
+*conflicted copy*

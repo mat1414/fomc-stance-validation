@@ -1,0 +1,83 @@
+{
+ "item_id": "M013",
+ "phase": "main",
+ "order": 13,
+ "ymd": "20001219",
+ "stablespeaker": "MCTEER",
+ "era": "post1994",
+ "decisions": [
+  {
+   "id": "d001",
+   "adopted_direction": "easier",
+   "type": "communication",
+   "communication_subtype": "economic_assessment",
+   "description": "Economic assessment: slowing growth from energy cost drag, eroding consumer confidence, earnings shortfalls, financial market stress; inflation risks persist but diminished by more moderate activity and stable longer-term inflation expectations; balance of risks weighted mainly toward economic weakness",
+   "adopted_policy_evidence": "The drag on demand and profits from rising energy costs, as well as eroding consumer confidence, reports of substantial shortfalls in sales and earnings, and stress in some segments of the financial markets suggest that economic growth may be slowing further. While some inflation risks persist, they are diminished by the more moderate pace of economic activity and by the absence of any indication that longer-term inflation expectations have increased. … the risks are weighted mainly toward conditions that may generate economic weakness in the foreseeable future."
+  },
+  {
+   "id": "d002",
+   "adopted_direction": "neutral",
+   "type": "communication",
+   "communication_subtype": "reaction_function",
+   "description": "Reaction function: Committee will continue to monitor closely the evolving economic situation",
+   "adopted_policy_evidence": "The Committee will continue to monitor closely the evolving economic situation."
+  },
+  {
+   "id": "d003",
+   "adopted_direction": "neutral",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Hold federal funds rate target at 6-1/2 percent",
+   "adopted_policy_evidence": "decided to maintain the existing stance of monetary policy, keeping its target for the federal funds rate at 6-1/2 percent"
+  }
+ ],
+ "alternatives": [
+  {
+   "label": "Alternative A",
+   "description": "25 basis point easing; federal funds rate decreased to around 6-1/4 percent. Described in paragraphs 11–12 as appropriate if the Committee thinks output growth is likely to slow appreciably more than envisioned in the staff forecast, or if the Committee believes the sustainable level of output is considerably higher than staff estimates. The directive wording below is the common template from Section 17; the relevant rate action for this alternative is DECREASING to 6-1/4 percent.",
+   "policy_statement": "",
+   "proposed_directive": "The Federal Open Market Committee seeks monetary and financial conditions that will foster price stability and promote sustainable growth in output. To further its long-run objectives, the Committee in the immediate future seeks conditions in reserve markets consistent with maintaining/ INCREASING/DECREASING the federal funds rate at/TO an average of around ____ 6-1/2 percent."
+  },
+  {
+   "label": "Alternative B",
+   "description": "Unchanged federal funds rate at 6-1/2 percent. Described in paragraphs 8–10 as appropriate if the Committee shares the staff's assessment that a period of subpar economic growth is likely and necessary to stabilize core inflation, or wishes to wait for more evidence to clarify the outlook. The directive wording below is the common template from Section 17; the relevant rate action for this alternative is maintaining at 6-1/2 percent.",
+   "policy_statement": "",
+   "proposed_directive": "The Federal Open Market Committee seeks monetary and financial conditions that will foster price stability and promote sustainable growth in output. To further its long-run objectives, the Committee in the immediate future seeks conditions in reserve markets consistent with maintaining/ INCREASING/DECREASING the federal funds rate at/TO an average of around ____ 6-1/2 percent."
+  },
+  {
+   "label": "Alternative C",
+   "description": "25 basis point tightening; federal funds rate increased to around 6-3/4 percent. Described in paragraphs 13–14 as appropriate if the Committee judges that core inflation has already moved above the range consistent with effective price stability and that prospects for reversal under the current stance are small. The directive wording below is the common template from Section 17; the relevant rate action for this alternative is INCREASING to 6-3/4 percent.",
+   "policy_statement": "",
+   "proposed_directive": "The Federal Open Market Committee seeks monetary and financial conditions that will foster price stability and promote sustainable growth in output. To further its long-run objectives, the Committee in the immediate future seeks conditions in reserve markets consistent with maintaining/ INCREASING/DECREASING the federal funds rate at/TO an average of around ____ 6-1/2 percent."
+  },
+  {
+   "label": "Balance-of-Risks Option 1: Balanced Risks",
+   "description": "Balance-of-risks sentence option presented in Section 17(2) for inclusion in the press release. Reflects balanced risks with respect to both goals. Per paragraph 10, this option is what market participants anticipated the Committee would announce at this meeting.",
+   "policy_statement": "",
+   "proposed_directive": "Against the background of its long-run goals of price stability and sustainable economic growth and of the information currently available, the Committee believes that the risks [ARE BALANCED WITH RESPECT TO PROSPECTS FOR BOTH GOALS] in the foreseeable future."
+  },
+  {
+   "label": "Balance-of-Risks Option 2: Weighted Toward Heightened Inflation Pressures",
+   "description": "Balance-of-risks sentence option presented in Section 17(2) for inclusion in the press release. Retains the existing balance of risks statement weighted toward heightened inflation pressures. Per paragraph 9, the Committee might choose this if not yet convinced that growth is likely to move enough below potential to offset continuing inflation concerns.",
+   "policy_statement": "",
+   "proposed_directive": "Against the background of its long-run goals of price stability and sustainable economic growth and of the information currently available, the Committee believes that the risks [continue to be weighted mainly toward conditions that may generate heightened inflation pressures] in the foreseeable future."
+  },
+  {
+   "label": "Balance-of-Risks Option 3: Weighted Toward Economic Weakness",
+   "description": "Balance-of-risks sentence option presented in Section 17(2) for inclusion in the press release. Reflects risks weighted mainly toward conditions that may generate economic weakness. Per paragraphs 9–10 and 12, this option would lead investors to increase the amount and move forward the timing of expected easing; bond and equity markets would rally and the dollar would likely decline.",
+   "policy_statement": "",
+   "proposed_directive": "Against the background of its long-run goals of price stability and sustainable economic growth and of the information currently available, the Committee believes that the risks [ARE WEIGHTED MAINLY TOWARD CONDITIONS THAT MAY GENERATE ECONOMIC WEAKNESS] in the foreseeable future."
+  }
+ ],
+ "alternatives_note": null,
+ "speeches": [
+  {
+   "idx": 1,
+   "speaker": "MCTEER",
+   "speechid": "20001219_2151",
+   "text": "Predictably, let me say that a quarter point is not much, and I really think we need to get started earlier rather than later. I agree with most of what Bill Poole said about the current situation. One thing he said was that we are not going to learn much in early January except the employment-unemployment numbers. We actually had a decline in employment last month on the household measure. You once said, Mr. Chairman, that we always make one move too many. If we lowered the funds rate a quarter point now, we'd remove just half of our last increase. If we expect to act by telephone, I'm afraid it will look as if we decided at that point that we made a mistake today. On the other hand, I came into this meeting expecting the outcome to be a balanced risk statement and this is better than that! [Laughter]"
+  }
+ ],
+ "speeches_note": null,
+ "packet_sha256": "9c85e65f892db1ff12ca2269b50ce8457184edb344fe26485c9f4db47f52fcb4"
+}

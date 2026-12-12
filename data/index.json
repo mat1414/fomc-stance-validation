@@ -1,0 +1,1810 @@
+{
+ "data_version": "bb6c510f46a6",
+ "items": [
+  {
+   "item_id": "P01",
+   "phase": "practice",
+   "order": 1,
+   "ymd": "19890328",
+   "stablespeaker": "GREENSPAN",
+   "era": "pre1994",
+   "decision_ids": [
+    "d004",
+    "d005",
+    "d006",
+    "d007"
+   ],
+   "n_turns": 32,
+   "n_words": 638
+  },
+  {
+   "item_id": "P02",
+   "phase": "practice",
+   "order": 2,
+   "ymd": "20010515",
+   "stablespeaker": "SANTOMERO",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003"
+   ],
+   "n_turns": 2,
+   "n_words": 241
+  },
+  {
+   "item_id": "P03",
+   "phase": "practice",
+   "order": 3,
+   "ymd": "20150318",
+   "stablespeaker": "MESTER",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003",
+    "d004",
+    "d005",
+    "d006",
+    "d007"
+   ],
+   "n_turns": 1,
+   "n_words": 413
+  },
+  {
+   "item_id": "P04",
+   "phase": "practice",
+   "order": 4,
+   "ymd": "19881101",
+   "stablespeaker": "HOSKINS",
+   "era": "pre1994",
+   "decision_ids": [
+    "d005",
+    "d006",
+    "d010",
+    "d011"
+   ],
+   "n_turns": 1,
+   "n_words": 122
+  },
+  {
+   "item_id": "P05",
+   "phase": "practice",
+   "order": 5,
+   "ymd": "20200729",
+   "stablespeaker": "WILLIAMS",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003",
+    "d004",
+    "d005"
+   ],
+   "n_turns": 2,
+   "n_words": 808
+  },
+  {
+   "item_id": "P06",
+   "phase": "practice",
+   "order": 6,
+   "ymd": "19851001",
+   "stablespeaker": "BALLES",
+   "era": "pre1994",
+   "decision_ids": [
+    "d005",
+    "d006",
+    "d007",
+    "d008",
+    "d013",
+    "d014"
+   ],
+   "n_turns": 6,
+   "n_words": 538
+  },
+  {
+   "item_id": "P07",
+   "phase": "practice",
+   "order": 7,
+   "ymd": "19830524",
+   "stablespeaker": "TEETERS",
+   "era": "pre1994",
+   "decision_ids": [
+    "d005",
+    "d006",
+    "d007",
+    "d008"
+   ],
+   "n_turns": 39,
+   "n_words": 641
+  },
+  {
+   "item_id": "P08",
+   "phase": "practice",
+   "order": 8,
+   "ymd": "19990824",
+   "stablespeaker": "FERGUSON",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003",
+    "d004",
+    "d005",
+    "d006"
+   ],
+   "n_turns": 1,
+   "n_words": 11
+  },
+  {
+   "item_id": "M001",
+   "phase": "main",
+   "order": 1,
+   "ymd": "20120425",
+   "stablespeaker": "PIANALTO",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003",
+    "d004",
+    "d005",
+    "d006"
+   ],
+   "n_turns": 1,
+   "n_words": 637
+  },
+  {
+   "item_id": "M002",
+   "phase": "main",
+   "order": 2,
+   "ymd": "19950523",
+   "stablespeaker": "HOENIG",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d004"
+   ],
+   "n_turns": 1,
+   "n_words": 34
+  },
+  {
+   "item_id": "M003",
+   "phase": "main",
+   "order": 3,
+   "ymd": "20130731",
+   "stablespeaker": "FISHER",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003",
+    "d004",
+    "d005",
+    "d006",
+    "d007"
+   ],
+   "n_turns": 19,
+   "n_words": 2136
+  },
+  {
+   "item_id": "M004",
+   "phase": "main",
+   "order": 4,
+   "ymd": "19860819",
+   "stablespeaker": "JOHNSON",
+   "era": "pre1994",
+   "decision_ids": [
+    "d004",
+    "d005",
+    "d006",
+    "d007",
+    "d013",
+    "d014"
+   ],
+   "n_turns": 26,
+   "n_words": 487
+  },
+  {
+   "item_id": "M005",
+   "phase": "main",
+   "order": 5,
+   "ymd": "20131030",
+   "stablespeaker": "POWELL",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003",
+    "d004",
+    "d005",
+    "d006",
+    "d007",
+    "d008",
+    "d009"
+   ],
+   "n_turns": 1,
+   "n_words": 832
+  },
+  {
+   "item_id": "M006",
+   "phase": "main",
+   "order": 6,
+   "ymd": "19930921",
+   "stablespeaker": "MCTEER",
+   "era": "pre1994",
+   "decision_ids": [
+    "d005",
+    "d008"
+   ],
+   "n_turns": 1,
+   "n_words": 2
+  },
+  {
+   "item_id": "M007",
+   "phase": "main",
+   "order": 7,
+   "ymd": "20021210",
+   "stablespeaker": "PARRY",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002"
+   ],
+   "n_turns": 6,
+   "n_words": 159
+  },
+  {
+   "item_id": "M008",
+   "phase": "main",
+   "order": 8,
+   "ymd": "20050920",
+   "stablespeaker": "POOLE",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003",
+    "d004"
+   ],
+   "n_turns": 1,
+   "n_words": 132
+  },
+  {
+   "item_id": "M009",
+   "phase": "main",
+   "order": 9,
+   "ymd": "20140129",
+   "stablespeaker": "KOCHERLAKOTA",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003",
+    "d004",
+    "d005",
+    "d006",
+    "d007"
+   ],
+   "n_turns": 3,
+   "n_words": 1753
+  },
+  {
+   "item_id": "M010",
+   "phase": "main",
+   "order": 10,
+   "ymd": "20071031",
+   "stablespeaker": "HOENIG",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003"
+   ],
+   "n_turns": 11,
+   "n_words": 988
+  },
+  {
+   "item_id": "M011",
+   "phase": "main",
+   "order": 11,
+   "ymd": "19870922",
+   "stablespeaker": "PARRY",
+   "era": "pre1994",
+   "decision_ids": [
+    "d005",
+    "d006",
+    "d010",
+    "d011"
+   ],
+   "n_turns": 1,
+   "n_words": 244
+  },
+  {
+   "item_id": "M012",
+   "phase": "main",
+   "order": 12,
+   "ymd": "20170201",
+   "stablespeaker": "LACKER",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003",
+    "d004",
+    "d005"
+   ],
+   "n_turns": 6,
+   "n_words": 2062
+  },
+  {
+   "item_id": "M013",
+   "phase": "main",
+   "order": 13,
+   "ymd": "20001219",
+   "stablespeaker": "MCTEER",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003"
+   ],
+   "n_turns": 1,
+   "n_words": 151
+  },
+  {
+   "item_id": "M014",
+   "phase": "main",
+   "order": 14,
+   "ymd": "19901002",
+   "stablespeaker": "FORRESTAL",
+   "era": "pre1994",
+   "decision_ids": [
+    "d004",
+    "d007",
+    "d008",
+    "d010",
+    "d011"
+   ],
+   "n_turns": 5,
+   "n_words": 328
+  },
+  {
+   "item_id": "M015",
+   "phase": "main",
+   "order": 15,
+   "ymd": "19860819",
+   "stablespeaker": "CORRIGAN",
+   "era": "pre1994",
+   "decision_ids": [
+    "d004",
+    "d005",
+    "d006",
+    "d007",
+    "d013",
+    "d014"
+   ],
+   "n_turns": 7,
+   "n_words": 519
+  },
+  {
+   "item_id": "M016",
+   "phase": "main",
+   "order": 16,
+   "ymd": "19921117",
+   "stablespeaker": "LAWRENCE LINDSEY",
+   "era": "pre1994",
+   "decision_ids": [
+    "d001",
+    "d005",
+    "d006",
+    "d010"
+   ],
+   "n_turns": 5,
+   "n_words": 895
+  },
+  {
+   "item_id": "M017",
+   "phase": "main",
+   "order": 17,
+   "ymd": "20040630",
+   "stablespeaker": "GRAMLICH",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003",
+    "d004"
+   ],
+   "n_turns": 2,
+   "n_words": 149
+  },
+  {
+   "item_id": "M018",
+   "phase": "main",
+   "order": 18,
+   "ymd": "19821221",
+   "stablespeaker": "FORD",
+   "era": "pre1994",
+   "decision_ids": [
+    "d005",
+    "d006",
+    "d007",
+    "d008",
+    "d009"
+   ],
+   "n_turns": 8,
+   "n_words": 113
+  },
+  {
+   "item_id": "M019",
+   "phase": "main",
+   "order": 19,
+   "ymd": "19821116",
+   "stablespeaker": "KEEHN",
+   "era": "pre1994",
+   "decision_ids": [
+    "d006",
+    "d007",
+    "d008",
+    "d010"
+   ],
+   "n_turns": 3,
+   "n_words": 195
+  },
+  {
+   "item_id": "M020",
+   "phase": "main",
+   "order": 20,
+   "ymd": "19900821",
+   "stablespeaker": "PARRY",
+   "era": "pre1994",
+   "decision_ids": [
+    "d004",
+    "d007",
+    "d008",
+    "d010",
+    "d011"
+   ],
+   "n_turns": 8,
+   "n_words": 382
+  },
+  {
+   "item_id": "M021",
+   "phase": "main",
+   "order": 21,
+   "ymd": "20131030",
+   "stablespeaker": "PLOSSER",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003",
+    "d004",
+    "d005",
+    "d006",
+    "d007",
+    "d008",
+    "d009"
+   ],
+   "n_turns": 1,
+   "n_words": 1280
+  },
+  {
+   "item_id": "M022",
+   "phase": "main",
+   "order": 22,
+   "ymd": "19840131",
+   "stablespeaker": "RICE",
+   "era": "pre1994",
+   "decision_ids": [
+    "d005",
+    "d006",
+    "d007",
+    "d008",
+    "d009",
+    "d010",
+    "d011"
+   ],
+   "n_turns": 1,
+   "n_words": 11
+  },
+  {
+   "item_id": "M023",
+   "phase": "main",
+   "order": 23,
+   "ymd": "19880517",
+   "stablespeaker": "SEGER",
+   "era": "pre1994",
+   "decision_ids": [
+    "d005",
+    "d006",
+    "d007",
+    "d008"
+   ],
+   "n_turns": 7,
+   "n_words": 116
+  },
+  {
+   "item_id": "M024",
+   "phase": "main",
+   "order": 24,
+   "ymd": "20191030",
+   "stablespeaker": "QUARLES",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003",
+    "d004",
+    "d005",
+    "d006",
+    "d007"
+   ],
+   "n_turns": 1,
+   "n_words": 239
+  },
+  {
+   "item_id": "M025",
+   "phase": "main",
+   "order": 25,
+   "ymd": "20120801",
+   "stablespeaker": "ROSENGREN",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003",
+    "d004",
+    "d005",
+    "d006"
+   ],
+   "n_turns": 5,
+   "n_words": 1136
+  },
+  {
+   "item_id": "M026",
+   "phase": "main",
+   "order": 26,
+   "ymd": "20090128",
+   "stablespeaker": "KOHN",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003",
+    "d004",
+    "d005",
+    "d006",
+    "d007"
+   ],
+   "n_turns": 6,
+   "n_words": 874
+  },
+  {
+   "item_id": "M027",
+   "phase": "main",
+   "order": 27,
+   "ymd": "19880329",
+   "stablespeaker": "HELLER",
+   "era": "pre1994",
+   "decision_ids": [
+    "d004",
+    "d006",
+    "d007",
+    "d008",
+    "d009"
+   ],
+   "n_turns": 3,
+   "n_words": 78
+  },
+  {
+   "item_id": "M028",
+   "phase": "main",
+   "order": 28,
+   "ymd": "20020626",
+   "stablespeaker": "MCTEER",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003"
+   ],
+   "n_turns": 2,
+   "n_words": 4
+  },
+  {
+   "item_id": "M029",
+   "phase": "main",
+   "order": 29,
+   "ymd": "20000321",
+   "stablespeaker": "GUYNN",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003"
+   ],
+   "n_turns": 1,
+   "n_words": 36
+  },
+  {
+   "item_id": "M030",
+   "phase": "main",
+   "order": 30,
+   "ymd": "20190130",
+   "stablespeaker": "BARKIN",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003",
+    "d004",
+    "d005",
+    "d006"
+   ],
+   "n_turns": 1,
+   "n_words": 321
+  },
+  {
+   "item_id": "M031",
+   "phase": "main",
+   "order": 31,
+   "ymd": "20181108",
+   "stablespeaker": "HARKER",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003",
+    "d004",
+    "d005"
+   ],
+   "n_turns": 1,
+   "n_words": 389
+  },
+  {
+   "item_id": "M032",
+   "phase": "main",
+   "order": 32,
+   "ymd": "19960703",
+   "stablespeaker": "STERN",
+   "era": "post1994",
+   "decision_ids": [
+    "d002",
+    "d004"
+   ],
+   "n_turns": 3,
+   "n_words": 552
+  },
+  {
+   "item_id": "M033",
+   "phase": "main",
+   "order": 33,
+   "ymd": "19830209",
+   "stablespeaker": "ROBERTS",
+   "era": "pre1994",
+   "decision_ids": [
+    "d004",
+    "d006",
+    "d007"
+   ],
+   "n_turns": 7,
+   "n_words": 173
+  },
+  {
+   "item_id": "M034",
+   "phase": "main",
+   "order": 34,
+   "ymd": "20031209",
+   "stablespeaker": "MCTEER",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003",
+    "d004"
+   ],
+   "n_turns": 3,
+   "n_words": 283
+  },
+  {
+   "item_id": "M035",
+   "phase": "main",
+   "order": 35,
+   "ymd": "20120313",
+   "stablespeaker": "LACKER",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003",
+    "d004",
+    "d005",
+    "d006"
+   ],
+   "n_turns": 26,
+   "n_words": 3099
+  },
+  {
+   "item_id": "M036",
+   "phase": "main",
+   "order": 36,
+   "ymd": "19911105",
+   "stablespeaker": "LAWARE",
+   "era": "pre1994",
+   "decision_ids": [
+    "d004",
+    "d005",
+    "d009"
+   ],
+   "n_turns": 2,
+   "n_words": 95
+  },
+  {
+   "item_id": "M037",
+   "phase": "main",
+   "order": 37,
+   "ymd": "19850521",
+   "stablespeaker": "GRAMLEY",
+   "era": "pre1994",
+   "decision_ids": [
+    "d005",
+    "d006",
+    "d007",
+    "d008",
+    "d009"
+   ],
+   "n_turns": 8,
+   "n_words": 581
+  },
+  {
+   "item_id": "M038",
+   "phase": "main",
+   "order": 38,
+   "ymd": "20130320",
+   "stablespeaker": "POWELL",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003",
+    "d004",
+    "d005",
+    "d006",
+    "d007",
+    "d008"
+   ],
+   "n_turns": 4,
+   "n_words": 1159
+  },
+  {
+   "item_id": "M039",
+   "phase": "main",
+   "order": 39,
+   "ymd": "20101214",
+   "stablespeaker": "PLOSSER",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003",
+    "d004",
+    "d005",
+    "d006",
+    "d007",
+    "d008"
+   ],
+   "n_turns": 1,
+   "n_words": 1218
+  },
+  {
+   "item_id": "M040",
+   "phase": "main",
+   "order": 40,
+   "ymd": "19841002",
+   "stablespeaker": "RICE",
+   "era": "pre1994",
+   "decision_ids": [
+    "d005",
+    "d006",
+    "d007",
+    "d008",
+    "d013",
+    "d014"
+   ],
+   "n_turns": 4,
+   "n_words": 388
+  },
+  {
+   "item_id": "M041",
+   "phase": "main",
+   "order": 41,
+   "ymd": "20140129",
+   "stablespeaker": "ROSENGREN",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003",
+    "d004",
+    "d005",
+    "d006",
+    "d007"
+   ],
+   "n_turns": 2,
+   "n_words": 326
+  },
+  {
+   "item_id": "M042",
+   "phase": "main",
+   "order": 42,
+   "ymd": "19900515",
+   "stablespeaker": "GUFFEY",
+   "era": "pre1994",
+   "decision_ids": [
+    "d004",
+    "d005",
+    "d006",
+    "d007",
+    "d008"
+   ],
+   "n_turns": 1,
+   "n_words": 178
+  },
+  {
+   "item_id": "M043",
+   "phase": "main",
+   "order": 43,
+   "ymd": "19960703",
+   "stablespeaker": "LAWRENCE LINDSEY",
+   "era": "post1994",
+   "decision_ids": [
+    "d002",
+    "d004"
+   ],
+   "n_turns": 9,
+   "n_words": 1339
+  },
+  {
+   "item_id": "M044",
+   "phase": "main",
+   "order": 44,
+   "ymd": "20030318",
+   "stablespeaker": "POOLE",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003",
+    "d004"
+   ],
+   "n_turns": 1,
+   "n_words": 166
+  },
+  {
+   "item_id": "M045",
+   "phase": "main",
+   "order": 45,
+   "ymd": "19940816",
+   "stablespeaker": "STERN",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003",
+    "d004",
+    "d005",
+    "d006"
+   ],
+   "n_turns": 1,
+   "n_words": 86
+  },
+  {
+   "item_id": "M046",
+   "phase": "main",
+   "order": 46,
+   "ymd": "19880816",
+   "stablespeaker": "HELLER",
+   "era": "pre1994",
+   "decision_ids": [
+    "d005",
+    "d006",
+    "d010",
+    "d011"
+   ],
+   "n_turns": 7,
+   "n_words": 495
+  },
+  {
+   "item_id": "M047",
+   "phase": "main",
+   "order": 47,
+   "ymd": "19920818",
+   "stablespeaker": "FORRESTAL",
+   "era": "pre1994",
+   "decision_ids": [
+    "d004",
+    "d005",
+    "d006",
+    "d010"
+   ],
+   "n_turns": 3,
+   "n_words": 142
+  },
+  {
+   "item_id": "M048",
+   "phase": "main",
+   "order": 48,
+   "ymd": "20150917",
+   "stablespeaker": "FISCHER",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003",
+    "d004",
+    "d005"
+   ],
+   "n_turns": 2,
+   "n_words": 2586
+  },
+  {
+   "item_id": "M049",
+   "phase": "main",
+   "order": 49,
+   "ymd": "20051213",
+   "stablespeaker": "STERN",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003",
+    "d004"
+   ],
+   "n_turns": 1,
+   "n_words": 233
+  },
+  {
+   "item_id": "M050",
+   "phase": "main",
+   "order": 50,
+   "ymd": "20200916",
+   "stablespeaker": "HARKER",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003",
+    "d004",
+    "d005",
+    "d006",
+    "d007"
+   ],
+   "n_turns": 1,
+   "n_words": 781
+  },
+  {
+   "item_id": "M051",
+   "phase": "main",
+   "order": 51,
+   "ymd": "20170315",
+   "stablespeaker": "LACKER",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003",
+    "d004",
+    "d005",
+    "d006"
+   ],
+   "n_turns": 4,
+   "n_words": 1741
+  },
+  {
+   "item_id": "M052",
+   "phase": "main",
+   "order": 52,
+   "ymd": "20001003",
+   "stablespeaker": "MCDONOUGH",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003"
+   ],
+   "n_turns": 4,
+   "n_words": 43
+  },
+  {
+   "item_id": "M053",
+   "phase": "main",
+   "order": 53,
+   "ymd": "19970819",
+   "stablespeaker": "PARRY",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003",
+    "d005"
+   ],
+   "n_turns": 1,
+   "n_words": 4
+  },
+  {
+   "item_id": "M054",
+   "phase": "main",
+   "order": 54,
+   "ymd": "19830713",
+   "stablespeaker": "BLACK",
+   "era": "pre1994",
+   "decision_ids": [
+    "d005",
+    "d006",
+    "d011",
+    "d012"
+   ],
+   "n_turns": 12,
+   "n_words": 247
+  },
+  {
+   "item_id": "M055",
+   "phase": "main",
+   "order": 55,
+   "ymd": "19850710",
+   "stablespeaker": "BOEHNE",
+   "era": "pre1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d011",
+    "d012"
+   ],
+   "n_turns": 6,
+   "n_words": 84
+  },
+  {
+   "item_id": "M056",
+   "phase": "main",
+   "order": 56,
+   "ymd": "19930921",
+   "stablespeaker": "LAWRENCE LINDSEY",
+   "era": "pre1994",
+   "decision_ids": [
+    "d005",
+    "d008"
+   ],
+   "n_turns": 1,
+   "n_words": 43
+  },
+  {
+   "item_id": "M057",
+   "phase": "main",
+   "order": 57,
+   "ymd": "20011002",
+   "stablespeaker": "MCTEER",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003",
+    "d004"
+   ],
+   "n_turns": 1,
+   "n_words": 4
+  },
+  {
+   "item_id": "M058",
+   "phase": "main",
+   "order": 58,
+   "ymd": "19850213",
+   "stablespeaker": "CORRIGAN",
+   "era": "pre1994",
+   "decision_ids": [
+    "d006",
+    "d007",
+    "d008",
+    "d009"
+   ],
+   "n_turns": 22,
+   "n_words": 297
+  },
+  {
+   "item_id": "M059",
+   "phase": "main",
+   "order": 59,
+   "ymd": "19880517",
+   "stablespeaker": "MORRIS",
+   "era": "pre1994",
+   "decision_ids": [
+    "d005",
+    "d006",
+    "d007",
+    "d008"
+   ],
+   "n_turns": 10,
+   "n_words": 767
+  },
+  {
+   "item_id": "M060",
+   "phase": "main",
+   "order": 60,
+   "ymd": "20060920",
+   "stablespeaker": "BERNANKE",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003"
+   ],
+   "n_turns": 20,
+   "n_words": 1359
+  },
+  {
+   "item_id": "M061",
+   "phase": "main",
+   "order": 61,
+   "ymd": "19950822",
+   "stablespeaker": "BLINDER",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d003"
+   ],
+   "n_turns": 8,
+   "n_words": 226
+  },
+  {
+   "item_id": "M062",
+   "phase": "main",
+   "order": 62,
+   "ymd": "20170315",
+   "stablespeaker": "EVANS",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003",
+    "d004",
+    "d005",
+    "d006"
+   ],
+   "n_turns": 14,
+   "n_words": 960
+  },
+  {
+   "item_id": "M063",
+   "phase": "main",
+   "order": 63,
+   "ymd": "19930323",
+   "stablespeaker": "LAWARE",
+   "era": "pre1994",
+   "decision_ids": [
+    "d004",
+    "d005",
+    "d006"
+   ],
+   "n_turns": 1,
+   "n_words": 4
+  },
+  {
+   "item_id": "M064",
+   "phase": "main",
+   "order": 64,
+   "ymd": "19851217",
+   "stablespeaker": "BOYKIN",
+   "era": "pre1994",
+   "decision_ids": [
+    "d005",
+    "d006",
+    "d007",
+    "d008",
+    "d013",
+    "d014"
+   ],
+   "n_turns": 1,
+   "n_words": 217
+  },
+  {
+   "item_id": "M065",
+   "phase": "main",
+   "order": 65,
+   "ymd": "19841107",
+   "stablespeaker": "WALLICH",
+   "era": "pre1994",
+   "decision_ids": [
+    "d005",
+    "d006",
+    "d007",
+    "d008",
+    "d013",
+    "d014"
+   ],
+   "n_turns": 8,
+   "n_words": 443
+  },
+  {
+   "item_id": "M066",
+   "phase": "main",
+   "order": 66,
+   "ymd": "19891114",
+   "stablespeaker": "BOYKIN",
+   "era": "pre1994",
+   "decision_ids": [
+    "d004",
+    "d005",
+    "d009",
+    "d010"
+   ],
+   "n_turns": 1,
+   "n_words": 122
+  },
+  {
+   "item_id": "M067",
+   "phase": "main",
+   "order": 67,
+   "ymd": "19860709",
+   "stablespeaker": "BOEHNE",
+   "era": "pre1994",
+   "decision_ids": [
+    "d005",
+    "d006",
+    "d007",
+    "d012",
+    "d013"
+   ],
+   "n_turns": 6,
+   "n_words": 124
+  },
+  {
+   "item_id": "M068",
+   "phase": "main",
+   "order": 68,
+   "ymd": "19970819",
+   "stablespeaker": "GUYNN",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003",
+    "d005"
+   ],
+   "n_turns": 1,
+   "n_words": 1
+  },
+  {
+   "item_id": "M069",
+   "phase": "main",
+   "order": 69,
+   "ymd": "20100623",
+   "stablespeaker": "DUKE",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003",
+    "d004",
+    "d005"
+   ],
+   "n_turns": 1,
+   "n_words": 82
+  },
+  {
+   "item_id": "M070",
+   "phase": "main",
+   "order": 70,
+   "ymd": "19910326",
+   "stablespeaker": "MELZER",
+   "era": "pre1994",
+   "decision_ids": [
+    "d004",
+    "d005",
+    "d006",
+    "d007"
+   ],
+   "n_turns": 1,
+   "n_words": 14
+  },
+  {
+   "item_id": "M071",
+   "phase": "main",
+   "order": 71,
+   "ymd": "19960326",
+   "stablespeaker": "KELLEY",
+   "era": "post1994",
+   "decision_ids": [
+    "d002",
+    "d003"
+   ],
+   "n_turns": 1,
+   "n_words": 7
+  },
+  {
+   "item_id": "M072",
+   "phase": "main",
+   "order": 72,
+   "ymd": "19930518",
+   "stablespeaker": "MCDONOUGH",
+   "era": "pre1994",
+   "decision_ids": [
+    "d004",
+    "d005",
+    "d006"
+   ],
+   "n_turns": 3,
+   "n_words": 71
+  },
+  {
+   "item_id": "M073",
+   "phase": "main",
+   "order": 73,
+   "ymd": "20070807",
+   "stablespeaker": "GEITHNER",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003"
+   ],
+   "n_turns": 3,
+   "n_words": 603
+  },
+  {
+   "item_id": "M074",
+   "phase": "main",
+   "order": 74,
+   "ymd": "19870818",
+   "stablespeaker": "SEGER",
+   "era": "pre1994",
+   "decision_ids": [
+    "d004",
+    "d005",
+    "d008",
+    "d009",
+    "d012",
+    "d013"
+   ],
+   "n_turns": 1,
+   "n_words": 156
+  },
+  {
+   "item_id": "M075",
+   "phase": "main",
+   "order": 75,
+   "ymd": "20140730",
+   "stablespeaker": "ROSENGREN",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003",
+    "d004",
+    "d005",
+    "d006",
+    "d007"
+   ],
+   "n_turns": 1,
+   "n_words": 228
+  },
+  {
+   "item_id": "M076",
+   "phase": "main",
+   "order": 76,
+   "ymd": "19880329",
+   "stablespeaker": "KEEHN",
+   "era": "pre1994",
+   "decision_ids": [
+    "d004",
+    "d006",
+    "d007",
+    "d008",
+    "d009"
+   ],
+   "n_turns": 1,
+   "n_words": 42
+  },
+  {
+   "item_id": "M077",
+   "phase": "main",
+   "order": 77,
+   "ymd": "20000516",
+   "stablespeaker": "JORDAN",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003"
+   ],
+   "n_turns": 5,
+   "n_words": 559
+  },
+  {
+   "item_id": "M078",
+   "phase": "main",
+   "order": 78,
+   "ymd": "20100428",
+   "stablespeaker": "PLOSSER",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003",
+    "d004",
+    "d005",
+    "d006"
+   ],
+   "n_turns": 2,
+   "n_words": 707
+  },
+  {
+   "item_id": "M079",
+   "phase": "main",
+   "order": 79,
+   "ymd": "20100127",
+   "stablespeaker": "DUKE",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003",
+    "d004",
+    "d005",
+    "d006",
+    "d007",
+    "d008",
+    "d009"
+   ],
+   "n_turns": 1,
+   "n_words": 78
+  },
+  {
+   "item_id": "M080",
+   "phase": "main",
+   "order": 80,
+   "ymd": "20080805",
+   "stablespeaker": "HOENIG",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003",
+    "d004",
+    "d005"
+   ],
+   "n_turns": 1,
+   "n_words": 356
+  },
+  {
+   "item_id": "M081",
+   "phase": "main",
+   "order": 81,
+   "ymd": "19870922",
+   "stablespeaker": "SEGER",
+   "era": "pre1994",
+   "decision_ids": [
+    "d005",
+    "d006",
+    "d010",
+    "d011"
+   ],
+   "n_turns": 4,
+   "n_words": 117
+  },
+  {
+   "item_id": "M082",
+   "phase": "main",
+   "order": 82,
+   "ymd": "19990630",
+   "stablespeaker": "MCTEER",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d004",
+    "d005"
+   ],
+   "n_turns": 1,
+   "n_words": 300
+  },
+  {
+   "item_id": "M083",
+   "phase": "main",
+   "order": 83,
+   "ymd": "20001219",
+   "stablespeaker": "MEYER",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003"
+   ],
+   "n_turns": 1,
+   "n_words": 134
+  },
+  {
+   "item_id": "M084",
+   "phase": "main",
+   "order": 84,
+   "ymd": "20020507",
+   "stablespeaker": "STERN",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002"
+   ],
+   "n_turns": 1,
+   "n_words": 3
+  },
+  {
+   "item_id": "M085",
+   "phase": "main",
+   "order": 85,
+   "ymd": "19970819",
+   "stablespeaker": "BROADDUS",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003",
+    "d005"
+   ],
+   "n_turns": 2,
+   "n_words": 183
+  },
+  {
+   "item_id": "M086",
+   "phase": "main",
+   "order": 86,
+   "ymd": "20090923",
+   "stablespeaker": "ROSENGREN",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003",
+    "d004",
+    "d005"
+   ],
+   "n_turns": 3,
+   "n_words": 334
+  },
+  {
+   "item_id": "M087",
+   "phase": "main",
+   "order": 87,
+   "ymd": "19920331",
+   "stablespeaker": "ANGELL",
+   "era": "pre1994",
+   "decision_ids": [
+    "d004",
+    "d005",
+    "d006",
+    "d007"
+   ],
+   "n_turns": 3,
+   "n_words": 346
+  },
+  {
+   "item_id": "M088",
+   "phase": "main",
+   "order": 88,
+   "ymd": "19821116",
+   "stablespeaker": "MARTIN",
+   "era": "pre1994",
+   "decision_ids": [
+    "d006",
+    "d007",
+    "d008",
+    "d010"
+   ],
+   "n_turns": 9,
+   "n_words": 782
+  },
+  {
+   "item_id": "M089",
+   "phase": "main",
+   "order": 89,
+   "ymd": "19930921",
+   "stablespeaker": "PARRY",
+   "era": "pre1994",
+   "decision_ids": [
+    "d005",
+    "d008"
+   ],
+   "n_turns": 1,
+   "n_words": 1
+  },
+  {
+   "item_id": "M090",
+   "phase": "main",
+   "order": 90,
+   "ymd": "20080430",
+   "stablespeaker": "BULLARD",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003",
+    "d004",
+    "d005",
+    "d006",
+    "d007",
+    "d008"
+   ],
+   "n_turns": 6,
+   "n_words": 739
+  },
+  {
+   "item_id": "M091",
+   "phase": "main",
+   "order": 91,
+   "ymd": "19891114",
+   "stablespeaker": "MELZER",
+   "era": "pre1994",
+   "decision_ids": [
+    "d004",
+    "d005",
+    "d009",
+    "d010"
+   ],
+   "n_turns": 2,
+   "n_words": 534
+  },
+  {
+   "item_id": "M092",
+   "phase": "main",
+   "order": 92,
+   "ymd": "20090128",
+   "stablespeaker": "DUDLEY",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003",
+    "d004",
+    "d005",
+    "d006",
+    "d007"
+   ],
+   "n_turns": 8,
+   "n_words": 1485
+  },
+  {
+   "item_id": "M093",
+   "phase": "main",
+   "order": 93,
+   "ymd": "20170503",
+   "stablespeaker": "FISCHER",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003",
+    "d004",
+    "d005"
+   ],
+   "n_turns": 9,
+   "n_words": 1967
+  },
+  {
+   "item_id": "M094",
+   "phase": "main",
+   "order": 94,
+   "ymd": "19860923",
+   "stablespeaker": "KEEHN",
+   "era": "pre1994",
+   "decision_ids": [
+    "d003",
+    "d005",
+    "d006",
+    "d012",
+    "d013"
+   ],
+   "n_turns": 1,
+   "n_words": 93
+  },
+  {
+   "item_id": "M095",
+   "phase": "main",
+   "order": 95,
+   "ymd": "20010320",
+   "stablespeaker": "POOLE",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003",
+    "d004",
+    "d005"
+   ],
+   "n_turns": 3,
+   "n_words": 535
+  },
+  {
+   "item_id": "M096",
+   "phase": "main",
+   "order": 96,
+   "ymd": "19870707",
+   "stablespeaker": "KELLEY",
+   "era": "pre1994",
+   "decision_ids": [
+    "d006",
+    "d009",
+    "d010"
+   ],
+   "n_turns": 5,
+   "n_words": 91
+  },
+  {
+   "item_id": "M097",
+   "phase": "main",
+   "order": 97,
+   "ymd": "20080625",
+   "stablespeaker": "PLOSSER",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003"
+   ],
+   "n_turns": 10,
+   "n_words": 2257
+  },
+  {
+   "item_id": "M098",
+   "phase": "main",
+   "order": 98,
+   "ymd": "20101103",
+   "stablespeaker": "BULLARD",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003",
+    "d004",
+    "d005",
+    "d006"
+   ],
+   "n_turns": 6,
+   "n_words": 2039
+  },
+  {
+   "item_id": "M099",
+   "phase": "main",
+   "order": 99,
+   "ymd": "19980929",
+   "stablespeaker": "MCDONOUGH",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d004",
+    "d005"
+   ],
+   "n_turns": 33,
+   "n_words": 3584
+  },
+  {
+   "item_id": "M100",
+   "phase": "main",
+   "order": 100,
+   "ymd": "20130619",
+   "stablespeaker": "GEORGE",
+   "era": "post1994",
+   "decision_ids": [
+    "d001",
+    "d002",
+    "d003",
+    "d004",
+    "d005",
+    "d006",
+    "d007"
+   ],
+   "n_turns": 2,
+   "n_words": 527
+  }
+ ]
+}

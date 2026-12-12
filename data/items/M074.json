@@ -1,0 +1,89 @@
+{
+ "item_id": "M074",
+ "phase": "main",
+ "order": 74,
+ "ymd": "19870818",
+ "stablespeaker": "SEGER",
+ "era": "pre1994",
+ "decisions": [
+  {
+   "id": "d004",
+   "adopted_direction": "tighter",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Asymmetric directive bias: somewhat greater reserve restraint would, or slightly lesser reserve restraint might, be acceptable depending on inflationary pressures, business expansion, foreign exchange developments, and aggregate behavior",
+   "adopted_policy_evidence": "Somewhat greater reserve restraint would, or slightly lesser reserve restraint might, be acceptable depending on indications of inflationary pressures, the strength of the business expansion, developments in foreign exchange markets, as well as the behavior of the aggregates."
+  },
+  {
+   "id": "d005",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "M1 short-run operating guidance: growth expected to pick up from recent levels but remain well below 1986 pace; no specific target established",
+   "adopted_policy_evidence": "Growth in M1, while picking up from recent levels, is expected to remain well below its pace during 1986."
+  },
+  {
+   "id": "d008",
+   "adopted_direction": "tighter",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Short-run M2 operating target: growth around 5 percent at annual rate, June through September 1987",
+   "adopted_policy_evidence": "This approach is expected to be consistent with growth in M2 and M3 over the period from June through September at annual rates of around 5 percent."
+  },
+  {
+   "id": "d009",
+   "adopted_direction": "tighter",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Short-run M3 operating target: growth around 5 percent at annual rate, June through September 1987",
+   "adopted_policy_evidence": "growth in M2 and M3 over the period from June through September at annual rates of around 5 percent"
+  },
+  {
+   "id": "d012",
+   "adopted_direction": "neutral",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Federal funds rate consultation range of 4 to 8 percent (unchanged)",
+   "adopted_policy_evidence": "The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that reserve conditions during the period before the next meeting are likely to be associated with a federal funds rate persistently outside a range of 4 to 8 percent."
+  },
+  {
+   "id": "d013",
+   "adopted_direction": "neutral",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Maintain existing degree of pressure on reserve positions (Alternative B)",
+   "adopted_policy_evidence": "the Committee seeks to maintain the existing degree of pressure on reserve positions"
+  }
+ ],
+ "alternatives": [
+  {
+   "label": "Alternative A",
+   "description": "Assumes adjustment plus seasonal borrowing of $300 million in constructing reserve paths; seeks to decrease somewhat the existing degree of pressure on reserve positions; associated federal funds rate range 3 to 7 percent; M2 growth June–September 5-1/2 percent, M3 5-3/4 percent, M1 5 percent.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to DECREASE SOMEWHAT (Alt. A) the existing degree of pressure on reserve positions. Somewhat (SLIGHTLY) greater reserve restraint (WOULD/MIGHT), or somewhat (SLIGHTLY) lesser reserve restraint would (MIGHT), be acceptable depending on indications of inflationary pressures [and on] developments in foreign exchange markets, [as well as] the behavior of the aggregates and the strength of the business expansion. This approach is expected to be consistent with growth in M2 and M3 over the period from June through September at annual rates around 5 ____ and [DEL: 7-1/2] ____ percent, respectively. [SOMEWHAT FASTER GROWTH IN THE BROAD AGGREGATES WOULD BE ACCEPTABLE IN THE ABSENCE OF INDICATIONS OF WORSENING PRICE PRESSURES AND SUBSTANTIAL WEAKNESS IN THE DOLLAR, GIVEN THE SHORTFALL OF THESE AGGREGATES FROM THEIR ANNUAL RANGES.] Growth in M1, while picking up from recent levels, is expected to remain well below its pace during 1986. The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that reserve conditions during the period before the next meeting are likely to be associated with a federal funds rate persistently outside a range of [DEL: 4 to 8] ____ TO ____ percent."
+  },
+  {
+   "label": "Alternative B",
+   "description": "Retains $500 million of adjustment plus seasonal borrowing as the assumption in constructing reserve paths; seeks to maintain the existing degree of pressure on reserve positions; federal funds rate likely to trade mainly in the lower portion of a 6-1/2 to 6-3/4 percent range; associated federal funds rate range 4 to 8 percent; M2 growth June–September 5 percent, M3 5-1/2 percent, M1 4 percent.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to maintain (Alt. B) the existing degree of pressure on reserve positions. Somewhat (SLIGHTLY) greater reserve restraint (WOULD/MIGHT), or somewhat (SLIGHTLY) lesser reserve restraint would (MIGHT), be acceptable depending on indications of inflationary pressures [and on] developments in foreign exchange markets, [as well as] the behavior of the aggregates and the strength of the business expansion. This approach is expected to be consistent with growth in M2 and M3 over the period from June through September at annual rates around 5 ____ and [DEL: 7-1/2] ____ percent, respectively. [SOMEWHAT FASTER GROWTH IN THE BROAD AGGREGATES WOULD BE ACCEPTABLE IN THE ABSENCE OF INDICATIONS OF WORSENING PRICE PRESSURES AND SUBSTANTIAL WEAKNESS IN THE DOLLAR, GIVEN THE SHORTFALL OF THESE AGGREGATES FROM THEIR ANNUAL RANGES.] Growth in M1, while picking up from recent levels, is expected to remain well below its pace during 1986. The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that reserve conditions during the period before the next meeting are likely to be associated with a federal funds rate persistently outside a range of [DEL: 4 to 8] ____ TO ____ percent."
+  },
+  {
+   "label": "Alternative C",
+   "description": "Assumes an increase in the reserve path allowance for discount window borrowing to $700 million; seeks to increase somewhat the existing degree of pressure on reserve positions; federal funds rate likely to trade in a 7 to 7-1/4 percent range; associated federal funds rate range 5 to 9 percent; M2 growth June–September 4-1/2 percent, M3 5-1/4 percent, M1 3 percent.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to INCREASE SOMEWHAT (Alt. C) the existing degree of pressure on reserve positions. Somewhat (SLIGHTLY) greater reserve restraint (WOULD/MIGHT), or somewhat (SLIGHTLY) lesser reserve restraint would (MIGHT), be acceptable depending on indications of inflationary pressures [and on] developments in foreign exchange markets, [as well as] the behavior of the aggregates and the strength of the business expansion. This approach is expected to be consistent with growth in M2 and M3 over the period from June through September at annual rates around 5 ____ and [DEL: 7-1/2] ____ percent, respectively. [SOMEWHAT FASTER GROWTH IN THE BROAD AGGREGATES WOULD BE ACCEPTABLE IN THE ABSENCE OF INDICATIONS OF WORSENING PRICE PRESSURES AND SUBSTANTIAL WEAKNESS IN THE DOLLAR, GIVEN THE SHORTFALL OF THESE AGGREGATES FROM THEIR ANNUAL RANGES.] Growth in M1, while picking up from recent levels, is expected to remain well below its pace during 1986. The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that reserve conditions during the period before the next meeting are likely to be associated with a federal funds rate persistently outside a range of [DEL: 4 to 8] ____ TO ____ percent."
+  }
+ ],
+ "alternatives_note": null,
+ "speeches": [
+  {
+   "idx": 1,
+   "speaker": "SEGER",
+   "speechid": "19870818_1971",
+   "text": "I'm in favor of no change, which is alternative B, $500 million borrowing target, for three main reasons. One is, as I think Governor Angell emphasized, the uncertainties that we are facing. Another reason is that there aren't that many weeks between this meeting and the next FOMC meeting; we have another chance, very soon, to look at things and change our approach, based on additional readings of the economy. The third reason is that I just don't see that the economy is currently boiling. The forecast certainly does look pretty good; but, again, I question whether or not we're going to see the hit from the trade turnaround in the way that many are expecting. So, for those reasons, I would like to propose keeping reserve pressures as they are. And, in the statement, I would deemphasize the impact of the dollar on what we are doing. Also, I don't want to tilt the directive."
+  }
+ ],
+ "speeches_note": null,
+ "packet_sha256": "0290bdc78018246b409b25528e018979332243af7ecb50491dfa5c8525bd4bba"
+}

@@ -1,0 +1,123 @@
+{
+ "item_id": "M037",
+ "phase": "main",
+ "order": 37,
+ "ymd": "19850521",
+ "stablespeaker": "GRAMLEY",
+ "era": "pre1994",
+ "decisions": [
+  {
+   "id": "d005",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Asymmetric directive flexibility: somewhat lesser restraint acceptable if monetary aggregates grow substantially slower; somewhat greater restraint acceptable if substantially higher growth",
+   "adopted_policy_evidence": "Somewhat lesser reserve restraint would be acceptable in the event of substantially slower growth of the monetary aggregates while somewhat greater restraint might be acceptable in the event of substantially higher growth."
+  },
+  {
+   "id": "d006",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Short-run M1 operating path: growth of around 6 percent or a little higher at annual rate from March to June 1985",
+   "adopted_policy_evidence": "growth in M1 at an annual rate of around 6 percent or a little higher during the period from March to June"
+  },
+  {
+   "id": "d007",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Short-run M2 and M3 expected to grow more slowly over Q2 than the 7 and 8 percent annual rates respectively anticipated earlier, given April weakness",
+   "adopted_policy_evidence": "M2 and M3, in the light of their weakness in April, are expected to grow more slowly over the quarter than the 7 and 8 percent annual rates, respectively, anticipated earlier"
+  },
+  {
+   "id": "d008",
+   "adopted_direction": "tighter",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Federal funds rate consultation range of 6 to 10 percent for the intermeeting period",
+   "adopted_policy_evidence": "a federal funds rate persistently outside a range of 6 to 10 percent"
+  },
+  {
+   "id": "d009",
+   "adopted_direction": "neutral",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Maintain about the same degree of pressure on bank reserve positions (against background of recent discount rate reduction)",
+   "adopted_policy_evidence": "the Committee seeks to maintain about the same degree of pressure on bank reserve positions"
+  }
+ ],
+ "alternatives": [
+  {
+   "label": "Alternative A",
+   "description": "Lesser reserve restraint than Alternative B; borrowing expected to drop to around minimum levels (~$200–$250 million); M1 growth of ~7% March-to-June; federal funds rate range 5 to 9 percent. No separate public policy statement; directive language embedded in common operational paragraph with inline alternative labels.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, taking account of the progress against inflation, uncertainties in the business outlook, and the exchange value of the dollar, the Committee seeks to REDUCE SOMEWHAT the existing degree of pressure on reserve positions. This action is expected to be consistent with growth in M1, M2, and M3 at annual rates of around ____, ____, AND ____ percent, respectively, during the period from March to June. [Alternative: This action is expected to be consistent with growth in M1, at AN annual RATE of around ____ percent, during the period from March to June. M2 AND M3, AFTER SHOWING LITTLE CHANGE IN APRIL, ARE EXPECTED TO GROW AT ANNUAL RATES OF ____ AND ____ PERCENT, RESPECTIVELY, OVER MAY AND JUNE ON AVERAGE.] Somewhat lesser reserve restraint might (WOULD) be acceptable in the event of substantially slower growth of the monetary aggregates while somewhat greater restraint might (WOULD) be acceptable in the event of substantially higher growth. In either case such a change would be considered in the context of appraisals of the strength of the business expansion, progress against inflation, and conditions in domestic credit and foreign exchange markets. The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that pursuit of the monetary objectives and related reserve paths during the period before the next meeting is likely to be associated with a federal funds rate persistently outside a range of ____ TO ____ percent."
+  },
+  {
+   "label": "Alternative B",
+   "description": "Maintain existing degree of pressure on reserve positions; adjustment plus seasonal borrowing (excluding special situation thrift borrowing) of $300–$350 million; M1 growth of ~6-1/2% March-to-June; federal funds rate likely around 7-3/4%; federal funds rate range 5-1/2 to 9-1/2 percent. Suggested by staff as consistent with maintaining existing degree of pressure. No separate public policy statement; directive language embedded in common operational paragraph with inline alternative labels.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, taking account of the progress against inflation, uncertainties in the business outlook, and the exchange value of the dollar, the Committee seeks to maintain the existing degree of pressure on reserve positions. This action is expected to be consistent with growth in M1, M2, and M3 at annual rates of around ____, ____, AND ____ percent, respectively, during the period from March to June. [Alternative: This action is expected to be consistent with growth in M1, at AN annual RATE of around ____ percent, during the period from March to June. M2 AND M3, AFTER SHOWING LITTLE CHANGE IN APRIL, ARE EXPECTED TO GROW AT ANNUAL RATES OF ____ AND ____ PERCENT, RESPECTIVELY, OVER MAY AND JUNE ON AVERAGE.] Somewhat lesser reserve restraint might (WOULD) be acceptable in the event of substantially slower growth of the monetary aggregates while somewhat greater restraint might (WOULD) be acceptable in the event of substantially higher growth. In either case such a change would be considered in the context of appraisals of the strength of the business expansion, progress against inflation, and conditions in domestic credit and foreign exchange markets. The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that pursuit of the monetary objectives and related reserve paths during the period before the next meeting is likely to be associated with a federal funds rate persistently outside a range of ____ TO ____ percent."
+  },
+  {
+   "label": "Alternative C",
+   "description": "Greater reserve restraint than Alternative B; adjustment plus seasonal borrowing (excluding special situation thrift borrowing) of ~$450–$500 million; M1 growth constrained to ~6% March-to-June path chosen at March meeting; federal funds rate likely around 8 to 8-1/4%; federal funds rate range 6 to 10 percent. No separate public policy statement; directive language embedded in common operational paragraph with inline alternative labels.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, taking account of the progress against inflation, uncertainties in the business outlook, and the exchange value of the dollar, the Committee seeks to INCREASE SOMEWHAT the existing degree of pressure on reserve positions. This action is expected to be consistent with growth in M1, M2, and M3 at annual rates of around ____, ____, AND ____ percent, respectively, during the period from March to June. [Alternative: This action is expected to be consistent with growth in M1, at AN annual RATE of around ____ percent, during the period from March to June. M2 AND M3, AFTER SHOWING LITTLE CHANGE IN APRIL, ARE EXPECTED TO GROW AT ANNUAL RATES OF ____ AND ____ PERCENT, RESPECTIVELY, OVER MAY AND JUNE ON AVERAGE.] Somewhat lesser reserve restraint might (WOULD) be acceptable in the event of substantially slower growth of the monetary aggregates while somewhat greater restraint might (WOULD) be acceptable in the event of substantially higher growth. In either case such a change would be considered in the context of appraisals of the strength of the business expansion, progress against inflation, and conditions in domestic credit and foreign exchange markets. The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that pursuit of the monetary objectives and related reserve paths during the period before the next meeting is likely to be associated with a federal funds rate persistently outside a range of ____ TO ____ percent."
+  }
+ ],
+ "alternatives_note": null,
+ "speeches": [
+  {
+   "idx": 1,
+   "speaker": "GRAMLEY",
+   "speechid": "19850521_1540",
+   "text": "There is another way you can get basically the same conclusion. One of my favorite ways--nobody else likes it but me, I guess--is to look at those old money demand functions and ask: What would money have done if the relationship between GNP and interest rates and the growth of money had been what it used to be? If you do that, you find that over the past year the predicted growth of M1 on those old money demand models was 6.9 percent compared with an actual of 6.2 percent; for the past two quarters predicted growth was 7.0 percent compared with an actual of 6.8 percent. I think the really big question is not so much whether money is behaving in a peculiar way relative to what might have happened in the past if old money demand models prevailed, but rather whether money growth has the same kind of meaning when you have an exchange rate that is way, way out of line. We used to think that money was related to aggregate demand not to output. That in itself makes a difference. But maybe even the relationship between money growth and aggregate demand is not the same in a world of wildly volatile and fluctuating exchange rates."
+  },
+  {
+   "idx": 2,
+   "speaker": "GRAMLEY",
+   "speechid": "19850521_1778",
+   "text": "Well, I earlier indicated that I think we have to be thinking about where we are going over the longer run in deciding on policy today. By that I mean that I don't think we ought to dump in reserves in buckets. We shouldn't act panicky. We shouldn't let rates drop a ton. We should be ready to take back whatever additional stimulus we put in now, if it turns out that the economy gets a bit more robust as the year goes along than we now are forecasting. I do think that what we need to worry about most with respect to M1 is not so much how fast it is presently growing, but whether or not there is going to be an impression out there that the Fed is throwing in the towel on inflation. If that impression were widespread, I would be deeply concerned. I don't sense that now and I do want to make sure that we don't give that impression. But I am perfectly happy to go along with the specifications of \"B\" and the borrowing range specified by Jerry of $350 to $375 million."
+  },
+  {
+   "idx": 3,
+   "speaker": "GRAMLEY",
+   "speechid": "19850521_2458",
+   "text": "If we separate M1 and M2 and M3, does that perhaps convey the notion that only M1 is the target now and that for M2 and M3 we have expectations but not targets?"
+  },
+  {
+   "idx": 4,
+   "speaker": "GRAMLEY",
+   "speechid": "19850521_2622",
+   "text": "I would feel much more comfortable if we stayed above $350 million. I like Jerry's formulation of $350 to $375 million. It just seems to me that if the funds rate gets down below the 7-3/4 percent range, then it raises questions again about whether or not we're going to have another cut in the discount rate. We've sent some very strong signals to the markets with this cut in the discount rate. And I really wouldn't want to send any more messages like that."
+  },
+  {
+   "idx": 5,
+   "speaker": "GRAMLEY",
+   "speechid": "19850521_2638",
+   "text": "Well, given what's happened to market interest rates and stock prices, it seems to me that the markets weren't expecting it all that confidently."
+  },
+  {
+   "idx": 6,
+   "speaker": "GRAMLEY",
+   "speechid": "19850521_2691",
+   "text": "But it really suggests that we ought to have an agreed upon target for the federal funds rate. I would think that's--"
+  },
+  {
+   "idx": 7,
+   "speaker": "GRAMLEY",
+   "speechid": "19850521_2695",
+   "text": "Not a written one. Let Steve translate that to whatever borrowing level is appropriate."
+  },
+  {
+   "idx": 8,
+   "speaker": "GRAMLEY",
+   "speechid": "19850521_2708",
+   "text": "What was that again?"
+  }
+ ],
+ "speeches_note": null,
+ "packet_sha256": "6985261e6815ace52e17e35c2c45480661affde0a89037dbfce52c3ac49c6250"
+}

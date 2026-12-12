@@ -1,0 +1,91 @@
+{
+ "item_id": "M081",
+ "phase": "main",
+ "order": 81,
+ "ymd": "19870922",
+ "stablespeaker": "SEGER",
+ "era": "pre1994",
+ "decisions": [
+  {
+   "id": "d005",
+   "adopted_direction": "tighter",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Short-run M2 operating target: growth of around 4 percent at annual rate from August through December 1987",
+   "adopted_policy_evidence": "growth in M2 and M3 over the period from August through December at annual rates of around 4 percent and around 6 percent, respectively"
+  },
+  {
+   "id": "d006",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Short-run M3 operating target: growth of around 6 percent at annual rate from August through December 1987",
+   "adopted_policy_evidence": "growth in M2 and M3 over the period from August through December at annual rates of around 4 percent and around 6 percent, respectively"
+  },
+  {
+   "id": "d010",
+   "adopted_direction": "tighter",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Federal funds rate consultation range of 5 to 9 percent for the intermeeting period",
+   "adopted_policy_evidence": "The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that reserve conditions during the period before the next meeting are likely to be associated with a federal funds rate persistently outside a range of 5 to 9 percent."
+  },
+  {
+   "id": "d011",
+   "adopted_direction": "tighter",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Maintain existing degree of pressure on reserve positions sought in recent weeks, with asymmetric flexibility toward greater or lesser restraint",
+   "adopted_policy_evidence": "the Committee seeks to maintain the degree of pressure on reserve positions sought in recent weeks. Somewhat greater reserve restraint or somewhat lesser reserve restraint would be acceptable depending on indications of inflationary pressures, the strength of the business expansion, developments in foreign exchange markets, as well as the behavior of the aggregates."
+  }
+ ],
+ "alternatives": [
+  {
+   "label": "Alternative A",
+   "description": "Decrease somewhat in reserve pressure; borrowing assumption of $400 million; federal funds rate expected to drift below 7 percent; associated federal funds rate range 4 to 8 percent; M2 growth August to December ~5-1/2 percent, M3 ~6-1/4 percent, M1 ~4-1/2 percent.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to DECREASE SOMEWHAT the degree of pressure on reserve positions SOUGHT IN RECENT WEEKS. Somewhat (SLIGHTLY) greater reserve restraint would (MIGHT), or (SOMEWHAT) slightly lesser reserve restraint (WOULD) might, be acceptable depending on indications of inflationary pressures, the strength of the business expansion, developments in foreign exchange markets, as well as the behavior of the aggregates. This approach is expected to be consistent with growth in M2 and M3 over the period from AUGUST THROUGH DECEMBER at annual rates of around ____ and ____ percent, RESPECTIVELY. M1 IS EXPECTED TO CONTINUE TO GROW RELATIVELY SLOWLY. The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that reserve conditions during the period before the next meeting are likely to be associated with a federal funds rate persistently outside a range of ____ TO ____ percent."
+  },
+  {
+   "label": "Alternative B",
+   "description": "Maintain existing degree of pressure on reserve positions; borrowing assumption of $600 million; federal funds rate expected to firm slightly to 7-1/4 to 7-3/8 percent range; associated federal funds rate range suggested at 5 to 9 percent; M2 growth August to December ~4-1/2 percent, M3 ~6 percent, M1 ~3 percent.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to maintain the degree of pressure on reserve positions SOUGHT IN RECENT WEEKS. Somewhat (SLIGHTLY) greater reserve restraint would (MIGHT), or (SOMEWHAT) slightly lesser reserve restraint (WOULD) might, be acceptable depending on indications of inflationary pressures, the strength of the business expansion, developments in foreign exchange markets, as well as the behavior of the aggregates. This approach is expected to be consistent with growth in M2 and M3 over the period from AUGUST THROUGH DECEMBER at annual rates of around ____ and ____ percent, RESPECTIVELY. M1 IS EXPECTED TO CONTINUE TO GROW RELATIVELY SLOWLY. The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that reserve conditions during the period before the next meeting are likely to be associated with a federal funds rate persistently outside a range of ____ TO ____ percent."
+  },
+  {
+   "label": "Alternative C",
+   "description": "Increase somewhat in reserve pressure; borrowing assumption of $800 million; federal funds rate expected to move up to 7-3/4 percent or a little above; associated federal funds rate range 6 to 10 percent; M2 growth August to December ~3-1/2 percent, M3 ~5-3/4 percent, M1 ~1-1/2 percent.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to INCREASE SOMEWHAT the degree of pressure on reserve positions SOUGHT IN RECENT WEEKS. Somewhat (SLIGHTLY) greater reserve restraint would (MIGHT), or (SOMEWHAT) slightly lesser reserve restraint (WOULD) might, be acceptable depending on indications of inflationary pressures, the strength of the business expansion, developments in foreign exchange markets, as well as the behavior of the aggregates. This approach is expected to be consistent with growth in M2 and M3 over the period from AUGUST THROUGH DECEMBER at annual rates of around ____ and ____ percent, RESPECTIVELY. M1 IS EXPECTED TO CONTINUE TO GROW RELATIVELY SLOWLY. The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that reserve conditions during the period before the next meeting are likely to be associated with a federal funds rate persistently outside a range of ____ TO ____ percent."
+  }
+ ],
+ "alternatives_note": null,
+ "speeches": [
+  {
+   "idx": 1,
+   "speaker": "SEGER",
+   "speechid": "19870922_2457",
+   "text": "I am in favor of no change in the reserve pressure, which I guess is not really a stated option; I am somewhat between \"A\" and \"B\", $500 million borrowing target, and I would prefer symmetrical language."
+  },
+  {
+   "idx": 2,
+   "speaker": "SEGER",
+   "speechid": "19870922_2636",
+   "text": "When the minutes come out do you think a lot would be made of the fact that the fed funds range has been moved? I can just see someone looking at that and saying \"Well, clear the decks for the next big tightening of the screws; batten down the hatches.\""
+  },
+  {
+   "idx": 3,
+   "speaker": "SEGER",
+   "speechid": "19870922_2645",
+   "text": "I know, but people pick at everything that goes down here; and I can just see a big deal being made of this move."
+  },
+  {
+   "idx": 4,
+   "speaker": "SEGER",
+   "speechid": "19870922_2668",
+   "text": "So there will be an explanation?"
+  }
+ ],
+ "speeches_note": null,
+ "packet_sha256": "1f7e8a6cdca79dee862994ca1ac350671db4c3a60bea0eabd06479572d364206"
+}

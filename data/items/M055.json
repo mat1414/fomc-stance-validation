@@ -1,0 +1,151 @@
+{
+ "item_id": "M055",
+ "phase": "main",
+ "order": 55,
+ "ymd": "19850710",
+ "stablespeaker": "BOEHNE",
+ "era": "pre1994",
+ "decisions": [
+  {
+   "id": "d001",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Asymmetric intermeeting flexibility: lesser restraint acceptable if aggregates slow substantially; greater restraint acceptable if aggregates grow substantially faster",
+   "adopted_policy_evidence": "Somewhat lesser reserve restraint might be acceptable in the event of substantially slower growth of the monetary aggregates while somewhat greater restraint would be acceptable in the event of substantially higher growth."
+  },
+  {
+   "id": "d002",
+   "adopted_direction": "easier",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Directive flexibility: aggregate growth may be in upper parts of ranges depending on velocity developments, provided inflationary pressures remain subdued",
+   "adopted_policy_evidence": "growth in the aggregates may be in the upper parts of their ranges, depending on continuing developments with respect to velocity and provided that inflationary pressures remain subdued"
+  },
+  {
+   "id": "d011",
+   "adopted_direction": "neutral",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Federal funds rate consultation range of 6 to 10 percent",
+   "adopted_policy_evidence": "federal funds rate persistently outside a range of 6 to 10 percent"
+  },
+  {
+   "id": "d012",
+   "adopted_direction": "neutral",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Maintain existing degree of pressure on reserve positions (near-term operating stance)",
+   "adopted_policy_evidence": "the Committee seeks to maintain the existing degree of pressure on reserve positions"
+  }
+ ],
+ "alternatives": [
+  {
+   "label": "1985 Directive Proposal 1",
+   "description": "Proposed directive language for the 1985 long-run ranges structured to allow for raising the M1 range or shifting the base to the second quarter of 1985, with optional adjustments to upper limits of other ranges. Presented in paragraph (28).",
+   "policy_statement": "",
+   "proposed_directive": "... In furtherance of these objectives the Committee at this meeting established a range of ____ to ____ percent for M1 for the period from the fourth quarter of 1984 to the fourth quarter of 1985 [for the period from the second quarter of 1985 to the fourth quarter of 1985] and reaffirmed [established] ranges for the year of ____ to ____ percent for M2 and ____ to ____ percent for M3. The associated range for total domestic nonfinancial debt was reaffirmed [established] at ____ to percent. Although growth in M1 was expected to slow in the second half of 1985, the range for the year was raised from that established in February to allow for the possibility that the velocity of M1 may decline for the year as a whole, given the substantial drop in the first half of the year. [The base for the M1 range was moved forward to the second quarter of 1985 to be consistent with a gradual return of velocity growth toward more usual patterns, following the sharp decline in velocity during the first half of the year.] [The upper limit(s) of the range(s) for (M2 and/or debt) was (were) also raised in light of the decline(s) in its (their) velocity on average over the first half of the year.] The Committee agreed that growth in the aggregates generally may be in the upper parts of their ranges, depending on continuing developments with respect to velocity and provided that inflationary pressures remain subdued."
+  },
+  {
+   "label": "1985 Directive Proposal 2",
+   "description": "Proposed directive language for the 1985 long-run ranges structured to reaffirm all current ranges established in February but explicitly accept above-range M1 growth for the year as a whole provided inflationary pressures remain subdued. Presented in paragraph (28).",
+   "policy_statement": "",
+   "proposed_directive": "... In furtherance of these objectives the Committee at this meeting reaffirmed the ranges of money growth established in February of 4 to 7 percent for M1, 6 to 9 percent for M2, and 6 to 9-1/2 percent for M3 for the period from the fourth quarter of 1984 to the fourth quarter of 1985. The associated range for total domestic nonfinancial debt was retained at 9 to 12 percent. In reaffiming these ranges, the Committee recognized, with respect to M1, that the velocity of M1 for the year may decline, given the substantial drop in the first half. In that context, although growth in M1 was expected to slow from the first-half pace in the second half of the year, growth for the year as a whole above the range would be acceptable provided that inflationary pressures remain subdued. Growth of other aggregates in the upper part of their ranges would also be acceptable depending in part on velocity developments."
+  },
+  {
+   "label": "1985 Long-Run Alternative I",
+   "description": "Alternative I for 1985 monetary aggregate growth ranges, differing from current targets only with respect to M1 (upper limit raised to 8 percent); M2, M3, and debt ranges unchanged. Presented in paragraph (8).",
+   "policy_statement": "",
+   "proposed_directive": "Growth Ranges for 1985 Alt. I Ml: 4 to 8 M2: 6 to 9 M3: 6 to 9-1/2 Debt: 9 to 12"
+  },
+  {
+   "label": "1985 Long-Run Alternative II",
+   "description": "Alternative II for 1985 monetary aggregate growth ranges, suggesting a larger revision for M1 (5 to 9 percent) together with small increases in the upper limits of the M2 and debt ranges. Presented in paragraph (8).",
+   "policy_statement": "",
+   "proposed_directive": "Growth Ranges for 1985 Alt. II Ml: 5 to 9 M2: 6 to 9-1/2 M3: 6 to 9-1/2 Debt: 9 to 12-1/2"
+  },
+  {
+   "label": "1986 Directive Proposal for 1986 Ranges",
+   "description": "Proposed directive language for the tentative 1986 monetary and credit growth ranges, common across the 1986 long-run alternatives with blanks to be filled in. Presented in paragraph (28).",
+   "policy_statement": "",
+   "proposed_directive": "For 1986 the Committee agree on tentative ranges of monetary quarter of 1986, of ____ to ____ percent for M1, ____ to ____ percent for M2, and ____ to ____ percent for M3. The associated range for growth in total domestic nonfinancial debt was provisionally set at ____ to ____ percent for 1986. However, in establishing ranges for next year, the Comittee recognized that account would need to be taken of experience with institutional and depositor behavior in response to the completion of deposit rate deregulation early in the year."
+  },
+  {
+   "label": "1986 Long-Run Alternative I",
+   "description": "Alternative I for tentative 1986 monetary aggregate growth ranges, encompassing a 4 to 7 percent range for M1 (same as currently in place), unchanged M2 range, lower M3 upper limit, and lower debt range. Presented in paragraph (13).",
+   "policy_statement": "",
+   "proposed_directive": "Growth ranges for 1986 Alt. I M1: 4 to 7 M2: 6 to 9 M3: 6 to 9 Debt: 8 to 11"
+  },
+  {
+   "label": "1986 Long-Run Alternative II",
+   "description": "Alternative II for tentative 1986 monetary aggregate growth ranges, widening the M1 and M2 ranges to provide added flexibility in the face of uncertainties. Presented in paragraph (13).",
+   "policy_statement": "",
+   "proposed_directive": "Growth ranges for 1986 Alt. II M1: 4 to 8 M2: 6 to 9-1/2 M3: 6 to 9 Debt: 8-1/2 to 11-1/2"
+  },
+  {
+   "label": "1986 Long-Run Alternative III",
+   "description": "Alternative III for tentative 1986 monetary aggregate growth ranges, representing a stronger move in the direction of attaining reasonable price stability. Presented in paragraph (13).",
+   "policy_statement": "",
+   "proposed_directive": "Growth ranges for 1986 Alt. III M1: 3-1/2 to 6-1/2 M2: 5-1/2 to 8-1/2 M3: 5-1/2 to 8-1/2 Debt: 7-1/2 to 10-1/2"
+  },
+  {
+   "label": "Alternative A",
+   "description": "Near-term alternative contemplating an easing in money market conditions, with borrowing dropping to minimal levels of around $150-200 million or a modest reduction accompanied by a discount rate cut to 7 percent. M1 growth of 7 percent annual rate June-to-September; federal funds rate expected to decline toward 7 percent. Associated federal funds rate range: 5 to 9 percent.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to DECREASE SLIGHTLY the EXISTING degree of pressure on reserve positions. This action is expected to be consistent with growth in M1, M2, AND M3 at annual RATES of around ____, ____, AND ____ percent during the period from June TO SEPTEMBER. Somewhat lesser reserve restraint would be acceptable in the event of substantially slower growth of the monetary aggregates while somewhat greater restraint might be acceptable in the event of substantially higher growth. In either case such a change would be considered in the context of appraisals of the strength of the business expansion, progress against inflation, and conditions in domestic credit and foreign exchange markets. The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that pursuit of the monetary objectives and related reserve paths during the period before the next meeting is likely to be associated with a federal funds rate persistently outside a range of ____ TO ____ percent."
+  },
+  {
+   "label": "Alternative B",
+   "description": "Near-term alternative contemplating unchanged reserve and money market conditions, with adjustment plus seasonal borrowing at around $350 million. M1 growth of 5-1/2 percent annual rate June-to-September; federal funds rate generally trading in a 7-1/2 to 7-3/4 percent area. Associated federal funds rate range: 6 to 10 percent.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to maintain the EXISTING degree of pressure on reserve positions. This action is expected to be consistent with growth in M1, M2, AND M3 at annual RATES of around ____, ____, AND ____ percent during the period from June TO SEPTEMBER. Somewhat lesser reserve restraint would be acceptable in the event of substantially slower growth of the monetary aggregates while somewhat greater restraint might be acceptable in the event of substantially higher growth. In either case such a change would be considered in the context of appraisals of the strength of the business expansion, progress against inflation, and conditions in domestic credit and foreign exchange markets. The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that pursuit of the monetary objectives and related reserve paths during the period before the next meeting is likely to be associated with a federal funds rate persistently outside a range of ____ TO ____ percent."
+  },
+  {
+   "label": "Alternative C",
+   "description": "Near-term alternative contemplating a more marked slowing of money growth, with adjustment plus seasonal credit at the discount window expected to increase to around $600 million and nonborrowed reserve growth slowing to a one percent annual rate. M1 growth of 4 percent annual rate June-to-September; federal funds rate expected to rise to around 8-1/4 to 8-1/2 percent. Associated federal funds rate range: 7 to 11 percent.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to INCREASE SLIGHTLY the EXISTING degree of pressure on reserve positions. This action is expected to be consistent with growth in M1, M2, AND M3 at annual RATES of around ____, ____, AND ____ percent during the period from June TO SEPTEMBER. Somewhat lesser reserve restraint would (MIGHT) be acceptable in the event of substantially slower growth of the monetary aggregates while somewhat greater restraint might (WOULD) be acceptable in the event of substantially higher growth. In either case such a change would be considered in the context of appraisals of the strength of the business expansion, progress against inflation, and conditions in domestic credit and foreign exchange markets. The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that pursuit of the monetary objectives and related reserve paths during the period before the next meeting is likely to be associated with a federal funds rate persistently outside a range of ____ TO ____ percent."
+  }
+ ],
+ "alternatives_note": null,
+ "speeches": [
+  {
+   "idx": 1,
+   "speaker": "BOEHNE",
+   "speechid": "19850710_3945",
+   "text": "7 percent."
+  },
+  {
+   "idx": 2,
+   "speaker": "BOEHNE",
+   "speechid": "19850710_4043",
+   "text": "If we're going to take the heat of rebasing or upping the range, it seems to me we ought to go far enough to give us some breathing room. I wouldn't want to go six months and every week get hit on the head because we have gone over target."
+  },
+  {
+   "idx": 3,
+   "speaker": "BOEHNE",
+   "speechid": "19850710_4198",
+   "text": "Well, there have been an awful lot of double- digit months followed by zero months."
+  },
+  {
+   "idx": 4,
+   "speaker": "BOEHNE",
+   "speechid": "19850710_4881",
+   "text": "What date do you testify?"
+  },
+  {
+   "idx": 5,
+   "speaker": "BOEHNE",
+   "speechid": "19850710_4884",
+   "text": "The 19th?"
+  },
+  {
+   "idx": 6,
+   "speaker": "BOEHNE",
+   "speechid": "19850710_4901",
+   "text": "Is it the House side first or the Senate side?"
+  }
+ ],
+ "speeches_note": null,
+ "packet_sha256": "a036a99828210b8ef5f917c3b554ba47b0e5cc245752b9f52d7284c809dbede8"
+}

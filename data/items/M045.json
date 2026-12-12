@@ -1,0 +1,89 @@
+{
+ "item_id": "M045",
+ "phase": "main",
+ "order": 45,
+ "ymd": "19940816",
+ "stablespeaker": "STERN",
+ "era": "post1994",
+ "decisions": [
+  {
+   "id": "d001",
+   "adopted_direction": "tighter",
+   "type": "communication",
+   "communication_subtype": "economic_assessment",
+   "description": "Economic assessment: continuing strength in economic expansion and high levels of resource utilization cited as background for policy actions",
+   "adopted_policy_evidence": "These measures were taken against the background of evidence of continuing strength in the economic expansion and high levels of resource utilization. The actions are intended to keep inflationary pressures contained, and thereby foster sustainable economic growth."
+  },
+  {
+   "id": "d002",
+   "adopted_direction": "neutral",
+   "type": "communication",
+   "communication_subtype": "forward_guidance",
+   "description": "Forward guidance: actions expected to be sufficient, at least for a time, to meet the objective of sustained, noninflationary growth",
+   "adopted_policy_evidence": "But these actions are expected to be sufficient, at least for a time, to meet the objective of sustained, noninflationary growth."
+  },
+  {
+   "id": "d003",
+   "adopted_direction": "neutral",
+   "type": "communication",
+   "communication_subtype": "reaction_function",
+   "description": "Reaction function: Federal Reserve will continue to monitor economic and financial developments to gauge the appropriate stance of policy",
+   "adopted_policy_evidence": "The Federal Reserve will continue to monitor economic and financial developments to gauge the appropriate stance of policy."
+  },
+  {
+   "id": "d004",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Symmetric directive: slightly greater or slightly lesser reserve restraint acceptable in the intermeeting period",
+   "adopted_policy_evidence": "slightly greater reserve restraint or slightly lesser reserve restraint would be acceptable in the intermeeting period"
+  },
+  {
+   "id": "d005",
+   "adopted_direction": "tighter",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Discount rate increased from 3-1/2 percent to 4 percent, effective immediately",
+   "adopted_policy_evidence": "The Board of Governors approved an increase in the discount rate from 3 1/2 percent to 4 percent, effective immediately."
+  },
+  {
+   "id": "d006",
+   "adopted_direction": "tighter",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "FOMC agreed that the discount rate increase would be allowed to show through completely into interest rates in reserve markets, increasing the degree of pressure on reserve positions",
+   "adopted_policy_evidence": "The Federal Open Market Committee agreed that this increase would be allowed to show through completely into interest rates in reserve markets."
+  }
+ ],
+ "alternatives": [
+  {
+   "label": "Alternative B",
+   "description": "Maintain existing degree of pressure on reserve positions; federal funds rate unchanged at 4-1/4 percent; borrowing allowance retained at $450 million. Described in paragraphs 6 and 8–9 as the no-change option.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to DECREASE SOMEWHAT/ maintain/INCREASE SOMEWHAT the existing degree of pressure on reserve positions. In the context of the Committee's long-run objectives for price stability and sustainable economic growth, and giving careful consideration to economic, financial, and monetary developments, slightly (SOMEWHAT) greater reserve restraint would/ MIGHT or slightly (SOMEWHAT) lesser reserve restraint WOULD/might be acceptable in the intermeeting period. The contemplated reserve conditions are expected to be consistent with modest growth in M2 and M3 over coming months."
+  },
+  {
+   "label": "Alternative C",
+   "description": "Increase federal funds rate by 25 basis points to 4-1/2 percent; initial borrowing allowance raised to $475 million. Described in paragraphs 6 and 11 as a modest tightening of reserve conditions.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to DECREASE SOMEWHAT/ maintain/INCREASE SOMEWHAT the existing degree of pressure on reserve positions. In the context of the Committee's long-run objectives for price stability and sustainable economic growth, and giving careful consideration to economic, financial, and monetary developments, slightly (SOMEWHAT) greater reserve restraint would/ MIGHT or slightly (SOMEWHAT) lesser reserve restraint WOULD/might be acceptable in the intermeeting period. The contemplated reserve conditions are expected to be consistent with modest growth in M2 and M3 over coming months."
+  },
+  {
+   "label": "Alternative D",
+   "description": "Increase federal funds rate by 50 basis points to 4-3/4 percent; either through an increase in the initial borrowing allowance to $500 million or a hike in the discount rate to 4 percent with unchanged adjustment plus seasonal borrowing. Described in paragraphs 6 and 12 as a more forceful tightening of reserve conditions.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to DECREASE SOMEWHAT/ maintain/INCREASE SOMEWHAT the existing degree of pressure on reserve positions. In the context of the Committee's long-run objectives for price stability and sustainable economic growth, and giving careful consideration to economic, financial, and monetary developments, slightly (SOMEWHAT) greater reserve restraint would/ MIGHT or slightly (SOMEWHAT) lesser reserve restraint WOULD/might be acceptable in the intermeeting period. The contemplated reserve conditions are expected to be consistent with modest growth in M2 and M3 over coming months."
+  }
+ ],
+ "alternatives_note": null,
+ "speeches": [
+  {
+   "idx": 1,
+   "speaker": "STERN",
+   "speechid": "19940816_2108",
+   "text": "I certainly support the recommendation and, as several people have already commented, I think the statement and any other discussion that occurs in the next weeks are very important. The facts of the matter are that we don't know what is going to come down the road, and if and when we may have to move next. I think we ought to make that clear to the markets, and I believe the statement does a pretty good job of that--that this is not a permanent position."
+  }
+ ],
+ "speeches_note": null,
+ "packet_sha256": "3ff4402c93597d96cac39cee5ec4c3920749649d10a2ce90c5d9100c768ee552"
+}

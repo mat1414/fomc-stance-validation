@@ -1,0 +1,115 @@
+{
+ "item_id": "M016",
+ "phase": "main",
+ "order": 16,
+ "ymd": "19921117",
+ "stablespeaker": "LAWRENCE LINDSEY",
+ "era": "pre1994",
+ "decisions": [
+  {
+   "id": "d001",
+   "adopted_direction": "easier",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Asymmetric intermeeting directive bias: slightly greater reserve restraint might be acceptable, slightly lesser reserve restraint would be acceptable",
+   "adopted_policy_evidence": "slightly greater reserve restraint might or slightly lesser reserve restraint would be acceptable in the intermeeting period"
+  },
+  {
+   "id": "d005",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Short-run M2 operating path: growth of about 3-1/2 percent at annual rate, September through December 1992",
+   "adopted_policy_evidence": "growth of M2 and M3 over the period from September through December at annual rates of about 3-1/2 and 1 percent, respectively"
+  },
+  {
+   "id": "d006",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Short-run M3 operating path: growth of about 1 percent at annual rate, September through December 1992",
+   "adopted_policy_evidence": "growth of M2 and M3 over the period from September through December at annual rates of about 3-1/2 and 1 percent, respectively"
+  },
+  {
+   "id": "d010",
+   "adopted_direction": "neutral",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Maintain existing degree of pressure on reserve positions; borrowing assumption of $75 million; funds rate centered at 3 percent",
+   "adopted_policy_evidence": "the Committee seeks to maintain the existing degree of pressure on reserve positions"
+  }
+ ],
+ "alternatives": [
+  {
+   "label": "Alternative A",
+   "description": "Short-run policy alternative calling for ease; expected federal funds rate trimmed to 2-1/2 percent, effected by lowering the discount rate by 1/2 percentage point while retaining the borrowing assumption at $75 million (or technically by reducing the borrowing assumption $25 million with an unchanged discount rate).",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to EASE SOMEWHAT the existing degree of pressure on reserve positions. In the context of the Committee's long-run objectives for price stability and sustainable economic growth, and giving careful consideration to economic, financial, and monetary developments, slightly (SOMEWHAT) greater reserve restraint might (WOULD) or slightly (SOMEWHAT) lesser reserve restraint (MIGHT) would be acceptable in the intermeeting period."
+  },
+  {
+   "label": "Alternative B",
+   "description": "Short-run policy alternative calling for no change; trading range for the federal funds rate remains centered at 3 percent, with an initial assumption for adjustment plus seasonal borrowing of $75 million.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to maintain the existing degree of pressure on reserve positions. In the context of the Committee's long-run objectives for price stability and sustainable economic growth, and giving careful consideration to economic, financial, and monetary developments, slightly (SOMEWHAT) greater reserve restraint might (WOULD) or slightly (SOMEWHAT) lesser reserve restraint (MIGHT) would be acceptable in the intermeeting period."
+  },
+  {
+   "label": "Alternative I (Long-Run Ranges)",
+   "description": "Long-run ranges alternative for 1993: reaffirms the current provisional ranges announced last July; the lower ends of these ranges are above the staff forecasts for broad money growth. Directive language provided for reaffirmation.",
+   "policy_statement": "",
+   "proposed_directive": "At this meeting the Committee voted to reaffirm the tentative ranges for 1993 that it had set at the June 30-July 1 meeting; the 1993 ranges are the same as those for 1992 and cover the period from the fourth quarter of 1992 to the fourth quarter of 1993. \"The behavior of the monetary aggregates will continue to be evaluated in the light of progress toward price level stability, movements in their velocities, and developments in the economy and financial markets.\""
+  },
+  {
+   "label": "Alternative II (Long-Run Ranges)",
+   "description": "Long-run ranges alternative for 1993: lowers the tentative ranges by 1 percentage point for M2 and M3 relative to Alternative I, encompassing the staff forecasts for these aggregates; the debt range is left unchanged. Directive language provided for lowering the ranges.",
+   "policy_statement": "",
+   "proposed_directive": "\"In light of additional information suggesting significant uptrends in the velocities of broad money measures, the Committee voted at this meeting to lower the tentative ranges initially set at the June 30-July 1 meeting to growth rates of ____ to ____ percent for M2 and ____ to ____ percent for M3, measured from the fourth quarter of 1992 to the fourth quarter of 1993. The Committee retained the tentative monitoring range of 4-1/2 to 8-1/2 percent for growth in total domestic nonfinancial debt in 1993. \"The behavior of the monetary aggregates will continue to be evaluated in the light of progress toward price level stability, movements in their velocities, and developments in the economy and financial markets.\""
+  },
+  {
+   "label": "Directive Sub-Option (a): September-to-December",
+   "description": "One of two alternative formulations for the last sentence of the operational paragraph; follows the usual practice of retaining the current mid-quarter approach of updating the Committee's expectations for the quarter (September through December).",
+   "policy_statement": "",
+   "proposed_directive": "The contemplated reserve conditions are expected to be consistent with growth of M2 and M3 over the period from September through December at annual rates of about ____ AND ____ {DEL: 2 and 1] percent, respectively."
+  },
+  {
+   "label": "Directive Sub-Option (b): October-to-March",
+   "description": "One of two alternative formulations for the last sentence of the operational paragraph; extends the money projections through March 1993 rather than using the mid-quarter September-to-December period.",
+   "policy_statement": "",
+   "proposed_directive": "The contemplated reserve conditions are expected to be consistent with growth of M2 and M3 over the period from October through March at annual rates of about ____ AND ____ [DEL: 2 and 1] percent, respectively."
+  }
+ ],
+ "alternatives_note": null,
+ "speeches": [
+  {
+   "idx": 1,
+   "speaker": "LAWRENCE LINDSEY",
+   "speechid": "19921117_2351",
+   "text": "I'd like to start with the interest rate issue. I wasn't going to originally, but I was interested in Bill McDonough's comments and I don't mean to dispute them. The entire yield curve bottomed out on the day of the last FOMC meeting. Since then three- month bill rates are up 30 basis points; one-year rates are up 51 points; three-year rates are up 73 points; five-year rates are up 65 basis points; and ten-year rates are up 56 basis points. The headline in The Wall Street Journal, Section C, on October 7th said: Treasury prices fall sharply on failure of Fed to cut rates and worries about new supply.\" On October 8th the headline was: \"Treasury prices plunge on continued failure of Fed to ease, hedging of unsold corporates.\" Then we got a little rally on the 8th and the headline on the 9th was: Bond prices finished higher on stronger dollar and renewed hopes for Fed interest rate cut.\" Then October 13th, that fine weekend that we all remember, started with Friday's headline about your talk in Virginia, Mr. Chairman: \"Treasuries climb as Greenspan leaves door open for pre-auction easing.\" On the 15th it said: Treasuries are mixed amid disappointment over economic reports and lack of Fed move.\" Now, as a Republican, I'd love to blame it all on Bill Clinton, but I can't. I have five headlines that tell me the opposite. Now, maybe they don't know what they're talking about but--"
+  },
+  {
+   "idx": 2,
+   "speaker": "LAWRENCE LINDSEY",
+   "speechid": "19921117_2383",
+   "text": "Media bias in this case, okay. My first thought is about the direction of what the market is expecting. I will give a copy of the articles to those who want them. My mind was on headlines. So, Mr. Chairman, when you were making your proposal, I jotted down a few headlines [that might be used] if we were to cut the ranges and not cut the fed funds rate. I started first thinking about John Berry's piece--I don't know where he got it--about \"The Fed gives Clinton the green light.\" Well, since The Washington Post is always right, they would have to change it to \"Fed changes signal from green to red.\" For the Daily News, in honor of New York, I had a more provocative headline--I don't think Mort Zuckerman's ownership will change things--\"Fed gives Clinton the finger.\" Then, in Section C of The Wall Street Journal the headline of these stories would be \"Fed changes range to match policy miss\" and the first sentence would be Having failed to achieve its monetary policy targets during a recession year, the Federal Reserve today announced that it would change its targets rather than change its policy.\" I could imagine how the rest of the story would go. I am very persuaded that the right thing to do here is to send the right long-term signal and send the right short-term signal as well. The story I would like to see is the green light. We should accommodate what the Administration wants to do and that is to give the economy a kick to get going. But that should be followed with but we will not let it get out of hand.\" And that is exactly what a cut in the funds rate coupled with a cut in the target range signals. The final issue is whether to do it now or in February. I hear the comments about it being less politically risky to do it in February when Congress is back. Frankly, that doesn't make a lot of sense to me. If we were to announce a cut in the target range in February just after President Clinton has made his speech to Congress or perhaps just after one of the houses of Congress has passed a fiscal stimulus package, I think The Washington Post might even pick up the Daily News headline. I think it would be that provocative. So, if we're going to do anything, I would do it now. What I would do is give the markets the right long-term signal and coat it with a little sugar to give the Administration the right short-term signal."
+  },
+  {
+   "idx": 3,
+   "speaker": "LAWRENCE LINDSEY",
+   "speechid": "19921117_2440",
+   "text": "I'm for a cut in the range."
+  },
+  {
+   "idx": 4,
+   "speaker": "LAWRENCE LINDSEY",
+   "speechid": "19921117_2443",
+   "text": "I'm willing to be persuaded either way."
+  },
+  {
+   "idx": 5,
+   "speaker": "LAWRENCE LINDSEY",
+   "speechid": "19921117_3506",
+   "text": "Mr. Chairman, I think there are two issues here. One is the deliberative process and the other is timeliness. I think the deliberative process has to be preserved at all cost because otherwise there's just no way we're going to come to a candid decision. Looking at other situations, I think the public mood is that people like timeliness of information. For example, the Bundesbank holds a public hearing right after their meeting. Or when a Congressman comes to meet the President in the Oval Office or the Cabinet Room, the press is there at the very start and everyone is sitting around joking. The press leaves; they do their deliberations; and then afterwards they hold a press conference. That way the public has the sense that they have timely information on what was decided but the deliberative process isn't compromised. So, in reaching our decision right now maybe we have a problem in that we're providing no deliberativeness and no timeliness. We are somewhat subject to criticism on timeliness because our decision \"dribbles out\" and creates the appearance that there are unfair advantages. Maybe what we should do is move to the timeliness option."
+  }
+ ],
+ "speeches_note": null,
+ "packet_sha256": "e1193c6f74717f666f934fe1b95dcd433699abddda7efd87d5a4c262a4699b03"
+}

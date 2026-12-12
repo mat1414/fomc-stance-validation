@@ -1,0 +1,77 @@
+{
+ "item_id": "M072",
+ "phase": "main",
+ "order": 72,
+ "ymd": "19930518",
+ "stablespeaker": "MCDONOUGH",
+ "era": "pre1994",
+ "decisions": [
+  {
+   "id": "d004",
+   "adopted_direction": "tighter",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Asymmetric intermeeting directive bias: slightly greater reserve restraint would, or slightly lesser reserve restraint might, be acceptable",
+   "adopted_policy_evidence": "slightly greater reserve restraint would or slightly lesser reserve restraint might be acceptable in the intermeeting period"
+  },
+  {
+   "id": "d005",
+   "adopted_direction": "easier",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Operating instruction: reserve conditions expected to be consistent with appreciable growth in broader monetary aggregates over Q2",
+   "adopted_policy_evidence": "The contemplated reserve conditions are expected to be consistent with appreciable growth in the broader monetary aggregates over the second quarter"
+  },
+  {
+   "id": "d006",
+   "adopted_direction": "neutral",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Maintain existing degree of pressure on reserve positions (funds rate ~3%, borrowing allowance ~$100 million)",
+   "adopted_policy_evidence": "the Committee seeks to maintain the existing degree of pressure on reserve positions"
+  }
+ ],
+ "alternatives": [
+  {
+   "label": "Alternative A",
+   "description": "Federal funds rate reduced to 2-1/2 percent, achieved either by lowering the initial borrowing allowance by $25 million or by reducing the discount rate 1/2 percentage point while leaving the allowance unchanged at $100 million.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to DECREASE SOMEWHAT the existing degree of pressure on reserve positions. In the context of the Committee's long-run objectives for price stability and sustainable economic growth, and giving careful consideration to economic, financial, and monetary developments, slightly (SOMEWHAT) greater reserve restraint (WOULD/MIGHT) or slightly (SOMEWHAT) lesser reserve restraint would (MIGHT) be acceptable in the intermeeting period. The contemplated reserve conditions are expected to be consistent with APPRECIABLE [DEL: a resumption of moderate] growth in the broader monetary aggregates over the second quarter."
+  },
+  {
+   "label": "Alternative B",
+   "description": "Federal funds rate continues to trade around 3 percent, with the allowance for adjustment and seasonal borrowing initially maintained at its current level of $100 million. Status quo / no change in policy stance.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to maintain the existing degree of pressure on reserve positions. In the context of the Committee's long-run objectives for price stability and sustainable economic growth, and giving careful consideration to economic, financial, and monetary developments, slightly (SOMEWHAT) greater reserve restraint (WOULD/MIGHT) or slightly (SOMEWHAT) lesser reserve restraint would (MIGHT) be acceptable in the intermeeting period. The contemplated reserve conditions are expected to be consistent with APPRECIABLE [DEL: a resumption of moderate] growth in the broader monetary aggregates over the second quarter."
+  },
+  {
+   "label": "Alternative C",
+   "description": "Federal funds rate raised to trade in the neighborhood of 3-1/2 percent, in association with an initial borrowing allowance of $125 million.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to INCREASE SOMEWHAT the existing degree of pressure on reserve positions. In the context of the Committee's long-run objectives for price stability and sustainable economic growth, and giving careful consideration to economic, financial, and monetary developments, slightly (SOMEWHAT) greater reserve restraint (WOULD/MIGHT) or slightly (SOMEWHAT) lesser reserve restraint would (MIGHT) be acceptable in the intermeeting period. The contemplated reserve conditions are expected to be consistent with APPRECIABLE [DEL: a resumption of moderate] growth in the broader monetary aggregates over the second quarter."
+  }
+ ],
+ "alternatives_note": null,
+ "speeches": [
+  {
+   "idx": 1,
+   "speaker": "MCDONOUGH",
+   "speechid": "19930518_2645",
+   "text": "I think people would be so busy trying to figure out what we'd done that I doubt the funds rate would move. I think it would just enormously confuse people."
+  },
+  {
+   "idx": 2,
+   "speaker": "MCDONOUGH",
+   "speechid": "19930518_2653",
+   "text": "Our intervention today was a two-day System repo of $3-1/2 billion."
+  },
+  {
+   "idx": 3,
+   "speaker": "MCDONOUGH",
+   "speechid": "19930518_2656",
+   "text": "The law of supply and demand doesn't get changed at all by $200 million. So it would be only the signalling effect, and the signalling effect would be to confuse."
+  }
+ ],
+ "speeches_note": null,
+ "packet_sha256": "1c5643884d383b9eddb3d4c007bdfa1835ff4803282c510c6767fd311a67349c"
+}

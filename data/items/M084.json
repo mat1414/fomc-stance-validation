@@ -1,0 +1,63 @@
+{
+ "item_id": "M084",
+ "phase": "main",
+ "order": 84,
+ "ymd": "20020507",
+ "stablespeaker": "STERN",
+ "era": "post1994",
+ "decisions": [
+  {
+   "id": "d001",
+   "adopted_direction": "neutral",
+   "type": "communication",
+   "communication_subtype": "economic_assessment",
+   "description": "Economic assessment: economic activity receiving considerable upward impetus from inventory swing, but degree of strengthening in final demand over coming quarters remains uncertain; monetary policy stance currently accommodative; risks balanced with respect to both price stability and sustainable growth",
+   "adopted_policy_evidence": "economic activity has been receiving considerable upward impetus from a marked swing in inventory investment. Nonetheless, the degree of the strengthening in final demand over coming quarters, an essential element in sustained economic expansion, is still uncertain. In these circumstances, although the stance of monetary policy is currently accommodative, the Committee believes that, for the foreseeable future, against the background of its long run goals of price stability and sustainable economic growth and of the information currently available, the risks are balanced with respect to the prospects for both goals."
+  },
+  {
+   "id": "d002",
+   "adopted_direction": "neutral",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Hold federal funds rate target unchanged at 1-3/4 percent",
+   "adopted_policy_evidence": "decided today to keep its target for the federal funds rate unchanged at 1 3/4 percent"
+  }
+ ],
+ "alternatives": [
+  {
+   "label": "Alternative 1: Unchanged Rate with Balanced Risks",
+   "description": "Maintain federal funds rate at 1-3/4 percent with a balance-of-risks statement indicating risks are balanced. Discussed in paragraphs (8)-(9) as the baseline/staff-assumed option. Matches market expectations and would likely have little effect on financial markets.",
+   "policy_statement": "",
+   "proposed_directive": "The Federal Open Market Committee seeks monetary and financial conditions that will foster price stability and promote sustainable growth in output. To further its long-run objectives, the Committee in the immediate future seeks conditions in reserve markets consistent with maintaining the federal funds rate at an average of around 1-3/4 percent. Against the background of its long-run goals of price stability and sustainable economic growth and of the information currently available, the Committee believes that the risks are balanced with respect to prospects for both goals in the foreseeable future."
+  },
+  {
+   "label": "Alternative 2: Unchanged Rate with Risks Weighted Toward Economic Weakness",
+   "description": "Maintain federal funds rate at 1-3/4 percent with a balance-of-risks statement indicating risks are weighted toward economic weakness. Discussed in paragraph (10) as appropriate if the Committee sees greater downside risks to growth than the staff forecast, including concerns about weak investment recovery, consumer sentiment, and possible deflation risk. Would surprise market participants and likely push back expectations for tightening.",
+   "policy_statement": "",
+   "proposed_directive": "The Federal Open Market Committee seeks monetary and financial conditions that will foster price stability and promote sustainable growth in output. To further its long-run objectives, the Committee in the immediate future seeks conditions in reserve markets consistent with maintaining the federal funds rate at an average of around 1-3/4 percent. Against the background of its long-run goals of price stability and sustainable economic growth and of the information currently available, the Committee believes that the risks are balanced with respect to prospects for both goals [ARE WEIGHTED MAINLY TOWARD CONDITIONS THAT MAY GENERATE ECONOMIC WEAKNESS] in the foreseeable future."
+  },
+  {
+   "label": "Alternative 3: Unchanged Rate with Risks Weighted Toward Heightened Inflation Pressures",
+   "description": "Maintain federal funds rate at 1-3/4 percent with a balance-of-risks statement indicating risks are weighted toward heightened inflation pressures. Discussed in paragraph (11) as appropriate if the Committee believes aggregate demand will be stronger than in the staff forecast and economic slack will erode fairly soon. Would lead investors to move up the timing of anticipated tightening, causing interest rates to rise especially at shorter maturities.",
+   "policy_statement": "",
+   "proposed_directive": "The Federal Open Market Committee seeks monetary and financial conditions that will foster price stability and promote sustainable growth in output. To further its long-run objectives, the Committee in the immediate future seeks conditions in reserve markets consistent with maintaining the federal funds rate at an average of around 1-3/4 percent. Against the background of its long-run goals of price stability and sustainable economic growth and of the information currently available, the Committee believes that the risks are balanced with respect to prospects for both goals [ARE WEIGHTED MAINLY TOWARD CONDITIONS THAT MAY GENERATE HEIGHTENED INFLATION PRESSURES] in the foreseeable future."
+  },
+  {
+   "label": "Alternative 4: 25 Basis Point Increase with Risks Weighted Toward Heightened Inflation Pressures",
+   "description": "Increase federal funds rate by 25 basis points with a balance-of-risks statement indicating risks are weighted toward heightened inflation pressures. Discussed in paragraphs (12)-(13) as appropriate if the Committee views aggregate demand as likely to be more robust than in the staff forecast and believes the time has come to begin moving toward a more neutral stance. Would catch market participants off guard and could have substantial effects on asset prices.",
+   "policy_statement": "",
+   "proposed_directive": "The Federal Open Market Committee seeks monetary and financial conditions that will foster price stability and promote sustainable growth in output. To further its long-run objectives, the Committee in the immediate future seeks conditions in reserve markets consistent with INCREASING the federal funds rate TO an average of around 2 percent. Against the background of its long-run goals of price stability and sustainable economic growth and of the information currently available, the Committee believes that the risks are balanced with respect to prospects for both goals [ARE WEIGHTED MAINLY TOWARD CONDITIONS THAT MAY GENERATE HEIGHTENED INFLATION PRESSURES] in the foreseeable future."
+  }
+ ],
+ "alternatives_note": null,
+ "speeches": [
+  {
+   "idx": 1,
+   "speaker": "STERN",
+   "speechid": "20020507_1926",
+   "text": "I agree also."
+  }
+ ],
+ "speeches_note": null,
+ "packet_sha256": "90c3aafd821406f26346c140a559471ebb1e2867f96625b278d008db5e854d03"
+}

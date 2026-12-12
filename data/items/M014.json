@@ -1,0 +1,105 @@
+{
+ "item_id": "M014",
+ "phase": "main",
+ "order": 14,
+ "ymd": "19901002",
+ "stablespeaker": "FORRESTAL",
+ "era": "pre1994",
+ "decisions": [
+  {
+   "id": "d004",
+   "adopted_direction": "easier",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Intermeeting asymmetric directive bias: slightly greater restraint might be acceptable, somewhat lesser restraint would be acceptable",
+   "adopted_policy_evidence": "slightly greater reserve restraint might or somewhat lesser reserve restraint would be acceptable in the intermeeting period"
+  },
+  {
+   "id": "d007",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Short-run M2 operating target: growth of approximately 4 percent at annual rate, September through December 1990",
+   "adopted_policy_evidence": "growth of M2 and M3 over the period from September through December at annual rates of about 4 and 2 percent respectively"
+  },
+  {
+   "id": "d008",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Short-run M3 operating target: growth of approximately 2 percent at annual rate, September through December 1990",
+   "adopted_policy_evidence": "growth of M2 and M3 over the period from September through December at annual rates of about 4 and 2 percent respectively"
+  },
+  {
+   "id": "d010",
+   "adopted_direction": "neutral",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Federal funds rate consultation range: 6 to 10 percent",
+   "adopted_policy_evidence": "federal funds rate persistently outside a range of 6 to 10 percent"
+  },
+  {
+   "id": "d011",
+   "adopted_direction": "neutral",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Maintain existing degree of pressure on reserve positions; asymmetric bias toward lesser restraint",
+   "adopted_policy_evidence": "the Committee seeks to maintain the existing degree of pressure on reserve positions"
+  }
+ ],
+ "alternatives": [
+  {
+   "label": "Alternative A",
+   "description": "Decrease somewhat the existing degree of pressure on reserve positions; federal funds to trade around 7-1/2 percent; initial borrowing specification of $400 million. Associated federal funds rate range 5-1/2 to 9-1/2 percent; M2 growth September to December at 5-1/2 percent, M3 at 2-1/2 percent.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to DECREASE SOMEWHAT the existing degree of pressure on reserve positions. Taking account of progress toward price stability, the strength of the business expansion, the behavior of the monetary aggregates, and developments in foreign exchange and domestic financial markets, slightly (SOMEWHAT) greater reserve restraint (WOULD) might or (SLIGHTLY) somewhat lesser reserve restraint would (MIGHT) be acceptable in the intermeeting period. The contemplated reserve conditions are expected to be consistent with growth of M2 and M3 over the period from September THROUGH DECEMBER at annual rates of about 5-1/2 AND 2-1/2 percent respectively. The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that reserve conditions during the period before the next meeting are likely to be associated with a federal funds rate persistently outside a range of 5-1/2 TO 9-1/2 percent."
+  },
+  {
+   "label": "Alternative B",
+   "description": "Maintain the existing degree of pressure on reserve positions; federal funds to continue to trade around 8 percent; initial borrowing specification of $450 million, likely reduced another $50 to $100 million over the intermeeting period. Associated federal funds rate range 6 to 10 percent; M2 growth September to December at 4 percent, M3 at 2 percent.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to maintain the existing degree of pressure on reserve positions. Taking account of progress toward price stability, the strength of the business expansion, the behavior of the monetary aggregates, and developments in foreign exchange and domestic financial markets, slightly (SOMEWHAT) greater reserve restraint (WOULD) might or (SLIGHTLY) somewhat lesser reserve restraint would (MIGHT) be acceptable in the intermeeting period. The contemplated reserve conditions are expected to be consistent with growth of M2 and M3 over the period from September THROUGH DECEMBER at annual rates of about 4 AND 2 percent respectively. The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that reserve conditions during the period before the next meeting are likely to be associated with a federal funds rate persistently outside a range of 6 TO 10 percent."
+  },
+  {
+   "label": "Alternative C",
+   "description": "Increase somewhat the existing degree of pressure on reserve positions; federal funds to trade around 8-1/2 percent; initial borrowing specification of $500 million. Associated federal funds rate range 6-1/2 to 10-1/2 percent; M2 growth September to December at 2-1/2 percent, M3 at 1-1/2 percent.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to INCREASE SOMEWHAT the existing degree of pressure on reserve positions. Taking account of progress toward price stability, the strength of the business expansion, the behavior of the monetary aggregates, and developments in foreign exchange and domestic financial markets, slightly (SOMEWHAT) greater reserve restraint (WOULD) might or (SLIGHTLY) somewhat lesser reserve restraint would (MIGHT) be acceptable in the intermeeting period. The contemplated reserve conditions are expected to be consistent with growth of M2 and M3 over the period from September THROUGH DECEMBER at annual rates of about 2-1/2 AND 1-1/2 percent respectively. The Chairman may call for Committee consultation if it appears to the Manager for Domestic Operations that reserve conditions during the period before the next meeting are likely to be associated with a federal funds rate persistently outside a range of 6-1/2 TO 10-1/2 percent."
+  }
+ ],
+ "alternatives_note": null,
+ "speeches": [
+  {
+   "idx": 1,
+   "speaker": "FORRESTAL",
+   "speechid": "19901002_2586",
+   "text": "Don, you may have said this, but I missed it if you did. If we did alternative A in one step, 50 basis points, what do you think would happen to long-term rates?"
+  },
+  {
+   "idx": 2,
+   "speaker": "FORRESTAL",
+   "speechid": "19901002_3288",
+   "text": "Oh, I was going to ask a question. I don't want to prolong this either so I'll quickly ask the question and then make my comments. Suppose they don't pass the budget resolution, when do we face sequestration?"
+  },
+  {
+   "idx": 3,
+   "speaker": "FORRESTAL",
+   "speechid": "19901002_3298",
+   "text": "Tuesday morning. If we face sequestration and it's real and they don't change it, then the contractionary force in the economy is even greater."
+  },
+  {
+   "idx": 4,
+   "speaker": "FORRESTAL",
+   "speechid": "19901002_3306",
+   "text": "I don't know; that's a judgment call. My point is that I think we need to be prepared for that contingency."
+  },
+  {
+   "idx": 5,
+   "speaker": "FORRESTAL",
+   "speechid": "19901002_3315",
+   "text": "Well, if you want to get the [policy] discussion going, let me say that I agree with your prescription. As I said at the meeting last time, I think that there is greater weakness in the economy than the forecast suggests. And I think that weakness was already present at mid-summer before the Iraqi invasion of Kuwait. So, I think it would have been appropriate to ease at that time, and I think the argument for easing at this point is even greater. In the interest of time, I won't go into the whole litany of reasons why I think that. Suffice it to say that I have two points. I think that we have established a great deal of credibility. We can continue to use that credibility, but I think it's time to use it and to exercise leadership. And I think that'll be understood. The thing that appeals to me about the 25 basis point move is that we can test the market a little as well and see what the reaction is before we move to the second step. If we had a sharp drop in the dollar or a runup on the long end of the maturity spectrum, we'd know that. So, I agree with what you're prescribing."
+  }
+ ],
+ "speeches_note": null,
+ "packet_sha256": "37d828cc5b291b31afe39611d54a75e5f56eb1846882122fc0bb8858b497e510"
+}

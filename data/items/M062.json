@@ -1,0 +1,185 @@
+{
+ "item_id": "M062",
+ "phase": "main",
+ "order": 62,
+ "ymd": "20170315",
+ "stablespeaker": "EVANS",
+ "era": "post1994",
+ "decisions": [
+  {
+   "id": "d001",
+   "adopted_direction": "tighter",
+   "type": "communication",
+   "communication_subtype": "economic_assessment",
+   "description": "Economic assessment: labor market continued to strengthen, moderate economic expansion, business fixed investment firmed, inflation moved close to 2 percent objective with core still somewhat below, market-based inflation compensation low, near-term risks roughly balanced",
+   "adopted_policy_evidence": "Inflation has increased in recent quarters, moving close to the Committee's 2 percent longer-run objective; excluding energy and food prices, inflation was little changed and continued to run somewhat below 2 percent. Market-based measures of inflation compensation remain low; survey-based measures of longer-term inflation expectations are little changed, on balance. Near-term risks to the economic outlook appear roughly balanced."
+  },
+  {
+   "id": "d002",
+   "adopted_direction": "easier",
+   "type": "communication",
+   "communication_subtype": "forward_guidance",
+   "description": "Forward guidance on federal funds rate path: gradual increases warranted; rate likely to remain below longer-run levels for some time; actual path depends on incoming data",
+   "adopted_policy_evidence": "The Committee expects that economic conditions will evolve in a manner that will warrant gradual increases in the federal funds rate; the federal funds rate is likely to remain, for some time, below levels that are expected to prevail in the longer run. However, the actual path of the federal funds rate will depend on the economic outlook as informed by incoming data."
+  },
+  {
+   "id": "d003",
+   "adopted_direction": "neutral",
+   "type": "communication",
+   "communication_subtype": "reaction_function",
+   "description": "Reaction function: assess wide range of information including labor market, inflation pressures and expectations, financial and international developments; carefully monitor actual and expected inflation relative to symmetric inflation goal; stance remains accommodative supporting further labor market strengthening and sustained return to 2 percent inflation",
+   "adopted_policy_evidence": "In determining the timing and size of future adjustments to the target range for the federal funds rate, the Committee will assess realized and expected economic conditions relative to its objectives of maximum employment and 2 percent inflation. This assessment will take into account a wide range of information, including measures of labor market conditions, indicators of inflation pressures and inflation expectations, and readings on financial and international developments. The Committee will carefully monitor actual and expected inflation developments relative to its symmetric inflation goal."
+  },
+  {
+   "id": "d004",
+   "adopted_direction": "easier",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Continue rolling over maturing Treasury securities at auction and reinvesting principal payments on agency debt and agency MBS in agency MBS; maintain existing balance-sheet reinvestment policy until normalization is well under way",
+   "adopted_policy_evidence": "The Committee is maintaining its existing policy of reinvesting principal payments from its holdings of agency debt and agency mortgage-backed securities in agency mortgage-backed securities and of rolling over maturing Treasury securities at auction, and it anticipates doing so until normalization of the level of the federal funds rate is well under way."
+  },
+  {
+   "id": "d005",
+   "adopted_direction": "tighter",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Raise federal funds rate target range to 3/4 to 1 percent",
+   "adopted_policy_evidence": "the Committee decided to raise the target range for the federal funds rate to 3/4 to 1 percent"
+  },
+  {
+   "id": "d006",
+   "adopted_direction": "tighter",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Raise interest rate on required and excess reserve balances to 1 percent and raise primary credit rate (discount rate) to 1-1/2 percent, effective March 16, 2017",
+   "adopted_policy_evidence": "the Board of Governors voted unanimously to raise the interest rates on required and excess reserve balances ¼ percentage point, to 1 percent, effective March 16, 2017. The Board of Governors also voted unanimously to approve a ¼ percentage point increase in the primary credit rate (discount rate) to 1½ percent, effective March 16, 2017."
+  }
+ ],
+ "alternatives": [
+  {
+   "label": "Alternative A",
+   "description": "Hold target range at 1/2 to 3/4 percent; intended for consideration if the February employment report shows labor market developed broadly in line with expectations or strengthened more than expected. Characterizes labor market as having \"strengthened somewhat in recent months,\" attributes inflation rise largely to temporary energy price effects, retains \"only gradual increases\" language, and uses \"symmetric\" inflation goal language. Shares Implementation Note with Alternative B′.",
+   "policy_statement": "1. Information received since the Federal Open Market Committee met in {February} indicates that the labor market strengthened somewhat in recent months and that economic activity has continued to expand at a moderate pace. Job gains have remained solid; however, the unemployment rate and other indicators of labor utilization have changed little, on balance, and wage pressures have remained subdued. Household spending has continued to rise moderately while business fixed investment has risen modestly. Although inflation increased in recent months, moving toward the Committee's 2 percent longer-run objective, the rise largely reflected the temporary effects of recent increases in energy prices. Market-based measures of inflation compensation remain low; survey-based measures of longer-term inflation expectations are little changed, on balance. 2. Consistent with its statutory mandate, the Committee seeks to foster maximum employment and price stability. The Committee expects that, with gradual adjustments in the stance of monetary policy, economic activity will expand at a moderate pace, labor market conditions will strengthen somewhat further, and inflation will rise to 2 percent over the medium term. Near-term risks to the economic outlook appear roughly balanced. The Committee continues to closely monitor inflation indicators and global economic and financial developments. 3. Against this backdrop, the Committee decided to maintain the target range for the federal funds rate at 1/2 to 3/4 percent. The stance of monetary policy remains accommodative, thereby supporting some further strengthening in labor market conditions and a sustained return to 2 percent inflation. 4. In determining the timing and size of future adjustments to the target range for the federal funds rate, the Committee will assess realized and expected economic conditions relative to its objectives of maximum employment and 2 percent inflation. This assessment will take into account a wide range of information, including measures of labor market conditions, indicators of inflation pressures and inflation expectations, and readings on financial and international developments. The Committee will carefully monitor actual and expected inflation developments relative to its symmetric inflation goal. The Committee expects that economic conditions will evolve in a manner that will warrant only gradual increases in the federal funds rate; the federal funds rate is likely to remain, for some time, below levels that are expected to prevail in the longer run. However, the actual path of the federal funds rate will depend on the economic outlook as informed by incoming data. 5. The Committee is maintaining its existing policy of reinvesting principal payments from its holdings of agency debt and agency mortgage-backed securities in agency mortgage-backed securities and of rolling over maturing Treasury securities at auction, and it anticipates doing so until normalization of the level of the federal funds rate is well under way. This policy, by keeping the Committee's holdings of longer-term securities at sizable levels, should help maintain accommodative financial conditions.",
+   "proposed_directive": ""
+  },
+  {
+   "label": "Alternative B",
+   "description": "Raise target range to 3/4 to 1 percent; intended for consideration if the February employment report shows labor market developed broadly in line with expectations or strengthened more than expected. Characterizes labor market as having \"continued to strengthen,\" notes inflation \"moving close to\" 2 percent objective with core \"little changed,\" anticipates inflation will \"stabilize around 2 percent,\" deletes \"only\" before gradual increases, and uses \"symmetric\" inflation goal language. Shares Implementation Note with Alternative C.",
+   "policy_statement": "1. Information received since the Federal Open Market Committee met in {February} indicates that the labor market has continued to strengthen and that economic activity has continued to expand at a moderate pace. Job gains remained solid and the unemployment rate {was unchanged, remaining} near its recent low. Household spending has continued to rise moderately while business fixed investment appears to have firmed somewhat. Inflation has increased in recent quarters, moving close to the Committee's 2 percent longer-run objective; excluding energy and food prices, inflation is little changed and continues to run somewhat below 2 percent. Market-based measures of inflation compensation remain low; survey-based measures of longer-term inflation expectations are little changed, on balance. 2. Consistent with its statutory mandate, the Committee seeks to foster maximum employment and price stability. The Committee expects that, with gradual adjustments in the stance of monetary policy, economic activity will expand at a moderate pace, labor market conditions will strengthen somewhat further, and inflation will stabilize around 2 percent over the medium term. Near-term risks to the economic outlook appear roughly balanced. The Committee continues to closely monitor inflation indicators and global economic and financial developments. 3. In view of realized and expected labor market conditions and inflation, the Committee decided to raise the target range for the federal funds rate to 3/4 to 1 percent. The stance of monetary policy remains accommodative, thereby supporting some further strengthening in labor market conditions and a sustained return to 2 percent inflation. 4. In determining the timing and size of future adjustments to the target range for the federal funds rate, the Committee will assess realized and expected economic conditions relative to its objectives of maximum employment and 2 percent inflation. This assessment will take into account a wide range of information, including measures of labor market conditions, indicators of inflation pressures and inflation expectations, and readings on financial and international developments. The Committee will carefully monitor actual and expected inflation developments relative to its symmetric inflation goal. The Committee expects that economic conditions will evolve in a manner that will warrant only gradual increases in the federal funds rate; the federal funds rate is likely to remain, for some time, below levels that are expected to prevail in the longer run. However, the actual path of the federal funds rate will depend on the economic outlook as informed by incoming data. 5. The Committee is maintaining its existing policy of reinvesting principal payments from its holdings of agency debt and agency mortgage-backed securities in agency mortgage-backed securities and of rolling over maturing Treasury securities at auction, and it anticipates doing so until normalization of the level of the federal funds rate is well under way. This policy, by keeping the Committee's holdings of longer-term securities at sizable levels, should help maintain accommodative financial conditions.",
+   "proposed_directive": ""
+  },
+  {
+   "label": "Alternative B′ (Contingency Draft)",
+   "description": "Hold target range at 1/2 to 3/4 percent; contingency draft intended for consideration only if the February employment report (released March 10) falls significantly short of expectations. Declares \"the pace of improvement in the labor market diminished in recent months,\" notes job gains \"slowed sharply\" and unemployment rate \"rose,\" and adds language that the Committee will maintain the rate \"while assessing whether incoming information is consistent with the Committee's current economic outlook.\" Shares Implementation Note with Alternative A.",
+   "policy_statement": "1. Information received since the Federal Open Market Committee met in {February} indicates that the pace of improvement in the labor market diminished in recent months while economic activity has continued to expand at a moderate pace. Job gains slowed sharply and the unemployment rate rose. Household spending has continued to rise moderately while business fixed investment appears to have firmed somewhat. Inflation has increased in recent quarters, moving close to the Committee's 2 percent longer-run objective; excluding energy and food prices, inflation is little changed and continues to run somewhat below 2 percent. Market-based measures of inflation compensation remain low; most survey-based measures of longer-term inflation expectations are little changed, on balance. 2. Consistent with its statutory mandate, the Committee seeks to foster maximum employment and price stability. Although growth in employment slowed recently, the Committee continues to expect that, with gradual adjustments in the stance of monetary policy, economic activity will expand at a moderate pace, labor market conditions will strengthen somewhat further, and inflation will stabilize around 2 percent over the medium term. Near-term risks to the economic outlook appear roughly balanced. The Committee continues to closely monitor inflation indicators and global economic and financial developments. 3. Against this backdrop, the Committee decided to maintain the target range for the federal funds rate at 1/2 to 3/4 percent while assessing whether incoming information is consistent with the Committee's current economic outlook. The stance of monetary policy remains accommodative, thereby supporting some further strengthening in labor market conditions and a sustained return to 2 percent inflation. 4. In determining the timing and size of future adjustments to the target range for the federal funds rate, the Committee will assess realized and expected economic conditions relative to its objectives of maximum employment and 2 percent inflation. This assessment will take into account a wide range of information, including measures of labor market conditions, indicators of inflation pressures and inflation expectations, and readings on financial and international developments. The Committee will carefully monitor actual and expected inflation developments relative to its symmetric inflation goal. The Committee expects that economic conditions will evolve in a manner that will warrant only gradual increases in the federal funds rate; the federal funds rate is likely to remain, for some time, below levels that are expected to prevail in the longer run. However, the actual path of the federal funds rate will depend on the economic outlook as informed by incoming data. 5. The Committee is maintaining its existing policy of reinvesting principal payments from its holdings of agency debt and agency mortgage-backed securities in agency mortgage-backed securities and of rolling over maturing Treasury securities at auction, and it anticipates doing so until normalization of the level of the federal funds rate is well under way. This policy, by keeping the Committee's holdings of longer-term securities at sizable levels, should help maintain accommodative financial conditions.",
+   "proposed_directive": ""
+  },
+  {
+   "label": "Alternative C",
+   "description": "Raise target range to 3/4 to 1 percent; intended for consideration if the February employment report shows labor market developed broadly in line with expectations or strengthened more than expected. More hawkish signal than B: adds \"further\" before \"gradual adjustments,\" uses \"currently\" expects gradual increases, removes \"only\" before gradual increases, removes inflation-monitoring sentence, and states market-based inflation compensation measures are \"little changed\" rather than \"remain low.\" Shares Implementation Note with Alternative B.",
+   "policy_statement": "1. Information received since the Federal Open Market Committee met in {February} indicates that the labor market has continued to strengthen and that economic activity has continued to expand at a moderate pace. Job gains remained solid and the unemployment rate {was unchanged, remaining} near its recent low. Household spending has continued to rise moderately while business fixed investment appears to have firmed somewhat. Inflation has increased in recent quarters, moving close to the Committee's 2 percent longer-run objective. Market-based measures of inflation compensation and survey-based measures of longer-term inflation expectations are little changed, on balance. 2. Consistent with its statutory mandate, the Committee seeks to foster maximum employment and price stability. The Committee expects that, with further gradual adjustments in the stance of monetary policy, economic activity will expand at a moderate pace, labor market conditions will strengthen somewhat further, and inflation will stabilize around 2 percent over the medium term. Near-term risks to the economic outlook appear roughly balanced. The Committee continues to closely monitor inflation indicators and global economic and financial developments. 3. In view of realized and expected labor market conditions and inflation, the Committee decided to raise the target range for the federal funds rate to 3/4 to 1 percent. The stance of monetary policy remains accommodative, thereby supporting some further strengthening in labor market conditions and a sustained return to 2 percent inflation. 4. In determining the timing and size of future adjustments to the target range for the federal funds rate, the Committee will assess realized and expected economic conditions relative to its objectives of maximum employment and 2 percent inflation. This assessment will take into account a wide range of information, including measures of labor market conditions, indicators of inflation pressures and inflation expectations, and readings on financial and international developments. The Committee currently expects that economic conditions will evolve in a manner that will warrant gradual increases in the federal funds rate and that the federal funds rate will remain, for some time, below levels that are expected to prevail in the longer run. However, the actual path of the federal funds rate will depend on the economic outlook as informed by incoming data. 5. The Committee is maintaining its existing policy of reinvesting principal payments from its holdings of agency debt and agency mortgage-backed securities in agency mortgage-backed securities and of rolling over maturing Treasury securities at auction, and it anticipates doing so until normalization of the level of the federal funds rate is well under way. This policy, by keeping the Committee's holdings of longer-term securities at sizable levels, should help maintain accommodative financial conditions.",
+   "proposed_directive": ""
+  },
+  {
+   "label": "Implementation Note for Alternatives A and B′",
+   "description": "Directive and administered-rate language applicable when the Committee decides to maintain the current target range at 1/2 to 3/4 percent (Alternatives A and B′). IOER maintained at 0.75 percent; ON RRP offering rate at 0.50 percent; primary credit rate maintained at existing level of 1.25 percent; target range maintained at 1/2 to 3/4 percent.",
+   "policy_statement": "",
+   "proposed_directive": "Release Date: {March 15, 2017} Decisions Regarding Monetary Policy Implementation The Federal Reserve has made the following decisions to implement the monetary policy stance announced by the Federal Open Market Committee in its statement on {March 15}, 2017: The Board of Governors of the Federal Reserve System voted unanimously to maintain the interest rate paid on required and excess reserve balances at 0.75 percent. As part of its policy decision, the Federal Open Market Committee voted to authorize and direct the Open Market Desk at the Federal Reserve Bank of New York, until instructed otherwise, to execute transactions in the System Open Market Account in accordance with the following domestic policy directive: \"Effective {March 16, 2017}, the Federal Open Market Committee directs the Desk to undertake open market operations as necessary to maintain the federal funds rate in a target range of 1/2 to 3/4 percent, including overnight reverse repurchase operations (and reverse repurchase operations with maturities of more than one day when necessary to accommodate weekend, holiday, or similar trading conventions) at an offering rate of 0.50 percent, in amounts limited only by the value of Treasury securities held outright in the System Open Market Account that are available for such operations and by a per-counterparty limit of $30 billion per day. The Committee directs the Desk to continue rolling over maturing Treasury securities at auction and to continue reinvesting principal payments on all agency debt and agency mortgage-backed securities in agency mortgage-backed securities. The Committee also directs the Desk to engage in dollar roll and coupon swap transactions as necessary to facilitate settlement of the Federal Reserve's agency mortgage-backed securities transactions.\" More information regarding open market operations may be found on the Federal Reserve Bank of New York's website. In a related action, the Board of Governors of the Federal Reserve System voted unanimously to approve the establishment of the primary credit rate at the existing level of 1.25 percent."
+  },
+  {
+   "label": "Implementation Note for Alternatives B and C",
+   "description": "Directive and administered-rate language applicable when the Committee decides to raise the target range to 3/4 to 1 percent (Alternatives B and C). IOER raised to 1.00 percent effective March 16, 2017; ON RRP offering rate raised to 0.75 percent; primary credit rate raised by 1/4 percentage point to 1.50 percent effective March 16, 2017; target range raised to 3/4 to 1 percent.",
+   "policy_statement": "",
+   "proposed_directive": "Release Date: {March 15, 2017} Decisions Regarding Monetary Policy Implementation The Federal Reserve has made the following decisions to implement the monetary policy stance announced by the Federal Open Market Committee in its statement on {March 15, 2017}: • The Board of Governors of the Federal Reserve System voted unanimously to {raise} the interest rate paid on required and excess reserve balances {to} {1.00} percent, effective {March 16}, 2017. As part of its policy decision, the Federal Open Market Committee voted to authorize and direct the Open Market Desk at the Federal Reserve Bank of New York, until instructed otherwise, to execute transactions in the System Open Market Account in accordance with the following domestic policy directive: \"Effective {March 16}, 2017, the Federal Open Market Committee directs the Desk to undertake open market operations as necessary to maintain the federal funds rate in a target range of 3/4 {to 1} percent, including overnight reverse repurchase operations (and reverse repurchase operations with maturities of more than one day when necessary to accommodate weekend, holiday, or similar trading conventions) at an offering rate of {0.75} percent, in amounts limited only by the value of Treasury securities held outright in the System Open Market Account that are available for such operations and by a per-counterparty limit of $30 billion per day. The Committee directs the Desk to continue rolling over maturing Treasury securities at auction and to continue reinvesting principal payments on all agency debt and agency mortgage-backed securities in agency mortgage-backed securities. The Committee also directs the Desk to engage in dollar roll and coupon swap transactions as necessary to facilitate settlement of the Federal Reserve's agency mortgage-backed securities transactions.\" More information regarding open market operations may be found on the Federal Reserve Bank of New York's website. • In a related action, the Board of Governors of the Federal Reserve System voted unanimously to approve {a 1/4 percentage point increase in} the primary credit rate {to 1.50} percent{, effective March 16, 2017. In taking this action, the Board approved requests to establish that rate submitted by the Boards of Directors of the Federal Reserve Banks of . . . }"
+  }
+ ],
+ "alternatives_note": null,
+ "speeches": [
+  {
+   "idx": 1,
+   "speaker": "EVANS",
+   "speechid": "20170315_4015",
+   "text": "Yes."
+  },
+  {
+   "idx": 2,
+   "speaker": "EVANS",
+   "speechid": "20170315_4017",
+   "text": "It will be fine."
+  },
+  {
+   "idx": 3,
+   "speaker": "EVANS",
+   "speechid": "20170315_4521",
+   "text": "Thank you, Madam Chair. I can support alternative B today. As I mentioned yesterday, in my SEP I again assume two rate increases of 25 basis points in 2017. I see economic activity and inflation evolving pretty much in line with the forecasts I made in December and January, which also were predicated on this policy assumption. So, not surprisingly, I don't see any great urgency for moving today. But since I don't see today's rate increase as a commitment to a much different policy rate path from what I currently assume will be appropriate, I can support the decision to raise the funds rate today. I still think we could end up making just two moves this year, but I could imagine three increases as being appropriate if the data come in somewhat stronger than I currently expect. We'll just have to see, in my opinion. Even three increases this year would be a gradual funds rate path that gives some deference to risk-management considerations. We're still in close proximity to the effective lower bound. So I can support today's rate move. Now, the changes in the statement language that occurred between the first and second drafts of the alternatives were big improvements, in my view, and make it much easier for me to go along with alternative B. The first draft came close to declaring victory on our price-stability mandate. That seemed pretty premature. Although the recent data have been good, core inflation is still 1.7 percent. And after some welcome increases in inflation compensation and expectations in the fourth quarter, we've not seen much further progress this year. Most measures remain well below pre-crisis levels. I know some might consider our current performance to be close enough to 2 percent to call it a day. I do think we should consider the fact that Governor Tarullo is going to finish eight years on the Committee without core inflation getting up to 2 percent, certainly not for more than a few months."
+  },
+  {
+   "idx": 4,
+   "speaker": "EVANS",
+   "speechid": "20170315_4544",
+   "text": "It's just a happy thing to say to support my argument. [Laughter] We can't ignore our history of eight years of running below target and the risks to the credibility of our symmetric 2 percent objective if we end this inflation cycle without actually achieving our target. I think there is a risk that 2 percent could be viewed as pretty close to a ceiling for the Federal Reserve, and I think that that would have negative consequences. Regarding the kinds of alternatives that Governor Fischer was talking about, with 5.3 percent unemployment and 2.3 percent inflation, I can understand how the symmetry of that might seem problematic. But for me, the larger issue is the fact that eight years of running below our 2 percent objective leads to a credibility risk that people think that this is a ceiling. I think that's the part that we truly need to actively fight against. The following were welcome edits—paragraph 1, recognition that core inflation continues to run below target. I took note that President Harker and President Bullard made comments about alternative C language and alternative A language as perhaps being better. With regard to inflation, I thought that alternative A was pointing out that, well, inflation has gone up, but that's largely because energy prices are responsible—that was probably closer to something that I would prefer if you were choosing one or the other. I think alt-B is a reasonable middle ground to be in this place for me. The paragraph 3 addition that monetary policy is aimed at supporting a “sustained” return of inflation to 2 percent—that's a welcome addition. The reappearance in paragraph 4 of the Committee's careful monitoring of “inflation developments relative to its symmetric inflation goal” is also welcome. I hope events will transpire in a way that we will soon be able to move to language closer to that in the original statement draft, but we're not there yet. President Harker also made a comment that, in paragraph 3, perhaps we could have some language that indicates that there's an intention to remove accommodation, and others put that as the null for that. I think that's too much for my views. As I mentioned, I've got only two rate increases this year. So I think it's much more important to ratify an increase in inflation expectations as the big driver for why inflation is likely to move up on a sustainable basis. And I would view any change in language that gets in the way of that as quite difficult to accept. Thank you, Madam Chair."
+  },
+  {
+   "idx": 5,
+   "speaker": "EVANS",
+   "speechid": "20170315_5022",
+   "text": "I don't really have a strong opinion. It's a subtlety that, frankly, is completely lost on me. If I had seen only the construction the way it is this way, “in a manner that will warrant gradual increases”—what do we think “only gradual” is really doing? I guess “only gradual” means we absolutely won't do a 50 basis point increase."
+  },
+  {
+   "idx": 6,
+   "speaker": "EVANS",
+   "speechid": "20170315_5027",
+   "text": "Whereas with “gradual increases”—well, we might do more than “gradual.”"
+  },
+  {
+   "idx": 7,
+   "speaker": "EVANS",
+   "speechid": "20170315_5032",
+   "text": "But it's opening up a 50, isn't it? I mean, “only gradual”—that's why it's a subtlety that's lost—"
+  },
+  {
+   "idx": 8,
+   "speaker": "EVANS",
+   "speechid": "20170315_5063",
+   "text": "It says “expect,” so—"
+  },
+  {
+   "idx": 9,
+   "speaker": "EVANS",
+   "speechid": "20170315_5066",
+   "text": "Can I ask a flippant question, though?"
+  },
+  {
+   "idx": 10,
+   "speaker": "EVANS",
+   "speechid": "20170315_5070",
+   "text": "If I found myself in public and somebody asked me the question “Hmm, what does taking ‘only' out do?” would it be wrong for me to say, “Well, if you look at other places, the grammar police came in and made some adjustments, so it was—”? That would be wrong? I'm getting that that's wrong."
+  },
+  {
+   "idx": 11,
+   "speaker": "EVANS",
+   "speechid": "20170315_5075",
+   "text": "What did John say?"
+  },
+  {
+   "idx": 12,
+   "speaker": "EVANS",
+   "speechid": "20170315_5077",
+   "text": "Gee, we've already got SEPs that have way more than one increase."
+  },
+  {
+   "idx": 13,
+   "speaker": "EVANS",
+   "speechid": "20170315_5079",
+   "text": "It just opens up discussions that kind of take you far afield, it seems to me, but—okay."
+  },
+  {
+   "idx": 14,
+   "speaker": "EVANS",
+   "speechid": "20170315_5087",
+   "text": "Okay—“confident.” Thank you."
+  }
+ ],
+ "speeches_note": null,
+ "packet_sha256": "7ebd1df2f3f20b46b2090cdeaec5b85721cd0fcd9ec66f363630af839de61bd4"
+}

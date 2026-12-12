@@ -1,0 +1,71 @@
+{
+ "item_id": "P02",
+ "phase": "practice",
+ "order": 2,
+ "ymd": "20010515",
+ "stablespeaker": "SANTOMERO",
+ "era": "post1994",
+ "decisions": [
+  {
+   "id": "d001",
+   "adopted_direction": "easier",
+   "type": "communication",
+   "communication_subtype": "economic_assessment",
+   "description": "Economic assessment: inventory correction well advanced, consumption and housing flat, capital investment declining, profitability erosion and uncertainty weighing on economy, equity wealth and slower foreign growth as risks, inflation expected to remain contained, underlying productivity largely intact supporting longer-term prospects; risks weighted mainly toward economic weakness",
+   "adopted_policy_evidence": "the risks are weighted mainly toward conditions that may generate economic weakness in the foreseeable future"
+  },
+  {
+   "id": "d002",
+   "adopted_direction": "easier",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Board of Governors approves 50 basis point reduction in discount rate to 3-1/2 percent",
+   "adopted_policy_evidence": "the Board of Governors approved a 50 basis point reduction in the discount rate to 3-1/2 percent"
+  },
+  {
+   "id": "d003",
+   "adopted_direction": "easier",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "FOMC reduces federal funds rate target by 50 basis points to 4 percent",
+   "adopted_policy_evidence": "decided to lower its target for the federal funds rate by 50 basis points to 4 percent"
+  }
+ ],
+ "alternatives": [
+  {
+   "label": "25 Basis Point Easing",
+   "description": "A more modest 25 basis point reduction in the federal funds rate, considered if aggregate demand is viewed as likely to be noticeably less weak than in the staff forecast. Discussed in paragraphs 12–13. Labeled \"25 b.p. Easing\" in Chart 3.",
+   "policy_statement": "",
+   "proposed_directive": "The Federal Open Market Committee seeks monetary and financial conditions that will foster price stability and promote sustainable growth in output. To further its long-run objectives, the Committee in the immediate future seeks conditions in reserve markets consistent with MAINTAINING/ INCREASING/reducing the federal funds rate AT/to an average of around ___4½ percent. Against the background of its long-run goals of price stability and sustainable economic growth and of the information currently available, the Committee believes that the risks [ARE BALANCED WITH RESPECT TO PROSPECTS FOR BOTH GOALS] [ARE WEIGHTED MAINLY TOWARD CONDITIONS THAT MAY GENERATE HEIGHTENED INFLATION PRESSURES] [are CONTINUE TO BE weighted mainly toward conditions that may generate economic weakness] in the foreseeable future."
+  },
+  {
+   "label": "50 Basis Point Easing (Staff Baseline)",
+   "description": "A 50 basis point reduction in the target federal funds rate, consistent with the staff forecast. Discussed in paragraphs 10–11. Market participants already expect this move. Labeled \"50 b.p. Easing\" in Chart 3.",
+   "policy_statement": "",
+   "proposed_directive": "The Federal Open Market Committee seeks monetary and financial conditions that will foster price stability and promote sustainable growth in output. To further its long-run objectives, the Committee in the immediate future seeks conditions in reserve markets consistent with MAINTAINING/ INCREASING/reducing the federal funds rate AT/to an average of around ___4½ percent. Against the background of its long-run goals of price stability and sustainable economic growth and of the information currently available, the Committee believes that the risks [ARE BALANCED WITH RESPECT TO PROSPECTS FOR BOTH GOALS] [ARE WEIGHTED MAINLY TOWARD CONDITIONS THAT MAY GENERATE HEIGHTENED INFLATION PRESSURES] [are CONTINUE TO BE weighted mainly toward conditions that may generate economic weakness] in the foreseeable future."
+  },
+  {
+   "label": "75 Basis Point Easing",
+   "description": "A 75 basis point reduction in the target federal funds rate, considered if the outlook for aggregate demand is probably weaker than in the staff forecast or risks are skewed substantially to the downside. Discussed in paragraphs 14–16. Labeled \"75 b.p. Easing\" in Chart 3.",
+   "policy_statement": "",
+   "proposed_directive": "The Federal Open Market Committee seeks monetary and financial conditions that will foster price stability and promote sustainable growth in output. To further its long-run objectives, the Committee in the immediate future seeks conditions in reserve markets consistent with MAINTAINING/ INCREASING/reducing the federal funds rate AT/to an average of around ___4½ percent. Against the background of its long-run goals of price stability and sustainable economic growth and of the information currently available, the Committee believes that the risks [ARE BALANCED WITH RESPECT TO PROSPECTS FOR BOTH GOALS] [ARE WEIGHTED MAINLY TOWARD CONDITIONS THAT MAY GENERATE HEIGHTENED INFLATION PRESSURES] [are CONTINUE TO BE weighted mainly toward conditions that may generate economic weakness] in the foreseeable future."
+  }
+ ],
+ "alternatives_note": null,
+ "speeches": [
+  {
+   "idx": 1,
+   "speaker": "SANTOMERO",
+   "speechid": "20010515_2254",
+   "text": "I concur with your recommendation, Mr. Chairman. However, given my view of the economic outlook, I think it would be useful for us to try to telegraph some message that indicates we're getting close to the end of this process. If I had my druthers, I'd probably go 25 basis points today with the tilt toward economic weakness and indicate that we would be prepared to respond to further indications of weakness. If we go 50 at this point, I believe it's still necessary to leave the tilt. Nonetheless, in my view it would be useful at least to include some wording in our press release that indicates we have indeed eased a lot."
+  },
+  {
+   "idx": 2,
+   "speaker": "SANTOMERO",
+   "speechid": "20010515_2492",
+   "text": "First, to pick up on a point that President McDonough made, I think another signal will be the fact that the list of Reserve Banks requesting a discount rate decrease is an incomplete one; that will be interpreted as the feeling within the Committee. In my earlier comments I suggested that we should not indicate to the market that we weren't going to move again, which I think for all the reasons just stated is counterproductive, but rather that we have moved 250 basis points. That is a more neutral statement that conveys a fact. And it can be interpreted as an indication that we feel we have taken substantial steps. That's the only way I think we could constructively amend this statement, but that's your call."
+  }
+ ],
+ "speeches_note": null,
+ "packet_sha256": "7cd0d78c72621a0cd70e622faf15f593053a4352288bf1715255f086069e0df5"
+}

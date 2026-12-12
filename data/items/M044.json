@@ -1,0 +1,79 @@
+{
+ "item_id": "M044",
+ "phase": "main",
+ "order": 44,
+ "ymd": "20030318",
+ "stablespeaker": "POOLE",
+ "era": "post1994",
+ "decisions": [
+  {
+   "id": "d001",
+   "adopted_direction": "easier",
+   "type": "communication",
+   "communication_subtype": "economic_assessment",
+   "description": "Economic assessment: mixed incoming data, disappointing labor market indicators, hesitancy of expansion attributed to oil price premiums and geopolitical uncertainties; accommodative policy stance coupled with productivity growth expected to support activity and engender improving climate as uncertainties lift",
+   "adopted_policy_evidence": "\"incoming economic data since the January meeting have been mixed, recent labor market indicators have proven disappointing. However, the hesitancy of the economic expansion appears to owe importantly to oil price premiums and other aspects of geopolitical uncertainties.\""
+  },
+  {
+   "id": "d002",
+   "adopted_direction": "easier",
+   "type": "communication",
+   "communication_subtype": "forward_guidance",
+   "description": "Forward guidance: accommodative monetary policy stance, coupled with ongoing productivity growth, will provide support to economic activity sufficient to engender an improving economic climate over time as geopolitical uncertainties lift",
+   "adopted_policy_evidence": "\"the accommodative stance of monetary policy, coupled with ongoing growth in productivity, will provide support to economic activity sufficient to engender an improving economic climate over time\""
+  },
+  {
+   "id": "d003",
+   "adopted_direction": "neutral",
+   "type": "communication",
+   "communication_subtype": "reaction_function",
+   "description": "Reaction function: Committee refrains from characterizing the balance of risks due to unusually large geopolitical uncertainties and their effects on economic decisionmaking; will defer that determination until uncertainties abate; heightened surveillance is particularly informative in current circumstances",
+   "adopted_policy_evidence": "\"the Committee does not believe it can usefully characterize the current balance of risks with respect to the prospects for its long-run goals of price stability and sustainable economic growth. Rather, the Committee decided to refrain from making that determination until some of those uncertainties abate. In the current circumstances, heightened surveillance is particularly informative.\""
+  },
+  {
+   "id": "d004",
+   "adopted_direction": "neutral",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Hold federal funds rate target unchanged at 1-1/4 percent",
+   "adopted_policy_evidence": "\"decided today to keep its target for the federal funds rate unchanged at 1-1/4 percent\""
+  }
+ ],
+ "alternatives": [
+  {
+   "label": "25 Basis Point Easing",
+   "description": "Narrative alternative: reduce the federal funds rate target by 25 basis points to 1 percent. Presented in paragraphs 12–13 as a \"measured response to a projected shortfall of economic growth below that of potential this year.\" Balance-of-risks language would be determined separately. No separately labeled Alternative A/B/C structure is used in this document.",
+   "policy_statement": "",
+   "proposed_directive": "The Federal Open Market Committee seeks monetary and financial conditions that will foster price stability and promote sustainable growth in output. To further its long-run objectives, the Committee in the immediate future seeks conditions in reserve markets consistent with REDUCING the federal funds rate TO an average of around 1 percent. Against the background of its long-run goals of price stability and sustainable economic growth and of the information currently available, the Committee believes that the risks [ARE WEIGHTED MAINLY TOWARD CONDITIONS THAT MAY GENERATE ECONOMIC WEAKNESS] [are balanced with respect to prospects for both goals] in the foreseeable future."
+  },
+  {
+   "label": "50 Basis Point Easing",
+   "description": "Narrative alternative: reduce the federal funds rate target by 50 basis points to 3/4 percent. Presented in paragraph 12 as a \"more aggressive\" option favored if \"the possibility of especially adverse shocks and the constraints on policy posed by the zero bound to nominal interest rates loomed large\" in the Committee's thinking. No separately labeled Alternative A/B/C structure is used in this document.",
+   "policy_statement": "",
+   "proposed_directive": "The Federal Open Market Committee seeks monetary and financial conditions that will foster price stability and promote sustainable growth in output. To further its long-run objectives, the Committee in the immediate future seeks conditions in reserve markets consistent with REDUCING the federal funds rate TO an average of around ¾ percent. Against the background of its long-run goals of price stability and sustainable economic growth and of the information currently available, the Committee believes that the risks [ARE WEIGHTED MAINLY TOWARD CONDITIONS THAT MAY GENERATE ECONOMIC WEAKNESS] [are balanced with respect to prospects for both goals] in the foreseeable future."
+  },
+  {
+   "label": "No Change – Balanced Risks",
+   "description": "Narrative alternative: keep the federal funds rate target unchanged at 1-1/4 percent and retain a balanced risks assessment. Presented in paragraphs 9–11 as one policy option for the Committee's consideration. No separately labeled Alternative A/B/C structure is used in this document.",
+   "policy_statement": "",
+   "proposed_directive": "The Federal Open Market Committee seeks monetary and financial conditions that will foster price stability and promote sustainable growth in output. To further its long-run objectives, the Committee in the immediate future seeks conditions in reserve markets consistent with maintaining the federal funds rate at an average of around 1-1/4 percent. Against the background of its long-run goals of price stability and sustainable economic growth and of the information currently available, the Committee believes that the risks are balanced with respect to prospects for both goals in the foreseeable future."
+  },
+  {
+   "label": "No Change – Risks Toward Economic Weakness",
+   "description": "Narrative alternative: keep the federal funds rate target unchanged at 1-1/4 percent but shift the balance-of-risks assessment toward economic weakness. Presented in paragraphs 10–11 as a variant of the no-change option. No separately labeled Alternative A/B/C structure is used in this document.",
+   "policy_statement": "",
+   "proposed_directive": "The Federal Open Market Committee seeks monetary and financial conditions that will foster price stability and promote sustainable growth in output. To further its long-run objectives, the Committee in the immediate future seeks conditions in reserve markets consistent with maintaining the federal funds rate at an average of around 1-1/4 percent. Against the background of its long-run goals of price stability and sustainable economic growth and of the information currently available, the Committee believes that the risks ARE WEIGHTED MAINLY TOWARD CONDITIONS THAT MAY GENERATE ECONOMIC WEAKNESS in the foreseeable future."
+  }
+ ],
+ "alternatives_note": null,
+ "speeches": [
+  {
+   "idx": 1,
+   "speaker": "POOLE",
+   "speechid": "20030318_2117",
+   "text": "Mr. Chairman, I support your recommendation on the intended federal funds rate, but I have a question about the other two aspects of it. I agree completely with your rationale and your discussion about the difficulty of assessing the balance of risks. What I'm concerned about is that people in the markets didn't hear our discussion on that and it may be very difficult to convey our meaning. I think we want to be careful that we don't create any uncertainties that produce more problems than we're trying to solve. That's one concern I have. My second concern relates to the issue of heightened surveillance. I think the markets understand that we're always on the job. Therefore, my concern is that people may look at that and think we're likely to do something in response to an event when in fact the event falls short of a situation in which we would want to act. So my concern relates to how we accurately convey our intent."
+  }
+ ],
+ "speeches_note": null,
+ "packet_sha256": "1394f211516cbc7b1db4dc314416d985472a40e3f147b9870cdfd9900abc3c81"
+}

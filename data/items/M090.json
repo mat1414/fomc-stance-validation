@@ -1,0 +1,135 @@
+{
+ "item_id": "M090",
+ "phase": "main",
+ "order": 90,
+ "ymd": "20080430",
+ "stablespeaker": "BULLARD",
+ "era": "post1994",
+ "decisions": [
+  {
+   "id": "d001",
+   "adopted_direction": "easier",
+   "type": "communication",
+   "communication_subtype": "economic_assessment",
+   "description": "Economic assessment: economic activity remains weak with subdued spending, softening labor markets, financial stress, tight credit, deepening housing contraction; core inflation improved somewhat but energy/commodity prices elevated and inflation expectations risen; uncertainty about inflation outlook remains high",
+   "adopted_policy_evidence": "economic activity remains weak. Household and business spending has been subdued and labor markets have softened further. Financial markets remain under considerable stress, and tight credit conditions and the deepening housing contraction are likely to weigh on economic growth over the next few quarters. Although readings on core inflation have improved somewhat, energy and other commodity prices have increased, and some indicators of inflation expectations have risen in recent months. Still, uncertainty about the inflation outlook remains high."
+  },
+  {
+   "id": "d002",
+   "adopted_direction": "easier",
+   "type": "communication",
+   "communication_subtype": "forward_guidance",
+   "description": "Forward guidance: inflation expected to moderate in coming quarters reflecting projected leveling-out of energy and commodity prices and easing of resource utilization pressures; substantial easing combined with ongoing liquidity measures should promote moderate growth and mitigate risks",
+   "adopted_policy_evidence": "The Committee expects inflation to moderate in coming quarters, reflecting a projected leveling-out of energy and other commodity prices and an easing of pressures on resource utilization. The substantial easing of monetary policy to date, combined with ongoing measures to foster market liquidity, should help to promote moderate growth over time and to mitigate risks to economic activity."
+  },
+  {
+   "id": "d003",
+   "adopted_direction": "neutral",
+   "type": "communication",
+   "communication_subtype": "reaction_function",
+   "description": "Reaction function: Committee will continue to monitor inflation developments carefully and will monitor economic and financial developments, acting as needed to promote sustainable economic growth and price stability",
+   "adopted_policy_evidence": "It will be necessary to continue to monitor inflation developments carefully. The Committee will continue to monitor economic and financial developments and will act as needed to promote sustainable economic growth and price stability."
+  },
+  {
+   "id": "d004",
+   "adopted_direction": "easier",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Expansion and extension of ECB swap line to $50 billion (draws up to $25 billion authorized), extended until January 30, 2009",
+   "adopted_policy_evidence": "increase the amount available from the System Open Market Account under the existing reciprocal currency arrangement (\"swap\" arrangement) with the European Central Bank to an amount not to exceed $50 billion. Within that aggregate limit, draws of up to $25 billion are hereby authorized. The current swap arrangement shall be extended until January 30, 2009"
+  },
+  {
+   "id": "d005",
+   "adopted_direction": "easier",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Expansion and extension of Swiss National Bank swap line to $12 billion (draws up to $6 billion authorized), extended until January 30, 2009",
+   "adopted_policy_evidence": "increase the amount available from the System Open Market Account under the existing reciprocal currency arrangement (\"swap\" arrangement) with the Swiss National Bank to an amount not to exceed $12 billion. Within that aggregate limit, draws of up to $6 billion are hereby authorized. The current swap arrangement shall be extended until January 30, 2009"
+  },
+  {
+   "id": "d006",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Renewal of reciprocal currency swap arrangements with Bank of Canada ($2 billion) and Banco de Mexico ($3 billion) for one year beginning mid-December 2008",
+   "adopted_policy_evidence": "extended for one year beginning in mid-December 2008 the reciprocal currency (\"swap\") arrangements with the Bank of Canada and the Banco de Mexico. The arrangement with the Bank of Canada is in the amount of $2 billion equivalent and that with the Banco de Mexico is in the amount of $3 billion equivalent."
+  },
+  {
+   "id": "d007",
+   "adopted_direction": "easier",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "TSLF collateral expansion: AAA-rated asset-backed securities authorized as eligible collateral for Term Securities Lending Facility",
+   "adopted_policy_evidence": "In connection with the Term Securities Lending Facility, the Federal Reserve Bank of New York may accept pledges of AAA-rated asset-backed securities (in addition to the other assets previously authorized by the FOMC) as collateral against loans of U.S. Government securities."
+  },
+  {
+   "id": "d008",
+   "adopted_direction": "easier",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "25 basis point cut in federal funds rate target to 2 percent",
+   "adopted_policy_evidence": "lower its target for the federal funds rate 25 basis points to 2 percent"
+  }
+ ],
+ "alternatives": [
+  {
+   "label": "Alternative A",
+   "description": "50 basis point cut in the target federal funds rate to 1¾ percent. Policy statement language from Table 1; directive is common across alternatives with rate/direction to be filled in.",
+   "policy_statement": "The Federal Open Market Committee decided today to lower its target for the federal funds rate 50 basis points to 1-3/4 percent. Recent information indicates that economic activity remains weak. Household and business spending has been subdued and labor markets have softened further. Financial markets remain under considerable stress, and tight credit conditions and the deepening housing contraction are likely to weigh on economic growth over the next few quarters. Inflation has been elevated, and some indicators of inflation expectations have risen in recent months. The Committee expects inflation to moderate in coming quarters, reflecting a projected leveling-out of energy and other commodity prices and an easing of pressures on resource utilization. Still, uncertainty about the inflation outlook remains high. It will be necessary to continue to monitor inflation developments carefully. The Committee judged that a further reduction in interest rates was appropriate to foster moderate growth over time and to mitigate the risks to economic activity. The Committee will act in a timely manner as needed to promote sustainable economic growth and price stability.",
+   "proposed_directive": "The Federal Open Market Committee seeks monetary and financial conditions that will foster price stability and promote sustainable growth in output. To further its long-run objectives, the Committee in the immediate future seeks conditions in reserve markets consistent with MAINTAINING/INCREASING/reducing the federal funds rate AT/to an average of around ________[blank.] [strike-through.] 2¼ [. end strike-through.] percent."
+  },
+  {
+   "label": "Alternative B",
+   "description": "25 basis point cut in the target federal funds rate to 2 percent. Policy statement language from Table 1; directive is common across alternatives with rate/direction to be filled in.",
+   "policy_statement": "The Federal Open Market Committee decided today to lower its target for the federal funds rate 25 basis points to 2 percent. Recent information indicates that economic activity remains weak. Household and business spending has been subdued and labor markets have softened further. Financial markets remain under considerable stress, and tight credit conditions and the deepening housing contraction are likely to weigh on economic growth over the next few quarters. Inflation has been elevated, and some indicators of inflation expectations have risen in recent months. The Committee expects inflation to moderate in coming quarters, reflecting a projected leveling-out of energy and other commodity prices and an easing of pressures on resource utilization. Still, uncertainty about the inflation outlook remains high. It will be necessary to continue to monitor inflation developments carefully. The Committee judged that a further reduction in interest rates was appropriate to foster moderate growth over time and to mitigate the risks to economic activity. At this juncture, some time may be needed to better assess the effects of the policy actions taken to date. However, the Committee remains prepared to act as needed to promote sustainable economic growth and price stability.",
+   "proposed_directive": "The Federal Open Market Committee seeks monetary and financial conditions that will foster price stability and promote sustainable growth in output. To further its long-run objectives, the Committee in the immediate future seeks conditions in reserve markets consistent with MAINTAINING/INCREASING/reducing the federal funds rate AT/to an average of around ________[blank.] [strike-through.] 2¼ [. end strike-through.] percent."
+  },
+  {
+   "label": "Alternative C",
+   "description": "Maintain the federal funds rate target at 2¼ percent. Policy statement language from Table 1; directive is common across alternatives with rate/direction to be filled in.",
+   "policy_statement": "The Federal Open Market Committee decided today to keep its target for the federal funds rate at 2-1/4 percent. Recent information indicates that economic activity remains weak. Household and business spending has been subdued and labor markets have softened further. Financial markets remain under considerable stress, and tight credit conditions and the deepening housing contraction are likely to weigh on economic growth over the next few quarters. Inflation has been elevated, and some indicators of inflation expectations have risen in recent months. The Committee expects inflation to moderate in coming quarters, but uncertainty about the inflation outlook remains high. It will be necessary to continue to monitor inflation developments carefully. The Committee judges that downside risks to growth remain but concluded that more time is needed to better assess economic prospects and the effects of the policy actions taken to date. The Committee will act in a timely manner as needed to promote sustainable economic growth and price stability.",
+   "proposed_directive": "The Federal Open Market Committee seeks monetary and financial conditions that will foster price stability and promote sustainable growth in output. To further its long-run objectives, the Committee in the immediate future seeks conditions in reserve markets consistent with MAINTAINING/INCREASING/reducing the federal funds rate AT/to an average of around ________[blank.] [strike-through.] 2¼ [. end strike-through.] percent."
+  }
+ ],
+ "alternatives_note": null,
+ "speeches": [
+  {
+   "idx": 1,
+   "speaker": "BULLARD",
+   "speechid": "20080430_2678",
+   "text": "It's related to this."
+  },
+  {
+   "idx": 2,
+   "speaker": "BULLARD",
+   "speechid": "20080430_2680",
+   "text": "Is it a regime-switching kind of model in which you enter the recession state—you call it the recession state—and then add-factor down further?"
+  },
+  {
+   "idx": 3,
+   "speaker": "BULLARD",
+   "speechid": "20080430_2690",
+   "text": "Then, is that calibrated against the 1990–91 recession or the 2001 recession?"
+  },
+  {
+   "idx": 4,
+   "speaker": "BULLARD",
+   "speechid": "20080430_2694",
+   "text": "Oh, is 1980–82 in there?"
+  },
+  {
+   "idx": 5,
+   "speaker": "BULLARD",
+   "speechid": "20080430_3115",
+   "text": "Thank you, Mr. Chairman. The FOMC is badly in need of a stopping rule on the federal funds rate. Continued reaction to bad economic news—and there is likely to be bad news in the coming months—is going to set up serious future problems for this Committee. The fragile credibility of the Committee is being eroded as we speak, and we will do well to take steps to reassert inflation-fighting resolve at this meeting. The intuition in dealing with the current crisis is that we can use new lending facilities to help return financial markets to more normal operation and that interest rate policy is not that likely to help on this dimension. But exceptionally low rates can create new problems. Since lower rates are not really helping directly with the smooth operation of financial markets, I suggest that we put that on hold for the time being and let our past, stunningly aggressive, interest rate moves have an effect through the summer and into the second half of the year. This would be consistent with alternative C in the policy alternatives. Many participants have emphasized that there will be a long unwinding process. The Chairman described us as being in the third inning on this, similar to the late 1980s and early 1990s. During that episode, the Fed went on hold at 3 percent, considered an exceptionally low rate at the time. That gave financial markets a chance to heal following the S&L problems without creating other problems for the mid to late 1990s. In retrospect, this policy worked quite well during that era, and it seems to me that something similar could be done today at the current level of the federal funds rate. Thank you."
+  },
+  {
+   "idx": 6,
+   "speaker": "BULLARD",
+   "speechid": "20080430_4728",
+   "text": "Thank you, Mr. Chairman. This is a proposal for study. The timeline seems fine to me. The study period is pretty important in this case because it is not clear to me which option is best, and so I think maybe we should keep more of the options on the table. One question that I have is, To what extent are current reserve requirements actually binding for depository institutions? There is a past study by the St. Louis staff—Dick Anderson and Bob Rasche—suggesting that, by and large, existing reserve requirements are not binding. To me that calls into question whether objective 1 for this study group is really appropriate. Dead weight losses make sense to me only if there is a binding reserve requirement. In that regard, I'd like to endorse President Yellen's comment, which I thought was right on target, about whether you are going to make up for lost revenue from somewhere else and how distortionary that would be. There is a bit of political risk here that, if this starts to get painted as a handout to banks, maybe it wouldn't serve us well. I would like to see more emphasis on option 3, which based on the discussion seems to be not too bad a system. That is the Canadian system. That is a tested system in an economy that is not too different from our own—certainly, an economy that is closely integrated with this one. The corridor would be narrow. There might be more volatility within that corridor, but you still seem to get pretty good results. I know they have a small number of banks, but it seems to me with today's technology you might be able to get a good read even for a large economy. I would like to see it kept in the mix here. They have had lots of success and very low administrative burden, if that is what you are worried about. I am perhaps not so familiar with options 2 and 5, which are the favored options in this discussion. But I am concerned about the language of voluntary balance targets, which seem to be maybe not that voluntary. It seems to me to create a risk that the systems are really not as market-oriented as I would like to see or that they could be manipulated by market participants, particularly in a time of stress. Those are some of the concerns I had about this."
+  }
+ ],
+ "speeches_note": null,
+ "packet_sha256": "9af97316bf77caf06d9ebe8761d177adb0fdaef12e86cff45bdc65fda2a0db73"
+}
