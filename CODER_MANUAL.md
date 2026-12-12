@@ -32,7 +32,8 @@ check on it. Four things follow:
    the member said from the start of the policy discussion to the end of the
    meeting. Please do not look anything up (other transcripts, news, what the
    member "was known for"). Using outside information would make the comparison
-   unfair.
+   unfair. For the same reason, please do not read this tool's own code or its
+   code repository until you have finished.
 3. **Each item stands on its own.** Now and then you will meet a second member
    of a meeting you have already coded. Do not use what the other member said:
    the model saw only the words of the member it was scoring.

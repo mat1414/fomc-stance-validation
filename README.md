@@ -56,13 +56,16 @@ validation once coding is finished.
 
 ## Blindness
 
-Coders get the app's address and the coder manual, and nothing else. **Do not
-give coders access to this repository or to the project's Dropbox folder**
-until coding is finished: the Dropbox folder holds every model answer
-(`private/` and the Step 13 outputs), and the repository shows how the sample
-is stratified.
+Coders get the app's address and the coder manual. **Do not give coders access
+to the project's Dropbox folder**: it holds every model answer (`private/` and
+the Step 13 outputs).
 
-What the app and its data can reveal is limited as follows:
+This repository is public, like the project's earlier coding tools. It holds no
+model answer for the main sample, but `build_data.py` shows how the sample is
+stratified, so the manual asks coders not to read the tool's code or
+repository until they have finished.
+
+What the repository, the app and its data can reveal is limited as follows:
 
 - `data/` holds no model answers for the main sample (only for the practice
   items, whose answers the app shows anyway).
@@ -71,7 +74,7 @@ What the app and its data can reveal is limited as follows:
   the design note stay in `private/`, which is git-ignored and never deployed.
   The strata themselves (the sign of the model's member-meeting stance, or no
   stance) are defined in `build_data.py`; knowing them invites a guess at the
-  mix, which is the reason for the rule above.
+  mix, which is why coders are asked not to read the repository.
 - Every random draw is seeded with a secret salt (`private/sample_salt.txt`),
   so the draw cannot be re-run from public files. `data/meta.json` records only
   the salt's SHA-256.
@@ -133,19 +136,21 @@ progress**. The downloaded save file is the only durable copy.
 
 ## Deploying (GitHub and Streamlit Community Cloud)
 
-1. Push this repository to GitHub as a **private** repository, and do not add
-   coders as collaborators (see "Blindness"). The project's earlier coding
-   tools are public repositories; this one must stay private at least until
-   coding is finished. `private/` and `coded/` are git-ignored; check that
-   neither is in the commit.
-2. On [share.streamlit.io](https://share.streamlit.io) create an app from the
-   repository with main file `app.py`. **Before pressing Deploy, open
-   "Advanced settings" and choose Python 3.13.** If the app was already created
-   on another version, delete it and deploy again.
-3. An app deployed from a private repository normally starts out visible only
-   to its owner. In the app's sharing settings, either invite the coders or
-   make the app public; the repository stays private either way.
-4. Send the coders the app URL and `CODER_MANUAL.md`.
+1. Push this repository to GitHub (`mat1414/fomc-stance-validation`, public).
+   `private/` and `coded/` are git-ignored; check that neither is in the
+   commit.
+2. On [share.streamlit.io](https://share.streamlit.io) create an app with
+   repository `mat1414/fomc-stance-validation`, branch `main` and main file
+   path `app.py`. **Before pressing Deploy, open "Advanced settings" and choose
+   Python 3.13.** If the app was already created on another version, delete it
+   and deploy again. Choose the app's address now and keep it: the browser
+   backup belongs to that address.
+3. Send the coders the app URL and `CODER_MANUAL.md`.
+
+If the repository is made private instead, Streamlit has to be given access to
+private repositories before it can find it (otherwise the deploy form says the
+repository does not exist), and the app normally starts out visible only to
+its owner.
 
 `requirements.txt` pins the whole dependency tree, with `streamlit==1.56.0`:
 the set of versions verified on Community Cloud for `fomc-measure-validation`
