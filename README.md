@@ -82,8 +82,13 @@ meeting to meeting; the comparison script reports it by meeting.
    `coded/` is in the commit.
 2. On [share.streamlit.io](https://share.streamlit.io): repository
    `mat1414/fomc-stance-validation`, branch `main`, main file `app.py`. **Under
-   "Advanced settings" choose Python 3.13** before pressing Deploy. An app that
-   already runs this repository updates by itself after the push.
+   "Advanced settings" choose Python 3.13** before pressing Deploy.
+
+   An app that already runs this repository copies the new files by itself, but
+   **reboot it after every push**: in the workspace, the three-dot menu next to the
+   app, then "Reboot". Without a reboot it can keep old modules in memory. It then
+   shows an `ImportError`, or runs old and new code together without any error. A
+   reboot interrupts anyone who is coding at that moment, so push when nobody is.
 3. **Give the app the key.** Open the app's Settings, then Secrets, and paste one
    line, with the text of `private/meetings/reveal_key.txt` between the quotes:
 
