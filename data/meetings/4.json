@@ -1,0 +1,713 @@
+{
+ "ymd": "19980204",
+ "date": "4 February 1998",
+ "packet": "Meeting packet:\n\n<policy_decisions>\n  <decision>\n    <id>d001</id>\n    <adopted_direction>neutral</adopted_direction>\n    <type>other</type>\n    <communication_subtype>none</communication_subtype>\n    <description>Aggregate evaluation framework: monetary aggregates to be assessed in light of price stability progress, velocity movements, and economic and financial market developments; reserve conditions expected consistent with some moderation in M2 and M3 growth</description>\n    <adopted_policy_evidence>The behavior of the monetary aggregates will continue to be evaluated in the light of progress toward price level stability, movements in their velocities, and developments in the economy and financial markets. The contemplated reserve conditions are expected to be consistent with some moderation in the growth in M2 and M3 over coming months.</adopted_policy_evidence>\n  </decision>\n  <decision>\n    <id>d003</id>\n    <adopted_direction>neutral</adopted_direction>\n    <type>other</type>\n    <communication_subtype>none</communication_subtype>\n    <description>Symmetric intermeeting directive bias: slightly higher or slightly lower federal funds rate might be acceptable in the intermeeting period</description>\n    <adopted_policy_evidence>a slightly higher federal funds rate or a slightly lower federal funds rate might be acceptable in the intermeeting period</adopted_policy_evidence>\n  </decision>\n  <decision>\n    <id>d004</id>\n    <adopted_direction>neutral</adopted_direction>\n    <type>rate decision</type>\n    <communication_subtype>none</communication_subtype>\n    <description>Maintain federal funds rate at around 5-1/2 percent</description>\n    <adopted_policy_evidence>the Committee seeks conditions in reserve markets consistent with maintaining the federal funds rate at an average of around 5-1/2 percent</adopted_policy_evidence>\n  </decision>\n</policy_decisions>\n\n<alternatives>\n=== Alternative A ===\nDescription: 25 basis point decrease in the federal funds rate; presented as appropriate if the Committee sees sufficient chances of a shortfall in activity from the staff forecast, or views the rise in the real funds rate as risking tighter financial conditions than consistent with satisfactory economic performance.\nProposed directive: In the implementation of policy for the immediate future, the Committee seeks conditions in reserve markets consistent with maintaining/INCREASING/DECREASING the federal funds rate at/TO an average of around ____ [DEL: 5-1/2] percent. In the context of the Committee's long-run objectives for price stability and sustainable economic growth, and giving careful consideration to economic, financial, and monetary developments, a SOMEWHAT/slightly higher federal funds rate WOULD/MIGHT or a SOMEWHAT/slightly lower federal funds rate WOULD/might be acceptable in the intermeeting period. The contemplated reserve conditions are expected to be consistent with some moderation in the growth in M2 and M3 over coming months.\n\n=== Alternative B ===\nDescription: Maintain current stance; federal funds rate unchanged at around 5-1/2 percent. Presented as appropriate if the Committee agrees the staff forecast of reasonably steady inflation and unchanged policy is both reasonable and desirable, and that waiting for additional information is unlikely to have significantly destabilizing effects.\nProposed directive: In the implementation of policy for the immediate future, the Committee seeks conditions in reserve markets consistent with maintaining/INCREASING/DECREASING the federal funds rate at/TO an average of around ____ [DEL: 5-1/2] percent. In the context of the Committee's long-run objectives for price stability and sustainable economic growth, and giving careful consideration to economic, financial, and monetary developments, a SOMEWHAT/slightly higher federal funds rate WOULD/MIGHT or a SOMEWHAT/slightly lower federal funds rate WOULD/might be acceptable in the intermeeting period. The contemplated reserve conditions are expected to be consistent with some moderation in the growth in M2 and M3 over coming months.\n\n=== Alternative C ===\nDescription: 25 basis point increase in the federal funds rate; presented as appropriate if the Committee sees the economy as continuing to operate beyond its potential, with risk that sustained labor market pressures might show through more forcefully to higher labor costs and prices, and views Asian developments as insufficient to defuse economic momentum.\nProposed directive: In the implementation of policy for the immediate future, the Committee seeks conditions in reserve markets consistent with maintaining/INCREASING/DECREASING the federal funds rate at/TO an average of around ____ [DEL: 5-1/2] percent. In the context of the Committee's long-run objectives for price stability and sustainable economic growth, and giving careful consideration to economic, financial, and monetary developments, a SOMEWHAT/slightly higher federal funds rate WOULD/MIGHT or a SOMEWHAT/slightly lower federal funds rate WOULD/might be acceptable in the intermeeting period. The contemplated reserve conditions are expected to be consistent with some moderation in the growth in M2 and M3 over coming months.\n\n=== Long-Run Range Alternative I ===\nDescription: Continue past practice for all three aggregates; M2 and M3 ranges set as price-stability benchmarks for average growth over time, debt range used to convey projected growth for the upcoming year. M2: 1 to 5%, M3: 2 to 6%, Debt: 3 to 7%.\nProposed directive: The Federal Open Market Committee seeks monetary and financial conditions that will foster price stability and promote sustainable growth in output. In furtherance of these objectives, the Committee at THIS [DEL: its] meeting [DEL: in July reaffirmed the] ESTABLISHED ranges [DEL: it had established in February] for growth of M2 and M3 of ____ TO ___ [DEL: 1 to 5] percent and ____ TO ____ [DEL: 2 to 6] percent respectively, measured from the fourth quarter of 1997 [DEL: 1996] to the fourth quarter of 1998 [DEL: 1997]. The range for growth of total domestic nonfinancial debt was SET AT ____ TO ____ [DEL: maintained at 3 to 7] percent for the year. [DEL: For 1998, the Committee agreed on a tentative basis to set the same ranges as in 1997 for growth of the monetary aggregates and debt, measured from the fourth quarter of 1997 to the fourth quarter of 1998.] The behavior of the monetary aggregates will continue to be evaluated in the light of progress toward price level stability, movements in their velocities, and developments in the economy and financial markets.\n\n=== Long-Run Range Alternative II ===\nDescription: Switch the rationale for the M3 range from the price-stability benchmark previously used for broad monetary aggregates to one encompassing likely growth, while retaining past practice for M2 and debt. M2: 1 to 5%, M3: 3 to 7%, Debt: 3 to 7%.\nProposed directive: The Federal Open Market Committee seeks monetary and financial conditions that will foster price stability and promote sustainable growth in output. In furtherance of these objectives, the Committee at THIS [DEL: its] meeting [DEL: in July reaffirmed the] ESTABLISHED ranges [DEL: it had established in February] for growth of M2 and M3 of ____ TO ___ [DEL: 1 to 5] percent and ____ TO ____ [DEL: 2 to 6] percent respectively, measured from the fourth quarter of 1997 [DEL: 1996] to the fourth quarter of 1998 [DEL: 1997]. The range for growth of total domestic nonfinancial debt was SET AT ____ TO ____ [DEL: maintained at 3 to 7] percent for the year. [DEL: For 1998, the Committee agreed on a tentative basis to set the same ranges as in 1997 for growth of the monetary aggregates and debt, measured from the fourth quarter of 1997 to the fourth quarter of 1998.] The behavior of the monetary aggregates will continue to be evaluated in the light of progress toward price level stability, movements in their velocities, and developments in the economy and financial markets.\n\n=== Long-Run Range Alternative III ===\nDescription: Switch the rationale for the debt range to one consistent with price stability, reducing the debt range significantly; M3 range also reduced to match. M2: 1 to 5%, M3: 2 to 6%, Debt: 2 to 6%.\nProposed directive: The Federal Open Market Committee seeks monetary and financial conditions that will foster price stability and promote sustainable growth in output. In furtherance of these objectives, the Committee at THIS [DEL: its] meeting [DEL: in July reaffirmed the] ESTABLISHED ranges [DEL: it had established in February] for growth of M2 and M3 of ____ TO ___ [DEL: 1 to 5] percent and ____ TO ____ [DEL: 2 to 6] percent respectively, measured from the fourth quarter of 1997 [DEL: 1996] to the fourth quarter of 1998 [DEL: 1997]. The range for growth of total domestic nonfinancial debt was SET AT ____ TO ____ [DEL: maintained at 3 to 7] percent for the year. [DEL: For 1998, the Committee agreed on a tentative basis to set the same ranges as in 1997 for growth of the monetary aggregates and debt, measured from the fourth quarter of 1997 to the fourth quarter of 1998.] The behavior of the monetary aggregates will continue to be evaluated in the light of progress toward price level stability, movements in their velocities, and developments in the economy and financial markets.\n</alternatives>\n\nmeeting_date: 19980204\n\nDiscussion packet:\n\n<participants>\nKOHN: staff or other attendee\nGREENSPAN: Chair\nJORDAN: President, Federal Reserve Bank of Cleveland\nHOENIG: President, Federal Reserve Bank of Kansas City\nPRELL: staff or other attendee\nMINEHAN: President, Federal Reserve Bank of Boston\nGUYNN: President, Federal Reserve Bank of Atlanta\nMCDONOUGH: President, Federal Reserve Bank of New York; Vice Chair of the Committee\nBOEHNE: President, Federal Reserve Bank of Philadelphia\nRIVLIN: Vice Chair of the Board of Governors\nBROADDUS: President, Federal Reserve Bank of Richmond\nKELLEY: Governor\nPARRY: President, Federal Reserve Bank of San Francisco\nMOSKOW: President, Federal Reserve Bank of Chicago\nMEYER: Governor\nFERGUSON: Governor\nSTERN: President, Federal Reserve Bank of Minneapolis\nPHILLIPS: Governor\nMCTEER: President, Federal Reserve Bank of Dallas\nGRAMLICH: Governor\nRIVES: staff or other attendee\nBERNARD: staff or other attendee\n</participants>\n\n<policy_discussion>\nKOHN (19980204_2607):\nThank you, Mr. Chairman. I will provide you with some more impalpable, intellectual product that you probably would pay me not to give you. [Laughter] I will spend a few minutes discussing the long-run scenarios in the Bluebook and use them as a lead-in to a discussion of the stance of policy. The Bluebook simulations examine the implications of the staff Greenbook forecast beyond 1999 and look at a few of the forces that could cause the economy to deviate from that baseline. In that risk assessment, we chose perturbations to the international and productivity assumptions underlying the staff forecast. That is not only because those are the areas where everyone is most uncertain, but also because earlier changes on both these fronts have been important in the baseline forecast. For that reason, the simulations can illuminate key characteristics of the baseline forecast. The alternative international developments were modeled as a prolonged Asian shock--that is, a recovery of the Asian economies that begins much later than assumed in the Greenbook--reflecting the risks that structural problems may be less tractable, or the political will to deal with them more ephemeral, than assumed. Greater weakness in Asian economies in the out years is transmitted to us in part through a stronger dollar, in much the same manner as are the current Asian problems that are already built into the baseline. In some respects, this simulation also mimics the effects on the U.S. economy in the baseline of the substantial rise of the dollar before the Asian crisis hit, though that rise reflected strength at home as well as weakness abroad. Similarly, the productivity shock--one percentage point faster growth than in the baseline--may pinpoint some of the effects of the apparent pickup in productivity already being felt in the economy. Last year, the staff raised its estimate of trend productivity by 1/4 percentage point, and some of you have voiced suspicions that the gains may be more. The \"shocks\" are alike in one important respect: Both involve favorable supply developments that put downward pressure on prices at any level of output, through lower import prices in one case and lower unit labor costs in the other. Consequently, in both cases, the unemployment rate can run below the NAIRU for a time without generating a pickup in inflation. But the simulations provide the cautionary note that these favorable effects on inflation are temporary. The lower unemployment rate may look like a reduced NAIRU, but inflation will begin to pick up if unemployment is held at that lower rate, even if the dollar remains at its elevated level or the trend in productivity is tilted up permanently. In the baseline scenario, mild underlying inflation pressures begin to emerge in 2000 as the effects of the higher dollar of recent years ebb, nominal compensation rises to reflect higher productivity, and other favorable supply developments wear off. That situation is exacerbated by the swing to a declining real value of the dollar, which, by raising import prices faster than domestic prices, places upward pressure on inflation that must be offset by keeping the unemployment rate a little above the NAIRU. In actuality, any decline in the dollar would not follow the smooth path of the baseline, but rather will occur in fits and starts, which will affect the dynamics of the adjustment of prices and output. But the important point is that the dollar is more likely to fall than to rise over the long run, given what would otherwise be an unsustainable path of the current account. Such a development will leave the Committee with less pleasant choices than has the dollar appreciation of recent years. In contrast to their effects on aggregate supply, the two shocks have very different implications for demand and, hence, for interest rates. Weaker Asian economies reduce demand and require an easier policy relative to the baseline to keep the economy on track. In the simulation, the added weakness of Asian economies effectively eliminates the need for the Committee to raise rates to contain inflation and calls for a modest easing at some point, leaving the funds rate about 75 basis points below the baseline for a time. The additional shock is somewhat smaller than the staffs baseline estimate of the Asian difficulties about to hit our economy, which have been largely responsible for eliminating the 100 basis points of tightening that had been built into the Greenbook last summer. Despite the effects of weaker Asian economies, the relatively high level of real short-term interest rates that has developed over the last year or so persists in the baseline. The productivity simulation may give some insight into the good performance of the economy even as the real funds rate remains well above its long-run experience. A faster trend for productivity increases demand substantially, as the accelerator effects associated with attempts to keep capital growing in pace with the more rapid growth in output cause investment to jump, and as consumption rises with permanent income. However, supply only picks up gradually, in line with faster productivity growth, and real interest rates must increase to forestall inflation. Indeed, strength in consumption and investment in recent years --driven in part by elevated profits and their effects on the stock market, as might be expected from a pickup in productivity--are an important reason why demand has remained robust despite high real interest rates. Of course, possible productivity increases are not the only factor that have been buoying spending at high real interest rates. Another important influence has been that in virtually all other respects financial conditions have been quite accommodative. Greater appetite for risk or perhaps perceptions that risk is now lower have helped to raise equity prices and have made credit available at exceptionally narrow spreads. And the level of short-term rates does not seem to have materially impeded declines in nominal and perhaps real long-term interest rates last year, helping to bolster demand. In the baseline, favorable credit and equity market conditions erode to a limited degree and real rates only edge lower before they need to rise once again for a time to counter the effects of dollar depreciation, remaining above their long-term values for some time. Interest rates should be above equilibrium when the economy is operating beyond its sustainable potential and inflation threatens to rise to levels the Committee does not find acceptable. In large measure, the real short-term rate got to its current high level under such circumstances--though the methodology was a little unusual. The Committee tightened last March, and many members found reassurance in the subsequent, so-called \"passive\" firming of the real funds rate over the rest of the year as inflation, and presumably inflation expectations, fell. This firming occurred with other financial conditions accommodative, the output gap widening as the economy remained on a seemingly unsustainable track, and inflation projected to rise. But Asian developments and incoming data have altered circumstances and projections over recent months. The central tendency of the Committee members' inflation forecast for 1998 has dropped 3/4 percentage point since July, while the members' expectations for the unemployment rate at the end of this year are only a touch lower. In the past, for given levels of the output gap, the Committee has tended to move the nominal funds rate with the inflation rate--in fact by more, to ensure against getting \"behind the curve\" in countering either inflation or economic weakness. In light of the level of the real funds rate and the way it came about, the Committee may see it as imparting a downside risk to the outlook. If so, the Committee might want to be especially alert to further increases through declining inflation expectations, and to signs that its high or rising level--or greater concern about risk by savers--was feeding through substantially to financial markets more generally and threatening to damp demand more than the Committee desired. Prompt response to such signs or to unexpected weakness in demand, say because the Asian situation was having a bigger effect than expected, might be called for. With trend inflation already at a low rate, the Committee might want to be cautious about taking the \"opportunity\" to let it drop substantially further. Moreover, in the context of a yield curve that already has built in some easing, market perceptions that the Committee was unlikely to validate its expectations might temper the response of long-term rates to further adverse demand surprises. We don't have much experience with the evolution of steeply downward sloping yield curves arrived at by declining long-term rates. So far, however, high real short-term interest rates do not seem to have greatly affected other financial conditions, except perhaps for the dollar. Financial markets are still accommodative overall, judging from the rise in equity prices, the drop in bond yields, the further narrowing of loan spreads at banks, and robust growth in the monetary and credit aggregates. As a consequence, and perhaps because potential productivity gains and stock market advances continue to fuel spending, increases in real short-term rates and in exchange rates do not yet seem to have impinged substantially on demand. Strength in hiring persists, judging from low initial claims. Labor markets remain quite tight and wages may be on more of an uptrend than the staff has assumed. In these circumstances, the risks may look balanced to the Committee. Against the backdrop of the more robust economic projections of Committee members compared to those of the staff, whether the future drag on demand from the Asian crisis will be enough to stem potential inflationary pressures is uncertain. Moreover, the anomalous position of tight labor markets but damped inflation probably buys the Committee breathing room to await some clarification of developments in either direction before reacting, without risking a serious deterioration of economic performance. If escalating compensation and narrowing profit margins suggest that inflation pressures are turning out stronger than expected, damped actual price increases as the higher dollar and lower oil prices feed through will keep inflation expectations down and add a little incremental restraint in the form of a higher real federal funds rate until the Committee responds. A weaker-than-expected economy will only tend to bring forward in time what may be a required easing of pressure on labor markets now built into the staff forecast, and the Committee should have time to react before the economy overshoots on the downside. In either circumstance, however, delay could easily become excessive, and a sluggish response awaiting unambiguous confirmation of the economy's direction could accentuate volatility in output and prices. Thank you, Mr. Chairman.\n\nGREENSPAN (19980204_2755):\nQuestions for Don?\n\nJORDAN (19980204_2756):\nDon, you noted a few times in your remarks that from the standpoint of one financial indicator, the level of real short-term interest rates, the current stance of monetary policy may be interpreted as being restrictive. The measure you mentioned is the overnight interbank rate minus some index of prices--the CPI or some index like that. You then referred to a wide array of other financial indicators that do not suggest a restrictive monetary policy at all. These include not just the ample availability of credit from the banking industry but from the financial services industry more broadly, the relatively rapid growth of various measures of money, and the ongoing strength in various asset markets. How much confidence can we have in the overnight interbank rate minus the CPI as a gauge of the thrust of monetary policy in the face of all these other variables that are pointing in the opposite direction?\n\nKOHN (19980204_2767):\nI tried to indicate in my briefing that I do not place much confidence in that measure at this point for the reasons you cited, President Jordan, and certainly that notion is inherent in the staff forecast. We have the real funds rate staying rather high. It edges off a little measured against backward-looking inflation indexes because inflation edges up a little in the forecast. Even so, it remains at a rather high level. In the forecast, that is perfectly consistent with moderate growth in output and essentially contained inflation pressures though the latter increase a little by the end of the period. So, I don't think there is anything in the staff forecast that fundamentally contradicts what you are saying. I do think a lot of people are looking at this relatively high real short-term rate. A number of members mentioned it yesterday. I think it introduces a bit of a cautionary note here. In fact, the real funds rate got to its current level because the Committee did not change the nominal rate as inflation expectations came down. Ordinarily, the Committee does follow inflation expectations. I think it had good reason not to do so last summer, but the way you got into this situation is a bit unusual. We do not have evidence that the high real funds rate is somehow pulling up longer-term rates but that could happen. I was trying to convey the view that if I were in the members' position, I would be looking for some evidence that the real rate was high and rising and beginning to affect other financial conditions. The way I was looking at it and the way I tried to voice it here was as an element of caution. It is something to look at but we do not see any evidence at this point that it is feeding through to financial markets or certainly to demand.\n\nHOENIG (19980204_2787):\nDon, I may not be asking this correctly but from reading the Bluebook and listening to you, I had the impression that if we allow the unemployment rate to fall below the NAIRU after a positive supply shock, analysis suggests that inflation will re-emerge. Intuitively, there is the differing view that if we have a meaningful supply shock and it persists, we can in fact let the unemployment rate come down to below the NAIRU and not have inflation spike up. That seems to be part of the issue today. Could you give me a little more explanation in terms of whether you are letting the model drive this result or whether there are other considerations?\n\nKOHN (19980204_2795):\nI see two aspects to that, President Hoenig. The model is driving the simulations. In the model, there is a NAIRU and if we put pressure on the labor markets, eventually that will show through in terms of rising labor compensation. That in turn will feed through to inflation if the unemployment rate stays below the NAIRU. In fact, we are very uncertain about the level of the NAIRU, and some of these supply shocks could be affecting it in a more permanent way. The cautionary note that I tried to sound in this regard was that some of those shocks may look as if they are lowering the NAIRU, and the productivity shock is a very good example. That was a big shock, a one percentage point shock. It provided an example of a situation where you could keep the unemployment rate low and have low inflation for a while. Then you had a choice as to how you wanted to take the effect ultimately, whether as permanently low inflation or an extended stretch of low unemployment. But I think it is possible for supply shocks to fool us to some extent into thinking we have a lower NAIRU and that these favorable price surprises--there is a choice between taking them in the form of inflation or in output--are permanent. In most analyses, they are not permanent. We can have more output for a while, but at some point the unemployment rate has to return to where it was, and how much we take in output will determine whether we end up in a lower, the same, or a higher inflation track.\n\nHOENIG (19980204_2813):\nIt's a part of the struggle we have been having over the last year.\n\nKOHN (19980204_2814):\nAbsolutely.\n\nPRELL (19980204_2815):\nI think as a way of characterizing this, Governor Meyer in his earlier incarnation frequently used the term \"an effective NAIRU\" as a short-run, maybe transitional, phenomenon in the context of a more permanent NAIRU. That permanent NAIRU would re-manifest itself after the shock had run its course.\n\nHOENIG (19980204_2819):\nThank you.\n\nGREENSPAN (19980204_2820):\nFurther questions for Don? President Minehan.\n\nMINEHAN (19980204_2821):\nThank you. Don, I was intrigued by the final comment in your presentation about the danger of sluggish reactions of monetary policy on the upside or the downside. It made me wonder if you know of any work on whether there is asymmetry in terms of the amount of time it takes the economy to react to a change in interest rates directed at weakness versus one directed at counteracting inflation?\n\nKOHN (19980204_2826):\nI'm not aware of any asymmetry in the modeling exercises, but I think there is asymmetry in the normal course of raising and lowering rates. One point that I tried to convey and have the Committee begin to think about relates to situations when inflation and nominal interest rates are down to very low levels, though we certainly are not there. We have a nominal funds rate of 5-1/2 percent right now. But one can imagine the economy running along at a 1 percent inflation rate and a 2 or 3 percent nominal funds rate. The economy then gets hit by a shock, and policymakers have that zero constraint on the nominal funds rate that is bedeviling the Japanese right now. So, there are some asymmetries from that perspective. There is no limit on how high a nominal rate can go, but there is a downside limit at zero. There is potential asymmetry with regard to the zero level on nominal wages that others have talked about. If inflation is very low or has started to go down to very low levels, there might be more adverse tradeoffs on inflation on the Phillips curve basis because people are reluctant to reduce nominal wages. We have seen no evidence of that, but that is something that people have been concerned about in the past. So, one thing that is being discussed now, and this is perhaps relevant to what Governor Meyer was saying before, is that we have inflation down so low or potentially getting so low, particularly if it falls short of current forecasts, that it affects how we think about monetary policy. President McTeer's rule of thumb yesterday was to subtract a percentage point from the staff's inflation projection.\n\nMINEHAN (19980204_2845):\nYou cannot do that!\n\nKOHN (19980204_2846):\nYou have a low rate of inflation and you might at least have in mind some asymmetries in the context of low inflation, particularly if it turns out to be much below 2 percent.\n\nMINEHAN (19980204_2849):\nI am trying to translate that into thinking about how forward-looking monetary policy needs to be. You seem to say that there is at least some logic to being more forward-looking if we think the economy is going to be weaker in the future, particularly given where we are.\n\nKOHN (19980204_2853):\nIf we are at a very low rate of inflation.\n\nMINEHAN (19980204_2854):\nRight. Then, given where we are, can you really say that there is a greater necessity to be more forward-looking if we anticipate an economy that is getting weaker than if we expect inflation to rise slightly in the future?\n\nKOHN (19980204_2857):\nIdeally, of course, you want to have good foresight and act in a forward-looking way in both directions. Because inflation has been above its long-run target for a long time, the Committee may have a tendency to be a little more sluggish to react to downside shocks. After all, if inflation comes down another 1/4 or 1/2 percentage point, that is a great result. But at some point, you have to consider whether you need to change that kind of response. If you are more sluggish on the downside than on the upside, for example, as is captured in some opportunistic kinds of scenarios, then you need to think about changing that sort of reaction as the economy gets to lower levels of inflation. There is the Japanese risk, if I can label it as such.\n\nPRELL (19980204_2868):\nMay I just inject a thought? I do not want to deny the argument about the real interest rate level, but I would like to remind you of some analysis we have provided you in the past, for example, with regard to the Akerlof-Dickens-Perry notion that at very low rates of inflation, the economy is going to run into nominal rigidities that will effectively raise the NAIRU. I think that view rests on some potentially questionable notions about the inability of our wage-setting institutions to adjust to a new environment. I have in mind the recent experience in which we seem to have been making faster progress toward price stability as inflation has gotten lower. There has been no evidence that nominal rigidity has been a major problem. As I said, one would think that more and more of those institutional and psychological barriers would break down over time. So, I think the list of arguments one can propound to support the notion that we need to be worried about low levels of inflation seems to have shrunk. I just wanted to remind you of that.\n\nGUYNN (19980204_2881):\nDon, what can you say about the GDP path associated with your first long-run alternative? What kind of output loss is associated with that path to virtual price stability?\n\nKOHN (19980204_2884):\nYou can see that by looking at the two lines showing the rate of unemployment. We have a sacrifice ratio of 2-1/2 over 5 years. So, in order to get the inflation rate down by 1 percentage point relative to the baseline, you need to hold the unemployment rate above the NAIRU for 21/2 point years, or 1 point for 2-1/2 years, however you want to think of it. That is the sacrifice ratio. I can give you some--\n\nGUYNN (19980204_2890):\nOne can do the mental calculations.\n\nKOHN (19980204_2891):\nRight. In the price stability alternative, GDP in the years 2001, 2002, and 2003 is growing about 1-1/4 to 1-1/2 percent less rapidly than in the baseline. In those years we have baseline GDP growing at rates of 2 to 2-1/2 percent. So, we never get a recession in this alternative strategy.\n\nGUYNN (19980204_2895):\nIt comes very close.\n\nKOHN (19980204_2896):\nIt comes really close. Growth has to be slow enough to raise the unemployment rate above the NAIRU. We already have in the staff forecast a growth in output that is below potential and that has the effect of getting the unemployment rate up. You have to have a number of more years of that in the virtual price stability simulation.\n\nGREENSPAN (19980204_2900):\nOther questions? If not, let me get started on the policy issue. To repeat what we heard around this table yesterday, the key to the economic outlook and to our policy stance is very clearly how we evaluate the tsunami of the Asian crisis. It is rolling across the Pacific and the question is when it will get here and how large the wave will be. At the moment, all we are feeling is a little spray, but we know something is happening. The reason we know is that we have some hard evidence that suggests something more than a mere ripple. We have seen a fairly pronounced decline in exchange rates vis-a-vis the dollar. We do not yet have firm data, but we strongly suspect that net capital flows into those countries have collapsed. And when capital inflows come to a halt or turn negative, that invariably means the current accounts are driven into significant surplus. That, of course, immediately affects the trade balance since the trade balance must fit into the current account. In Mexico, as we saw, there was a really sharp adjustment. It would not ordinarily be that steep when we are dealing with a number of countries since obviously their economies are functioning at different levels and growing at different rates. But because of the order of magnitude of the exchange rate adjustments we have seen in Asia, I suspect the declines in capital flows to those countries, when we are able to measure them after the fact, probably will prove to be steeper than they were in the case of Mexico. So, it is likely that after a lag we will experience a sharp discontinuity in our trade with those nations. The collateral evidence other than the sporadic data we are seeing on trade accounts is the quite remarkable performance of commodity prices. The averages are really representative of virtually all the individual prices in the commodity price indexes. They drift gradually lower until the latter part of 1997. Then at the point when the Asian crisis worsens, they go down more decidedly. I am talking about the whole spectrum of commodity prices. About the only price that has not gone down is my favorite indicator, steel scrap. That has stayed up along with silver and platinum, which leads me to conclude that steel scrap is truly a precious metal. [Laughter] If anybody quotes me on that, I am dead! [Laughter]\n\nMCDONOUGH (19980204_2929):\nPeople will not see it in the transcript for five years!\n\nGREENSPAN (19980204_2931):\nI have said that in disappearing ink for those who are taking notes! In any event, it is quite interesting. We basically are seeing the shadow of this Asian weakness. We have seen it in the price of oil, where demand clearly has slipped quite measurably. We are seeing it in copper, in aluminum, in gold, and even in some of the agricultural commodities where weakness in demand is bringing basic prices down. So, it is not as though we are sitting here with no evidence and wondering when the Asian tsunami is really going to hit us. As I said before, we are beginning to see its early stages. What we do not know is its eventual order of magnitude. It is noteworthy that private forecasts of economic growth in East Asia are continuously being revised downward. Even the IMF, which very recently came out with lower projections, is apparently claiming in a confidential memorandum that the next revision will be down still further. It is very likely that we will see the initial impact in industrial production because this tsunami clearly is not something that relates to services. This is as close to a merchandise trade account/industrial production type phenomenon as we are likely to get. We will have a fairly good indication of the January industrial production index in a week or two as the data accumulate, but we do know that the weekly data have been tilting down. It is too soon to get a good sense of what is happening to inventories except that the industrial production data suggest that inventory accumulation was quite significant in November and December. It was not enough to raise inventory-sales ratios significantly, but clearly enough to stabilize what had been a declining inventory-sales ratio. Assuming that we are still in the throes of greater use of just-in-time inventory policies, the mere fact that inventory-sales ratios are flattening out, perhaps with a slight uptilt, suggests that there is some backup in inventories. It is going to be difficult to measure how this affects labor markets because the effects of shifts in trade balances are not immediately likely to show up one-to-one in output and even less so in the employment numbers. When the economy gets down to the low levels of unemployment and extremely tight labor markets that we currently are seeing, the first response to any weakening in aggregate demand is likely to be labor hoarding rather than labor shedding. As a consequence, the measured productivity data are likely to flatten out. But at the first sign that there is any easing in the ever increasing pressure in labor markets, I think we probably will get a cascading effect, and we may get the same slip-off-the-ledge effect in employment, though only with a lag behind the off-the-shelf fall in goods production that we presumably are looking for sometime this quarter. The importance of that obviously is crucial to how we come out on policy. It is very difficult not to conclude from looking at the data through December that we should expect to get, and indeed we very likely are getting, further pressures on wages, even factoring in the quite appropriate caveats that Mike Prell raised with us yesterday with respect to the ECI. The data show increasingly tight labor markets with a continuing contraction in the number of individuals both in the labor force and out who would like to work but are not working. The pressures in these markets by any measure we look at anywhere in the country are as tight as any time I can remember, and that goes back a very long way. If, therefore, we do not get an easing fairly quickly in labor markets or it turns out that the tsunami, while very big for Asia, is only a small troublemaker for the United States, then we are looking at a stark demand situation, very tight labor markets, and upside inflation pressures. At that point, the only thing that can keep prices stable is what has been keeping them stable all along in an accounting sense, namely, productivity. Productivity gains in the fourth quarter have slowed from the outsized, frankly nonbelievable, gains in the third quarter. I might say parenthetically that the staff is estimating nonfinancial corporate productivity growth at a 2.1 percent annual rate in the fourth quarter and cumulative growth for 1997 of 3.2 percent on a fourth-quarter to fourth-quarter basis; this is a full percentage point higher than in the previous four quarters of 1996. Productivity gains clearly have kept increases in unit labor costs at a very modest level; indeed, the latter have shown no signs of accelerating during the last several quarters. The increases in such costs in the four quarters ended in 1997 are estimated at slightly under 1 percent and at 1 percent for the previous year. Similarly, unit nonlabor costs have continued to decline and overall unit costs for all practical purposes are within shouting range of zero and have been that way for the last 12 to 18 months. With profit margins opening up, there has been a modest increase in prices--something in the area of 1 percent for the implicit deflator and slightly less for the nonfinancial corporate sector. So, the growth of the cost structure is effectively zero. Indeed, all of the price increase is, in effect, increased profit margins. As Don Kohn said, we have some fairly significant leeway here. While I anticipated that the statistically measured productivity number for the fourth quarter of 1997 would be artificially low merely because of the clearly noncredible 6.7 percent annual rate of increase in the third quarter, the fallback to 2.1 percent is a lot more than I thought it would be. In looking at the monthly price patterns, we are seeing a failure of pipeline inflation to emerge. This is wholly consistent with an economy that is engendering nominal acceleration in wages from the productivity side and evidently not from pressures on resources per se, even though it is very difficult to reconcile the latter notion with labor markets that already are very tight and becoming increasingly so. As a consequence of all this, it strikes me that we are dealing with a situation in which the next several weeks are going to determine the extent to which the tsunami will hit us. It will probably take a couple of months for us to get a much better fix on the order of magnitude because it will take that long to get a better fix on what is going on in East Asia and also its impact on Europe, Japan, and Canada. We also will have a couple more months of data on orders and production. It will be very interesting to see whether the incoming data tell us anything more about the issue that Vice Chairman McDonough raised concerning the ECI services numbers, which are a counterforce to the slowdown of inflation in the goods area. To summarize and merely reaffirm what I heard around this table yesterday, there is considerable concern that a deflationary push from East Asia is going to affect the economy in the short term. We do not know what its size will be. This suggests that a position of wait-and-see is clearly the appropriate policy for the short term. I am not sure whether we will know enough about the magnitude and the ultimate consequences of the Asian effect in time for the March meeting, as Governor Rivlin suggested, but clearly we are going to know substantially more as each week goes on. I think it is going to be important to be sensitive to moving in one direction or the other if called for. For the moment, I see very little choice but to stay where we are, namely \"B\" symmetric. President Boehne.\n\nBOEHNE (19980204_3023):\nI support your recommendation, Mr. Chairman. Your logic is indisputable.\n\nGREENSPAN (19980204_3025):\nVice Chairman.\n\nMCDONOUGH (19980204_3026):\nI support your \"B\" recommendation as well, Mr. Chairman. In my view, the right thing to do clearly is to remain very much on alert and not tie our hands in either direction. So, I think the correct policy is no change and symmetry.\n\nGREENSPAN (19980204_3030):\nGovernor Rivlin.\n\nRIVLIN (19980204_3031):\nI strongly support \"B\" symmetric as the best policy at the moment.\n\nGREENSPAN (19980204_3032):\nPresident Broaddus.\n\nBROADDUS (19980204_3033):\nMr. Chairman, I continue respectfully to think that the dominant risks are on the upside. What worries me is that if these risks are verified as we go forward, we will indeed get what you referred to a minute ago as a stark demand situation where we do not have very many good choices. So, I still favor alternative \"C\" for whatever that is worth. If we do not adopt that alternative, it strikes me--given the continued very strong incoming data--that the Committee might consider moving to asymmetry toward tightness.\n\nGREENSPAN (19980204_3040):\nGovernor Kelley.\n\nKELLEY (19980204_3041):\nI support your recommendation, Mr. Chairman.\n\nGREENSPAN (19980204_3042):\nPresident Parry.\n\nPARRY (19980204_3043):\nMr. Chairman, I certainly support the recommendation for leaving the funds rate unchanged. But I must admit that I am still impressed by the fact that we do not see any signs whatsoever of a slowdown in the domestic expansion. This combined with the fact that we have such tight labor markets suggests to me that asymmetry in the direction of higher rates is the proper position.\n\nGREENSPAN (19980204_3048):\nPresident Moskow.\n\nMOSKOW (19980204_3049):\nI support your recommendation, Mr. Chairman.\n\nGREENSPAN (19980204_3050):\nGovernor Meyer.\n\nMEYER (19980204_3051):\nMr. Chairman, I support your recommendation. I want to say a word about what I think a symmetric directive means. Sometimes, one thinks of it as meaning that there is an equal probability that the next policy move might be up or down. I do believe, given the tight labor markets and the continuing strength of demand, that the next move still is more likely to be up--that there is that upside risk. On the other hand, I think a symmetric directive signals our readiness to respond rapidly to a sharper downdrift from Asia than we foresee in the baseline forecast. I also want to come back and mention something about the longer-run simulations. It seems to me that the two-day meetings we have twice a year are an opportunity to think about some of the longer-range strategic issues facing monetary policy rather than always focusing meeting by meeting on just one decision. In my view, that is the value of the simulations of alternative policy strategies that the staff has presented to us. In those simulations they considered, for example, a couple of options for longer-term monetary policy--either to stabilize inflation at 2 percent or to reduce it further to, say, 1 percent for the PCE. As I read that, the question occurred to me, why do we make the staff guess at our longer-range inflation target? One of the reasons might be that we are uncertain ourselves about our long-range inflation target because of issues relating to the perils of deflation. Do we want to center our inflation target in the long run on true zero inflation so that a typical recession would always be accompanied by deflation? I'm not sure. Is a little deflation worse than a little inflation? Maybe, but I'm not sure about that either. I would like to encourage the staff to think more about these issues, give us some guidance about them, and perhaps devote some of their simulations to them. We might then set aside some time at the next two-day meeting in July to focus on those issues.\n\nGREENSPAN (19980204_3076):\nGovernor Ferguson.\n\nFERGUSON (19980204_3077):\nMr. Chairman, I support your recommendation. Yesterday, I spoke a bit about risks and the fact that we are risk takers. I think we are taking reasonable risks by waiting to see exactly what happens. We need time to observe the strength of the factors that will be exerting an impact on both sides of the economy. The other comment I would like to make to explain why I support your recommendation relates to a topic that does not come up much at these meetings, namely, communications. We seem to have gotten ourselves in a position of having an implicit contract to communicate with financial markets. All we have communicated thus far is a great deal of balance. Given what we have communicated and our implicit contract, I think it is appropriate for us to retain the balanced approach that we adopted at the last meeting. It may be that we did not intend to have this implicit contract, but I believe it is there now and we have to live with it.\n\nGREENSPAN (19980204_3089):\nPresident Stem.\n\nSTERN (19980204_3090):\nI agree with your recommendation as well. I also want to endorse the comments made by President Broaddus and Governor Meyer. They were implicit in some of Don Kohn's comments as well. Now that inflation has come down a good deal, I think it is important that we focus more specifically on what we view as our price objective. I say that not only because it may help us to communicate to the public what we are trying to do, but I believe it will help the inner workings of the Committee over time. So, I would agree that we should spend some time on that issue in July.\n\nGREENSPAN (19980204_3097):\nOf course, what has happened to us is that the cost of lowering inflation that we always presumed to be negative has turned out to be positive. We have been given a bonus that we did not earn. The question is, do we make good use of it or do we dissipate it? That may well be the usefulness of trying to focus on where we want to go and what we should do from here. I think the issues raised in our earlier discussions of the nature of prices and where we are in relation to price stability are becoming quite important, especially if Al Broaddus turns out to be more cautious than he needs to be and the Asian crisis has a more deflationary effect on our economy than we now anticipate. President Minehan.\n\nMINEHAN (19980204_3106):\nI very much favor your recommendation, Mr. Chairman. I agree it would be useful to revisit our discussions about inflation even though we have had many of them without coming to any hard conclusions. Maybe it will be more productive this time in the sense that we will have a longer period of low inflation to observe. Perhaps we can derive more information about the real tradeoffs from that experience. I am a little nervous about this notion of being forward-looking. Do we still know how to do it? Do we know enough with enough confidence to be able to say that we need to tighten policy when we are not observing any real inflation, or that we need to ease policy when we are not seeing any real deflation? You emphasized that there is a premium on quick movement, and I think there is. I believe that we need to be forward-looking. I wish I understood better how to do it.\n\nGREENSPAN (19980204_3118):\nWe have to be careful. The preemptive move that we made in early 1994 occurred on one of those very rare occasions when we could actually see that the funds rate was fundamentally out of line and it was dangerous to keep it there. We did not know to what level the funds rate ultimately would need to go, but we knew the direction was up. It is going to be very difficult to find situations such as that in early 1994 in which we can take action with the same degree of confidence.\n\nMINEHAN (19980204_3124):\nThat is my worry.\n\nGREENSPAN (19980204_3125):\nIt is one thing to say that in principle we are going to be preemptive. Having done so successfully, we may be tempted to say that this is like shooting fish in a barrel. The trouble, unfortunately, is that the barrel is a large ocean and the fish are minnows! [Laughter]\n\nMINEHAN (19980204_3129):\nYes, exactly!\n\nGREENSPAN (19980204_3130):\nGovernor Phillips.\n\nPHILLIPS (19980204_3131):\nI support your recommendation of \"B\" symmetric.\n\nGREENSPAN (19980204_3132):\nPresident McTeer.\n\nMCTEER (19980204_3133):\nI, too, support \"B\" symmetric.\n\nGREENSPAN (19980204_3134):\nPresident Hoenig.\n\nHOENIG (19980204_3135):\nMr. Chairman, I support your recommendation. I think it is interesting that we are in a period when we are benefiting from a productivity supply shock and wondering if it is wearing off, and at the same time we are waiting for a demand shock from Asia and wondering how hard it is going to hit the economy. I think that describes our situation and it tells us to \"wait and see\" and that symmetry is right.\n\nGREENSPAN (19980204_3140):\nPresident Guynn.\n\nGUYNN (19980204_3141):\nI support your recommendation, Mr. Chairman.\n\nGREENSPAN (19980204_3142):\nPresident Jordan.\n\nJORDAN (19980204_3143):\nWith the obvious advantage of some hindsight, I now think the thrust of monetary policy in 1997 was more expansionary than I thought at the time, and it became progressively more expansionary as we went through the year. There is an irony in the way we now look at the numbers and also in how we communicate them. A favorable productivity shock or surprise has meant that the real rate of return on capital was higher ex post than we had anticipated ex ante and that relative or nominal interest rates, especially the overnight interbank rate, turned out to be lower ex post than we had expected ex ante. This manifests itself in what we see happening in the financial industry, the banking industry, and in various measures of money and credit growth. The irony is that the way a favorable productivity shock is reported implies not only that real incomes are higher than they would otherwise have been, which is certainly a desirable outcome, but it also is manifested in the form of a lower level of measured price inflation than would otherwise have occurred. Therefore, the change over a short interval in indices like the consumer price index makes it appear that we have higher real interest rates, for a given level of nominal rates, when in fact our theory tells us it was the opposite. We had lower real interest rates. There is no question about the direction of the effects of the Asian influence. In the statistics, exports will be lower than they otherwise would have been, but I am not sure what that level would have been. Imports will be greater than they otherwise would have been. In an arithmetic sense, those two developments tell us on the basis of partial analysis that GDP is going to be smaller than it otherwise would have been. But that is not a full general equilibrium effect. Lower prices of both imported goods and domestic goods that compete with imports mean that incomes are higher than they otherwise would have been. I now think that we would have been looking at even stronger nominal demand growth coming into this year, fueled by rapid money growth. We may benefit by some amount--I'm uncertain about the amount--of less strong demand than we would have experienced in the absence of the Asian developments, but I am not at all convinced that demand is actually going to decline or that the rate of economic growth is going to be slower than is reflected in the Greenbook. So, I think the odds are strongly in the direction that our next move will be to raise the funds rate to slow the growth of money and credit. We are going to see a substantial acceleration of prices even if it is somewhat delayed.\n\nGREENSPAN (19980204_3175):\nGovernor Gramlich.\n\nGRAMLICH (19980204_3176):\nMr. Chairman, I support your recommendation of \"B\" with symmetry. Just to make a few points about it, the risks are large on either side, but they are very different and they are very hard to figure out. So, it is difficult for us to be preemptive right now, but that is fine and I agree that we should wait and see. I think, however, that we should tell ourselves that once these risks are clarified, we may have to act quite forcefully. The fact that we are not acting now may in a sense be increasing the burden on us to act forcefully in the future if we can figure out what these risks are, and we may as soon as new numbers come out. My last comment relates to Governor Meyer's suggestion that we have a debate about our price stability targets. I think it is always a good idea to have debates, but I believe it is going to be hard to have a productive debate. One reason, as our previous discussion indicated, is that we probably all have slightly different notions of what we mean by price stability. We certainly have very different operational notions about whether we should look at this index or that index, adjusted this way or that way, and about relative prices or absolute prices. It probably is always desirable to go through the discipline of discussing such an issue, but it is going to be a very hard issue for us to resolve.\n\nGREENSPAN (19980204_3193):\nFirst Vice President Rives.\n\nRIVES (19980204_3194):\nI support your recommendation, Mr. Chairman.\n\nGREENSPAN (19980204_3195):\nLet's have a roll call on \"B\" symmetric.\n\nBERNARD (19980204_3196):\nThe wording is on page 21 of the Bluebook, starting at the bottom of the page: \"In the implementation of policy for the immediate future, the Committee seeks conditions in reserve markets consistent with maintaining the federal funds rate at an average of around 5-1/2 percent. In the context of the Committee's long-run objectives for price stability and sustainable economic growth, and giving careful consideration to economic, financial, and monetary developments, a slightly higher federal funds rate or a slightly lower federal funds rate might be acceptable in the intermeeting period. The contemplated reserve conditions are expected to be consisted with some moderation in growth of M2 and M3 over coming months.\"\n\nGREENSPAN (19980204_3206):\nCall the roll.\n\nBERNARD (19980204_3207):\nChairman Greenspan Yes Vice Chairman McDonough Yes Governor Ferguson Yes Governor Gramlich Yes President Hoenig Yes President Jordan Yes Governor Kelley Yes President McTeer Yes Governor Meyer Yes President Minehan Yes Governor Phillips Yes Governor Rivlin Yes\n\nGREENSPAN (19980204_3232):\nOur next meeting is on March 31. As I indicated yesterday, revisions to forecasts are due to Mike Prell by Monday, February 9. END OF MEETING\n</policy_discussion>",
+ "decisions": [
+  {
+   "id": "d001",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Aggregate evaluation framework: monetary aggregates to be assessed in light of price stability progress, velocity movements, and economic and financial market developments; reserve conditions expected consistent with some moderation in M2 and M3 growth",
+   "adopted_policy_evidence": "The behavior of the monetary aggregates will continue to be evaluated in the light of progress toward price level stability, movements in their velocities, and developments in the economy and financial markets. The contemplated reserve conditions are expected to be consistent with some moderation in the growth in M2 and M3 over coming months."
+  },
+  {
+   "id": "d003",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Symmetric intermeeting directive bias: slightly higher or slightly lower federal funds rate might be acceptable in the intermeeting period",
+   "adopted_policy_evidence": "a slightly higher federal funds rate or a slightly lower federal funds rate might be acceptable in the intermeeting period"
+  },
+  {
+   "id": "d004",
+   "adopted_direction": "neutral",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Maintain federal funds rate at around 5-1/2 percent",
+   "adopted_policy_evidence": "the Committee seeks conditions in reserve markets consistent with maintaining the federal funds rate at an average of around 5-1/2 percent"
+  }
+ ],
+ "alternatives": [
+  {
+   "label": "Alternative A",
+   "description": "25 basis point decrease in the federal funds rate; presented as appropriate if the Committee sees sufficient chances of a shortfall in activity from the staff forecast, or views the rise in the real funds rate as risking tighter financial conditions than consistent with satisfactory economic performance.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks conditions in reserve markets consistent with maintaining/INCREASING/DECREASING the federal funds rate at/TO an average of around ____ [DEL: 5-1/2] percent. In the context of the Committee's long-run objectives for price stability and sustainable economic growth, and giving careful consideration to economic, financial, and monetary developments, a SOMEWHAT/slightly higher federal funds rate WOULD/MIGHT or a SOMEWHAT/slightly lower federal funds rate WOULD/might be acceptable in the intermeeting period. The contemplated reserve conditions are expected to be consistent with some moderation in the growth in M2 and M3 over coming months."
+  },
+  {
+   "label": "Alternative B",
+   "description": "Maintain current stance; federal funds rate unchanged at around 5-1/2 percent. Presented as appropriate if the Committee agrees the staff forecast of reasonably steady inflation and unchanged policy is both reasonable and desirable, and that waiting for additional information is unlikely to have significantly destabilizing effects.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks conditions in reserve markets consistent with maintaining/INCREASING/DECREASING the federal funds rate at/TO an average of around ____ [DEL: 5-1/2] percent. In the context of the Committee's long-run objectives for price stability and sustainable economic growth, and giving careful consideration to economic, financial, and monetary developments, a SOMEWHAT/slightly higher federal funds rate WOULD/MIGHT or a SOMEWHAT/slightly lower federal funds rate WOULD/might be acceptable in the intermeeting period. The contemplated reserve conditions are expected to be consistent with some moderation in the growth in M2 and M3 over coming months."
+  },
+  {
+   "label": "Alternative C",
+   "description": "25 basis point increase in the federal funds rate; presented as appropriate if the Committee sees the economy as continuing to operate beyond its potential, with risk that sustained labor market pressures might show through more forcefully to higher labor costs and prices, and views Asian developments as insufficient to defuse economic momentum.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks conditions in reserve markets consistent with maintaining/INCREASING/DECREASING the federal funds rate at/TO an average of around ____ [DEL: 5-1/2] percent. In the context of the Committee's long-run objectives for price stability and sustainable economic growth, and giving careful consideration to economic, financial, and monetary developments, a SOMEWHAT/slightly higher federal funds rate WOULD/MIGHT or a SOMEWHAT/slightly lower federal funds rate WOULD/might be acceptable in the intermeeting period. The contemplated reserve conditions are expected to be consistent with some moderation in the growth in M2 and M3 over coming months."
+  },
+  {
+   "label": "Long-Run Range Alternative I",
+   "description": "Continue past practice for all three aggregates; M2 and M3 ranges set as price-stability benchmarks for average growth over time, debt range used to convey projected growth for the upcoming year. M2: 1 to 5%, M3: 2 to 6%, Debt: 3 to 7%.",
+   "policy_statement": "",
+   "proposed_directive": "The Federal Open Market Committee seeks monetary and financial conditions that will foster price stability and promote sustainable growth in output. In furtherance of these objectives, the Committee at THIS [DEL: its] meeting [DEL: in July reaffirmed the] ESTABLISHED ranges [DEL: it had established in February] for growth of M2 and M3 of ____ TO ___ [DEL: 1 to 5] percent and ____ TO ____ [DEL: 2 to 6] percent respectively, measured from the fourth quarter of 1997 [DEL: 1996] to the fourth quarter of 1998 [DEL: 1997]. The range for growth of total domestic nonfinancial debt was SET AT ____ TO ____ [DEL: maintained at 3 to 7] percent for the year. [DEL: For 1998, the Committee agreed on a tentative basis to set the same ranges as in 1997 for growth of the monetary aggregates and debt, measured from the fourth quarter of 1997 to the fourth quarter of 1998.] The behavior of the monetary aggregates will continue to be evaluated in the light of progress toward price level stability, movements in their velocities, and developments in the economy and financial markets."
+  },
+  {
+   "label": "Long-Run Range Alternative II",
+   "description": "Switch the rationale for the M3 range from the price-stability benchmark previously used for broad monetary aggregates to one encompassing likely growth, while retaining past practice for M2 and debt. M2: 1 to 5%, M3: 3 to 7%, Debt: 3 to 7%.",
+   "policy_statement": "",
+   "proposed_directive": "The Federal Open Market Committee seeks monetary and financial conditions that will foster price stability and promote sustainable growth in output. In furtherance of these objectives, the Committee at THIS [DEL: its] meeting [DEL: in July reaffirmed the] ESTABLISHED ranges [DEL: it had established in February] for growth of M2 and M3 of ____ TO ___ [DEL: 1 to 5] percent and ____ TO ____ [DEL: 2 to 6] percent respectively, measured from the fourth quarter of 1997 [DEL: 1996] to the fourth quarter of 1998 [DEL: 1997]. The range for growth of total domestic nonfinancial debt was SET AT ____ TO ____ [DEL: maintained at 3 to 7] percent for the year. [DEL: For 1998, the Committee agreed on a tentative basis to set the same ranges as in 1997 for growth of the monetary aggregates and debt, measured from the fourth quarter of 1997 to the fourth quarter of 1998.] The behavior of the monetary aggregates will continue to be evaluated in the light of progress toward price level stability, movements in their velocities, and developments in the economy and financial markets."
+  },
+  {
+   "label": "Long-Run Range Alternative III",
+   "description": "Switch the rationale for the debt range to one consistent with price stability, reducing the debt range significantly; M3 range also reduced to match. M2: 1 to 5%, M3: 2 to 6%, Debt: 2 to 6%.",
+   "policy_statement": "",
+   "proposed_directive": "The Federal Open Market Committee seeks monetary and financial conditions that will foster price stability and promote sustainable growth in output. In furtherance of these objectives, the Committee at THIS [DEL: its] meeting [DEL: in July reaffirmed the] ESTABLISHED ranges [DEL: it had established in February] for growth of M2 and M3 of ____ TO ___ [DEL: 1 to 5] percent and ____ TO ____ [DEL: 2 to 6] percent respectively, measured from the fourth quarter of 1997 [DEL: 1996] to the fourth quarter of 1998 [DEL: 1997]. The range for growth of total domestic nonfinancial debt was SET AT ____ TO ____ [DEL: maintained at 3 to 7] percent for the year. [DEL: For 1998, the Committee agreed on a tentative basis to set the same ranges as in 1997 for growth of the monetary aggregates and debt, measured from the fourth quarter of 1997 to the fourth quarter of 1998.] The behavior of the monetary aggregates will continue to be evaluated in the light of progress toward price level stability, movements in their velocities, and developments in the economy and financial markets."
+  }
+ ],
+ "participants": [
+  {
+   "speaker": "KOHN",
+   "role": "staff or other attendee"
+  },
+  {
+   "speaker": "GREENSPAN",
+   "role": "Chair"
+  },
+  {
+   "speaker": "JORDAN",
+   "role": "President, Federal Reserve Bank of Cleveland"
+  },
+  {
+   "speaker": "HOENIG",
+   "role": "President, Federal Reserve Bank of Kansas City"
+  },
+  {
+   "speaker": "PRELL",
+   "role": "staff or other attendee"
+  },
+  {
+   "speaker": "MINEHAN",
+   "role": "President, Federal Reserve Bank of Boston"
+  },
+  {
+   "speaker": "GUYNN",
+   "role": "President, Federal Reserve Bank of Atlanta"
+  },
+  {
+   "speaker": "MCDONOUGH",
+   "role": "President, Federal Reserve Bank of New York; Vice Chair of the Committee"
+  },
+  {
+   "speaker": "BOEHNE",
+   "role": "President, Federal Reserve Bank of Philadelphia"
+  },
+  {
+   "speaker": "RIVLIN",
+   "role": "Vice Chair of the Board of Governors"
+  },
+  {
+   "speaker": "BROADDUS",
+   "role": "President, Federal Reserve Bank of Richmond"
+  },
+  {
+   "speaker": "KELLEY",
+   "role": "Governor"
+  },
+  {
+   "speaker": "PARRY",
+   "role": "President, Federal Reserve Bank of San Francisco"
+  },
+  {
+   "speaker": "MOSKOW",
+   "role": "President, Federal Reserve Bank of Chicago"
+  },
+  {
+   "speaker": "MEYER",
+   "role": "Governor"
+  },
+  {
+   "speaker": "FERGUSON",
+   "role": "Governor"
+  },
+  {
+   "speaker": "STERN",
+   "role": "President, Federal Reserve Bank of Minneapolis"
+  },
+  {
+   "speaker": "PHILLIPS",
+   "role": "Governor"
+  },
+  {
+   "speaker": "MCTEER",
+   "role": "President, Federal Reserve Bank of Dallas"
+  },
+  {
+   "speaker": "GRAMLICH",
+   "role": "Governor"
+  },
+  {
+   "speaker": "RIVES",
+   "role": "staff or other attendee"
+  },
+  {
+   "speaker": "BERNARD",
+   "role": "staff or other attendee"
+  }
+ ],
+ "turns": [
+  {
+   "speaker": "KOHN",
+   "speech_id": "19980204_2607",
+   "text": "Thank you, Mr. Chairman. I will provide you with some more impalpable, intellectual product that you probably would pay me not to give you. [Laughter] I will spend a few minutes discussing the long-run scenarios in the Bluebook and use them as a lead-in to a discussion of the stance of policy. The Bluebook simulations examine the implications of the staff Greenbook forecast beyond 1999 and look at a few of the forces that could cause the economy to deviate from that baseline. In that risk assessment, we chose perturbations to the international and productivity assumptions underlying the staff forecast. That is not only because those are the areas where everyone is most uncertain, but also because earlier changes on both these fronts have been important in the baseline forecast. For that reason, the simulations can illuminate key characteristics of the baseline forecast. The alternative international developments were modeled as a prolonged Asian shock--that is, a recovery of the Asian economies that begins much later than assumed in the Greenbook--reflecting the risks that structural problems may be less tractable, or the political will to deal with them more ephemeral, than assumed. Greater weakness in Asian economies in the out years is transmitted to us in part through a stronger dollar, in much the same manner as are the current Asian problems that are already built into the baseline. In some respects, this simulation also mimics the effects on the U.S. economy in the baseline of the substantial rise of the dollar before the Asian crisis hit, though that rise reflected strength at home as well as weakness abroad. Similarly, the productivity shock--one percentage point faster growth than in the baseline--may pinpoint some of the effects of the apparent pickup in productivity already being felt in the economy. Last year, the staff raised its estimate of trend productivity by 1/4 percentage point, and some of you have voiced suspicions that the gains may be more. The \"shocks\" are alike in one important respect: Both involve favorable supply developments that put downward pressure on prices at any level of output, through lower import prices in one case and lower unit labor costs in the other. Consequently, in both cases, the unemployment rate can run below the NAIRU for a time without generating a pickup in inflation. But the simulations provide the cautionary note that these favorable effects on inflation are temporary. The lower unemployment rate may look like a reduced NAIRU, but inflation will begin to pick up if unemployment is held at that lower rate, even if the dollar remains at its elevated level or the trend in productivity is tilted up permanently. In the baseline scenario, mild underlying inflation pressures begin to emerge in 2000 as the effects of the higher dollar of recent years ebb, nominal compensation rises to reflect higher productivity, and other favorable supply developments wear off. That situation is exacerbated by the swing to a declining real value of the dollar, which, by raising import prices faster than domestic prices, places upward pressure on inflation that must be offset by keeping the unemployment rate a little above the NAIRU. In actuality, any decline in the dollar would not follow the smooth path of the baseline, but rather will occur in fits and starts, which will affect the dynamics of the adjustment of prices and output. But the important point is that the dollar is more likely to fall than to rise over the long run, given what would otherwise be an unsustainable path of the current account. Such a development will leave the Committee with less pleasant choices than has the dollar appreciation of recent years. In contrast to their effects on aggregate supply, the two shocks have very different implications for demand and, hence, for interest rates. Weaker Asian economies reduce demand and require an easier policy relative to the baseline to keep the economy on track. In the simulation, the added weakness of Asian economies effectively eliminates the need for the Committee to raise rates to contain inflation and calls for a modest easing at some point, leaving the funds rate about 75 basis points below the baseline for a time. The additional shock is somewhat smaller than the staffs baseline estimate of the Asian difficulties about to hit our economy, which have been largely responsible for eliminating the 100 basis points of tightening that had been built into the Greenbook last summer. Despite the effects of weaker Asian economies, the relatively high level of real short-term interest rates that has developed over the last year or so persists in the baseline. The productivity simulation may give some insight into the good performance of the economy even as the real funds rate remains well above its long-run experience. A faster trend for productivity increases demand substantially, as the accelerator effects associated with attempts to keep capital growing in pace with the more rapid growth in output cause investment to jump, and as consumption rises with permanent income. However, supply only picks up gradually, in line with faster productivity growth, and real interest rates must increase to forestall inflation. Indeed, strength in consumption and investment in recent years --driven in part by elevated profits and their effects on the stock market, as might be expected from a pickup in productivity--are an important reason why demand has remained robust despite high real interest rates. Of course, possible productivity increases are not the only factor that have been buoying spending at high real interest rates. Another important influence has been that in virtually all other respects financial conditions have been quite accommodative. Greater appetite for risk or perhaps perceptions that risk is now lower have helped to raise equity prices and have made credit available at exceptionally narrow spreads. And the level of short-term rates does not seem to have materially impeded declines in nominal and perhaps real long-term interest rates last year, helping to bolster demand. In the baseline, favorable credit and equity market conditions erode to a limited degree and real rates only edge lower before they need to rise once again for a time to counter the effects of dollar depreciation, remaining above their long-term values for some time. Interest rates should be above equilibrium when the economy is operating beyond its sustainable potential and inflation threatens to rise to levels the Committee does not find acceptable. In large measure, the real short-term rate got to its current high level under such circumstances--though the methodology was a little unusual. The Committee tightened last March, and many members found reassurance in the subsequent, so-called \"passive\" firming of the real funds rate over the rest of the year as inflation, and presumably inflation expectations, fell. This firming occurred with other financial conditions accommodative, the output gap widening as the economy remained on a seemingly unsustainable track, and inflation projected to rise. But Asian developments and incoming data have altered circumstances and projections over recent months. The central tendency of the Committee members' inflation forecast for 1998 has dropped 3/4 percentage point since July, while the members' expectations for the unemployment rate at the end of this year are only a touch lower. In the past, for given levels of the output gap, the Committee has tended to move the nominal funds rate with the inflation rate--in fact by more, to ensure against getting \"behind the curve\" in countering either inflation or economic weakness. In light of the level of the real funds rate and the way it came about, the Committee may see it as imparting a downside risk to the outlook. If so, the Committee might want to be especially alert to further increases through declining inflation expectations, and to signs that its high or rising level--or greater concern about risk by savers--was feeding through substantially to financial markets more generally and threatening to damp demand more than the Committee desired. Prompt response to such signs or to unexpected weakness in demand, say because the Asian situation was having a bigger effect than expected, might be called for. With trend inflation already at a low rate, the Committee might want to be cautious about taking the \"opportunity\" to let it drop substantially further. Moreover, in the context of a yield curve that already has built in some easing, market perceptions that the Committee was unlikely to validate its expectations might temper the response of long-term rates to further adverse demand surprises. We don't have much experience with the evolution of steeply downward sloping yield curves arrived at by declining long-term rates. So far, however, high real short-term interest rates do not seem to have greatly affected other financial conditions, except perhaps for the dollar. Financial markets are still accommodative overall, judging from the rise in equity prices, the drop in bond yields, the further narrowing of loan spreads at banks, and robust growth in the monetary and credit aggregates. As a consequence, and perhaps because potential productivity gains and stock market advances continue to fuel spending, increases in real short-term rates and in exchange rates do not yet seem to have impinged substantially on demand. Strength in hiring persists, judging from low initial claims. Labor markets remain quite tight and wages may be on more of an uptrend than the staff has assumed. In these circumstances, the risks may look balanced to the Committee. Against the backdrop of the more robust economic projections of Committee members compared to those of the staff, whether the future drag on demand from the Asian crisis will be enough to stem potential inflationary pressures is uncertain. Moreover, the anomalous position of tight labor markets but damped inflation probably buys the Committee breathing room to await some clarification of developments in either direction before reacting, without risking a serious deterioration of economic performance. If escalating compensation and narrowing profit margins suggest that inflation pressures are turning out stronger than expected, damped actual price increases as the higher dollar and lower oil prices feed through will keep inflation expectations down and add a little incremental restraint in the form of a higher real federal funds rate until the Committee responds. A weaker-than-expected economy will only tend to bring forward in time what may be a required easing of pressure on labor markets now built into the staff forecast, and the Committee should have time to react before the economy overshoots on the downside. In either circumstance, however, delay could easily become excessive, and a sluggish response awaiting unambiguous confirmation of the economy's direction could accentuate volatility in output and prices. Thank you, Mr. Chairman.",
+   "n": 1
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19980204_2755",
+   "text": "Questions for Don?",
+   "n": 2
+  },
+  {
+   "speaker": "JORDAN",
+   "speech_id": "19980204_2756",
+   "text": "Don, you noted a few times in your remarks that from the standpoint of one financial indicator, the level of real short-term interest rates, the current stance of monetary policy may be interpreted as being restrictive. The measure you mentioned is the overnight interbank rate minus some index of prices--the CPI or some index like that. You then referred to a wide array of other financial indicators that do not suggest a restrictive monetary policy at all. These include not just the ample availability of credit from the banking industry but from the financial services industry more broadly, the relatively rapid growth of various measures of money, and the ongoing strength in various asset markets. How much confidence can we have in the overnight interbank rate minus the CPI as a gauge of the thrust of monetary policy in the face of all these other variables that are pointing in the opposite direction?",
+   "n": 3
+  },
+  {
+   "speaker": "KOHN",
+   "speech_id": "19980204_2767",
+   "text": "I tried to indicate in my briefing that I do not place much confidence in that measure at this point for the reasons you cited, President Jordan, and certainly that notion is inherent in the staff forecast. We have the real funds rate staying rather high. It edges off a little measured against backward-looking inflation indexes because inflation edges up a little in the forecast. Even so, it remains at a rather high level. In the forecast, that is perfectly consistent with moderate growth in output and essentially contained inflation pressures though the latter increase a little by the end of the period. So, I don't think there is anything in the staff forecast that fundamentally contradicts what you are saying. I do think a lot of people are looking at this relatively high real short-term rate. A number of members mentioned it yesterday. I think it introduces a bit of a cautionary note here. In fact, the real funds rate got to its current level because the Committee did not change the nominal rate as inflation expectations came down. Ordinarily, the Committee does follow inflation expectations. I think it had good reason not to do so last summer, but the way you got into this situation is a bit unusual. We do not have evidence that the high real funds rate is somehow pulling up longer-term rates but that could happen. I was trying to convey the view that if I were in the members' position, I would be looking for some evidence that the real rate was high and rising and beginning to affect other financial conditions. The way I was looking at it and the way I tried to voice it here was as an element of caution. It is something to look at but we do not see any evidence at this point that it is feeding through to financial markets or certainly to demand.",
+   "n": 4
+  },
+  {
+   "speaker": "HOENIG",
+   "speech_id": "19980204_2787",
+   "text": "Don, I may not be asking this correctly but from reading the Bluebook and listening to you, I had the impression that if we allow the unemployment rate to fall below the NAIRU after a positive supply shock, analysis suggests that inflation will re-emerge. Intuitively, there is the differing view that if we have a meaningful supply shock and it persists, we can in fact let the unemployment rate come down to below the NAIRU and not have inflation spike up. That seems to be part of the issue today. Could you give me a little more explanation in terms of whether you are letting the model drive this result or whether there are other considerations?",
+   "n": 5
+  },
+  {
+   "speaker": "KOHN",
+   "speech_id": "19980204_2795",
+   "text": "I see two aspects to that, President Hoenig. The model is driving the simulations. In the model, there is a NAIRU and if we put pressure on the labor markets, eventually that will show through in terms of rising labor compensation. That in turn will feed through to inflation if the unemployment rate stays below the NAIRU. In fact, we are very uncertain about the level of the NAIRU, and some of these supply shocks could be affecting it in a more permanent way. The cautionary note that I tried to sound in this regard was that some of those shocks may look as if they are lowering the NAIRU, and the productivity shock is a very good example. That was a big shock, a one percentage point shock. It provided an example of a situation where you could keep the unemployment rate low and have low inflation for a while. Then you had a choice as to how you wanted to take the effect ultimately, whether as permanently low inflation or an extended stretch of low unemployment. But I think it is possible for supply shocks to fool us to some extent into thinking we have a lower NAIRU and that these favorable price surprises--there is a choice between taking them in the form of inflation or in output--are permanent. In most analyses, they are not permanent. We can have more output for a while, but at some point the unemployment rate has to return to where it was, and how much we take in output will determine whether we end up in a lower, the same, or a higher inflation track.",
+   "n": 6
+  },
+  {
+   "speaker": "HOENIG",
+   "speech_id": "19980204_2813",
+   "text": "It's a part of the struggle we have been having over the last year.",
+   "n": 7
+  },
+  {
+   "speaker": "KOHN",
+   "speech_id": "19980204_2814",
+   "text": "Absolutely.",
+   "n": 8
+  },
+  {
+   "speaker": "PRELL",
+   "speech_id": "19980204_2815",
+   "text": "I think as a way of characterizing this, Governor Meyer in his earlier incarnation frequently used the term \"an effective NAIRU\" as a short-run, maybe transitional, phenomenon in the context of a more permanent NAIRU. That permanent NAIRU would re-manifest itself after the shock had run its course.",
+   "n": 9
+  },
+  {
+   "speaker": "HOENIG",
+   "speech_id": "19980204_2819",
+   "text": "Thank you.",
+   "n": 10
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19980204_2820",
+   "text": "Further questions for Don? President Minehan.",
+   "n": 11
+  },
+  {
+   "speaker": "MINEHAN",
+   "speech_id": "19980204_2821",
+   "text": "Thank you. Don, I was intrigued by the final comment in your presentation about the danger of sluggish reactions of monetary policy on the upside or the downside. It made me wonder if you know of any work on whether there is asymmetry in terms of the amount of time it takes the economy to react to a change in interest rates directed at weakness versus one directed at counteracting inflation?",
+   "n": 12
+  },
+  {
+   "speaker": "KOHN",
+   "speech_id": "19980204_2826",
+   "text": "I'm not aware of any asymmetry in the modeling exercises, but I think there is asymmetry in the normal course of raising and lowering rates. One point that I tried to convey and have the Committee begin to think about relates to situations when inflation and nominal interest rates are down to very low levels, though we certainly are not there. We have a nominal funds rate of 5-1/2 percent right now. But one can imagine the economy running along at a 1 percent inflation rate and a 2 or 3 percent nominal funds rate. The economy then gets hit by a shock, and policymakers have that zero constraint on the nominal funds rate that is bedeviling the Japanese right now. So, there are some asymmetries from that perspective. There is no limit on how high a nominal rate can go, but there is a downside limit at zero. There is potential asymmetry with regard to the zero level on nominal wages that others have talked about. If inflation is very low or has started to go down to very low levels, there might be more adverse tradeoffs on inflation on the Phillips curve basis because people are reluctant to reduce nominal wages. We have seen no evidence of that, but that is something that people have been concerned about in the past. So, one thing that is being discussed now, and this is perhaps relevant to what Governor Meyer was saying before, is that we have inflation down so low or potentially getting so low, particularly if it falls short of current forecasts, that it affects how we think about monetary policy. President McTeer's rule of thumb yesterday was to subtract a percentage point from the staff's inflation projection.",
+   "n": 13
+  },
+  {
+   "speaker": "MINEHAN",
+   "speech_id": "19980204_2845",
+   "text": "You cannot do that!",
+   "n": 14
+  },
+  {
+   "speaker": "KOHN",
+   "speech_id": "19980204_2846",
+   "text": "You have a low rate of inflation and you might at least have in mind some asymmetries in the context of low inflation, particularly if it turns out to be much below 2 percent.",
+   "n": 15
+  },
+  {
+   "speaker": "MINEHAN",
+   "speech_id": "19980204_2849",
+   "text": "I am trying to translate that into thinking about how forward-looking monetary policy needs to be. You seem to say that there is at least some logic to being more forward-looking if we think the economy is going to be weaker in the future, particularly given where we are.",
+   "n": 16
+  },
+  {
+   "speaker": "KOHN",
+   "speech_id": "19980204_2853",
+   "text": "If we are at a very low rate of inflation.",
+   "n": 17
+  },
+  {
+   "speaker": "MINEHAN",
+   "speech_id": "19980204_2854",
+   "text": "Right. Then, given where we are, can you really say that there is a greater necessity to be more forward-looking if we anticipate an economy that is getting weaker than if we expect inflation to rise slightly in the future?",
+   "n": 18
+  },
+  {
+   "speaker": "KOHN",
+   "speech_id": "19980204_2857",
+   "text": "Ideally, of course, you want to have good foresight and act in a forward-looking way in both directions. Because inflation has been above its long-run target for a long time, the Committee may have a tendency to be a little more sluggish to react to downside shocks. After all, if inflation comes down another 1/4 or 1/2 percentage point, that is a great result. But at some point, you have to consider whether you need to change that kind of response. If you are more sluggish on the downside than on the upside, for example, as is captured in some opportunistic kinds of scenarios, then you need to think about changing that sort of reaction as the economy gets to lower levels of inflation. There is the Japanese risk, if I can label it as such.",
+   "n": 19
+  },
+  {
+   "speaker": "PRELL",
+   "speech_id": "19980204_2868",
+   "text": "May I just inject a thought? I do not want to deny the argument about the real interest rate level, but I would like to remind you of some analysis we have provided you in the past, for example, with regard to the Akerlof-Dickens-Perry notion that at very low rates of inflation, the economy is going to run into nominal rigidities that will effectively raise the NAIRU. I think that view rests on some potentially questionable notions about the inability of our wage-setting institutions to adjust to a new environment. I have in mind the recent experience in which we seem to have been making faster progress toward price stability as inflation has gotten lower. There has been no evidence that nominal rigidity has been a major problem. As I said, one would think that more and more of those institutional and psychological barriers would break down over time. So, I think the list of arguments one can propound to support the notion that we need to be worried about low levels of inflation seems to have shrunk. I just wanted to remind you of that.",
+   "n": 20
+  },
+  {
+   "speaker": "GUYNN",
+   "speech_id": "19980204_2881",
+   "text": "Don, what can you say about the GDP path associated with your first long-run alternative? What kind of output loss is associated with that path to virtual price stability?",
+   "n": 21
+  },
+  {
+   "speaker": "KOHN",
+   "speech_id": "19980204_2884",
+   "text": "You can see that by looking at the two lines showing the rate of unemployment. We have a sacrifice ratio of 2-1/2 over 5 years. So, in order to get the inflation rate down by 1 percentage point relative to the baseline, you need to hold the unemployment rate above the NAIRU for 21/2 point years, or 1 point for 2-1/2 years, however you want to think of it. That is the sacrifice ratio. I can give you some--",
+   "n": 22
+  },
+  {
+   "speaker": "GUYNN",
+   "speech_id": "19980204_2890",
+   "text": "One can do the mental calculations.",
+   "n": 23
+  },
+  {
+   "speaker": "KOHN",
+   "speech_id": "19980204_2891",
+   "text": "Right. In the price stability alternative, GDP in the years 2001, 2002, and 2003 is growing about 1-1/4 to 1-1/2 percent less rapidly than in the baseline. In those years we have baseline GDP growing at rates of 2 to 2-1/2 percent. So, we never get a recession in this alternative strategy.",
+   "n": 24
+  },
+  {
+   "speaker": "GUYNN",
+   "speech_id": "19980204_2895",
+   "text": "It comes very close.",
+   "n": 25
+  },
+  {
+   "speaker": "KOHN",
+   "speech_id": "19980204_2896",
+   "text": "It comes really close. Growth has to be slow enough to raise the unemployment rate above the NAIRU. We already have in the staff forecast a growth in output that is below potential and that has the effect of getting the unemployment rate up. You have to have a number of more years of that in the virtual price stability simulation.",
+   "n": 26
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19980204_2900",
+   "text": "Other questions? If not, let me get started on the policy issue. To repeat what we heard around this table yesterday, the key to the economic outlook and to our policy stance is very clearly how we evaluate the tsunami of the Asian crisis. It is rolling across the Pacific and the question is when it will get here and how large the wave will be. At the moment, all we are feeling is a little spray, but we know something is happening. The reason we know is that we have some hard evidence that suggests something more than a mere ripple. We have seen a fairly pronounced decline in exchange rates vis-a-vis the dollar. We do not yet have firm data, but we strongly suspect that net capital flows into those countries have collapsed. And when capital inflows come to a halt or turn negative, that invariably means the current accounts are driven into significant surplus. That, of course, immediately affects the trade balance since the trade balance must fit into the current account. In Mexico, as we saw, there was a really sharp adjustment. It would not ordinarily be that steep when we are dealing with a number of countries since obviously their economies are functioning at different levels and growing at different rates. But because of the order of magnitude of the exchange rate adjustments we have seen in Asia, I suspect the declines in capital flows to those countries, when we are able to measure them after the fact, probably will prove to be steeper than they were in the case of Mexico. So, it is likely that after a lag we will experience a sharp discontinuity in our trade with those nations. The collateral evidence other than the sporadic data we are seeing on trade accounts is the quite remarkable performance of commodity prices. The averages are really representative of virtually all the individual prices in the commodity price indexes. They drift gradually lower until the latter part of 1997. Then at the point when the Asian crisis worsens, they go down more decidedly. I am talking about the whole spectrum of commodity prices. About the only price that has not gone down is my favorite indicator, steel scrap. That has stayed up along with silver and platinum, which leads me to conclude that steel scrap is truly a precious metal. [Laughter] If anybody quotes me on that, I am dead! [Laughter]",
+   "n": 27
+  },
+  {
+   "speaker": "MCDONOUGH",
+   "speech_id": "19980204_2929",
+   "text": "People will not see it in the transcript for five years!",
+   "n": 28
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19980204_2931",
+   "text": "I have said that in disappearing ink for those who are taking notes! In any event, it is quite interesting. We basically are seeing the shadow of this Asian weakness. We have seen it in the price of oil, where demand clearly has slipped quite measurably. We are seeing it in copper, in aluminum, in gold, and even in some of the agricultural commodities where weakness in demand is bringing basic prices down. So, it is not as though we are sitting here with no evidence and wondering when the Asian tsunami is really going to hit us. As I said before, we are beginning to see its early stages. What we do not know is its eventual order of magnitude. It is noteworthy that private forecasts of economic growth in East Asia are continuously being revised downward. Even the IMF, which very recently came out with lower projections, is apparently claiming in a confidential memorandum that the next revision will be down still further. It is very likely that we will see the initial impact in industrial production because this tsunami clearly is not something that relates to services. This is as close to a merchandise trade account/industrial production type phenomenon as we are likely to get. We will have a fairly good indication of the January industrial production index in a week or two as the data accumulate, but we do know that the weekly data have been tilting down. It is too soon to get a good sense of what is happening to inventories except that the industrial production data suggest that inventory accumulation was quite significant in November and December. It was not enough to raise inventory-sales ratios significantly, but clearly enough to stabilize what had been a declining inventory-sales ratio. Assuming that we are still in the throes of greater use of just-in-time inventory policies, the mere fact that inventory-sales ratios are flattening out, perhaps with a slight uptilt, suggests that there is some backup in inventories. It is going to be difficult to measure how this affects labor markets because the effects of shifts in trade balances are not immediately likely to show up one-to-one in output and even less so in the employment numbers. When the economy gets down to the low levels of unemployment and extremely tight labor markets that we currently are seeing, the first response to any weakening in aggregate demand is likely to be labor hoarding rather than labor shedding. As a consequence, the measured productivity data are likely to flatten out. But at the first sign that there is any easing in the ever increasing pressure in labor markets, I think we probably will get a cascading effect, and we may get the same slip-off-the-ledge effect in employment, though only with a lag behind the off-the-shelf fall in goods production that we presumably are looking for sometime this quarter. The importance of that obviously is crucial to how we come out on policy. It is very difficult not to conclude from looking at the data through December that we should expect to get, and indeed we very likely are getting, further pressures on wages, even factoring in the quite appropriate caveats that Mike Prell raised with us yesterday with respect to the ECI. The data show increasingly tight labor markets with a continuing contraction in the number of individuals both in the labor force and out who would like to work but are not working. The pressures in these markets by any measure we look at anywhere in the country are as tight as any time I can remember, and that goes back a very long way. If, therefore, we do not get an easing fairly quickly in labor markets or it turns out that the tsunami, while very big for Asia, is only a small troublemaker for the United States, then we are looking at a stark demand situation, very tight labor markets, and upside inflation pressures. At that point, the only thing that can keep prices stable is what has been keeping them stable all along in an accounting sense, namely, productivity. Productivity gains in the fourth quarter have slowed from the outsized, frankly nonbelievable, gains in the third quarter. I might say parenthetically that the staff is estimating nonfinancial corporate productivity growth at a 2.1 percent annual rate in the fourth quarter and cumulative growth for 1997 of 3.2 percent on a fourth-quarter to fourth-quarter basis; this is a full percentage point higher than in the previous four quarters of 1996. Productivity gains clearly have kept increases in unit labor costs at a very modest level; indeed, the latter have shown no signs of accelerating during the last several quarters. The increases in such costs in the four quarters ended in 1997 are estimated at slightly under 1 percent and at 1 percent for the previous year. Similarly, unit nonlabor costs have continued to decline and overall unit costs for all practical purposes are within shouting range of zero and have been that way for the last 12 to 18 months. With profit margins opening up, there has been a modest increase in prices--something in the area of 1 percent for the implicit deflator and slightly less for the nonfinancial corporate sector. So, the growth of the cost structure is effectively zero. Indeed, all of the price increase is, in effect, increased profit margins. As Don Kohn said, we have some fairly significant leeway here. While I anticipated that the statistically measured productivity number for the fourth quarter of 1997 would be artificially low merely because of the clearly noncredible 6.7 percent annual rate of increase in the third quarter, the fallback to 2.1 percent is a lot more than I thought it would be. In looking at the monthly price patterns, we are seeing a failure of pipeline inflation to emerge. This is wholly consistent with an economy that is engendering nominal acceleration in wages from the productivity side and evidently not from pressures on resources per se, even though it is very difficult to reconcile the latter notion with labor markets that already are very tight and becoming increasingly so. As a consequence of all this, it strikes me that we are dealing with a situation in which the next several weeks are going to determine the extent to which the tsunami will hit us. It will probably take a couple of months for us to get a much better fix on the order of magnitude because it will take that long to get a better fix on what is going on in East Asia and also its impact on Europe, Japan, and Canada. We also will have a couple more months of data on orders and production. It will be very interesting to see whether the incoming data tell us anything more about the issue that Vice Chairman McDonough raised concerning the ECI services numbers, which are a counterforce to the slowdown of inflation in the goods area. To summarize and merely reaffirm what I heard around this table yesterday, there is considerable concern that a deflationary push from East Asia is going to affect the economy in the short term. We do not know what its size will be. This suggests that a position of wait-and-see is clearly the appropriate policy for the short term. I am not sure whether we will know enough about the magnitude and the ultimate consequences of the Asian effect in time for the March meeting, as Governor Rivlin suggested, but clearly we are going to know substantially more as each week goes on. I think it is going to be important to be sensitive to moving in one direction or the other if called for. For the moment, I see very little choice but to stay where we are, namely \"B\" symmetric. President Boehne.",
+   "n": 29
+  },
+  {
+   "speaker": "BOEHNE",
+   "speech_id": "19980204_3023",
+   "text": "I support your recommendation, Mr. Chairman. Your logic is indisputable.",
+   "n": 30
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19980204_3025",
+   "text": "Vice Chairman.",
+   "n": 31
+  },
+  {
+   "speaker": "MCDONOUGH",
+   "speech_id": "19980204_3026",
+   "text": "I support your \"B\" recommendation as well, Mr. Chairman. In my view, the right thing to do clearly is to remain very much on alert and not tie our hands in either direction. So, I think the correct policy is no change and symmetry.",
+   "n": 32
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19980204_3030",
+   "text": "Governor Rivlin.",
+   "n": 33
+  },
+  {
+   "speaker": "RIVLIN",
+   "speech_id": "19980204_3031",
+   "text": "I strongly support \"B\" symmetric as the best policy at the moment.",
+   "n": 34
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19980204_3032",
+   "text": "President Broaddus.",
+   "n": 35
+  },
+  {
+   "speaker": "BROADDUS",
+   "speech_id": "19980204_3033",
+   "text": "Mr. Chairman, I continue respectfully to think that the dominant risks are on the upside. What worries me is that if these risks are verified as we go forward, we will indeed get what you referred to a minute ago as a stark demand situation where we do not have very many good choices. So, I still favor alternative \"C\" for whatever that is worth. If we do not adopt that alternative, it strikes me--given the continued very strong incoming data--that the Committee might consider moving to asymmetry toward tightness.",
+   "n": 36
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19980204_3040",
+   "text": "Governor Kelley.",
+   "n": 37
+  },
+  {
+   "speaker": "KELLEY",
+   "speech_id": "19980204_3041",
+   "text": "I support your recommendation, Mr. Chairman.",
+   "n": 38
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19980204_3042",
+   "text": "President Parry.",
+   "n": 39
+  },
+  {
+   "speaker": "PARRY",
+   "speech_id": "19980204_3043",
+   "text": "Mr. Chairman, I certainly support the recommendation for leaving the funds rate unchanged. But I must admit that I am still impressed by the fact that we do not see any signs whatsoever of a slowdown in the domestic expansion. This combined with the fact that we have such tight labor markets suggests to me that asymmetry in the direction of higher rates is the proper position.",
+   "n": 40
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19980204_3048",
+   "text": "President Moskow.",
+   "n": 41
+  },
+  {
+   "speaker": "MOSKOW",
+   "speech_id": "19980204_3049",
+   "text": "I support your recommendation, Mr. Chairman.",
+   "n": 42
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19980204_3050",
+   "text": "Governor Meyer.",
+   "n": 43
+  },
+  {
+   "speaker": "MEYER",
+   "speech_id": "19980204_3051",
+   "text": "Mr. Chairman, I support your recommendation. I want to say a word about what I think a symmetric directive means. Sometimes, one thinks of it as meaning that there is an equal probability that the next policy move might be up or down. I do believe, given the tight labor markets and the continuing strength of demand, that the next move still is more likely to be up--that there is that upside risk. On the other hand, I think a symmetric directive signals our readiness to respond rapidly to a sharper downdrift from Asia than we foresee in the baseline forecast. I also want to come back and mention something about the longer-run simulations. It seems to me that the two-day meetings we have twice a year are an opportunity to think about some of the longer-range strategic issues facing monetary policy rather than always focusing meeting by meeting on just one decision. In my view, that is the value of the simulations of alternative policy strategies that the staff has presented to us. In those simulations they considered, for example, a couple of options for longer-term monetary policy--either to stabilize inflation at 2 percent or to reduce it further to, say, 1 percent for the PCE. As I read that, the question occurred to me, why do we make the staff guess at our longer-range inflation target? One of the reasons might be that we are uncertain ourselves about our long-range inflation target because of issues relating to the perils of deflation. Do we want to center our inflation target in the long run on true zero inflation so that a typical recession would always be accompanied by deflation? I'm not sure. Is a little deflation worse than a little inflation? Maybe, but I'm not sure about that either. I would like to encourage the staff to think more about these issues, give us some guidance about them, and perhaps devote some of their simulations to them. We might then set aside some time at the next two-day meeting in July to focus on those issues.",
+   "n": 44
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19980204_3076",
+   "text": "Governor Ferguson.",
+   "n": 45
+  },
+  {
+   "speaker": "FERGUSON",
+   "speech_id": "19980204_3077",
+   "text": "Mr. Chairman, I support your recommendation. Yesterday, I spoke a bit about risks and the fact that we are risk takers. I think we are taking reasonable risks by waiting to see exactly what happens. We need time to observe the strength of the factors that will be exerting an impact on both sides of the economy. The other comment I would like to make to explain why I support your recommendation relates to a topic that does not come up much at these meetings, namely, communications. We seem to have gotten ourselves in a position of having an implicit contract to communicate with financial markets. All we have communicated thus far is a great deal of balance. Given what we have communicated and our implicit contract, I think it is appropriate for us to retain the balanced approach that we adopted at the last meeting. It may be that we did not intend to have this implicit contract, but I believe it is there now and we have to live with it.",
+   "n": 46
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19980204_3089",
+   "text": "President Stem.",
+   "n": 47
+  },
+  {
+   "speaker": "STERN",
+   "speech_id": "19980204_3090",
+   "text": "I agree with your recommendation as well. I also want to endorse the comments made by President Broaddus and Governor Meyer. They were implicit in some of Don Kohn's comments as well. Now that inflation has come down a good deal, I think it is important that we focus more specifically on what we view as our price objective. I say that not only because it may help us to communicate to the public what we are trying to do, but I believe it will help the inner workings of the Committee over time. So, I would agree that we should spend some time on that issue in July.",
+   "n": 48
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19980204_3097",
+   "text": "Of course, what has happened to us is that the cost of lowering inflation that we always presumed to be negative has turned out to be positive. We have been given a bonus that we did not earn. The question is, do we make good use of it or do we dissipate it? That may well be the usefulness of trying to focus on where we want to go and what we should do from here. I think the issues raised in our earlier discussions of the nature of prices and where we are in relation to price stability are becoming quite important, especially if Al Broaddus turns out to be more cautious than he needs to be and the Asian crisis has a more deflationary effect on our economy than we now anticipate. President Minehan.",
+   "n": 49
+  },
+  {
+   "speaker": "MINEHAN",
+   "speech_id": "19980204_3106",
+   "text": "I very much favor your recommendation, Mr. Chairman. I agree it would be useful to revisit our discussions about inflation even though we have had many of them without coming to any hard conclusions. Maybe it will be more productive this time in the sense that we will have a longer period of low inflation to observe. Perhaps we can derive more information about the real tradeoffs from that experience. I am a little nervous about this notion of being forward-looking. Do we still know how to do it? Do we know enough with enough confidence to be able to say that we need to tighten policy when we are not observing any real inflation, or that we need to ease policy when we are not seeing any real deflation? You emphasized that there is a premium on quick movement, and I think there is. I believe that we need to be forward-looking. I wish I understood better how to do it.",
+   "n": 50
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19980204_3118",
+   "text": "We have to be careful. The preemptive move that we made in early 1994 occurred on one of those very rare occasions when we could actually see that the funds rate was fundamentally out of line and it was dangerous to keep it there. We did not know to what level the funds rate ultimately would need to go, but we knew the direction was up. It is going to be very difficult to find situations such as that in early 1994 in which we can take action with the same degree of confidence.",
+   "n": 51
+  },
+  {
+   "speaker": "MINEHAN",
+   "speech_id": "19980204_3124",
+   "text": "That is my worry.",
+   "n": 52
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19980204_3125",
+   "text": "It is one thing to say that in principle we are going to be preemptive. Having done so successfully, we may be tempted to say that this is like shooting fish in a barrel. The trouble, unfortunately, is that the barrel is a large ocean and the fish are minnows! [Laughter]",
+   "n": 53
+  },
+  {
+   "speaker": "MINEHAN",
+   "speech_id": "19980204_3129",
+   "text": "Yes, exactly!",
+   "n": 54
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19980204_3130",
+   "text": "Governor Phillips.",
+   "n": 55
+  },
+  {
+   "speaker": "PHILLIPS",
+   "speech_id": "19980204_3131",
+   "text": "I support your recommendation of \"B\" symmetric.",
+   "n": 56
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19980204_3132",
+   "text": "President McTeer.",
+   "n": 57
+  },
+  {
+   "speaker": "MCTEER",
+   "speech_id": "19980204_3133",
+   "text": "I, too, support \"B\" symmetric.",
+   "n": 58
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19980204_3134",
+   "text": "President Hoenig.",
+   "n": 59
+  },
+  {
+   "speaker": "HOENIG",
+   "speech_id": "19980204_3135",
+   "text": "Mr. Chairman, I support your recommendation. I think it is interesting that we are in a period when we are benefiting from a productivity supply shock and wondering if it is wearing off, and at the same time we are waiting for a demand shock from Asia and wondering how hard it is going to hit the economy. I think that describes our situation and it tells us to \"wait and see\" and that symmetry is right.",
+   "n": 60
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19980204_3140",
+   "text": "President Guynn.",
+   "n": 61
+  },
+  {
+   "speaker": "GUYNN",
+   "speech_id": "19980204_3141",
+   "text": "I support your recommendation, Mr. Chairman.",
+   "n": 62
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19980204_3142",
+   "text": "President Jordan.",
+   "n": 63
+  },
+  {
+   "speaker": "JORDAN",
+   "speech_id": "19980204_3143",
+   "text": "With the obvious advantage of some hindsight, I now think the thrust of monetary policy in 1997 was more expansionary than I thought at the time, and it became progressively more expansionary as we went through the year. There is an irony in the way we now look at the numbers and also in how we communicate them. A favorable productivity shock or surprise has meant that the real rate of return on capital was higher ex post than we had anticipated ex ante and that relative or nominal interest rates, especially the overnight interbank rate, turned out to be lower ex post than we had expected ex ante. This manifests itself in what we see happening in the financial industry, the banking industry, and in various measures of money and credit growth. The irony is that the way a favorable productivity shock is reported implies not only that real incomes are higher than they would otherwise have been, which is certainly a desirable outcome, but it also is manifested in the form of a lower level of measured price inflation than would otherwise have occurred. Therefore, the change over a short interval in indices like the consumer price index makes it appear that we have higher real interest rates, for a given level of nominal rates, when in fact our theory tells us it was the opposite. We had lower real interest rates. There is no question about the direction of the effects of the Asian influence. In the statistics, exports will be lower than they otherwise would have been, but I am not sure what that level would have been. Imports will be greater than they otherwise would have been. In an arithmetic sense, those two developments tell us on the basis of partial analysis that GDP is going to be smaller than it otherwise would have been. But that is not a full general equilibrium effect. Lower prices of both imported goods and domestic goods that compete with imports mean that incomes are higher than they otherwise would have been. I now think that we would have been looking at even stronger nominal demand growth coming into this year, fueled by rapid money growth. We may benefit by some amount--I'm uncertain about the amount--of less strong demand than we would have experienced in the absence of the Asian developments, but I am not at all convinced that demand is actually going to decline or that the rate of economic growth is going to be slower than is reflected in the Greenbook. So, I think the odds are strongly in the direction that our next move will be to raise the funds rate to slow the growth of money and credit. We are going to see a substantial acceleration of prices even if it is somewhat delayed.",
+   "n": 64
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19980204_3175",
+   "text": "Governor Gramlich.",
+   "n": 65
+  },
+  {
+   "speaker": "GRAMLICH",
+   "speech_id": "19980204_3176",
+   "text": "Mr. Chairman, I support your recommendation of \"B\" with symmetry. Just to make a few points about it, the risks are large on either side, but they are very different and they are very hard to figure out. So, it is difficult for us to be preemptive right now, but that is fine and I agree that we should wait and see. I think, however, that we should tell ourselves that once these risks are clarified, we may have to act quite forcefully. The fact that we are not acting now may in a sense be increasing the burden on us to act forcefully in the future if we can figure out what these risks are, and we may as soon as new numbers come out. My last comment relates to Governor Meyer's suggestion that we have a debate about our price stability targets. I think it is always a good idea to have debates, but I believe it is going to be hard to have a productive debate. One reason, as our previous discussion indicated, is that we probably all have slightly different notions of what we mean by price stability. We certainly have very different operational notions about whether we should look at this index or that index, adjusted this way or that way, and about relative prices or absolute prices. It probably is always desirable to go through the discipline of discussing such an issue, but it is going to be a very hard issue for us to resolve.",
+   "n": 66
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19980204_3193",
+   "text": "First Vice President Rives.",
+   "n": 67
+  },
+  {
+   "speaker": "RIVES",
+   "speech_id": "19980204_3194",
+   "text": "I support your recommendation, Mr. Chairman.",
+   "n": 68
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19980204_3195",
+   "text": "Let's have a roll call on \"B\" symmetric.",
+   "n": 69
+  },
+  {
+   "speaker": "BERNARD",
+   "speech_id": "19980204_3196",
+   "text": "The wording is on page 21 of the Bluebook, starting at the bottom of the page: \"In the implementation of policy for the immediate future, the Committee seeks conditions in reserve markets consistent with maintaining the federal funds rate at an average of around 5-1/2 percent. In the context of the Committee's long-run objectives for price stability and sustainable economic growth, and giving careful consideration to economic, financial, and monetary developments, a slightly higher federal funds rate or a slightly lower federal funds rate might be acceptable in the intermeeting period. The contemplated reserve conditions are expected to be consisted with some moderation in growth of M2 and M3 over coming months.\"",
+   "n": 70
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19980204_3206",
+   "text": "Call the roll.",
+   "n": 71
+  },
+  {
+   "speaker": "BERNARD",
+   "speech_id": "19980204_3207",
+   "text": "Chairman Greenspan Yes Vice Chairman McDonough Yes Governor Ferguson Yes Governor Gramlich Yes President Hoenig Yes President Jordan Yes Governor Kelley Yes President McTeer Yes Governor Meyer Yes President Minehan Yes Governor Phillips Yes Governor Rivlin Yes",
+   "n": 72
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19980204_3232",
+   "text": "Our next meeting is on March 31. As I indicated yesterday, revisions to forecasts are due to Mike Prell by Monday, February 9. END OF MEETING",
+   "n": 73
+  }
+ ],
+ "members": [
+  {
+   "speaker": "GREENSPAN",
+   "role": "Chair",
+   "first": 2,
+   "statements": 26
+  },
+  {
+   "speaker": "JORDAN",
+   "role": "President, Federal Reserve Bank of Cleveland",
+   "first": 3,
+   "statements": 2
+  },
+  {
+   "speaker": "HOENIG",
+   "role": "President, Federal Reserve Bank of Kansas City",
+   "first": 5,
+   "statements": 4
+  },
+  {
+   "speaker": "MINEHAN",
+   "role": "President, Federal Reserve Bank of Boston",
+   "first": 12,
+   "statements": 7
+  },
+  {
+   "speaker": "GUYNN",
+   "role": "President, Federal Reserve Bank of Atlanta",
+   "first": 21,
+   "statements": 4
+  },
+  {
+   "speaker": "MCDONOUGH",
+   "role": "President, Federal Reserve Bank of New York; Vice Chair of the Committee",
+   "first": 28,
+   "statements": 2
+  },
+  {
+   "speaker": "BOEHNE",
+   "role": "President, Federal Reserve Bank of Philadelphia",
+   "first": 30,
+   "statements": 1
+  },
+  {
+   "speaker": "RIVLIN",
+   "role": "Vice Chair of the Board of Governors",
+   "first": 34,
+   "statements": 1
+  },
+  {
+   "speaker": "BROADDUS",
+   "role": "President, Federal Reserve Bank of Richmond",
+   "first": 36,
+   "statements": 1
+  },
+  {
+   "speaker": "KELLEY",
+   "role": "Governor",
+   "first": 38,
+   "statements": 1
+  },
+  {
+   "speaker": "PARRY",
+   "role": "President, Federal Reserve Bank of San Francisco",
+   "first": 40,
+   "statements": 1
+  },
+  {
+   "speaker": "MOSKOW",
+   "role": "President, Federal Reserve Bank of Chicago",
+   "first": 42,
+   "statements": 1
+  },
+  {
+   "speaker": "MEYER",
+   "role": "Governor",
+   "first": 44,
+   "statements": 1
+  },
+  {
+   "speaker": "FERGUSON",
+   "role": "Governor",
+   "first": 46,
+   "statements": 1
+  },
+  {
+   "speaker": "STERN",
+   "role": "President, Federal Reserve Bank of Minneapolis",
+   "first": 48,
+   "statements": 1
+  },
+  {
+   "speaker": "PHILLIPS",
+   "role": "Governor",
+   "first": 56,
+   "statements": 1
+  },
+  {
+   "speaker": "MCTEER",
+   "role": "President, Federal Reserve Bank of Dallas",
+   "first": 58,
+   "statements": 1
+  },
+  {
+   "speaker": "GRAMLICH",
+   "role": "Governor",
+   "first": 66,
+   "statements": 1
+  }
+ ],
+ "words": 7831,
+ "meeting_id": "4",
+ "set": "main",
+ "era": "post1994"
+}

@@ -1,0 +1,1253 @@
+{
+ "ymd": "19901218",
+ "date": "18 December 1990",
+ "packet": "Meeting packet:\n\n<policy_decisions>\n  <decision>\n    <id>d004</id>\n    <adopted_direction>easier</adopted_direction>\n    <type>other</type>\n    <communication_subtype>none</communication_subtype>\n    <description>Asymmetric intermeeting directive bias: slightly greater reserve restraint might or somewhat lesser reserve restraint would be acceptable</description>\n    <adopted_policy_evidence>slightly greater reserve restraint might or somewhat lesser reserve restraint would be acceptable in the intermeeting period</adopted_policy_evidence>\n  </decision>\n  <decision>\n    <id>d007</id>\n    <adopted_direction>neutral</adopted_direction>\n    <type>other</type>\n    <communication_subtype>none</communication_subtype>\n    <description>Short-run M2 operating target: growth of about 4 percent at annual rate from November through March</description>\n    <adopted_policy_evidence>growth of M2 and M3 over the period from November through March at annual rates of about 4 and 1 percent, respectively</adopted_policy_evidence>\n  </decision>\n  <decision>\n    <id>d008</id>\n    <adopted_direction>neutral</adopted_direction>\n    <type>other</type>\n    <communication_subtype>none</communication_subtype>\n    <description>Short-run M3 operating target: growth of about 1 percent at annual rate from November through March</description>\n    <adopted_policy_evidence>growth of M2 and M3 over the period from November through March at annual rates of about 4 and 1 percent, respectively</adopted_policy_evidence>\n  </decision>\n  <decision>\n    <id>d010</id>\n    <adopted_direction>easier</adopted_direction>\n    <type>rate decision</type>\n    <communication_subtype>none</communication_subtype>\n    <description>Decrease slightly the existing degree of pressure on reserve positions, taking account of a possible discount rate change</description>\n    <adopted_policy_evidence>the Committee seeks to decrease slightly the existing degree of pressure on reserve positions, taking account of a possible change in the discount rate</adopted_policy_evidence>\n  </decision>\n</policy_decisions>\n\n<alternatives>\n=== Alternative A ===\nDescription: Ease policy; federal funds rate to decline to vicinity of 6-3/4 percent, implemented either through a reduction in the borrowing assumption to $75 million or through a 1/2 percentage point cut in the discount rate combined with a $100 million borrowing assumption. Projected M2 growth of 5 percent and M3 growth of 1 percent from November to March.\nProposed directive: In the implementation of policy for the immediate future, the Committee seeks to decrease slightly (SOMEWHAT)/ MAINTAIN/INCREASE SLIGHTLY (SOMEWHAT) the existing degree of pressure on reserve positions [TAKING ACCOUNT OF A POSSIBLE CHANGE IN THE DISCOUNT RATE]. Taking account of progress toward price stability, the TRENDS IN ECONOMIC ACTIVITY, [DEL: strength of the business expansion,] the behavior of the monetary aggregates, and developments in foreign exchange and domestic financial markets, slightly (SOMEWHAT) greater reserve restraint (WOULD) might or (SLIGHTLY) somewhat lesser reserve restraint would (MIGHT) be acceptable in the intermeeting period. The contemplated reserve conditions are expected to be consistent with growth of both M2 and M3 over the period from NOVEMBER THROUGH MARCH [DEL: September through December] at annual rates of about ____ AND ____ [DEL: 1 to 2] percent, RESPECTIVELY.\n\n=== Alternative A (Footnote 5 Sub-Option) ===\nDescription: An intermediate easing option described in footnote 5: a 1/2 percentage point cut in the discount rate to 6-1/2 percent combined with an initial borrowing specification of $125 million, intended to bring the federal funds rate down 1/4 percentage point to a 7 percent trading area while restoring a 1/2 percentage point spread of the funds rate over the discount rate. Presented as a variant that would lessen potential funds rate volatility relative to the primary Alternative A implementation options.\nProposed directive: A more moderate policy easing that involved a 1/2 percentage point cut in the discount rate to 6-1/2 percent, combined with an initial borrowing specification of $125 million, could lessen a bit further the potential volatility of the funds rate, at least once the market recognized the new intended trading area of 7 percent for the funds rate. In this case, the funds rate would decline 1/4 percentage point, but its spread over the discount rate would return to 1/2 percentage point.\n\n=== Alternative B ===\nDescription: Maintain existing reserve market conditions; federal funds to continue trading in the 7-1/4 percent area with adjustment plus seasonal borrowing initially specified at $100 million. Projected M2 growth of 3-1/2 percent and M3 growth of 1/2 percent from November to March.\nProposed directive: In the implementation of policy for the immediate future, the Committee seeks to decrease slightly (SOMEWHAT)/ MAINTAIN/INCREASE SLIGHTLY (SOMEWHAT) the existing degree of pressure on reserve positions [TAKING ACCOUNT OF A POSSIBLE CHANGE IN THE DISCOUNT RATE]. Taking account of progress toward price stability, the TRENDS IN ECONOMIC ACTIVITY, [DEL: strength of the business expansion,] the behavior of the monetary aggregates, and developments in foreign exchange and domestic financial markets, slightly (SOMEWHAT) greater reserve restraint (WOULD) might or (SLIGHTLY) somewhat lesser reserve restraint would (MIGHT) be acceptable in the intermeeting period. The contemplated reserve conditions are expected to be consistent with growth of both M2 and M3 over the period from NOVEMBER THROUGH MARCH [DEL: September through December] at annual rates of about ____ AND ____ [DEL: 1 to 2] percent, RESPECTIVELY.\n</alternatives>\n\nmeeting_date: 19901218\n\nDiscussion packet:\n\n<participants>\nKOHN: staff or other attendee\nGREENSPAN: Chair\nMELZER: President, Federal Reserve Bank of St. Louis\nMULLINS: Governor\nHOSKINS: President, Federal Reserve Bank of Cleveland\nSEGER: Governor\nBLACK: President, Federal Reserve Bank of Richmond\nBOEHNE: President, Federal Reserve Bank of Philadelphia\nSTERNLIGHT: staff or other attendee\nANGELL: Governor\nCORRIGAN: President, Federal Reserve Bank of New York; Vice Chair of the Committee\nSYRON: President, Federal Reserve Bank of Boston\nGREENE: staff or other attendee\nGUFFEY: President, Federal Reserve Bank of Kansas City\nPARRY: President, Federal Reserve Bank of San Francisco\nLAWARE: Governor\nFORRESTAL: President, Federal Reserve Bank of Atlanta\nKEEHN: President, Federal Reserve Bank of Chicago\nSTERN: President, Federal Reserve Bank of Minneapolis\nBOYKIN: President, Federal Reserve Bank of Dallas\nANON: unidentified speaker or speakers\nKELLEY: Governor\nBERNARD: staff or other attendee\n</participants>\n\n<policy_discussion>\nKOHN (19901218_1801):\nDonald L. Kohn The issues facing the Committee today include an assessment of the monetary policy actions that have been taken over recent months, and whether they have been sufficient to produce a satisfactory upswing in the economy next year, but one which does not endanger longer-run restraint on prices. In addition, with the federal funds rate having moved down close to the discount rate, the Committee and the Board need to consider how they would like to implement monetary policy, in terms of the mix of in- struments used to produce a given degree of pressure in reserve markets-- that is, a given federal funds rate. To help in gauging the possible effects of the drop in the federal funds rate over the last eight weeks, I thought it might be useful to review briefly the financial indicators in the chart package. Some of these indicators, especially those associated directly with the transmis- sion of policy to the economy, suggest that an appreciable easing has occurred. Real short-term interest rates, chart 1, represented by the one-year Treasury yield deflated by a variety of inflation expectation measures, have fallen to about their lowest levels since 1980. In addi- tion, the foreign exchange value of the dollar, shown in chart 2 in nominal and real terms, is around historical lows. Indications from long-term securities markets seem to be consis- tent with expectations that this easing will cushion the downturn and produce renewed growth next year. Bond rates have decreased substantially from their highs of a few months ago, but the yield curve, shown on chart 3, retains a distinct upward slope--and one steeper than earlier this year. The persistence of fairly high nominal long-term rates is reflected in real long-term rates as well, on charts 4 and 5. These are down from earlier, but still well within the range of recent years and it appears that the real, as well as the nominal yield curve, slopes upward. The levels of nominal and real long-term rates and their yield curve configur- ations may reflect uncertainty premiums in long-term markets in the face of Persian Gulf developments, rather than expectations about stronger economic activity or inflation ahead. A portion of the decline in real and nominal bond yields since the last FOMC likely mirrors some hope for easing of Persian Gulf tensions and the associated drop in oil prices. It seems unlikely that the remaining uncertainty premiums are worth the 1 to 2 percentage points bond yields would have to fall to produce yield curves that seemed to signal monetary stringency or expectations of a prolonged recession and easing of policy. Stock market prices, shown in the next chart, are off their August lows in a pattern more consistent with a com- ing trough in economic activity than a continued downtrend in activity. Indeed, one might question whether the low levels of real short- term rates and the dollar aren't pointing to fairly robust growth down the road. However, there are a number of factors in the current economic environment that point to a need for lower real rates than in recent years to stimulate spending. These factors include: greater restrictions on credit supplies, reflected in stiffer nonprice terms and higher lender margins; the effects of softening real estate markets not only on con- struction activity but on spending more generally through wealth effects; -3- moderately restrictive fiscal policy; and gloomy business and consumer sentiment. Certainly, declining commodity prices, shown in the next chart, in addition to echoing substantial weakness in the industrial sec- tor, do not suggest effective real rates to businesses that are low enough to induce stockpiling of commodities. One financial indicator that seems most clearly to contradict the notion of a stimulative monetary policy is the money supply. A longer-run perspective on actual and projected money growth is given in the next chart, which shows movements in real M2 and M3. For real M2, we have not seen the kinds of declines most often associated with recession--and we are not predicting much of a pickup associated with the recovery. The un- usually mild decline is consistent with a relatively shallow recession; it is also a result of the peculiarity of entering a downturn with interest rates falling. The projected sluggish behavior in the upturn is partly a reflection of relatively restrained growth in nominal income, but it also represents an assumption that money growth will continue to be damped and velocities elevated by the restructuring of financial flows. It is this restructuring and its effects on money demand and supply as well as on income that have made the money data so difficult to interpret. From one perspective, credit supply constraints have affected both money and income--and in this regard slow money has been an indication that policy has been effectively tighter than might have been apparent from other indicators. But the weakness in money this year has not been entirely reflected in spending and income; we have also seen persistently higher velocities than would have been predicted from past -4- relation with interest rates and opportunity costs--that is, a shift in money demand. The essentially flat pattern of M2 growth from September to December likely reflects not only further downward shifts in money demand but also the little estimated growth in nominal income. We are projecting a pickup in M2 beginning this month and extending through March under the unchanged money market rate assumptions of alternative B. The accelera- tion is largely a consequence of the appreciable drop in interest rates and opportunity costs over the last eight weeks; it also reflects the rebound in income, though these latter effects are damped by the continu- ing impact of low fourth-quarter income growth as the public smooths money holdings through the variations in nominal GNP growth. The pickup also is restrained by our assumption that financial asset demand will continue to shift away from M2 and that depositories will remain unenthusiastic is- suers of retail deposits as they continue to hold down credit growth. Naturally, we believe the M2 projection to be consistent with the greenbook forecast of a pickup in income next year and with the assump- tions about credit conditions underlying that forecast. However, a sig- nificant and persistent shortfall from that M2 projection could, again, indicate weaker income and added constraints on credit flows. In these circumstances, the failure of M2 to accelerate appreciably might be a matter that the FOMC would want to give some weight to in determining possible action in reserve markets. If the Committee saw the effects of the recent easing on interest and exchange rates as likely to produce a sufficient economic upturn next year, consistent with continuing restraint on inflation, alternative B would be appropriate. However, if weak money growth--past and projected-- together with the current downward trajectory of the economy were to be seen as representing an undue risk that a satisfactory rebound next year might not be forthcoming, the Committee might find a further reduction in the funds rate appropriate. In these circumstances, the Committee and the Board would have a number of choices for implementation, involving com- binations of open market operations and discount rate changes. There is no hard and fast technical bar to using open market operations to reduce the funds rate to 7 or 6-3/4 percent, without any change in the discount rate. To be sure, the further decline in borrowing and the placement of the funds rate at or below the discount rate might imply a little added short-run variability in the federal funds rate. The increment to volatility should be small under current operating procedures in which Desk operations emphasize the federal funds rate as well as reserve availability. This situation contrasts to that of late 1979 to late 1987 when nonborrowed or borrowed reserves were the focus of operations. Under those operating regimes, reductions in borrowing to frictional or near frictional levels would have resulted in major increases in volatility. A small increase in funds rate variation is not itself a major problem. If, however, market participants had greater difficulty separat- ing the added noise in the rate from genuine signals about monetary policy, the Desk might be driven to key operations even more on the daily level of the federal funds rate. Pushing the federal funds rate to or below the discount rate also would risk some additional uncertainty in the market about the System's intentions, since it is widely believed that the Federal Reserve would prefer not to operate with rates in this configura- tion, absent a fundamental reconsideration of the possible use of a penalty discount rate. A cut in the discount rate of 1/2 point could also be used for a reduction of 1/4 or 1/2 point in the federal funds rate, while sidestepp- ing these minor drawbacks. Over the last decade, changes in the discount rate generally have been allowed to show through to federal funds rates, most often by the full amount of the discount rate change. In some in- stances, especially under the borrowed reserve operating procedure, mar- kets got ahead of the Federal Reserve so that discount rate changes were seen as catching up to very recent Fed funds rate movements, but for the most part the borrowing assumption was not changed to offset the effect of the discount rate. Hence, a decrease in the federal funds rate of 1/2 percentage point would be the most natural accompaniment to a similar sized decrease in the discount rate. However, a reduction of 1/4 in the federal funds rate also would be feasible and fairly readily conveyed to the market through open market operations and in the press release on the discount rate action. In this case borrowing could be raised initially by $25 million to widen the spread between the funds rate and the discount rate by 1/4 percentage point to 1/2 point. This action would be seen as a realignment of the two rates against the background of the decrease in the funds rate of only ten days ago, and subsequent Board and FOMC discussions. The announcement effect of a discount rate change would be muted to the extent the cut were seen as at least partly driven by technical considerations. Nonetheless, the dollar and market interest rates are -7- likely to react a bit more to a discount rate change, however couched, than to a comparable funds rate ease effected only through open market operations. The latter would be seen as another very cautious, measured step in the gradual reduction of short-term interest rates, without clear implications for future Federal Reserve actions. The discount rate change could be taken as a sign that the Federal Reserve did not expect the drop in rates to be quickly reversed, and would leave scope for a further ease through open market operations. The stronger message may be a desirable aspect of policy, if one objective of the policy action is to shore up deteriorating psychology. If the Committee wishes to ease, while not prejudging a discount rate decision, the staff has supplied possible language for the directive. This wording, or something like it, would imply appropriate adjustments to the borrowing assumption or \"pressures on reserve positions\" under alter- native discount rate contingencies to achieve the Committee's objectives. We followed past practice closely by suggesting the insertion of \"taking account of a possible change in the discount rate\". When this situation has arisen in the past, the policy record has been used to clarify the Committee's intentions and the views of the various members about the potential interactions of discount rates and open market operations. STRICTLY CONFIDENTIAL (FR) CLASS II-FOMC Financial Indicators December 18,1990 Chart 1 One-Year Real Interest Rates 1-year T-Bill Minus 1-year Inflation Expectations (Hoey) 1-year T-Bill Minus 1-Year Inflation Expectations (Michigan) Percent 1-year T-Bill Minus Change in the CPI From Three Months Prior(Quarterly after 1989 Q4) Percent Percent 1977 1979 1981 1983 1985 1987 Note: T-Bills is on a coupon equivalent basis. + Denotes most recent T-bill rate less most recent inflation expectation. 1989 Chart 2 The Exchange Value of the Dollar Nominal Index Level, March 1973=100 Monthly G-10 1971 1975 1979 1983 1987 Real Index Level (Deflated) 120 100 G-10 Index 1977 1978 1979 1980 1981 1982 1983 1984 1985 1986 1987 1988 1989 1990 + Denotes most recent weekly value Chart 3 The Yield Curve Spread Between 30-year T-Bond Yield and Federal Funds Rate* Quarterly Data Percentage Points 1957 1961 1965 1969 1973 1977 1981 1985 1989 * Prior to 1977:Q2,the 20-year constant maturity rate Is used. + Denotes most recent weekly value Selected Treasury Yield Curves Percent November 13, 1990 December 14, 1990 3-month 10-year 30-year Chart 4 INFLATION EXPECTATIONS (Hoey Survey) Next 12 months First 5 years Second 5 years ---------------------- annual 1989: Q2 5.5 Q3 4.9 Q4 4.3 1990: Q1 ND Q2 4.7 Q3 5.0 1988: November 4.8 December 5.0 1989: February 5.3 April 5.7 June 5.4 August 4.9 November 4.3 December 4.3 1990: May 4.7 July 4.2 September 5.9 November 4.8 rate, percent--------------------- 4.8 4.7 4.7 4.5 4.6 4.5 4.2 4.5 4.3 ND ND ND 4.3 4.3 4.3 4.4 4.4 4.4 4.6 4.7 4.7 4.6 4.6 4.6 4.7 4.7 4.7 4.8 4.6 4.7 4.8 4.8 4.8 4.5 4.6 4.5 4.1 4.5 4.3 4.2 4.5 4.4 4.3 4.3 4.3 4.1 4.4 4.3 4.6 4.4 4.5 4.4 4.4 4.4 LONG-TERM REAL INTEREST RATE 10-year Treasury bond yield less 10-year average inflation expectation (Hoey survey). Monthly 1978 1980 1982 1984 +- Denotes most recent weekly value less most recent inflation expectation. Survey Date 10-year average Percent 1986 1988 1990 Chart 5 Nominal and Real Corporate Bond Rates Monthly Percent 1979 1981 1983 1985 1987 1989 1. Yield on Moody's A-rated corporate bonds, all industries. 2. Nominal rate less Hoey survey of ten-year inflation expectations. + Denotes most recent weekly value. Chart 6 Stock Indices Nominal PT P T Index Level, 1941-43=10 Standard and Poor's 500 Stock Index 1968 1970 1972 1974 1976 1978 1980 1982 1984 1986 1988 1990 Monthly Real Index Level (Deflated) Standard and Poor's Stock Index Monthly 490 420 350 280 210 140 70 0 360 320 280 240 200 160 120 80 1977 1979 1981 1983 1985 1987 1989 + Denotes most recent weekly deflated value Chart 7 Experimental Price Index for 21 Commodities (Weekly) ALL COMMODITIES Index. 1986 Q1=100 ALL COMMODITIES EX. CRUDE OIL Index, 1986 Q1=100 ALL COMMODITIES EX. FOOD AND CRUDE OIL Index, 1986 Q1-100 1982 1983 1984 1985 1986 1987 1988 1989 1990 Chart 8 Growth of Real M2 and M3 M2 Percent 14 PT PT P T PT P T 12 10 8 6 4 2 0 2 4 6 1959 1962 1965 1968 1971 1974 1977 1980 1983 1986 1989 1992 M3 Percent 14 PT PT P T PT P T 12 10 8 6 4 2 + 0 2 4 6 1959 1962 1965 1968 1971 1974 1977 1980 1983 1986 1989 1992 NOTE: Four-quarter moving average deflated by the CPI. Chart 9 Inflation Indicator Based on M2 = Current price level (P) -------- = Long-run equilibrium price level given current M2 (P*) = Inflation 1956 1962 1968 1974 1980 1986 Ratio scale 150 100 50 Percent 12 I 1 Change in GNP implicit deflator over the previous four quarters. Note: Vertical lines mark crossing of P and P*. For 1990:Q4 to 1992:Q4 P* is based on the staff M2 forecast and P is simulated using the price gap model developed by Hallman, Porter and Small.\n\nGREENSPAN (19901218_1803):\nQuestions for Don?\n\nMELZER (19901218_1804):\nDon, I noticed in the money projections in the Bluebook that there's a very dramatic difference when you get out to February and March between alternatives A and B, much more so than I think we normally see. Do you want to comment on that?\n\nKOHN (19901218_1808):\nWe tried to stick with about a normal difference. First, we have a different base here. We are meeting earlier in the month than usual. Ordinarily, we would have a December-to-March base and we'd be meeting around the end of December or early January. So partly, it's because we're meeting a couple of weeks earlier. Aside from that, we didn't do anything special to widen the difference. We used the usual assumed elasticities.\n\nMELZER (19901218_1816):\nI just can't recall 2 and 3 percentage point differences in the growth rates between these various alternatives. It just struck me.\n\nKOHN (19901218_1819):\nI think that's roughly in line with what we see as the elasticities after three or four months.\n\nMULLINS (19901218_1821):\nWhat interest rate elasticities do we assume for money demand, roughly speaking?\n\nKOHN (19901218_1823):\nI can give you some numbers on what if the funds rate changes by x basis points, that kind of thing.\n\nMULLINS (19901218_1825):\nYes.\n\nKOHN (19901218_1826):\nA 50 basis point decrease in the funds rate--now this is a quarterly average, so it won't show up the way it would in the monthly numbers--gets you about 3/4 point for the year, but it's loaded into the first and particularly the second quarters. So 1/2 point on the funds rate will get you about .09 by the second and third quarters and then it tends to drop off after a while.\n\nGREENSPAN (19901218_1833):\nIt's four times the quarterly rate.\n\nKOHN (19901218_1835):\nDave just handed me a note: the elasticity after, say, four or five months is about .08 or .09.\n\nMULLINS (19901218_1837):\nAnd empirically that works very well. My impression was that the theoretical models had much lower elasticity.\n\nKOHN (19901218_1840):\nWell, I think in this case a lot depends on how the offering rates adjust to the market interest rates. That adjustment drives this a lot; the elasticities are lower over time because the offering rates then adjust to the market rates. So over time--after a couple of years--you get some very low elasticities. But our assumption here is that the offering rates, while adjusting perhaps faster than we would have thought a couple years ago because the market rate is moving down and we presume the banks don't want [to attract deposits], would still adjust sluggishly.\n\nMULLINS (19901218_1851):\nAnd in the past the model fit the data pretty well. When did it stop fitting the data pretty well?\n\nKOHN (19901218_1853):\nAbout the second quarter of this year. Well, that's not quite a fair response. We've had large errors from quarter-to-quarter and even for a couple of quarters in a row. But in terms of cumulative error, this year we're going to have the largest error we've had, even outside the sample period, by at least a half point.\n\nMULLINS (19901218_1859):\nOkay.\n\nHOSKINS (19901218_1861):\nDon, to your surprise, I'm not going to ask you where alternative C is today. I do have a question.\n\nSEGER (19901218_1864):\nYou must have been in the Christmas punch!\n\nHOSKINS (19901218_1865):\nI started early, Martha. I do want to follow- up on a couple of questions that have already been raised. You have pretty rapid growth--accelerating growth--in January, February, and March. The quarter finishes at 7.6 percent. And I guess that's really what David was [raising]. To press on: What happens in the next quarter? Do you expect us to go back to a 6 percent growth rate or 5 percent or lower?\n\nKOHN (19901218_1875):\nIn terms of alternative A?\n\nHOSKINS (19901218_1876):\nYes, if we adopted alternative A.\n\nKOHN (19901218_1877):\nIn the 6 to 7 percent range, I think. It would still be an increment from where it would have been otherwise. So I guess what we would have would be more like 7 percent.\n\nHOSKINS (19901218_1882):\nSo, we'd have a pretty strong first half, at 6 percent or something like that? It seems to me we'd be giving up some of our gains--\n\nKOHN (19901218_1887):\nI think you could have that kind of growth. I'll try to be a little clearer here. We are assuming that this upward shift in velocity continues--a downward shift in money demand--so we're sort of going off a base. If we had alternative A, say, that will give us about 125 or 150 basis points [since] this past summer. Before, we would have expected much more rapid growth by the second quarter of next year if it weren't for this shift. Our models, in fact, are projecting growth of around 6-1/2 percent in the first quarter; instead we have 2-3/4 percent growth. So, we have that down by an increment, but that's relative to the fourth quarter which is already coming down. So, we still get the trajectory going up. It just has a couple of percentage points shaved off what you would have expected before the second quarter.\n\nHOSKINS (19901218_1904):\nBut instead, under alternative A it will be about 6 percent money growth for the first half of the year, or somewhere in that range. You have 5 percent in the first quarter and 7 percent in the second.\n\nGREENSPAN (19901218_1909):\nWe are a couple of weeks away and there is just no evidence that that has started yet. So, be careful with your forecast.\n\nHOSKINS (19901218_1913):\nWell, we've been concerned about the model because, as you know, we put a lot of emphasis on M2. We did try running a different version with no trend variable in it. What we put in was a thrift share as an explanatory variable and that did get rid of the drift in the model. It doesn't make money grow any faster, but it tries to get at the problem in a different way.\n\nKOHN (19901218_1921):\nWe're trying a number of experiments using yield curve variables and things along that line to try to capture substitutions in and out of M2. Our expectation was to try to supply the Committee before the February meeting--well before the February Committee meeting, we hope--with a memorandum summarizing the various experiments we've been running to help to explain this number. A pure model forecast with alternative B in it has a 5-3/4 percent growth in the first quarter and then 4-3/4 percent in the second quarter. [One- and-one-half percentage points of] the impetus [behind] that 5-3/4 percent is an interest rate effect; the interest rate decline we've had through the fourth quarter has its biggest effect in the first quarter in that model.\n\nGREENSPAN (19901218_1935):\nPresident Black, first.\n\nBLACK (19901218_1936):\nMr. Chairman, I was just looking at the P* model shown in Chart 9 and, as I read that, it provides me with a pretty good comfort level. Don, do you take much comfort in that?\n\nKOHN (19901218_1939):\nThe problem, President Black, is that it rests on an assumption about what the equilibrium velocity level is. And I think the discussion we just had--\n\nHOSKINS (19901218_1943):\nClarifies it.\n\nKOHN (19901218_1945):\nOccasionally, we have some doubts about whether we will return to V* or not at that--\n\nBLACK (19901218_1947):\nWell, in the long run it has been pretty darn stable.\n\nGREENSPAN (19901218_1949):\nWe don't know anything that contradicts it.\n\nBLACK (19901218_1951):\nThat's right.\n\nKOHN (19901218_1952):\nWe're beginning to accumulate a few quarters that tend to move it away, but so far we certainly don't have any long-run evidence that it has moved away. If velocity were to return to its old pattern and if we were to get the same M2 growth--so that the Committee didn't compensate by having more M2 growth as velocity shifted back--then you'd get this pattern of prices.\n\nBOEHNE (19901218_1959):\nIf the discount rate were to go down by 1/2 point but the Committee only wanted the funds rate to go down 25 basis points, how difficult would it be to communicate that to the market, given the fact that we haven't done this much in the past and given the normal churning that goes on at year-end? It might take a while for this to occur and we may find ourselves in a situation of having to--. I guess the miscommunication risk is what I'm driving at.\n\nKOHN (19901218_1969):\nPeter may want to answer this as well, but my thought was that you really have two instruments for that. One is the press release. If this were the decision of the Committee and the Board separately arrived at [a decision to cut the discount rate] but somehow coordinated that, we could hint--without necessarily saying the funds rate will only drop by 1/4 point--that it's partly to catch up to previous decreases in market interest rates. That would be a very broad hint and we could play with that wording to give the best possible clue in the press release. And I think it would only take a couple of operations by Mr. Sternlight thereafter to make it clear. If they dropped the funds rate further than the Committee wanted it to, all we have to do is bring in some reserves in a pretty aggressive way. Now, I think you're right that the churning around year-end is a problem; and my view is that if we're going to do something, we probably ought to do it in the next couple of days to get it out there and done with and then pretty well even keel it through this potentially difficult period around year-end. But I don't see why it can't be done in the next few days.\n\nSTERNLIGHT (19901218_1992):\nI would agree that it can be conveyed. I think something about like that move is what a number of people in the market expect. That would also help in being able to convey [an intention] like that.\n\nBLACK (19901218_1998):\nIf we did this, you don't think it would provide an undue degree of surprise, do you?\n\nSTERNLIGHT (19901218_2001):\nNo.\n\nBLACK (19901218_2002):\nThat's the way I read it.\n\nHOSKINS (19901218_2003):\nAnd what if we didn't do anything? Would that be a surprise?\n\nSTERNLIGHT (19901218_2007):\nI think people are looking for some action but not necessarily immediately. If nothing were done going well into January, let's say, I think that would be an element of disappointment to the market.\n\nGREENSPAN (19901218_2012):\nWayne, you were first.\n\nANGELL (19901218_2013):\nYes, Don, I just wanted to comment. Of course, the problem that occurs by the Federal Open Market Committee moving away from the borrowing targeting is that we thereby take away the separation between the discount rate decision, which is the Board of Governors decision with the recommendations of the Reserve Bank boards as a factor. If the Federal Open Market Committee really were to choose a fed funds target precisely--if we said we want it to be 7 percent, say--then under those circumstances there is no monetary power left with the Board of Governors and Reserve Bank District boards as we'd normally see. As long as we maintain the charade of a borrowing targeting then that separation of function can still be there, it seems to me. That is, as long as we write the FOMC minutes based upon the charade of borrowing then the old practice can still be there.\n\nHOSKINS (19901218_2032):\nAre you recommending that?\n\nANGELL (19901218_2034):\nWell, I don't want to get into a discussion about the discount rate. I can argue both sides of that.\n\nCORRIGAN (19901218_2037):\nYou'd have to! [Laughter.]\n\nANGELL (19901218_2039):\nBut I do think in this discussion we ought to recognize that it might be desirable--that is, the Committee and the Board may wish to consider maintaining a policy that does not wipe out this distinction we've historically used. And I would not be for that kind of a change [unintelligible].\n\nGREENSPAN (19901218_2045):\nPresident Syron.\n\nSYRON (19901218_2046):\nPeter, you made the point that you thought the market might be expecting something like 1/2 point on the discount rate and 25 basis points initially on the funds rate. I find that overall approach fairly attractive. But I'd like to ask Gretchen: Is that generally in the neighborhood of what's expected in the exchange markets as well?\n\nGREENE (19901218_2053):\nI think it's fair to say that in the exchange markets the distinction between the discount rate and the federal funds rate may not be quite as widely appreciated. The symbolic influence of the discount rate probably carries a greater weight in exchange markets than it does domestically simply because the exchange market looks at lots of central banks and the discount rate for so many central banks is an important policy instrument. So, it might take a little while for the exchange markets to come to the same interpretation as the domestic market of such an action.\n\nSYRON (19901218_2064):\nWould there be some comfort, if I can use that term, to the exchange markets by what would be conveyed in the sort of press release that Don talked about?\n\nGREENE (19901218_2067):\nThey do look at the press release and, sure, anything that could be comforting in the press release would help.\n\nGREENSPAN (19901218_2069):\nPresident Boehne.\n\nBOEHNE (19901218_2070):\nDon, what do you think it would take to get the prime rate to come down?\n\nKOHN (19901218_2073):\nI don't know. We had a grand debate when we were writing the Bluebook as to whether something like this would take the prime rate down. Most of us felt that come hell or high water banks probably wouldn't do it before the first of January. I do think that another easing and something as symbolic as the discount rate might pry a few people loose even before year-end. A further easing in my mind would raise the odds to a very, very high level that the prime rate will come down after year-end. The issue is whether they might reduce it sometime in the next two weeks. The discount rate change might do [the trick] by focusing some attention on it. But I think it almost certainly--he says hesitatingly!--would happen at some point after the first of the year. It would still leave an unusually wide spread between funding costs, assuming CD rates came down pari passu with the funds rate. So their margins would still be wide.\n\nGREENSPAN (19901218_2091):\nRoger.\n\nGUFFEY (19901218_2092):\nAs I remember your earlier comment, Peter, the year-end positioning has almost run its course, is that right?\n\nSTERNLIGHT (19901218_2094):\nI think the intensity of pressures reached a peak about the end of November and then subsided. We've seen some increase in rates again in the last couple of days but--as I see it anyway--without the same sense of stringency or near panic that seemed to be there in late November. I wouldn't want to say it has run its course. I think we could still be in for some pressures that you'd want to monitor and maybe deal with in some way.\n\nGUFFEY (19901218_2101):\nWell, given that, my question is: How soon after the first of the year would you see that unwinding being completed? What I'm really driving at is whether to delay a discount rate action and a reduction of the funds rate until after the first of the year, which is two weeks, roughly, given the several days on which the market would [not] operate in any event because of the holidays.\n\nSTERNLIGHT (19901218_2107):\nWell, in terms of what the market looks for, I think one of the critical things will be the next employment report. which I believe comes out January 3rd or quite early in January. If that looks weak again and if they haven't seen some [easing] by then, they will look for it and be quite disappointed if they don't see it. Normally, you'd expect year-end pressures to unwind about a week after the turn of the year. We do have the added complication of the reserve requirement reduction and how banks respond to that and how we respond to their response.\n\nGUFFEY (19901218_2117):\nI guess I was suggesting that since the activity has not been as intense this year as in past years it might unwind more quickly after the first of year--in a shorter period of time.\n\nSTERNLIGHT (19901218_2120):\nI don't have a particular sense of that.\n\nGREENSPAN (19901218_2121):\nAny further questions? If not, let me get started and be fairly brief because I think that we've covered a lot of ground this morning and put on the table most of the major issues. I think it's fairly clear at this stage that the type of economic phenomenon we're looking at is something without any parallel in the post-World War II period. This is in a sense a balance sheet suppression, the type we've all been mentioning. It's really quite interesting to see the process, which is essentially one in which values continue to be under significant pressure. For example, we're now beginning to see the weakening of residential real estate prices work its way into the CPI through the owners' equivalent rent numbers, which have finally flattened out. Earlier data suggested that these numbers moved in parallel; they went out of line a bit earlier this year, which is probably a statistical fluke. But it's fairly clear that we're beginning to see a disinflationary process going on, starting largely from the balance sheet structure of businesses as well as the financial system. And I think that's a major element that is feeding into the basic price structure. We are looking at it through the assets side and also as assets affect prices and prices affect wages, reversing the usual type of pattern. We're obviously also seeing a significant weakening in the retail markets as a consequence of a fairly dramatic decline in realized capital gains on the sale of existing residences, which started to be weak in the second quarter. And, although the data are very fragmentary, as we move into the fourth quarter the level of existing home sales has to be awfully low. I think a goodly part of the weakness in consumer markets is not only consumer psychology but also a reduction of purchasing power--quite similar to what President Syron was talking about with respect to New England, only on a much broader basis. The psychology issue is obviously becoming really quite pronounced. While one can argue that a substantial part is balance sheet related and asset related, the coincidence of the decline with the Persian Gulf crisis clearly has to be a considerable part of that. But it's fairly apparent, irrespective of how one is looking at the pattern of economic activity as it works its way back between psychology and action, that we are seeing a seizing up of some forms of credit availability. And the intermediation that has been taken out of the system in large part because of the savings and loan shrinkage is not insubstantial at this stage. So, overall what is occurring, as a number of you have said and one can sense it, is that the fear [felt by] banks and the fear of getting involved in the intermediation process are really putting a big suppression on things. I would suspect the 2 percentage point difference that Don is getting between the growth of M2 and that in his model may in fact reflect something we don't measure--namely, the inclination of individuals to hold liquid deposits which in the previous calculations are all presumed to be risk free. The very substantial [volume of] noncompetitive tenders [in Treasury auctions] obviously in train this year is a mere suggestion of that particular phenomenon. Having said all of that, we have severe recessionary pressures. But recessions always end. And while our basic requirement as far as policy is concerned is to make certain that we maintain adequate liquidity in the system, especially under conditions such as those we are now experiencing, we also obviously have to look at the other side of this. At some point we are going to come out of this and we want to make reasonably certain that when we do we're not looking at a degree of liquidity in the system that brings with it [higher] inflation rates and the next downturn much more quickly than is usual. So, I think that it's apparent that we have a fairly difficult next six months ahead. I don't think there's any particular short-term policy uncertainty. My judgment and what I hear as the general consensus around here, if I read it correctly, is that the money supply has become extraordinarily restricted and that we're looking at what is a very major credit contraction. The fact that the prime rate hasn't moved is an indication of the extent of that. And I think there is an inclination to ease up a bit further here. I'm becoming more convinced as the days go by that, while the optimum policy would be to somehow bring the funds rate down and [to generate] the associated credit with it until we get the economy in somewhat of a balanced growth position at which point [short-term rates] could stay down, the chances of being able to implement that are becoming increasingly small. It's just not credible that a central bank can't print money; and the more we try to print it, in figurative terms, the more likely it is that at some point we'll succeed beyond our wildest dreams. And while I would argue strongly that we have to get some downside policy cushion here, namely to make certain that we supply adequate credit into the system, I think we also have to be prepared for the fact that we may, and probably will, overdo it. At some point the equations will come out right and we are going to be required to start pulling back, probably earlier than we might be desirous of doing so. So, I would not at this particular stage leave out the possibility that we may overdo it, but I would not be overly concerned about that provided we are aware sufficiently in advance that that's what's happening. The difference between where the credit aggregates, the money supply, the monetary base--all the various financial elements with which we interface--are at this moment and where inflationary concerns are I think is rather substantial. We have a long way to go, so I'm not particularly concerned about it. The bottom line that I come out with is: As I think we implied, the discount rate is on the table [for Board consideration] tomorrow. Should the Board decide to reduce the rate in line with the vast majority of the recommendations of the Reserve Banks, then it strikes me that perhaps the partial accommodation of a 1/2 point reduction in the discount rate with a 1/4 point in the funds rate, bringing it from 7-1/4 percent to 7 percent, probably is at this stage the most sensible policy option. If the Board chooses not to reduce the discount rate, I would still argue in favor of moving the funds rate another 1/4 of a point to 7 percent under appropriate open market policies. And I would further suggest that having done that, we should remain asymmetric toward ease. Comments?\n\nANGELL (19901218_2245):\nMr. Chairman, I'm sympathetic to what you're saying, but I just want to be sure that we're maintaining as best we can the fine line. I wonder if you could accommodate that to mean that we would be voting here for alternative B symmetric toward ease, and then you as Chairman of the Committee would have some discretion over the intermeeting period, particularly as you sat with the Board of Governors in regard to the discount rate.\n\nGREENSPAN (19901218_2253):\nIt could be done that way. What I'm actually recommending is that the FOMC act independently to move. But as I noted, it's a technical question.\n\nANGELL (19901218_2258):\nHere again, I'm thinking that the way policy runs and has run over the last several years is that at some period of time the Federal Open Market Committee has the balance of power. That is, during periods in which interest rates are increasing, ordinarily the fed funds rate moves up as pressures are put on the fed funds rate. In a sense the Reserve Bank directors and the Board of Governors have a standby policy. And even [when the rate is] on the way down that's also the case. Now, on the way up a point is reached where the distance between the fed funds rate and the discount rate gets so wide that no one is willing to allow that kind of a subsidy, so then the balance swings to the Reserve Bank directors and the Board of Governors. And until someone convinces me otherwise, I would favor maintaining that [balance]. And I would favor the FOMC saying at this point in time that the direction of interest rates downward now largely rests with the boards of directors of the Reserve Banks and with the Board of Governors. In a sense it's kind of a flip-flop. I think we ought to hear a debate on that question and see if there's a better way to do it.\n\nGREENSPAN (19901218_2283):\nWell, why don't we quickly put that on the table and let people comment. Bob Black first.\n\nBLACK (19901218_2286):\nMr. Chairman, you formulated exactly what I would have done. I just want to express the hope that the Board of Governors in its wisdom does what you suggested it might do tomorrow so that the net effect would be a 1/4 point change in the federal funds rate. If the Board does not act, then 1/4 point is all I would want to do at this point. I think a 1/2-point move would do things to the bond market and the foreign exchange market that we wouldn't like very much. That would be seen as throwing in the towel [on inflation] at this point. So, I'm with you 100 percent on that.\n\nGREENSPAN (19901218_2299):\nPresident Parry.\n\nPARRY (19901218_2300):\n[Unintelligible], I guess mainly because the Greenbook is a bit more optimistic than I would be. I would like to make two points, though. It seems to me that the process that we've been going through in recent months does suggest that there is a high likelihood that we will overshoot at some point. I feel as though we have to have a view of the future that we have some confidence in. We realize that there are rather substantial lags in terms of when these policy changes will have an effect. And if we don't do that, and we react primarily to conditions as we see them appear in the statistics, I think that there is a high likelihood we will overshoot. Secondly, if that does occur and maybe even if it doesn't--and this is a point that you certainly alluded to--I think we need to be prepared to reverse our actions at some point rather promptly.\n\nGREENSPAN (19901218_2319):\nDo you have any views on Wayne Angell's comments?\n\nPARRY (19901218_2321):\nI want to think about it.\n\nHOSKINS (19901218_2323):\nI wanted to get a clarification from Governor Angell. Are you suggesting that we stay at 7-1/4 percent asymmetric toward ease and, not to prejudge what the Board will do, but suppose that it lowers the discount rate 50 basis points, that all of that will be passed through? Or is that just a signalling device?\n\nANGELL (19901218_2330):\nNo, I was suggesting that with our asymmetry toward ease we delegate to the Chairman the decision as to whether or not the full 50 points show through or only 25 show through. I'm just trying to keep it technical so that the FOMC is only talking about the so-called pressure or [existing] pressure between the fed funds rate and the discount rate. But in the intermeeting period, given the uncertainty in the FOMC about what the Board will do, the Chairman would have the discretionary authority. And if the Board chose not to move the discount rate, the Chairman then could go ahead and immediately move the fed funds rate by 25 basis points. So, I'm not talking about any difference in outcome in terms of what the Chairman is suggesting; I'm just talking about the technical manner.\n\nSYRON (19901218_2345):\nIf the Board voted not to accept the recommendation of the majority of the Reserve Banks, what would be the expectation, if I can use that phrase, of what the Chairman would do?\n\nANGELL (19901218_2349):\nWell, I think the Chairman has made it clear that he would expect to move the fed funds rate.\n\nSYRON (19901218_2352):\n25 basis points now and maintain asymmetry toward ease?\n\nBLACK (19901218_2355):\nWhich might or might not be used.\n\nSYRON (19901218_2356):\nOh, yes.\n\nANGELL (19901218_2359):\nI'm not talking about any change in outcome from what the Chairman is proposing.\n\nHOSKINS (19901218_2361):\nLet me finish off then. My preference would be not to change; I could live with asymmetric language. But I would agree with Governor Angell's proposal: that is, if the Board is going to change the discount rate, do it first and see what happens. Then we would have the opportunity, if the foreign exchange markets reacted badly to that, to sit for a while or to move forward. It seems to me to give you more degrees of freedom. But my overall preference--\n\nGREENSPAN (19901218_2371):\nWe do have to have a press release with a discount rate action, which does bind our hands with respect to that issue.\n\nHOSKINS (19901218_2374):\nNo, I'm saying that [unintelligible] you've lowered the discount rate, say, 50 basis points, but you don't do anything with respect to the funds rate until that reaction--\n\nGREENSPAN (19901218_2377):\nBut if you do that, the problem is that the normal market expectation would be a 50 basis point decline in the funds rate, which is more than I think we want to suggest. So, in the press release we're going to have to say something to the effect that the expectation is for it to show through only partially in the funds rate.\n\nANGELL (19901218_2384):\nMr. Chairman, I think the FOMC ought to talk about the distance between the fed funds rate and the discount rate, and they ought to be advising us along with the boards of directors. And I think the Board of Governors should decide this question.\n\nLAWARE (19901218_2388):\nI'm not clear on why you think they must move in lock step. There has been a disparate relationship as long as I can remember between the discount rate and the fed funds rate. We've been operating for two weeks at least at a 1/4 point [spread between the two rates]. We operated at 300 basis points for a while. Why would the assumption be that we would drop both by the same amount?\n\nGREENSPAN (19901218_2398):\nBecause that's in fact what we've been doing.\n\nANGELL (19901218_2400):\nAny time we've moved the discount rate, except September 3 of 1987, we've moved the fed funds rate the same amount as the discount rate.\n\nLAWARE (19901218_2403):\nWell, I don't know why we should feel our hands are tied because of that.\n\nBLACK (19901218_2405):\nI think we could put out a news release if we decided this sort of thing.\n\nGREENSPAN (19901218_2407):\nWell, let me put it this way. Let's first get the policy down for which there seems to be very little difference. And then we'll worry about the means of implementation. It will not be viewed differently in the market but it will affect how the minutes read and how the implementation of the directive reads. It won't affect anything else, but let's make certain that we get some agreement on what we're actually going to do and hold for a minute the question of how that is technically implemented. Bob Forrestal.\n\nFORRESTAL (19901218_2415):\nWell, Mr. Chairman, with respect to the policy issue I start from the proposition that we're in a contraction, that the contraction is going to continue, and that the risk of a more serious downturn is present. And the risk of that kind of a downturn is one that I would not like to take at this point. I think it's an undue downward risk, and I would prefer that policy be contracyclical at this point rather than procyclical. I think you put your finger on a very important aspect of this downturn: the psychology. And the psychology is universally bad. Although monetary policy can't cure all of the ills in the economy and certainly can't deal with the Middle East and so on, I do think it's the only thing at this point-- unless there is a solution to the Middle East situation--that is really going to bolster the psychology. So, while we do have the risk of overdoing it, I would be prepared to run that risk at this point. My preference would be to move 50 basis points immediately; however, if you wanted to do it in two steps with an asymmetric directive, I wouldn't have a great problem with that. If you did 50 basis points immediately, I think that to some extent technically solves the discount rate problem because the funds rate would be below the discount rate and the market would be expecting some symmetry between the two. My preference in terms of policy and implementation would be to move 50 basis points [on the funds rate] and to drop the discount rate as well.\n\nGREENSPAN (19901218_2442):\nVice Chairman.\n\nCORRIGAN (19901218_2443):\nFirst of all, I support precisely the recommendation that you put on the table. That is, I hope the Board will move the discount rate 1/2 point, with the Committee trying to settle the funds rate in around 7 percent--I have no question myself that Mr. Sternlight and his friends can engineer that even in the year-end environment--and maintain asymmetry in the directive. I know it's late, but let me just make a couple of quick comments in terms of the policy setting. I think Martha made a good point before when she spoke about the soft landing. Everyone knew that was going to be a difficult exercise. The economy now seems to have tipped into a recession. But I think it's important that we and others keep in mind that if indeed it is a recession, the causes of it seem to be [primarily] an autonomous shift in expectations growing in part out of excesses of the past, of which the credit crunch is a symptom, and in part from Saddam Hussein. Not to raise vestiges of the past, but in his Per Jacobsson lecture Paul Volcker made the point that if there is a recession, it's not going to be monetary policy's fault. And I think that's right. Moreover, if we can achieve an outcome like Mike's forecast, I don't think it's the end of the world by a long shot. In addition, we can say now what we couldn't say six months ago: that there's at least a strong [hint] or two that suggests that the inflation outcome could be better than we thought six short months ago. All in all, while no one likes a recession, I don't consider the outcome terrible by a long shot as long as we get something like Mike's forecast. And that's where I do worry a bit, if not a lot, about the money supply. No one is ever going to accuse me of being a monetarist, but as I see it the money supply, total reserves, and whatever, are all kind of in the red zone. And in those circumstances I think the policy you're suggesting is exactly right. Even with that policy I'm by no means convinced that we are inevitably and irreversibly destined to overdo it. I think we can squeeze through. Just quickly on the point that Governor Angell raised, which I think goes well beyond how we communicate this particular change: I think Governor Angell is raising a more difficult question of the whole matter of the relationships between the Board of Governors and the boards of directors on the one hand and the Open Market Committee on the other. I must say, Wayne, that looked at over a very long period of time on both sides of the interest rate cycle, I for one think that those relationships are about right. And I would be most reluctant to change them. I might add, at the risk of seeming to prod a bit, that if one does care about the [monetary policy] role of directors and the Board of Governors it seems to me it's a matter of logical extension that one should not be too crazy about a penalty discount rate.\n\nANGELL (19901218_2495):\nI understand that and as I suggested, Jerry, there's another side of that issue. In regard to that relationship I feel exactly as you do.\n\nGREENSPAN (19901218_2500):\nWell, it might not be a bad idea at some point to have a sort of a fleshing out of this [unintelligible] issue you're raising. President Melzer.\n\nMELZER (19901218_2503):\nI can accept your recommendation on the funds rate, Alan. I think it's probably appropriate. I have a sense--as I expressed earlier and to use a phrase I heard elsewhere--that we're getting ahead of the curve a little. I think we have brought the funds rate down faster than market rates, and I presume that that is going to show through to the aggregates. But this is responsive to the concern of the slow growth. I agree with you that we're likely to overdo it. Unfortunately, I don't have the same confidence that we'll undo it. I say that simply because I sat here as recently as 1986 and 1987 as we looked at quarterly growth rates in M2 in excess of 10 percent and I have to tell you there are lot of asymmetric monetarists. That's Lee's phrase, but I think it's very true. There were many people not at all worried about that [M2 growth] at that time. I hope I'm wrong, but I'm not--\n\nGREENSPAN (19901218_2526):\nIf P* is any sort of basic inference, we are significantly better positioned than we were then.\n\nMELZER (19901218_2529):\nOh, I understand what position we're in, and that's why--\n\nGREENSPAN (19901218_2531):\nWe have a lot of room to make a mistake in here.\n\nMELZER (19901218_2533):\nYes.\n\nBLACK (19901218_2534):\nBob Parry and I are going to be on next year too [as voting members]!\n\nMELZER (19901218_2536):\nIn any case, I would like to try to avoid the overshooting not only for that reason but also because I think a volatile monetary policy has other consequences that flow from that. On the discount rate, if it were up to me I would let the 1/4 point show through in open market operations tomorrow and I'd be inclined to cut the discount rate on Friday. And at that point I'd make it very clear that it's simply a technical adjustment to move the discount rate in line with other rates. I think the communication in this other scheme could get a little confusing. I think we could establish a 7 percent funds rate by Friday and then just have a technical adjustment [in the discount rate] and use the appropriate language for that. I'm not concerned about Wayne's concern here. We could be left in the same position if the Board decided not to move the rate on Wednesday and then we would have a situation where, with the authority we are proposing to delegate to the Chairman, we would still have the funds rate coming down close to or possibly below the discount rate. So, I'm not troubled with that. I'd go ahead with the open market operations.\n\nGREENSPAN (19901218_2557):\nPresident Keehn.\n\nKEEHN (19901218_2558):\nMr. Chairman, I would enthusiastically support your recommendation, which I think is absolutely the right thing to do given the current circumstances. Specifically, in terms of our decision here today, I would reduce the fed funds rate by 25 basis points, have asymmetric language, and hope that the discount rate would be reduced concurrently or shortly.\n\nGREENSPAN (19901218_2565):\nPresident Stern.\n\nSTERN (19901218_2566):\nI support your recommendation, Mr. Chairman.\n\nGREENSPAN (19901218_2567):\nPresident Boykin.\n\nBOYKIN (19901218_2568):\nI would support your recommendation, Mr. Chairman. I would also hope that there is a discount rate cut. The only comment I would make is that I hope you would exercise considerable discretion in going any further in the intermeeting period unless something very unusual happens.\n\nGREENSPAN (19901218_2574):\nPresident Hoskins.\n\nHOSKINS (19901218_2575):\nI just wanted to finish the policy statement separate from the discount rate issue. I think we ought to have asymmetric language. I'd rather have the 25 basis point move in the hands of the Chairman at his discretion. We have made some significant moves in terms of interest rates in the recent past and we haven't seen those fully show through yet. Don's projections presumably could err on both sides, not just one side, and we may well get a faster growth rate of money. But even with the projection that we have, a 50 basis point move puts us at the top of our tentative target range for next year by June. And it seems to me that some patience is needed here and some careful watching of the aggregates. I'm not averse to moving if the aggregates pan out to be more than a 26-week fluke. But maybe we ought to see what's in that aggregate box before we move ahead.\n\nGREENSPAN (19901218_2591):\nPresident Syron.\n\nSYRON (19901218_2592):\nMr. Chairman, I like your suggestion exactly as it was put. I disagree with Lee in the sense that I think what the FOMC ought to do--I'm not a voting member--is vote to make a 25 basis point cut with asymmetric language toward ease. It is true that this is not a policy-induced recession. I think that's a very important point. It is also our responsibility to take into consideration the world as it exists, and I think what you suggested does that without panic on the down side. I think it's very important that we now move ahead, but I must say I feel some of Tom Melzer's concerns about how quickly we'll adjust, being a confessed asymmetric monetarist. We may not react as quickly on the up side. It's important that the FOMC vote for what it thinks should be done, and I'm a little wary of getting into things that have too many conditions. This is a very difficult question. Besides the results of being on horseback here, there are too many things that are permutations and combinations--that if A happens we'll do this and if B happens we'll do that. We ought to say what we think should be done, and I think your suggestion did that.\n\nGREENSPAN (19901218_2620):\nGovernor Seger.\n\nSEGER (19901218_2621):\nI enthusiastically support a move toward ease, and tomorrow I will vote in favor of a discount rate cut because I think one of the reasons for the lack of confidence in business communities is the feeling that somehow or other a lot of people in Washington don't know what's going on. I think this would be a kind of discreet action. It wouldn't be so discreet that no one would know it, but it would be something that would fit on the front page of the newspapers and, therefore, would be communicated all over the country and not just to fed watchers. And that would help a great deal. I'm not a betting woman, but to answer Don Kohn's question: If this goes across the wire tomorrow at 9:30 a.m., we'll see the prime rate cut announcements starting about 9:42 a.m.\n\nSYRON (19901218_2638):\nThat's pretty precise!\n\nANON (19901218_2639):\nYou want to bet?\n\nGREENSPAN (19901218_2641):\nPresident Boehne.\n\nBOEHNE (19901218_2642):\nI support your recommendation, Mr. Chairman. I think the Federal Open Market Committee ought to vote for a 1/4 point reduction in the rate today with an asymmetrical directive, and I think you and your colleagues ought to do what you will tomorrow.\n\nGREENSPAN (19901218_2648):\nAs long as it's the right thing! Governor LaWare.\n\nLAWARE (19901218_2650):\nI support your recommendation, Mr. Chairman. The only thing I'd add is that I feel quite strongly that under the circumstances there is very little chance that this particular policy directive would lead us to overshoot the mark.\n\nGREENSPAN (19901218_2655):\nI regretfully suspect that you may be right. Governor Kelley.\n\nKELLEY (19901218_2658):\nI support your recommendation, Mr. Chairman.\n\nGREENSPAN (19901218_2660):\nGovernor Mullins.\n\nMULLINS (19901218_2661):\nI support the recommendation. I think we have allowed the fed funds rate to come down gradually this fall and more rapidly recently as market rates also have fallen more rapidly. We've yet to see the full impact on M2. Still, M2 seems to be decelerating a bit. And I think there's ample room to continue at least this marginal decline. It is true that I've only seen Don's forecast errors on one side, but there's always the possibility that it will turn around.\n\nKOHN (19901218_2673):\nIt has.\n\nMULLINS (19901218_2675):\nSo, I support the recommendation.\n\nGREENSPAN (19901218_2677):\nRoger, do you have any remarks?\n\nGUFFEY (19901218_2678):\nI would support your recommendation, Mr. Chairman. I would go one step further, however, given the background that we have reduced the fed funds rate by roughly 3/4 of a percentage point in a six-week period starting with October 29 and that hasn't shown through yet. Another 1/4 point doesn't bother me, but if we continue I do have a concern about overshooting and I also have a concern about moving the fed funds rate to the level of the discount rate or making the discount rate a penalty rate. I would feel a lot more comfortable about your recommendation if indeed I was assured that the Board would act rather promptly to reduce the discount rate and that only half of it, 1/4 point, would show through.\n\nGREENSPAN (19901218_2691):\nI might just say technically--\n\nGUFFEY (19901218_2692):\nI don't see standing on ceremonies, which I think Wayne Angell has brought forth in the distinction between the Board and the FOMC. Now is the time to set policy and I'd like to see it established here.\n\nANGELL (19901218_2696):\nMr. Chairman, I would like to comment on the monetary policy question rather than the technical one that I spoke to earlier. My position is just about exactly identical with Tom Melzer's. We have quite a few more months of rather unpleasant news ahead of us. And if anyone is under the illusion that there are not going to be pressures to reduce the fed funds rate and the discount rate in January, and February, and March--. It seems to me that we have at least three more months of rather bad news because in spite of all the manifestations from looking at M2 I really believe that most of the members of the Committee are looking at the real economy. And there's always a lag in regard to the information on the real economy. That's why the Chairman was suggesting the problem in regard to our overshooting. Now, I hope that this time around, Tom, there will be the votes to make the rather dramatic move, which may have to be made if you look at the forward looking indicators--the money stock, commodity prices, and the yield curve. We could find ourselves in a position where we have to tighten before we have any real evidence that the economy has recovered. And I think that's going to be very difficult to do. So, Mr. Chairman, I can go along with this, but my decided preference is to go much slower than 75 basis points a quarter. And I mean 75 basis points a quarter. If we continue to do that, at some point we're going to find out what the Foreign Desk warned us about: the problem of the dollar. It's almost as if there's a willingness to walk us there and we're going to find that we're going to be blindfolded; we're going to walk in the dark and sometime we're going to find it. And that frankly scares me. So, I'm very uncomfortable voting to do what we're doing. I do hope that the votes are going to be there when it is necessary and the time comes to tighten.\n\nGREENSPAN (19901218_2734):\nI think that's well said. This is not the tough vote; the tough vote is on the other side of this.\n\nBLACK (19901218_2737):\nAnd it's on the other side where we've made our mistakes every time throughout our history practically.\n\nGREENSPAN (19901218_2739):\nWell, let us remember one thing that we can be pleased about and that is that we've cut off the top of this [inflation bulge] very early on. In terms of looking at the real M2, we have not been confronted with this big [unintelligible]. In other words, essentially we've stabilized the growth in money supply to an extent that we haven't seen in quite a long time. And hopefully we can continue doing that. We're not going to get it [unintelligible] but we have kept it within our target guidelines now for a surprisingly long period of time. And I just hope we have the capability of doing that in the future. But I think what Wayne Angell has said is something we'd better be at least careful about. [Unintelligible] run this. It's going to happen. If it turns out that the Greenbook forecast is right, that would be terrific. But as Mike said very early on, he thinks that the risks of that forecast are asymmetric toward a worse outcome. And I think we're all saying that that's what we're responding to, but it may not turn out that way. And we had better be prepared to--\n\nCORRIGAN (19901218_2764):\nWell, the last time we really had the problem that Governor Angell was talking about wasn't in fact in 1987; it was in 1988. To use the soft landing analogy, Mike pointed out to us 15 months ago that we overshot the runway. And if you want to look for mea culpas, the mea culpas belong in 1988 and not 1987. And I think that's the last time--\n\nANGELL (19901218_2771):\nBut, Jerry, my view is that in the last quarter of 1986 everything really took off and we really ignored all those events. Every money market watcher knew in March of 1987 what had happened and market interest rates soared and soared twice as much as what we did.\n\nCORRIGAN (19901218_2776):\nAnd policy firmed and then firmed further through the summer of 1987 and the stock market crash took it down. And when we got into 1988 that is where the real problems were.\n\nANGELL (19901218_2779):\nYes.\n\nGREENSPAN (19901218_2780):\nAre you saying we overdid it in 1988 on the up side?\n\nCORRIGAN (19901218_2782):\nNo, we didn't go down soon enough and far enough.\n\nHOSKINS (19901218_2784):\nWe didn't have a recession then; it's a lot tougher when there's a recession on.\n\nANON (19901218_2787):\nNo, that's right.\n\nGREENSPAN (19901218_2789):\nOkay, can we put this directive to a vote?\n\nKOHN (19901218_2791):\nNorm, I would put 4 percent and 1 percent in the two blanks at the end.\n\nANGELL (19901218_2793):\nOn line 21--. I'm sorry, I may be ahead.\n\nBERNARD (19901218_2796):\nWe also distributed changes for lines 17-20 and 20-21 to take account of the new information on trade for October and the CPI for November, which we got this morning.\n\nANGELL (19901218_2800):\nI think lines 21-23 as proposed risk the mistake of our saying that the inflation is okay. Do I have the wrong one? It is dated December 18th. It says \"Consumer prices continue to increase moderately.\" My view is that it would be better to say that consumer prices are rising moderately as compared to the rather strong rise that occurred in the first nine months of the year. I'm afraid this will be interpreted as meaning that we think consumer prices during 1990 have been okay.\n\nSYRON (19901218_2812):\nWhy don't we say consumer prices have improved somewhat.\n\nGREENSPAN (19901218_2814):\nThe trouble, unfortunately, is that the ex-oil part also accelerated at some point, which gives some--. May I request that the Committee leave with the chair the solution to this problem?\n\nANGELL (19901218_2819):\nThat's fine.\n\nGREENSPAN (19901218_2820):\nWe have to get the right language.\n\nBERNARD (19901218_2821):\nIn the implementation of policy for the immediate future, the Committee seeks to decrease slightly the existing degree of pressure on reserve positions, taking account of a possible change in the discount rate. Depending upon progress toward price stability, trends in economic activity, the behavior of the monetary aggregates, and developments in foreign exchange and domestic financial markets, slightly greater reserve restraint might or somewhat lesser reserve restraint would be acceptable in the intermeeting period. The contemplated reserve conditions are expected to be consistent with growth of M2 and M3 over the period from November through March at annual rates of about 4 and 1 percent, respectively.\"\n\nGREENSPAN (19901218_2836):\nWill you call the roll?\n\nBERNARD (19901218_2837):\nChairman Greenspan Yes Vice Chairman Corrigan Yes Governor Angell Yes President Boehne Yes President Boykin Yes President Hoskins Against my instincts but given the collective weight of my colleagues and the promise that they'll do the right thing next year at the right time--Yes\n\nBOEHNE (19901218_2852):\nGet it in writing.\n\nCORRIGAN (19901218_2854):\nSome of us take that personally!\n\nBERNARD (19901218_2855):\nGovernor Kelley Yes Governor LaWare Yes Governor Mullins Yes Governor Seger Yes President Stern Yes\n\nGREENSPAN (19901218_2866):\nWe'll now adjourn to luncheon. Our next meeting is February 5-6. END OF MEETING\n</policy_discussion>",
+ "decisions": [
+  {
+   "id": "d004",
+   "adopted_direction": "easier",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Asymmetric intermeeting directive bias: slightly greater reserve restraint might or somewhat lesser reserve restraint would be acceptable",
+   "adopted_policy_evidence": "slightly greater reserve restraint might or somewhat lesser reserve restraint would be acceptable in the intermeeting period"
+  },
+  {
+   "id": "d007",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Short-run M2 operating target: growth of about 4 percent at annual rate from November through March",
+   "adopted_policy_evidence": "growth of M2 and M3 over the period from November through March at annual rates of about 4 and 1 percent, respectively"
+  },
+  {
+   "id": "d008",
+   "adopted_direction": "neutral",
+   "type": "other",
+   "communication_subtype": "none",
+   "description": "Short-run M3 operating target: growth of about 1 percent at annual rate from November through March",
+   "adopted_policy_evidence": "growth of M2 and M3 over the period from November through March at annual rates of about 4 and 1 percent, respectively"
+  },
+  {
+   "id": "d010",
+   "adopted_direction": "easier",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Decrease slightly the existing degree of pressure on reserve positions, taking account of a possible discount rate change",
+   "adopted_policy_evidence": "the Committee seeks to decrease slightly the existing degree of pressure on reserve positions, taking account of a possible change in the discount rate"
+  }
+ ],
+ "alternatives": [
+  {
+   "label": "Alternative A",
+   "description": "Ease policy; federal funds rate to decline to vicinity of 6-3/4 percent, implemented either through a reduction in the borrowing assumption to $75 million or through a 1/2 percentage point cut in the discount rate combined with a $100 million borrowing assumption. Projected M2 growth of 5 percent and M3 growth of 1 percent from November to March.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to decrease slightly (SOMEWHAT)/ MAINTAIN/INCREASE SLIGHTLY (SOMEWHAT) the existing degree of pressure on reserve positions [TAKING ACCOUNT OF A POSSIBLE CHANGE IN THE DISCOUNT RATE]. Taking account of progress toward price stability, the TRENDS IN ECONOMIC ACTIVITY, [DEL: strength of the business expansion,] the behavior of the monetary aggregates, and developments in foreign exchange and domestic financial markets, slightly (SOMEWHAT) greater reserve restraint (WOULD) might or (SLIGHTLY) somewhat lesser reserve restraint would (MIGHT) be acceptable in the intermeeting period. The contemplated reserve conditions are expected to be consistent with growth of both M2 and M3 over the period from NOVEMBER THROUGH MARCH [DEL: September through December] at annual rates of about ____ AND ____ [DEL: 1 to 2] percent, RESPECTIVELY."
+  },
+  {
+   "label": "Alternative A (Footnote 5 Sub-Option)",
+   "description": "An intermediate easing option described in footnote 5: a 1/2 percentage point cut in the discount rate to 6-1/2 percent combined with an initial borrowing specification of $125 million, intended to bring the federal funds rate down 1/4 percentage point to a 7 percent trading area while restoring a 1/2 percentage point spread of the funds rate over the discount rate. Presented as a variant that would lessen potential funds rate volatility relative to the primary Alternative A implementation options.",
+   "policy_statement": "",
+   "proposed_directive": "A more moderate policy easing that involved a 1/2 percentage point cut in the discount rate to 6-1/2 percent, combined with an initial borrowing specification of $125 million, could lessen a bit further the potential volatility of the funds rate, at least once the market recognized the new intended trading area of 7 percent for the funds rate. In this case, the funds rate would decline 1/4 percentage point, but its spread over the discount rate would return to 1/2 percentage point."
+  },
+  {
+   "label": "Alternative B",
+   "description": "Maintain existing reserve market conditions; federal funds to continue trading in the 7-1/4 percent area with adjustment plus seasonal borrowing initially specified at $100 million. Projected M2 growth of 3-1/2 percent and M3 growth of 1/2 percent from November to March.",
+   "policy_statement": "",
+   "proposed_directive": "In the implementation of policy for the immediate future, the Committee seeks to decrease slightly (SOMEWHAT)/ MAINTAIN/INCREASE SLIGHTLY (SOMEWHAT) the existing degree of pressure on reserve positions [TAKING ACCOUNT OF A POSSIBLE CHANGE IN THE DISCOUNT RATE]. Taking account of progress toward price stability, the TRENDS IN ECONOMIC ACTIVITY, [DEL: strength of the business expansion,] the behavior of the monetary aggregates, and developments in foreign exchange and domestic financial markets, slightly (SOMEWHAT) greater reserve restraint (WOULD) might or (SLIGHTLY) somewhat lesser reserve restraint would (MIGHT) be acceptable in the intermeeting period. The contemplated reserve conditions are expected to be consistent with growth of both M2 and M3 over the period from NOVEMBER THROUGH MARCH [DEL: September through December] at annual rates of about ____ AND ____ [DEL: 1 to 2] percent, RESPECTIVELY."
+  }
+ ],
+ "participants": [
+  {
+   "speaker": "KOHN",
+   "role": "staff or other attendee"
+  },
+  {
+   "speaker": "GREENSPAN",
+   "role": "Chair"
+  },
+  {
+   "speaker": "MELZER",
+   "role": "President, Federal Reserve Bank of St. Louis"
+  },
+  {
+   "speaker": "MULLINS",
+   "role": "Governor"
+  },
+  {
+   "speaker": "HOSKINS",
+   "role": "President, Federal Reserve Bank of Cleveland"
+  },
+  {
+   "speaker": "SEGER",
+   "role": "Governor"
+  },
+  {
+   "speaker": "BLACK",
+   "role": "President, Federal Reserve Bank of Richmond"
+  },
+  {
+   "speaker": "BOEHNE",
+   "role": "President, Federal Reserve Bank of Philadelphia"
+  },
+  {
+   "speaker": "STERNLIGHT",
+   "role": "staff or other attendee"
+  },
+  {
+   "speaker": "ANGELL",
+   "role": "Governor"
+  },
+  {
+   "speaker": "CORRIGAN",
+   "role": "President, Federal Reserve Bank of New York; Vice Chair of the Committee"
+  },
+  {
+   "speaker": "SYRON",
+   "role": "President, Federal Reserve Bank of Boston"
+  },
+  {
+   "speaker": "GREENE",
+   "role": "staff or other attendee"
+  },
+  {
+   "speaker": "GUFFEY",
+   "role": "President, Federal Reserve Bank of Kansas City"
+  },
+  {
+   "speaker": "PARRY",
+   "role": "President, Federal Reserve Bank of San Francisco"
+  },
+  {
+   "speaker": "LAWARE",
+   "role": "Governor"
+  },
+  {
+   "speaker": "FORRESTAL",
+   "role": "President, Federal Reserve Bank of Atlanta"
+  },
+  {
+   "speaker": "KEEHN",
+   "role": "President, Federal Reserve Bank of Chicago"
+  },
+  {
+   "speaker": "STERN",
+   "role": "President, Federal Reserve Bank of Minneapolis"
+  },
+  {
+   "speaker": "BOYKIN",
+   "role": "President, Federal Reserve Bank of Dallas"
+  },
+  {
+   "speaker": "ANON",
+   "role": "unidentified speaker or speakers"
+  },
+  {
+   "speaker": "KELLEY",
+   "role": "Governor"
+  },
+  {
+   "speaker": "BERNARD",
+   "role": "staff or other attendee"
+  }
+ ],
+ "turns": [
+  {
+   "speaker": "KOHN",
+   "speech_id": "19901218_1801",
+   "text": "Donald L. Kohn The issues facing the Committee today include an assessment of the monetary policy actions that have been taken over recent months, and whether they have been sufficient to produce a satisfactory upswing in the economy next year, but one which does not endanger longer-run restraint on prices. In addition, with the federal funds rate having moved down close to the discount rate, the Committee and the Board need to consider how they would like to implement monetary policy, in terms of the mix of in- struments used to produce a given degree of pressure in reserve markets-- that is, a given federal funds rate. To help in gauging the possible effects of the drop in the federal funds rate over the last eight weeks, I thought it might be useful to review briefly the financial indicators in the chart package. Some of these indicators, especially those associated directly with the transmis- sion of policy to the economy, suggest that an appreciable easing has occurred. Real short-term interest rates, chart 1, represented by the one-year Treasury yield deflated by a variety of inflation expectation measures, have fallen to about their lowest levels since 1980. In addi- tion, the foreign exchange value of the dollar, shown in chart 2 in nominal and real terms, is around historical lows. Indications from long-term securities markets seem to be consis- tent with expectations that this easing will cushion the downturn and produce renewed growth next year. Bond rates have decreased substantially from their highs of a few months ago, but the yield curve, shown on chart 3, retains a distinct upward slope--and one steeper than earlier this year. The persistence of fairly high nominal long-term rates is reflected in real long-term rates as well, on charts 4 and 5. These are down from earlier, but still well within the range of recent years and it appears that the real, as well as the nominal yield curve, slopes upward. The levels of nominal and real long-term rates and their yield curve configur- ations may reflect uncertainty premiums in long-term markets in the face of Persian Gulf developments, rather than expectations about stronger economic activity or inflation ahead. A portion of the decline in real and nominal bond yields since the last FOMC likely mirrors some hope for easing of Persian Gulf tensions and the associated drop in oil prices. It seems unlikely that the remaining uncertainty premiums are worth the 1 to 2 percentage points bond yields would have to fall to produce yield curves that seemed to signal monetary stringency or expectations of a prolonged recession and easing of policy. Stock market prices, shown in the next chart, are off their August lows in a pattern more consistent with a com- ing trough in economic activity than a continued downtrend in activity. Indeed, one might question whether the low levels of real short- term rates and the dollar aren't pointing to fairly robust growth down the road. However, there are a number of factors in the current economic environment that point to a need for lower real rates than in recent years to stimulate spending. These factors include: greater restrictions on credit supplies, reflected in stiffer nonprice terms and higher lender margins; the effects of softening real estate markets not only on con- struction activity but on spending more generally through wealth effects; -3- moderately restrictive fiscal policy; and gloomy business and consumer sentiment. Certainly, declining commodity prices, shown in the next chart, in addition to echoing substantial weakness in the industrial sec- tor, do not suggest effective real rates to businesses that are low enough to induce stockpiling of commodities. One financial indicator that seems most clearly to contradict the notion of a stimulative monetary policy is the money supply. A longer-run perspective on actual and projected money growth is given in the next chart, which shows movements in real M2 and M3. For real M2, we have not seen the kinds of declines most often associated with recession--and we are not predicting much of a pickup associated with the recovery. The un- usually mild decline is consistent with a relatively shallow recession; it is also a result of the peculiarity of entering a downturn with interest rates falling. The projected sluggish behavior in the upturn is partly a reflection of relatively restrained growth in nominal income, but it also represents an assumption that money growth will continue to be damped and velocities elevated by the restructuring of financial flows. It is this restructuring and its effects on money demand and supply as well as on income that have made the money data so difficult to interpret. From one perspective, credit supply constraints have affected both money and income--and in this regard slow money has been an indication that policy has been effectively tighter than might have been apparent from other indicators. But the weakness in money this year has not been entirely reflected in spending and income; we have also seen persistently higher velocities than would have been predicted from past -4- relation with interest rates and opportunity costs--that is, a shift in money demand. The essentially flat pattern of M2 growth from September to December likely reflects not only further downward shifts in money demand but also the little estimated growth in nominal income. We are projecting a pickup in M2 beginning this month and extending through March under the unchanged money market rate assumptions of alternative B. The accelera- tion is largely a consequence of the appreciable drop in interest rates and opportunity costs over the last eight weeks; it also reflects the rebound in income, though these latter effects are damped by the continu- ing impact of low fourth-quarter income growth as the public smooths money holdings through the variations in nominal GNP growth. The pickup also is restrained by our assumption that financial asset demand will continue to shift away from M2 and that depositories will remain unenthusiastic is- suers of retail deposits as they continue to hold down credit growth. Naturally, we believe the M2 projection to be consistent with the greenbook forecast of a pickup in income next year and with the assump- tions about credit conditions underlying that forecast. However, a sig- nificant and persistent shortfall from that M2 projection could, again, indicate weaker income and added constraints on credit flows. In these circumstances, the failure of M2 to accelerate appreciably might be a matter that the FOMC would want to give some weight to in determining possible action in reserve markets. If the Committee saw the effects of the recent easing on interest and exchange rates as likely to produce a sufficient economic upturn next year, consistent with continuing restraint on inflation, alternative B would be appropriate. However, if weak money growth--past and projected-- together with the current downward trajectory of the economy were to be seen as representing an undue risk that a satisfactory rebound next year might not be forthcoming, the Committee might find a further reduction in the funds rate appropriate. In these circumstances, the Committee and the Board would have a number of choices for implementation, involving com- binations of open market operations and discount rate changes. There is no hard and fast technical bar to using open market operations to reduce the funds rate to 7 or 6-3/4 percent, without any change in the discount rate. To be sure, the further decline in borrowing and the placement of the funds rate at or below the discount rate might imply a little added short-run variability in the federal funds rate. The increment to volatility should be small under current operating procedures in which Desk operations emphasize the federal funds rate as well as reserve availability. This situation contrasts to that of late 1979 to late 1987 when nonborrowed or borrowed reserves were the focus of operations. Under those operating regimes, reductions in borrowing to frictional or near frictional levels would have resulted in major increases in volatility. A small increase in funds rate variation is not itself a major problem. If, however, market participants had greater difficulty separat- ing the added noise in the rate from genuine signals about monetary policy, the Desk might be driven to key operations even more on the daily level of the federal funds rate. Pushing the federal funds rate to or below the discount rate also would risk some additional uncertainty in the market about the System's intentions, since it is widely believed that the Federal Reserve would prefer not to operate with rates in this configura- tion, absent a fundamental reconsideration of the possible use of a penalty discount rate. A cut in the discount rate of 1/2 point could also be used for a reduction of 1/4 or 1/2 point in the federal funds rate, while sidestepp- ing these minor drawbacks. Over the last decade, changes in the discount rate generally have been allowed to show through to federal funds rates, most often by the full amount of the discount rate change. In some in- stances, especially under the borrowed reserve operating procedure, mar- kets got ahead of the Federal Reserve so that discount rate changes were seen as catching up to very recent Fed funds rate movements, but for the most part the borrowing assumption was not changed to offset the effect of the discount rate. Hence, a decrease in the federal funds rate of 1/2 percentage point would be the most natural accompaniment to a similar sized decrease in the discount rate. However, a reduction of 1/4 in the federal funds rate also would be feasible and fairly readily conveyed to the market through open market operations and in the press release on the discount rate action. In this case borrowing could be raised initially by $25 million to widen the spread between the funds rate and the discount rate by 1/4 percentage point to 1/2 point. This action would be seen as a realignment of the two rates against the background of the decrease in the funds rate of only ten days ago, and subsequent Board and FOMC discussions. The announcement effect of a discount rate change would be muted to the extent the cut were seen as at least partly driven by technical considerations. Nonetheless, the dollar and market interest rates are -7- likely to react a bit more to a discount rate change, however couched, than to a comparable funds rate ease effected only through open market operations. The latter would be seen as another very cautious, measured step in the gradual reduction of short-term interest rates, without clear implications for future Federal Reserve actions. The discount rate change could be taken as a sign that the Federal Reserve did not expect the drop in rates to be quickly reversed, and would leave scope for a further ease through open market operations. The stronger message may be a desirable aspect of policy, if one objective of the policy action is to shore up deteriorating psychology. If the Committee wishes to ease, while not prejudging a discount rate decision, the staff has supplied possible language for the directive. This wording, or something like it, would imply appropriate adjustments to the borrowing assumption or \"pressures on reserve positions\" under alter- native discount rate contingencies to achieve the Committee's objectives. We followed past practice closely by suggesting the insertion of \"taking account of a possible change in the discount rate\". When this situation has arisen in the past, the policy record has been used to clarify the Committee's intentions and the views of the various members about the potential interactions of discount rates and open market operations. STRICTLY CONFIDENTIAL (FR) CLASS II-FOMC Financial Indicators December 18,1990 Chart 1 One-Year Real Interest Rates 1-year T-Bill Minus 1-year Inflation Expectations (Hoey) 1-year T-Bill Minus 1-Year Inflation Expectations (Michigan) Percent 1-year T-Bill Minus Change in the CPI From Three Months Prior(Quarterly after 1989 Q4) Percent Percent 1977 1979 1981 1983 1985 1987 Note: T-Bills is on a coupon equivalent basis. + Denotes most recent T-bill rate less most recent inflation expectation. 1989 Chart 2 The Exchange Value of the Dollar Nominal Index Level, March 1973=100 Monthly G-10 1971 1975 1979 1983 1987 Real Index Level (Deflated) 120 100 G-10 Index 1977 1978 1979 1980 1981 1982 1983 1984 1985 1986 1987 1988 1989 1990 + Denotes most recent weekly value Chart 3 The Yield Curve Spread Between 30-year T-Bond Yield and Federal Funds Rate* Quarterly Data Percentage Points 1957 1961 1965 1969 1973 1977 1981 1985 1989 * Prior to 1977:Q2,the 20-year constant maturity rate Is used. + Denotes most recent weekly value Selected Treasury Yield Curves Percent November 13, 1990 December 14, 1990 3-month 10-year 30-year Chart 4 INFLATION EXPECTATIONS (Hoey Survey) Next 12 months First 5 years Second 5 years ---------------------- annual 1989: Q2 5.5 Q3 4.9 Q4 4.3 1990: Q1 ND Q2 4.7 Q3 5.0 1988: November 4.8 December 5.0 1989: February 5.3 April 5.7 June 5.4 August 4.9 November 4.3 December 4.3 1990: May 4.7 July 4.2 September 5.9 November 4.8 rate, percent--------------------- 4.8 4.7 4.7 4.5 4.6 4.5 4.2 4.5 4.3 ND ND ND 4.3 4.3 4.3 4.4 4.4 4.4 4.6 4.7 4.7 4.6 4.6 4.6 4.7 4.7 4.7 4.8 4.6 4.7 4.8 4.8 4.8 4.5 4.6 4.5 4.1 4.5 4.3 4.2 4.5 4.4 4.3 4.3 4.3 4.1 4.4 4.3 4.6 4.4 4.5 4.4 4.4 4.4 LONG-TERM REAL INTEREST RATE 10-year Treasury bond yield less 10-year average inflation expectation (Hoey survey). Monthly 1978 1980 1982 1984 +- Denotes most recent weekly value less most recent inflation expectation. Survey Date 10-year average Percent 1986 1988 1990 Chart 5 Nominal and Real Corporate Bond Rates Monthly Percent 1979 1981 1983 1985 1987 1989 1. Yield on Moody's A-rated corporate bonds, all industries. 2. Nominal rate less Hoey survey of ten-year inflation expectations. + Denotes most recent weekly value. Chart 6 Stock Indices Nominal PT P T Index Level, 1941-43=10 Standard and Poor's 500 Stock Index 1968 1970 1972 1974 1976 1978 1980 1982 1984 1986 1988 1990 Monthly Real Index Level (Deflated) Standard and Poor's Stock Index Monthly 490 420 350 280 210 140 70 0 360 320 280 240 200 160 120 80 1977 1979 1981 1983 1985 1987 1989 + Denotes most recent weekly deflated value Chart 7 Experimental Price Index for 21 Commodities (Weekly) ALL COMMODITIES Index. 1986 Q1=100 ALL COMMODITIES EX. CRUDE OIL Index, 1986 Q1=100 ALL COMMODITIES EX. FOOD AND CRUDE OIL Index, 1986 Q1-100 1982 1983 1984 1985 1986 1987 1988 1989 1990 Chart 8 Growth of Real M2 and M3 M2 Percent 14 PT PT P T PT P T 12 10 8 6 4 2 0 2 4 6 1959 1962 1965 1968 1971 1974 1977 1980 1983 1986 1989 1992 M3 Percent 14 PT PT P T PT P T 12 10 8 6 4 2 + 0 2 4 6 1959 1962 1965 1968 1971 1974 1977 1980 1983 1986 1989 1992 NOTE: Four-quarter moving average deflated by the CPI. Chart 9 Inflation Indicator Based on M2 = Current price level (P) -------- = Long-run equilibrium price level given current M2 (P*) = Inflation 1956 1962 1968 1974 1980 1986 Ratio scale 150 100 50 Percent 12 I 1 Change in GNP implicit deflator over the previous four quarters. Note: Vertical lines mark crossing of P and P*. For 1990:Q4 to 1992:Q4 P* is based on the staff M2 forecast and P is simulated using the price gap model developed by Hallman, Porter and Small.",
+   "n": 1
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19901218_1803",
+   "text": "Questions for Don?",
+   "n": 2
+  },
+  {
+   "speaker": "MELZER",
+   "speech_id": "19901218_1804",
+   "text": "Don, I noticed in the money projections in the Bluebook that there's a very dramatic difference when you get out to February and March between alternatives A and B, much more so than I think we normally see. Do you want to comment on that?",
+   "n": 3
+  },
+  {
+   "speaker": "KOHN",
+   "speech_id": "19901218_1808",
+   "text": "We tried to stick with about a normal difference. First, we have a different base here. We are meeting earlier in the month than usual. Ordinarily, we would have a December-to-March base and we'd be meeting around the end of December or early January. So partly, it's because we're meeting a couple of weeks earlier. Aside from that, we didn't do anything special to widen the difference. We used the usual assumed elasticities.",
+   "n": 4
+  },
+  {
+   "speaker": "MELZER",
+   "speech_id": "19901218_1816",
+   "text": "I just can't recall 2 and 3 percentage point differences in the growth rates between these various alternatives. It just struck me.",
+   "n": 5
+  },
+  {
+   "speaker": "KOHN",
+   "speech_id": "19901218_1819",
+   "text": "I think that's roughly in line with what we see as the elasticities after three or four months.",
+   "n": 6
+  },
+  {
+   "speaker": "MULLINS",
+   "speech_id": "19901218_1821",
+   "text": "What interest rate elasticities do we assume for money demand, roughly speaking?",
+   "n": 7
+  },
+  {
+   "speaker": "KOHN",
+   "speech_id": "19901218_1823",
+   "text": "I can give you some numbers on what if the funds rate changes by x basis points, that kind of thing.",
+   "n": 8
+  },
+  {
+   "speaker": "MULLINS",
+   "speech_id": "19901218_1825",
+   "text": "Yes.",
+   "n": 9
+  },
+  {
+   "speaker": "KOHN",
+   "speech_id": "19901218_1826",
+   "text": "A 50 basis point decrease in the funds rate--now this is a quarterly average, so it won't show up the way it would in the monthly numbers--gets you about 3/4 point for the year, but it's loaded into the first and particularly the second quarters. So 1/2 point on the funds rate will get you about .09 by the second and third quarters and then it tends to drop off after a while.",
+   "n": 10
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19901218_1833",
+   "text": "It's four times the quarterly rate.",
+   "n": 11
+  },
+  {
+   "speaker": "KOHN",
+   "speech_id": "19901218_1835",
+   "text": "Dave just handed me a note: the elasticity after, say, four or five months is about .08 or .09.",
+   "n": 12
+  },
+  {
+   "speaker": "MULLINS",
+   "speech_id": "19901218_1837",
+   "text": "And empirically that works very well. My impression was that the theoretical models had much lower elasticity.",
+   "n": 13
+  },
+  {
+   "speaker": "KOHN",
+   "speech_id": "19901218_1840",
+   "text": "Well, I think in this case a lot depends on how the offering rates adjust to the market interest rates. That adjustment drives this a lot; the elasticities are lower over time because the offering rates then adjust to the market rates. So over time--after a couple of years--you get some very low elasticities. But our assumption here is that the offering rates, while adjusting perhaps faster than we would have thought a couple years ago because the market rate is moving down and we presume the banks don't want [to attract deposits], would still adjust sluggishly.",
+   "n": 14
+  },
+  {
+   "speaker": "MULLINS",
+   "speech_id": "19901218_1851",
+   "text": "And in the past the model fit the data pretty well. When did it stop fitting the data pretty well?",
+   "n": 15
+  },
+  {
+   "speaker": "KOHN",
+   "speech_id": "19901218_1853",
+   "text": "About the second quarter of this year. Well, that's not quite a fair response. We've had large errors from quarter-to-quarter and even for a couple of quarters in a row. But in terms of cumulative error, this year we're going to have the largest error we've had, even outside the sample period, by at least a half point.",
+   "n": 16
+  },
+  {
+   "speaker": "MULLINS",
+   "speech_id": "19901218_1859",
+   "text": "Okay.",
+   "n": 17
+  },
+  {
+   "speaker": "HOSKINS",
+   "speech_id": "19901218_1861",
+   "text": "Don, to your surprise, I'm not going to ask you where alternative C is today. I do have a question.",
+   "n": 18
+  },
+  {
+   "speaker": "SEGER",
+   "speech_id": "19901218_1864",
+   "text": "You must have been in the Christmas punch!",
+   "n": 19
+  },
+  {
+   "speaker": "HOSKINS",
+   "speech_id": "19901218_1865",
+   "text": "I started early, Martha. I do want to follow- up on a couple of questions that have already been raised. You have pretty rapid growth--accelerating growth--in January, February, and March. The quarter finishes at 7.6 percent. And I guess that's really what David was [raising]. To press on: What happens in the next quarter? Do you expect us to go back to a 6 percent growth rate or 5 percent or lower?",
+   "n": 20
+  },
+  {
+   "speaker": "KOHN",
+   "speech_id": "19901218_1875",
+   "text": "In terms of alternative A?",
+   "n": 21
+  },
+  {
+   "speaker": "HOSKINS",
+   "speech_id": "19901218_1876",
+   "text": "Yes, if we adopted alternative A.",
+   "n": 22
+  },
+  {
+   "speaker": "KOHN",
+   "speech_id": "19901218_1877",
+   "text": "In the 6 to 7 percent range, I think. It would still be an increment from where it would have been otherwise. So I guess what we would have would be more like 7 percent.",
+   "n": 23
+  },
+  {
+   "speaker": "HOSKINS",
+   "speech_id": "19901218_1882",
+   "text": "So, we'd have a pretty strong first half, at 6 percent or something like that? It seems to me we'd be giving up some of our gains--",
+   "n": 24
+  },
+  {
+   "speaker": "KOHN",
+   "speech_id": "19901218_1887",
+   "text": "I think you could have that kind of growth. I'll try to be a little clearer here. We are assuming that this upward shift in velocity continues--a downward shift in money demand--so we're sort of going off a base. If we had alternative A, say, that will give us about 125 or 150 basis points [since] this past summer. Before, we would have expected much more rapid growth by the second quarter of next year if it weren't for this shift. Our models, in fact, are projecting growth of around 6-1/2 percent in the first quarter; instead we have 2-3/4 percent growth. So, we have that down by an increment, but that's relative to the fourth quarter which is already coming down. So, we still get the trajectory going up. It just has a couple of percentage points shaved off what you would have expected before the second quarter.",
+   "n": 25
+  },
+  {
+   "speaker": "HOSKINS",
+   "speech_id": "19901218_1904",
+   "text": "But instead, under alternative A it will be about 6 percent money growth for the first half of the year, or somewhere in that range. You have 5 percent in the first quarter and 7 percent in the second.",
+   "n": 26
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19901218_1909",
+   "text": "We are a couple of weeks away and there is just no evidence that that has started yet. So, be careful with your forecast.",
+   "n": 27
+  },
+  {
+   "speaker": "HOSKINS",
+   "speech_id": "19901218_1913",
+   "text": "Well, we've been concerned about the model because, as you know, we put a lot of emphasis on M2. We did try running a different version with no trend variable in it. What we put in was a thrift share as an explanatory variable and that did get rid of the drift in the model. It doesn't make money grow any faster, but it tries to get at the problem in a different way.",
+   "n": 28
+  },
+  {
+   "speaker": "KOHN",
+   "speech_id": "19901218_1921",
+   "text": "We're trying a number of experiments using yield curve variables and things along that line to try to capture substitutions in and out of M2. Our expectation was to try to supply the Committee before the February meeting--well before the February Committee meeting, we hope--with a memorandum summarizing the various experiments we've been running to help to explain this number. A pure model forecast with alternative B in it has a 5-3/4 percent growth in the first quarter and then 4-3/4 percent in the second quarter. [One- and-one-half percentage points of] the impetus [behind] that 5-3/4 percent is an interest rate effect; the interest rate decline we've had through the fourth quarter has its biggest effect in the first quarter in that model.",
+   "n": 29
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19901218_1935",
+   "text": "President Black, first.",
+   "n": 30
+  },
+  {
+   "speaker": "BLACK",
+   "speech_id": "19901218_1936",
+   "text": "Mr. Chairman, I was just looking at the P* model shown in Chart 9 and, as I read that, it provides me with a pretty good comfort level. Don, do you take much comfort in that?",
+   "n": 31
+  },
+  {
+   "speaker": "KOHN",
+   "speech_id": "19901218_1939",
+   "text": "The problem, President Black, is that it rests on an assumption about what the equilibrium velocity level is. And I think the discussion we just had--",
+   "n": 32
+  },
+  {
+   "speaker": "HOSKINS",
+   "speech_id": "19901218_1943",
+   "text": "Clarifies it.",
+   "n": 33
+  },
+  {
+   "speaker": "KOHN",
+   "speech_id": "19901218_1945",
+   "text": "Occasionally, we have some doubts about whether we will return to V* or not at that--",
+   "n": 34
+  },
+  {
+   "speaker": "BLACK",
+   "speech_id": "19901218_1947",
+   "text": "Well, in the long run it has been pretty darn stable.",
+   "n": 35
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19901218_1949",
+   "text": "We don't know anything that contradicts it.",
+   "n": 36
+  },
+  {
+   "speaker": "BLACK",
+   "speech_id": "19901218_1951",
+   "text": "That's right.",
+   "n": 37
+  },
+  {
+   "speaker": "KOHN",
+   "speech_id": "19901218_1952",
+   "text": "We're beginning to accumulate a few quarters that tend to move it away, but so far we certainly don't have any long-run evidence that it has moved away. If velocity were to return to its old pattern and if we were to get the same M2 growth--so that the Committee didn't compensate by having more M2 growth as velocity shifted back--then you'd get this pattern of prices.",
+   "n": 38
+  },
+  {
+   "speaker": "BOEHNE",
+   "speech_id": "19901218_1959",
+   "text": "If the discount rate were to go down by 1/2 point but the Committee only wanted the funds rate to go down 25 basis points, how difficult would it be to communicate that to the market, given the fact that we haven't done this much in the past and given the normal churning that goes on at year-end? It might take a while for this to occur and we may find ourselves in a situation of having to--. I guess the miscommunication risk is what I'm driving at.",
+   "n": 39
+  },
+  {
+   "speaker": "KOHN",
+   "speech_id": "19901218_1969",
+   "text": "Peter may want to answer this as well, but my thought was that you really have two instruments for that. One is the press release. If this were the decision of the Committee and the Board separately arrived at [a decision to cut the discount rate] but somehow coordinated that, we could hint--without necessarily saying the funds rate will only drop by 1/4 point--that it's partly to catch up to previous decreases in market interest rates. That would be a very broad hint and we could play with that wording to give the best possible clue in the press release. And I think it would only take a couple of operations by Mr. Sternlight thereafter to make it clear. If they dropped the funds rate further than the Committee wanted it to, all we have to do is bring in some reserves in a pretty aggressive way. Now, I think you're right that the churning around year-end is a problem; and my view is that if we're going to do something, we probably ought to do it in the next couple of days to get it out there and done with and then pretty well even keel it through this potentially difficult period around year-end. But I don't see why it can't be done in the next few days.",
+   "n": 40
+  },
+  {
+   "speaker": "STERNLIGHT",
+   "speech_id": "19901218_1992",
+   "text": "I would agree that it can be conveyed. I think something about like that move is what a number of people in the market expect. That would also help in being able to convey [an intention] like that.",
+   "n": 41
+  },
+  {
+   "speaker": "BLACK",
+   "speech_id": "19901218_1998",
+   "text": "If we did this, you don't think it would provide an undue degree of surprise, do you?",
+   "n": 42
+  },
+  {
+   "speaker": "STERNLIGHT",
+   "speech_id": "19901218_2001",
+   "text": "No.",
+   "n": 43
+  },
+  {
+   "speaker": "BLACK",
+   "speech_id": "19901218_2002",
+   "text": "That's the way I read it.",
+   "n": 44
+  },
+  {
+   "speaker": "HOSKINS",
+   "speech_id": "19901218_2003",
+   "text": "And what if we didn't do anything? Would that be a surprise?",
+   "n": 45
+  },
+  {
+   "speaker": "STERNLIGHT",
+   "speech_id": "19901218_2007",
+   "text": "I think people are looking for some action but not necessarily immediately. If nothing were done going well into January, let's say, I think that would be an element of disappointment to the market.",
+   "n": 46
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19901218_2012",
+   "text": "Wayne, you were first.",
+   "n": 47
+  },
+  {
+   "speaker": "ANGELL",
+   "speech_id": "19901218_2013",
+   "text": "Yes, Don, I just wanted to comment. Of course, the problem that occurs by the Federal Open Market Committee moving away from the borrowing targeting is that we thereby take away the separation between the discount rate decision, which is the Board of Governors decision with the recommendations of the Reserve Bank boards as a factor. If the Federal Open Market Committee really were to choose a fed funds target precisely--if we said we want it to be 7 percent, say--then under those circumstances there is no monetary power left with the Board of Governors and Reserve Bank District boards as we'd normally see. As long as we maintain the charade of a borrowing targeting then that separation of function can still be there, it seems to me. That is, as long as we write the FOMC minutes based upon the charade of borrowing then the old practice can still be there.",
+   "n": 48
+  },
+  {
+   "speaker": "HOSKINS",
+   "speech_id": "19901218_2032",
+   "text": "Are you recommending that?",
+   "n": 49
+  },
+  {
+   "speaker": "ANGELL",
+   "speech_id": "19901218_2034",
+   "text": "Well, I don't want to get into a discussion about the discount rate. I can argue both sides of that.",
+   "n": 50
+  },
+  {
+   "speaker": "CORRIGAN",
+   "speech_id": "19901218_2037",
+   "text": "You'd have to! [Laughter.]",
+   "n": 51
+  },
+  {
+   "speaker": "ANGELL",
+   "speech_id": "19901218_2039",
+   "text": "But I do think in this discussion we ought to recognize that it might be desirable--that is, the Committee and the Board may wish to consider maintaining a policy that does not wipe out this distinction we've historically used. And I would not be for that kind of a change [unintelligible].",
+   "n": 52
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19901218_2045",
+   "text": "President Syron.",
+   "n": 53
+  },
+  {
+   "speaker": "SYRON",
+   "speech_id": "19901218_2046",
+   "text": "Peter, you made the point that you thought the market might be expecting something like 1/2 point on the discount rate and 25 basis points initially on the funds rate. I find that overall approach fairly attractive. But I'd like to ask Gretchen: Is that generally in the neighborhood of what's expected in the exchange markets as well?",
+   "n": 54
+  },
+  {
+   "speaker": "GREENE",
+   "speech_id": "19901218_2053",
+   "text": "I think it's fair to say that in the exchange markets the distinction between the discount rate and the federal funds rate may not be quite as widely appreciated. The symbolic influence of the discount rate probably carries a greater weight in exchange markets than it does domestically simply because the exchange market looks at lots of central banks and the discount rate for so many central banks is an important policy instrument. So, it might take a little while for the exchange markets to come to the same interpretation as the domestic market of such an action.",
+   "n": 55
+  },
+  {
+   "speaker": "SYRON",
+   "speech_id": "19901218_2064",
+   "text": "Would there be some comfort, if I can use that term, to the exchange markets by what would be conveyed in the sort of press release that Don talked about?",
+   "n": 56
+  },
+  {
+   "speaker": "GREENE",
+   "speech_id": "19901218_2067",
+   "text": "They do look at the press release and, sure, anything that could be comforting in the press release would help.",
+   "n": 57
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19901218_2069",
+   "text": "President Boehne.",
+   "n": 58
+  },
+  {
+   "speaker": "BOEHNE",
+   "speech_id": "19901218_2070",
+   "text": "Don, what do you think it would take to get the prime rate to come down?",
+   "n": 59
+  },
+  {
+   "speaker": "KOHN",
+   "speech_id": "19901218_2073",
+   "text": "I don't know. We had a grand debate when we were writing the Bluebook as to whether something like this would take the prime rate down. Most of us felt that come hell or high water banks probably wouldn't do it before the first of January. I do think that another easing and something as symbolic as the discount rate might pry a few people loose even before year-end. A further easing in my mind would raise the odds to a very, very high level that the prime rate will come down after year-end. The issue is whether they might reduce it sometime in the next two weeks. The discount rate change might do [the trick] by focusing some attention on it. But I think it almost certainly--he says hesitatingly!--would happen at some point after the first of the year. It would still leave an unusually wide spread between funding costs, assuming CD rates came down pari passu with the funds rate. So their margins would still be wide.",
+   "n": 60
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19901218_2091",
+   "text": "Roger.",
+   "n": 61
+  },
+  {
+   "speaker": "GUFFEY",
+   "speech_id": "19901218_2092",
+   "text": "As I remember your earlier comment, Peter, the year-end positioning has almost run its course, is that right?",
+   "n": 62
+  },
+  {
+   "speaker": "STERNLIGHT",
+   "speech_id": "19901218_2094",
+   "text": "I think the intensity of pressures reached a peak about the end of November and then subsided. We've seen some increase in rates again in the last couple of days but--as I see it anyway--without the same sense of stringency or near panic that seemed to be there in late November. I wouldn't want to say it has run its course. I think we could still be in for some pressures that you'd want to monitor and maybe deal with in some way.",
+   "n": 63
+  },
+  {
+   "speaker": "GUFFEY",
+   "speech_id": "19901218_2101",
+   "text": "Well, given that, my question is: How soon after the first of the year would you see that unwinding being completed? What I'm really driving at is whether to delay a discount rate action and a reduction of the funds rate until after the first of the year, which is two weeks, roughly, given the several days on which the market would [not] operate in any event because of the holidays.",
+   "n": 64
+  },
+  {
+   "speaker": "STERNLIGHT",
+   "speech_id": "19901218_2107",
+   "text": "Well, in terms of what the market looks for, I think one of the critical things will be the next employment report. which I believe comes out January 3rd or quite early in January. If that looks weak again and if they haven't seen some [easing] by then, they will look for it and be quite disappointed if they don't see it. Normally, you'd expect year-end pressures to unwind about a week after the turn of the year. We do have the added complication of the reserve requirement reduction and how banks respond to that and how we respond to their response.",
+   "n": 65
+  },
+  {
+   "speaker": "GUFFEY",
+   "speech_id": "19901218_2117",
+   "text": "I guess I was suggesting that since the activity has not been as intense this year as in past years it might unwind more quickly after the first of year--in a shorter period of time.",
+   "n": 66
+  },
+  {
+   "speaker": "STERNLIGHT",
+   "speech_id": "19901218_2120",
+   "text": "I don't have a particular sense of that.",
+   "n": 67
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19901218_2121",
+   "text": "Any further questions? If not, let me get started and be fairly brief because I think that we've covered a lot of ground this morning and put on the table most of the major issues. I think it's fairly clear at this stage that the type of economic phenomenon we're looking at is something without any parallel in the post-World War II period. This is in a sense a balance sheet suppression, the type we've all been mentioning. It's really quite interesting to see the process, which is essentially one in which values continue to be under significant pressure. For example, we're now beginning to see the weakening of residential real estate prices work its way into the CPI through the owners' equivalent rent numbers, which have finally flattened out. Earlier data suggested that these numbers moved in parallel; they went out of line a bit earlier this year, which is probably a statistical fluke. But it's fairly clear that we're beginning to see a disinflationary process going on, starting largely from the balance sheet structure of businesses as well as the financial system. And I think that's a major element that is feeding into the basic price structure. We are looking at it through the assets side and also as assets affect prices and prices affect wages, reversing the usual type of pattern. We're obviously also seeing a significant weakening in the retail markets as a consequence of a fairly dramatic decline in realized capital gains on the sale of existing residences, which started to be weak in the second quarter. And, although the data are very fragmentary, as we move into the fourth quarter the level of existing home sales has to be awfully low. I think a goodly part of the weakness in consumer markets is not only consumer psychology but also a reduction of purchasing power--quite similar to what President Syron was talking about with respect to New England, only on a much broader basis. The psychology issue is obviously becoming really quite pronounced. While one can argue that a substantial part is balance sheet related and asset related, the coincidence of the decline with the Persian Gulf crisis clearly has to be a considerable part of that. But it's fairly apparent, irrespective of how one is looking at the pattern of economic activity as it works its way back between psychology and action, that we are seeing a seizing up of some forms of credit availability. And the intermediation that has been taken out of the system in large part because of the savings and loan shrinkage is not insubstantial at this stage. So, overall what is occurring, as a number of you have said and one can sense it, is that the fear [felt by] banks and the fear of getting involved in the intermediation process are really putting a big suppression on things. I would suspect the 2 percentage point difference that Don is getting between the growth of M2 and that in his model may in fact reflect something we don't measure--namely, the inclination of individuals to hold liquid deposits which in the previous calculations are all presumed to be risk free. The very substantial [volume of] noncompetitive tenders [in Treasury auctions] obviously in train this year is a mere suggestion of that particular phenomenon. Having said all of that, we have severe recessionary pressures. But recessions always end. And while our basic requirement as far as policy is concerned is to make certain that we maintain adequate liquidity in the system, especially under conditions such as those we are now experiencing, we also obviously have to look at the other side of this. At some point we are going to come out of this and we want to make reasonably certain that when we do we're not looking at a degree of liquidity in the system that brings with it [higher] inflation rates and the next downturn much more quickly than is usual. So, I think that it's apparent that we have a fairly difficult next six months ahead. I don't think there's any particular short-term policy uncertainty. My judgment and what I hear as the general consensus around here, if I read it correctly, is that the money supply has become extraordinarily restricted and that we're looking at what is a very major credit contraction. The fact that the prime rate hasn't moved is an indication of the extent of that. And I think there is an inclination to ease up a bit further here. I'm becoming more convinced as the days go by that, while the optimum policy would be to somehow bring the funds rate down and [to generate] the associated credit with it until we get the economy in somewhat of a balanced growth position at which point [short-term rates] could stay down, the chances of being able to implement that are becoming increasingly small. It's just not credible that a central bank can't print money; and the more we try to print it, in figurative terms, the more likely it is that at some point we'll succeed beyond our wildest dreams. And while I would argue strongly that we have to get some downside policy cushion here, namely to make certain that we supply adequate credit into the system, I think we also have to be prepared for the fact that we may, and probably will, overdo it. At some point the equations will come out right and we are going to be required to start pulling back, probably earlier than we might be desirous of doing so. So, I would not at this particular stage leave out the possibility that we may overdo it, but I would not be overly concerned about that provided we are aware sufficiently in advance that that's what's happening. The difference between where the credit aggregates, the money supply, the monetary base--all the various financial elements with which we interface--are at this moment and where inflationary concerns are I think is rather substantial. We have a long way to go, so I'm not particularly concerned about it. The bottom line that I come out with is: As I think we implied, the discount rate is on the table [for Board consideration] tomorrow. Should the Board decide to reduce the rate in line with the vast majority of the recommendations of the Reserve Banks, then it strikes me that perhaps the partial accommodation of a 1/2 point reduction in the discount rate with a 1/4 point in the funds rate, bringing it from 7-1/4 percent to 7 percent, probably is at this stage the most sensible policy option. If the Board chooses not to reduce the discount rate, I would still argue in favor of moving the funds rate another 1/4 of a point to 7 percent under appropriate open market policies. And I would further suggest that having done that, we should remain asymmetric toward ease. Comments?",
+   "n": 68
+  },
+  {
+   "speaker": "ANGELL",
+   "speech_id": "19901218_2245",
+   "text": "Mr. Chairman, I'm sympathetic to what you're saying, but I just want to be sure that we're maintaining as best we can the fine line. I wonder if you could accommodate that to mean that we would be voting here for alternative B symmetric toward ease, and then you as Chairman of the Committee would have some discretion over the intermeeting period, particularly as you sat with the Board of Governors in regard to the discount rate.",
+   "n": 69
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19901218_2253",
+   "text": "It could be done that way. What I'm actually recommending is that the FOMC act independently to move. But as I noted, it's a technical question.",
+   "n": 70
+  },
+  {
+   "speaker": "ANGELL",
+   "speech_id": "19901218_2258",
+   "text": "Here again, I'm thinking that the way policy runs and has run over the last several years is that at some period of time the Federal Open Market Committee has the balance of power. That is, during periods in which interest rates are increasing, ordinarily the fed funds rate moves up as pressures are put on the fed funds rate. In a sense the Reserve Bank directors and the Board of Governors have a standby policy. And even [when the rate is] on the way down that's also the case. Now, on the way up a point is reached where the distance between the fed funds rate and the discount rate gets so wide that no one is willing to allow that kind of a subsidy, so then the balance swings to the Reserve Bank directors and the Board of Governors. And until someone convinces me otherwise, I would favor maintaining that [balance]. And I would favor the FOMC saying at this point in time that the direction of interest rates downward now largely rests with the boards of directors of the Reserve Banks and with the Board of Governors. In a sense it's kind of a flip-flop. I think we ought to hear a debate on that question and see if there's a better way to do it.",
+   "n": 71
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19901218_2283",
+   "text": "Well, why don't we quickly put that on the table and let people comment. Bob Black first.",
+   "n": 72
+  },
+  {
+   "speaker": "BLACK",
+   "speech_id": "19901218_2286",
+   "text": "Mr. Chairman, you formulated exactly what I would have done. I just want to express the hope that the Board of Governors in its wisdom does what you suggested it might do tomorrow so that the net effect would be a 1/4 point change in the federal funds rate. If the Board does not act, then 1/4 point is all I would want to do at this point. I think a 1/2-point move would do things to the bond market and the foreign exchange market that we wouldn't like very much. That would be seen as throwing in the towel [on inflation] at this point. So, I'm with you 100 percent on that.",
+   "n": 73
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19901218_2299",
+   "text": "President Parry.",
+   "n": 74
+  },
+  {
+   "speaker": "PARRY",
+   "speech_id": "19901218_2300",
+   "text": "[Unintelligible], I guess mainly because the Greenbook is a bit more optimistic than I would be. I would like to make two points, though. It seems to me that the process that we've been going through in recent months does suggest that there is a high likelihood that we will overshoot at some point. I feel as though we have to have a view of the future that we have some confidence in. We realize that there are rather substantial lags in terms of when these policy changes will have an effect. And if we don't do that, and we react primarily to conditions as we see them appear in the statistics, I think that there is a high likelihood we will overshoot. Secondly, if that does occur and maybe even if it doesn't--and this is a point that you certainly alluded to--I think we need to be prepared to reverse our actions at some point rather promptly.",
+   "n": 75
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19901218_2319",
+   "text": "Do you have any views on Wayne Angell's comments?",
+   "n": 76
+  },
+  {
+   "speaker": "PARRY",
+   "speech_id": "19901218_2321",
+   "text": "I want to think about it.",
+   "n": 77
+  },
+  {
+   "speaker": "HOSKINS",
+   "speech_id": "19901218_2323",
+   "text": "I wanted to get a clarification from Governor Angell. Are you suggesting that we stay at 7-1/4 percent asymmetric toward ease and, not to prejudge what the Board will do, but suppose that it lowers the discount rate 50 basis points, that all of that will be passed through? Or is that just a signalling device?",
+   "n": 78
+  },
+  {
+   "speaker": "ANGELL",
+   "speech_id": "19901218_2330",
+   "text": "No, I was suggesting that with our asymmetry toward ease we delegate to the Chairman the decision as to whether or not the full 50 points show through or only 25 show through. I'm just trying to keep it technical so that the FOMC is only talking about the so-called pressure or [existing] pressure between the fed funds rate and the discount rate. But in the intermeeting period, given the uncertainty in the FOMC about what the Board will do, the Chairman would have the discretionary authority. And if the Board chose not to move the discount rate, the Chairman then could go ahead and immediately move the fed funds rate by 25 basis points. So, I'm not talking about any difference in outcome in terms of what the Chairman is suggesting; I'm just talking about the technical manner.",
+   "n": 79
+  },
+  {
+   "speaker": "SYRON",
+   "speech_id": "19901218_2345",
+   "text": "If the Board voted not to accept the recommendation of the majority of the Reserve Banks, what would be the expectation, if I can use that phrase, of what the Chairman would do?",
+   "n": 80
+  },
+  {
+   "speaker": "ANGELL",
+   "speech_id": "19901218_2349",
+   "text": "Well, I think the Chairman has made it clear that he would expect to move the fed funds rate.",
+   "n": 81
+  },
+  {
+   "speaker": "SYRON",
+   "speech_id": "19901218_2352",
+   "text": "25 basis points now and maintain asymmetry toward ease?",
+   "n": 82
+  },
+  {
+   "speaker": "BLACK",
+   "speech_id": "19901218_2355",
+   "text": "Which might or might not be used.",
+   "n": 83
+  },
+  {
+   "speaker": "SYRON",
+   "speech_id": "19901218_2356",
+   "text": "Oh, yes.",
+   "n": 84
+  },
+  {
+   "speaker": "ANGELL",
+   "speech_id": "19901218_2359",
+   "text": "I'm not talking about any change in outcome from what the Chairman is proposing.",
+   "n": 85
+  },
+  {
+   "speaker": "HOSKINS",
+   "speech_id": "19901218_2361",
+   "text": "Let me finish off then. My preference would be not to change; I could live with asymmetric language. But I would agree with Governor Angell's proposal: that is, if the Board is going to change the discount rate, do it first and see what happens. Then we would have the opportunity, if the foreign exchange markets reacted badly to that, to sit for a while or to move forward. It seems to me to give you more degrees of freedom. But my overall preference--",
+   "n": 86
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19901218_2371",
+   "text": "We do have to have a press release with a discount rate action, which does bind our hands with respect to that issue.",
+   "n": 87
+  },
+  {
+   "speaker": "HOSKINS",
+   "speech_id": "19901218_2374",
+   "text": "No, I'm saying that [unintelligible] you've lowered the discount rate, say, 50 basis points, but you don't do anything with respect to the funds rate until that reaction--",
+   "n": 88
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19901218_2377",
+   "text": "But if you do that, the problem is that the normal market expectation would be a 50 basis point decline in the funds rate, which is more than I think we want to suggest. So, in the press release we're going to have to say something to the effect that the expectation is for it to show through only partially in the funds rate.",
+   "n": 89
+  },
+  {
+   "speaker": "ANGELL",
+   "speech_id": "19901218_2384",
+   "text": "Mr. Chairman, I think the FOMC ought to talk about the distance between the fed funds rate and the discount rate, and they ought to be advising us along with the boards of directors. And I think the Board of Governors should decide this question.",
+   "n": 90
+  },
+  {
+   "speaker": "LAWARE",
+   "speech_id": "19901218_2388",
+   "text": "I'm not clear on why you think they must move in lock step. There has been a disparate relationship as long as I can remember between the discount rate and the fed funds rate. We've been operating for two weeks at least at a 1/4 point [spread between the two rates]. We operated at 300 basis points for a while. Why would the assumption be that we would drop both by the same amount?",
+   "n": 91
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19901218_2398",
+   "text": "Because that's in fact what we've been doing.",
+   "n": 92
+  },
+  {
+   "speaker": "ANGELL",
+   "speech_id": "19901218_2400",
+   "text": "Any time we've moved the discount rate, except September 3 of 1987, we've moved the fed funds rate the same amount as the discount rate.",
+   "n": 93
+  },
+  {
+   "speaker": "LAWARE",
+   "speech_id": "19901218_2403",
+   "text": "Well, I don't know why we should feel our hands are tied because of that.",
+   "n": 94
+  },
+  {
+   "speaker": "BLACK",
+   "speech_id": "19901218_2405",
+   "text": "I think we could put out a news release if we decided this sort of thing.",
+   "n": 95
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19901218_2407",
+   "text": "Well, let me put it this way. Let's first get the policy down for which there seems to be very little difference. And then we'll worry about the means of implementation. It will not be viewed differently in the market but it will affect how the minutes read and how the implementation of the directive reads. It won't affect anything else, but let's make certain that we get some agreement on what we're actually going to do and hold for a minute the question of how that is technically implemented. Bob Forrestal.",
+   "n": 96
+  },
+  {
+   "speaker": "FORRESTAL",
+   "speech_id": "19901218_2415",
+   "text": "Well, Mr. Chairman, with respect to the policy issue I start from the proposition that we're in a contraction, that the contraction is going to continue, and that the risk of a more serious downturn is present. And the risk of that kind of a downturn is one that I would not like to take at this point. I think it's an undue downward risk, and I would prefer that policy be contracyclical at this point rather than procyclical. I think you put your finger on a very important aspect of this downturn: the psychology. And the psychology is universally bad. Although monetary policy can't cure all of the ills in the economy and certainly can't deal with the Middle East and so on, I do think it's the only thing at this point-- unless there is a solution to the Middle East situation--that is really going to bolster the psychology. So, while we do have the risk of overdoing it, I would be prepared to run that risk at this point. My preference would be to move 50 basis points immediately; however, if you wanted to do it in two steps with an asymmetric directive, I wouldn't have a great problem with that. If you did 50 basis points immediately, I think that to some extent technically solves the discount rate problem because the funds rate would be below the discount rate and the market would be expecting some symmetry between the two. My preference in terms of policy and implementation would be to move 50 basis points [on the funds rate] and to drop the discount rate as well.",
+   "n": 97
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19901218_2442",
+   "text": "Vice Chairman.",
+   "n": 98
+  },
+  {
+   "speaker": "CORRIGAN",
+   "speech_id": "19901218_2443",
+   "text": "First of all, I support precisely the recommendation that you put on the table. That is, I hope the Board will move the discount rate 1/2 point, with the Committee trying to settle the funds rate in around 7 percent--I have no question myself that Mr. Sternlight and his friends can engineer that even in the year-end environment--and maintain asymmetry in the directive. I know it's late, but let me just make a couple of quick comments in terms of the policy setting. I think Martha made a good point before when she spoke about the soft landing. Everyone knew that was going to be a difficult exercise. The economy now seems to have tipped into a recession. But I think it's important that we and others keep in mind that if indeed it is a recession, the causes of it seem to be [primarily] an autonomous shift in expectations growing in part out of excesses of the past, of which the credit crunch is a symptom, and in part from Saddam Hussein. Not to raise vestiges of the past, but in his Per Jacobsson lecture Paul Volcker made the point that if there is a recession, it's not going to be monetary policy's fault. And I think that's right. Moreover, if we can achieve an outcome like Mike's forecast, I don't think it's the end of the world by a long shot. In addition, we can say now what we couldn't say six months ago: that there's at least a strong [hint] or two that suggests that the inflation outcome could be better than we thought six short months ago. All in all, while no one likes a recession, I don't consider the outcome terrible by a long shot as long as we get something like Mike's forecast. And that's where I do worry a bit, if not a lot, about the money supply. No one is ever going to accuse me of being a monetarist, but as I see it the money supply, total reserves, and whatever, are all kind of in the red zone. And in those circumstances I think the policy you're suggesting is exactly right. Even with that policy I'm by no means convinced that we are inevitably and irreversibly destined to overdo it. I think we can squeeze through. Just quickly on the point that Governor Angell raised, which I think goes well beyond how we communicate this particular change: I think Governor Angell is raising a more difficult question of the whole matter of the relationships between the Board of Governors and the boards of directors on the one hand and the Open Market Committee on the other. I must say, Wayne, that looked at over a very long period of time on both sides of the interest rate cycle, I for one think that those relationships are about right. And I would be most reluctant to change them. I might add, at the risk of seeming to prod a bit, that if one does care about the [monetary policy] role of directors and the Board of Governors it seems to me it's a matter of logical extension that one should not be too crazy about a penalty discount rate.",
+   "n": 99
+  },
+  {
+   "speaker": "ANGELL",
+   "speech_id": "19901218_2495",
+   "text": "I understand that and as I suggested, Jerry, there's another side of that issue. In regard to that relationship I feel exactly as you do.",
+   "n": 100
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19901218_2500",
+   "text": "Well, it might not be a bad idea at some point to have a sort of a fleshing out of this [unintelligible] issue you're raising. President Melzer.",
+   "n": 101
+  },
+  {
+   "speaker": "MELZER",
+   "speech_id": "19901218_2503",
+   "text": "I can accept your recommendation on the funds rate, Alan. I think it's probably appropriate. I have a sense--as I expressed earlier and to use a phrase I heard elsewhere--that we're getting ahead of the curve a little. I think we have brought the funds rate down faster than market rates, and I presume that that is going to show through to the aggregates. But this is responsive to the concern of the slow growth. I agree with you that we're likely to overdo it. Unfortunately, I don't have the same confidence that we'll undo it. I say that simply because I sat here as recently as 1986 and 1987 as we looked at quarterly growth rates in M2 in excess of 10 percent and I have to tell you there are lot of asymmetric monetarists. That's Lee's phrase, but I think it's very true. There were many people not at all worried about that [M2 growth] at that time. I hope I'm wrong, but I'm not--",
+   "n": 102
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19901218_2526",
+   "text": "If P* is any sort of basic inference, we are significantly better positioned than we were then.",
+   "n": 103
+  },
+  {
+   "speaker": "MELZER",
+   "speech_id": "19901218_2529",
+   "text": "Oh, I understand what position we're in, and that's why--",
+   "n": 104
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19901218_2531",
+   "text": "We have a lot of room to make a mistake in here.",
+   "n": 105
+  },
+  {
+   "speaker": "MELZER",
+   "speech_id": "19901218_2533",
+   "text": "Yes.",
+   "n": 106
+  },
+  {
+   "speaker": "BLACK",
+   "speech_id": "19901218_2534",
+   "text": "Bob Parry and I are going to be on next year too [as voting members]!",
+   "n": 107
+  },
+  {
+   "speaker": "MELZER",
+   "speech_id": "19901218_2536",
+   "text": "In any case, I would like to try to avoid the overshooting not only for that reason but also because I think a volatile monetary policy has other consequences that flow from that. On the discount rate, if it were up to me I would let the 1/4 point show through in open market operations tomorrow and I'd be inclined to cut the discount rate on Friday. And at that point I'd make it very clear that it's simply a technical adjustment to move the discount rate in line with other rates. I think the communication in this other scheme could get a little confusing. I think we could establish a 7 percent funds rate by Friday and then just have a technical adjustment [in the discount rate] and use the appropriate language for that. I'm not concerned about Wayne's concern here. We could be left in the same position if the Board decided not to move the rate on Wednesday and then we would have a situation where, with the authority we are proposing to delegate to the Chairman, we would still have the funds rate coming down close to or possibly below the discount rate. So, I'm not troubled with that. I'd go ahead with the open market operations.",
+   "n": 108
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19901218_2557",
+   "text": "President Keehn.",
+   "n": 109
+  },
+  {
+   "speaker": "KEEHN",
+   "speech_id": "19901218_2558",
+   "text": "Mr. Chairman, I would enthusiastically support your recommendation, which I think is absolutely the right thing to do given the current circumstances. Specifically, in terms of our decision here today, I would reduce the fed funds rate by 25 basis points, have asymmetric language, and hope that the discount rate would be reduced concurrently or shortly.",
+   "n": 110
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19901218_2565",
+   "text": "President Stern.",
+   "n": 111
+  },
+  {
+   "speaker": "STERN",
+   "speech_id": "19901218_2566",
+   "text": "I support your recommendation, Mr. Chairman.",
+   "n": 112
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19901218_2567",
+   "text": "President Boykin.",
+   "n": 113
+  },
+  {
+   "speaker": "BOYKIN",
+   "speech_id": "19901218_2568",
+   "text": "I would support your recommendation, Mr. Chairman. I would also hope that there is a discount rate cut. The only comment I would make is that I hope you would exercise considerable discretion in going any further in the intermeeting period unless something very unusual happens.",
+   "n": 114
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19901218_2574",
+   "text": "President Hoskins.",
+   "n": 115
+  },
+  {
+   "speaker": "HOSKINS",
+   "speech_id": "19901218_2575",
+   "text": "I just wanted to finish the policy statement separate from the discount rate issue. I think we ought to have asymmetric language. I'd rather have the 25 basis point move in the hands of the Chairman at his discretion. We have made some significant moves in terms of interest rates in the recent past and we haven't seen those fully show through yet. Don's projections presumably could err on both sides, not just one side, and we may well get a faster growth rate of money. But even with the projection that we have, a 50 basis point move puts us at the top of our tentative target range for next year by June. And it seems to me that some patience is needed here and some careful watching of the aggregates. I'm not averse to moving if the aggregates pan out to be more than a 26-week fluke. But maybe we ought to see what's in that aggregate box before we move ahead.",
+   "n": 116
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19901218_2591",
+   "text": "President Syron.",
+   "n": 117
+  },
+  {
+   "speaker": "SYRON",
+   "speech_id": "19901218_2592",
+   "text": "Mr. Chairman, I like your suggestion exactly as it was put. I disagree with Lee in the sense that I think what the FOMC ought to do--I'm not a voting member--is vote to make a 25 basis point cut with asymmetric language toward ease. It is true that this is not a policy-induced recession. I think that's a very important point. It is also our responsibility to take into consideration the world as it exists, and I think what you suggested does that without panic on the down side. I think it's very important that we now move ahead, but I must say I feel some of Tom Melzer's concerns about how quickly we'll adjust, being a confessed asymmetric monetarist. We may not react as quickly on the up side. It's important that the FOMC vote for what it thinks should be done, and I'm a little wary of getting into things that have too many conditions. This is a very difficult question. Besides the results of being on horseback here, there are too many things that are permutations and combinations--that if A happens we'll do this and if B happens we'll do that. We ought to say what we think should be done, and I think your suggestion did that.",
+   "n": 118
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19901218_2620",
+   "text": "Governor Seger.",
+   "n": 119
+  },
+  {
+   "speaker": "SEGER",
+   "speech_id": "19901218_2621",
+   "text": "I enthusiastically support a move toward ease, and tomorrow I will vote in favor of a discount rate cut because I think one of the reasons for the lack of confidence in business communities is the feeling that somehow or other a lot of people in Washington don't know what's going on. I think this would be a kind of discreet action. It wouldn't be so discreet that no one would know it, but it would be something that would fit on the front page of the newspapers and, therefore, would be communicated all over the country and not just to fed watchers. And that would help a great deal. I'm not a betting woman, but to answer Don Kohn's question: If this goes across the wire tomorrow at 9:30 a.m., we'll see the prime rate cut announcements starting about 9:42 a.m.",
+   "n": 120
+  },
+  {
+   "speaker": "SYRON",
+   "speech_id": "19901218_2638",
+   "text": "That's pretty precise!",
+   "n": 121
+  },
+  {
+   "speaker": "ANON",
+   "speech_id": "19901218_2639",
+   "text": "You want to bet?",
+   "n": 122
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19901218_2641",
+   "text": "President Boehne.",
+   "n": 123
+  },
+  {
+   "speaker": "BOEHNE",
+   "speech_id": "19901218_2642",
+   "text": "I support your recommendation, Mr. Chairman. I think the Federal Open Market Committee ought to vote for a 1/4 point reduction in the rate today with an asymmetrical directive, and I think you and your colleagues ought to do what you will tomorrow.",
+   "n": 124
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19901218_2648",
+   "text": "As long as it's the right thing! Governor LaWare.",
+   "n": 125
+  },
+  {
+   "speaker": "LAWARE",
+   "speech_id": "19901218_2650",
+   "text": "I support your recommendation, Mr. Chairman. The only thing I'd add is that I feel quite strongly that under the circumstances there is very little chance that this particular policy directive would lead us to overshoot the mark.",
+   "n": 126
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19901218_2655",
+   "text": "I regretfully suspect that you may be right. Governor Kelley.",
+   "n": 127
+  },
+  {
+   "speaker": "KELLEY",
+   "speech_id": "19901218_2658",
+   "text": "I support your recommendation, Mr. Chairman.",
+   "n": 128
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19901218_2660",
+   "text": "Governor Mullins.",
+   "n": 129
+  },
+  {
+   "speaker": "MULLINS",
+   "speech_id": "19901218_2661",
+   "text": "I support the recommendation. I think we have allowed the fed funds rate to come down gradually this fall and more rapidly recently as market rates also have fallen more rapidly. We've yet to see the full impact on M2. Still, M2 seems to be decelerating a bit. And I think there's ample room to continue at least this marginal decline. It is true that I've only seen Don's forecast errors on one side, but there's always the possibility that it will turn around.",
+   "n": 130
+  },
+  {
+   "speaker": "KOHN",
+   "speech_id": "19901218_2673",
+   "text": "It has.",
+   "n": 131
+  },
+  {
+   "speaker": "MULLINS",
+   "speech_id": "19901218_2675",
+   "text": "So, I support the recommendation.",
+   "n": 132
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19901218_2677",
+   "text": "Roger, do you have any remarks?",
+   "n": 133
+  },
+  {
+   "speaker": "GUFFEY",
+   "speech_id": "19901218_2678",
+   "text": "I would support your recommendation, Mr. Chairman. I would go one step further, however, given the background that we have reduced the fed funds rate by roughly 3/4 of a percentage point in a six-week period starting with October 29 and that hasn't shown through yet. Another 1/4 point doesn't bother me, but if we continue I do have a concern about overshooting and I also have a concern about moving the fed funds rate to the level of the discount rate or making the discount rate a penalty rate. I would feel a lot more comfortable about your recommendation if indeed I was assured that the Board would act rather promptly to reduce the discount rate and that only half of it, 1/4 point, would show through.",
+   "n": 134
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19901218_2691",
+   "text": "I might just say technically--",
+   "n": 135
+  },
+  {
+   "speaker": "GUFFEY",
+   "speech_id": "19901218_2692",
+   "text": "I don't see standing on ceremonies, which I think Wayne Angell has brought forth in the distinction between the Board and the FOMC. Now is the time to set policy and I'd like to see it established here.",
+   "n": 136
+  },
+  {
+   "speaker": "ANGELL",
+   "speech_id": "19901218_2696",
+   "text": "Mr. Chairman, I would like to comment on the monetary policy question rather than the technical one that I spoke to earlier. My position is just about exactly identical with Tom Melzer's. We have quite a few more months of rather unpleasant news ahead of us. And if anyone is under the illusion that there are not going to be pressures to reduce the fed funds rate and the discount rate in January, and February, and March--. It seems to me that we have at least three more months of rather bad news because in spite of all the manifestations from looking at M2 I really believe that most of the members of the Committee are looking at the real economy. And there's always a lag in regard to the information on the real economy. That's why the Chairman was suggesting the problem in regard to our overshooting. Now, I hope that this time around, Tom, there will be the votes to make the rather dramatic move, which may have to be made if you look at the forward looking indicators--the money stock, commodity prices, and the yield curve. We could find ourselves in a position where we have to tighten before we have any real evidence that the economy has recovered. And I think that's going to be very difficult to do. So, Mr. Chairman, I can go along with this, but my decided preference is to go much slower than 75 basis points a quarter. And I mean 75 basis points a quarter. If we continue to do that, at some point we're going to find out what the Foreign Desk warned us about: the problem of the dollar. It's almost as if there's a willingness to walk us there and we're going to find that we're going to be blindfolded; we're going to walk in the dark and sometime we're going to find it. And that frankly scares me. So, I'm very uncomfortable voting to do what we're doing. I do hope that the votes are going to be there when it is necessary and the time comes to tighten.",
+   "n": 137
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19901218_2734",
+   "text": "I think that's well said. This is not the tough vote; the tough vote is on the other side of this.",
+   "n": 138
+  },
+  {
+   "speaker": "BLACK",
+   "speech_id": "19901218_2737",
+   "text": "And it's on the other side where we've made our mistakes every time throughout our history practically.",
+   "n": 139
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19901218_2739",
+   "text": "Well, let us remember one thing that we can be pleased about and that is that we've cut off the top of this [inflation bulge] very early on. In terms of looking at the real M2, we have not been confronted with this big [unintelligible]. In other words, essentially we've stabilized the growth in money supply to an extent that we haven't seen in quite a long time. And hopefully we can continue doing that. We're not going to get it [unintelligible] but we have kept it within our target guidelines now for a surprisingly long period of time. And I just hope we have the capability of doing that in the future. But I think what Wayne Angell has said is something we'd better be at least careful about. [Unintelligible] run this. It's going to happen. If it turns out that the Greenbook forecast is right, that would be terrific. But as Mike said very early on, he thinks that the risks of that forecast are asymmetric toward a worse outcome. And I think we're all saying that that's what we're responding to, but it may not turn out that way. And we had better be prepared to--",
+   "n": 140
+  },
+  {
+   "speaker": "CORRIGAN",
+   "speech_id": "19901218_2764",
+   "text": "Well, the last time we really had the problem that Governor Angell was talking about wasn't in fact in 1987; it was in 1988. To use the soft landing analogy, Mike pointed out to us 15 months ago that we overshot the runway. And if you want to look for mea culpas, the mea culpas belong in 1988 and not 1987. And I think that's the last time--",
+   "n": 141
+  },
+  {
+   "speaker": "ANGELL",
+   "speech_id": "19901218_2771",
+   "text": "But, Jerry, my view is that in the last quarter of 1986 everything really took off and we really ignored all those events. Every money market watcher knew in March of 1987 what had happened and market interest rates soared and soared twice as much as what we did.",
+   "n": 142
+  },
+  {
+   "speaker": "CORRIGAN",
+   "speech_id": "19901218_2776",
+   "text": "And policy firmed and then firmed further through the summer of 1987 and the stock market crash took it down. And when we got into 1988 that is where the real problems were.",
+   "n": 143
+  },
+  {
+   "speaker": "ANGELL",
+   "speech_id": "19901218_2779",
+   "text": "Yes.",
+   "n": 144
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19901218_2780",
+   "text": "Are you saying we overdid it in 1988 on the up side?",
+   "n": 145
+  },
+  {
+   "speaker": "CORRIGAN",
+   "speech_id": "19901218_2782",
+   "text": "No, we didn't go down soon enough and far enough.",
+   "n": 146
+  },
+  {
+   "speaker": "HOSKINS",
+   "speech_id": "19901218_2784",
+   "text": "We didn't have a recession then; it's a lot tougher when there's a recession on.",
+   "n": 147
+  },
+  {
+   "speaker": "ANON",
+   "speech_id": "19901218_2787",
+   "text": "No, that's right.",
+   "n": 148
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19901218_2789",
+   "text": "Okay, can we put this directive to a vote?",
+   "n": 149
+  },
+  {
+   "speaker": "KOHN",
+   "speech_id": "19901218_2791",
+   "text": "Norm, I would put 4 percent and 1 percent in the two blanks at the end.",
+   "n": 150
+  },
+  {
+   "speaker": "ANGELL",
+   "speech_id": "19901218_2793",
+   "text": "On line 21--. I'm sorry, I may be ahead.",
+   "n": 151
+  },
+  {
+   "speaker": "BERNARD",
+   "speech_id": "19901218_2796",
+   "text": "We also distributed changes for lines 17-20 and 20-21 to take account of the new information on trade for October and the CPI for November, which we got this morning.",
+   "n": 152
+  },
+  {
+   "speaker": "ANGELL",
+   "speech_id": "19901218_2800",
+   "text": "I think lines 21-23 as proposed risk the mistake of our saying that the inflation is okay. Do I have the wrong one? It is dated December 18th. It says \"Consumer prices continue to increase moderately.\" My view is that it would be better to say that consumer prices are rising moderately as compared to the rather strong rise that occurred in the first nine months of the year. I'm afraid this will be interpreted as meaning that we think consumer prices during 1990 have been okay.",
+   "n": 153
+  },
+  {
+   "speaker": "SYRON",
+   "speech_id": "19901218_2812",
+   "text": "Why don't we say consumer prices have improved somewhat.",
+   "n": 154
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19901218_2814",
+   "text": "The trouble, unfortunately, is that the ex-oil part also accelerated at some point, which gives some--. May I request that the Committee leave with the chair the solution to this problem?",
+   "n": 155
+  },
+  {
+   "speaker": "ANGELL",
+   "speech_id": "19901218_2819",
+   "text": "That's fine.",
+   "n": 156
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19901218_2820",
+   "text": "We have to get the right language.",
+   "n": 157
+  },
+  {
+   "speaker": "BERNARD",
+   "speech_id": "19901218_2821",
+   "text": "In the implementation of policy for the immediate future, the Committee seeks to decrease slightly the existing degree of pressure on reserve positions, taking account of a possible change in the discount rate. Depending upon progress toward price stability, trends in economic activity, the behavior of the monetary aggregates, and developments in foreign exchange and domestic financial markets, slightly greater reserve restraint might or somewhat lesser reserve restraint would be acceptable in the intermeeting period. The contemplated reserve conditions are expected to be consistent with growth of M2 and M3 over the period from November through March at annual rates of about 4 and 1 percent, respectively.\"",
+   "n": 158
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19901218_2836",
+   "text": "Will you call the roll?",
+   "n": 159
+  },
+  {
+   "speaker": "BERNARD",
+   "speech_id": "19901218_2837",
+   "text": "Chairman Greenspan Yes Vice Chairman Corrigan Yes Governor Angell Yes President Boehne Yes President Boykin Yes President Hoskins Against my instincts but given the collective weight of my colleagues and the promise that they'll do the right thing next year at the right time--Yes",
+   "n": 160
+  },
+  {
+   "speaker": "BOEHNE",
+   "speech_id": "19901218_2852",
+   "text": "Get it in writing.",
+   "n": 161
+  },
+  {
+   "speaker": "CORRIGAN",
+   "speech_id": "19901218_2854",
+   "text": "Some of us take that personally!",
+   "n": 162
+  },
+  {
+   "speaker": "BERNARD",
+   "speech_id": "19901218_2855",
+   "text": "Governor Kelley Yes Governor LaWare Yes Governor Mullins Yes Governor Seger Yes President Stern Yes",
+   "n": 163
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "19901218_2866",
+   "text": "We'll now adjourn to luncheon. Our next meeting is February 5-6. END OF MEETING",
+   "n": 164
+  }
+ ],
+ "members": [
+  {
+   "speaker": "GREENSPAN",
+   "role": "Chair",
+   "first": 2,
+   "statements": 42
+  },
+  {
+   "speaker": "MELZER",
+   "role": "President, Federal Reserve Bank of St. Louis",
+   "first": 3,
+   "statements": 6
+  },
+  {
+   "speaker": "MULLINS",
+   "role": "Governor",
+   "first": 7,
+   "statements": 7
+  },
+  {
+   "speaker": "HOSKINS",
+   "role": "President, Federal Reserve Bank of Cleveland",
+   "first": 18,
+   "statements": 14
+  },
+  {
+   "speaker": "SEGER",
+   "role": "Governor",
+   "first": 19,
+   "statements": 2
+  },
+  {
+   "speaker": "BLACK",
+   "role": "President, Federal Reserve Bank of Richmond",
+   "first": 31,
+   "statements": 10
+  },
+  {
+   "speaker": "BOEHNE",
+   "role": "President, Federal Reserve Bank of Philadelphia",
+   "first": 39,
+   "statements": 4
+  },
+  {
+   "speaker": "ANGELL",
+   "role": "Governor",
+   "first": 48,
+   "statements": 17
+  },
+  {
+   "speaker": "CORRIGAN",
+   "role": "President, Federal Reserve Bank of New York; Vice Chair of the Committee",
+   "first": 51,
+   "statements": 6
+  },
+  {
+   "speaker": "SYRON",
+   "role": "President, Federal Reserve Bank of Boston",
+   "first": 54,
+   "statements": 8
+  },
+  {
+   "speaker": "GUFFEY",
+   "role": "President, Federal Reserve Bank of Kansas City",
+   "first": 62,
+   "statements": 5
+  },
+  {
+   "speaker": "PARRY",
+   "role": "President, Federal Reserve Bank of San Francisco",
+   "first": 75,
+   "statements": 2
+  },
+  {
+   "speaker": "LAWARE",
+   "role": "Governor",
+   "first": 91,
+   "statements": 3
+  },
+  {
+   "speaker": "FORRESTAL",
+   "role": "President, Federal Reserve Bank of Atlanta",
+   "first": 97,
+   "statements": 1
+  },
+  {
+   "speaker": "KEEHN",
+   "role": "President, Federal Reserve Bank of Chicago",
+   "first": 110,
+   "statements": 1
+  },
+  {
+   "speaker": "STERN",
+   "role": "President, Federal Reserve Bank of Minneapolis",
+   "first": 112,
+   "statements": 1
+  },
+  {
+   "speaker": "BOYKIN",
+   "role": "President, Federal Reserve Bank of Dallas",
+   "first": 114,
+   "statements": 1
+  },
+  {
+   "speaker": "KELLEY",
+   "role": "Governor",
+   "first": 128,
+   "statements": 1
+  }
+ ],
+ "words": 11218,
+ "meeting_id": "3",
+ "set": "main",
+ "era": "pre1994"
+}

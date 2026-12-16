@@ -3,9 +3,9 @@
 Streamlit Community Cloud keeps nothing between sessions: a dropped
 connection, a sleeping app or a redeploy starts a coder from an empty session.
 This component writes the coder's save file into their own browser after
-every save, and their unsaved entries after every change, and hands both back
-when the same coder returns to the same browser. The downloaded JSON save
-file remains the durable copy and the way to move work between computers.
+every change, and hands it back when the same coder returns to the same
+browser. The downloaded JSON save file remains the durable copy and the way to
+move work between computers.
 
 It is one static HTML file served by Streamlit (no build step, no extra
 dependency, no network requests). See ``index.html`` for the protocol.
@@ -19,7 +19,8 @@ import streamlit.components.v1 as components
 
 from core.config import TOOL
 
-NAMESPACE = f"fomc_{TOOL}_v1"
+NAMESPACE = f"fomc_{TOOL}_v1"   # new for this tool: saves of the C5 tool are never picked up
+BACKUP_KEY = "browser_backup"   # where the component's latest value is found in the session
 
 _component = components.declare_component("browser_backup", path=str(Path(__file__).parent))
 
@@ -27,30 +28,39 @@ _component = components.declare_component("browser_backup", path=str(Path(__file
 def browser_backup(
     slug: str,
     nonce: str,
+    version: str,
     coder_name: str = "",
     payload: str | None = None,
     stamp: str | None = None,
-    merged: bool = False,
+    taken: str = "",
+    held: bool = False,
+    leaving: bool = False,
     ok_text: str = "Backed up in this browser",
     idle_text: str = "",
 ) -> dict | None:
-    """The save-file backup. Returns the component's latest value, or None.
+    """Draw the backup line. Returns the component's latest value, or None.
 
-    The value is ``{"kind": "report", ...}`` (what the browser held at sign-in:
-    payload, previous, last_coder, available) until ``merged`` is passed as
-    True, and ``{"kind": "status", ...}`` (written, error, foreign, available)
-    afterwards. Every value carries ``slug`` and ``nonce``; callers must ignore
-    one whose nonce is not the current session's.
+    The value is ``{"kind": "report", "id": ...}`` (what the browser holds:
+    payload, previous, other_version, last_coder, available) until Python has
+    merged it and passes its id as ``taken``, and ``{"kind": "status"}``
+    (available, error, foreign) afterwards. A new report follows when another
+    tab or window has saved in between. ``held`` says that the payload is just
+    what that report said, so that nothing is written. With ``leaving`` the
+    status also says which ``stamp`` the browser holds (written). Every value
+    carries ``slug`` and ``nonce``; callers must ignore one that is not of the
+    current session.
     """
     return _component(
-        mode="save",
         ns=NAMESPACE,
         slug=slug,
         nonce=nonce,
+        version=version,
         coder_name=coder_name,
         payload=payload,
         stamp=stamp,
-        merged=merged,
+        taken=taken,
+        held=held,
+        leaving=leaving,
         ok_text=ok_text,
         idle_text=idle_text,
         blocked_text="This browser blocks local storage, so there is no automatic backup. "
@@ -58,33 +68,6 @@ def browser_backup(
         fail_text="The automatic backup failed. Download your save file now",
         foreign_text="Your work was also saved from another tab or window. Close all other tabs and "
                      "windows of the app, then reload this page.",
-        key="browser_backup",
-        default=None,
-    )
-
-
-def browser_drafts(
-    slug: str,
-    nonce: str,
-    payload: str | None,
-    stamp: str,
-    merged: bool,
-    ready: bool,
-) -> dict | None:
-    """The backup of unsaved entries. Returns ``{"kind": "drafts", "payload": ...}``
-    (what the browser held at sign-in) or None. The report is sent only once
-    ``merged`` is True (the saved answers have been restored), and nothing is
-    written or removed until ``ready`` is True (Python has restored what was
-    stored)."""
-    return _component(
-        mode="drafts",
-        ns=NAMESPACE,
-        slug=slug,
-        nonce=nonce,
-        payload=payload,
-        stamp=stamp,
-        merged=merged,
-        ready=ready,
-        key="browser_drafts",
+        key=BACKUP_KEY,
         default=None,
     )

@@ -1,55 +1,61 @@
-"""Checks that need no Streamlit server.
+"""Checks of the data, the sealed answers, saving and the page elements. They need no Streamlit server.
 
 Run from the repo root:   python tests/test_core.py
 (Also collected by pytest, if you have it.)
+
+Answers and keys used here are invented. A few checks also compare with the
+files in private/ when they are there; they never print what they read, and
+are skipped with a message elsewhere.
 """
 
 from __future__ import annotations
 
-import contextlib
 import csv
-import hashlib
 import io
 import json
+import logging
+import os
+import random
 import re
 import sys
 import tempfile
+import zlib
+from contextlib import contextmanager
+from dataclasses import replace
 from pathlib import Path
+from unittest import mock
 
 REPO = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO))
+logging.getLogger("streamlit").setLevel(logging.ERROR)
 
-from core import packet, storage, ui  # noqa: E402
+from core import data, packet, reveal, storage, ui  # noqa: E402
 from core.config import (  # noqa: E402
-    KEY_FIELDS,
-    PHASE_MAIN,
-    PHASE_PRACTICE,
-    POST_1994,
-    POST_1994_START,
-    PRE_1994,
-    RECORD_COLUMNS,
+    CSV_COLUMNS,
     SCORE_HELP,
     SCORE_OPTIONS,
+    SCORE_SHORT,
     SCORE_VALUE,
+    SET_MAIN,
+    SET_PRACTICE,
+    SET_RESERVE,
     TOOL,
+    VERDICT_LABEL,
+    VERDICT_OPTIONS,
 )
+from core.storage import Work, answer, decide, finish, lock, merge, reopen, set_note, show_claude, start  # noqa: E402
 
 DATA = REPO / "data"
-PRIVATE = REPO / "private"
-PROMPT_SHA256 = {
-    PRE_1994: "7feada39a78081c1958c1078da9f782b3c7bb29407b0f78cbc688513ea7834de",
-    POST_1994: "94d314ca9012b6c30ba8478304f741df7b7c011c83574f979c1596ae55cfcf19",
-}
+PRIVATE = REPO / "private" / "meetings"
+BUNDLE = data.load_bundle()
+MAIN_AND_RESERVE = BUNDLE.ids(SET_MAIN) + BUNDLE.ids(SET_RESERVE)
 # Folders that are not part of the published repository.
 NOT_PUBLISHED = {".git", ".claude", "private", "coded", "__pycache__", ".venv", "venv", ".pytest_cache"}
+TEXT_FILES = {".py", ".md", ".txt", ".toml", ".json", ".html", ".js"}
 
 
 def _json(path: Path):
     return json.loads(path.read_text(encoding="utf-8"))
-
-
-def _items() -> list[dict]:
-    return [_json(path) for path in sorted((DATA / "items").glob("*.json"))]
 
 
 def _published_files() -> list[Path]:
@@ -57,993 +63,1103 @@ def _published_files() -> list[Path]:
             if path.is_file() and not (set(path.relative_to(REPO).parts) & NOT_PUBLISHED)]
 
 
+def _plain(content: bytes) -> bytes:
+    """A file's content with every stretch of white space as one space, because a text can be folded at any
+    word, and without zero bytes, so that UTF-16 reads like plain text."""
+    return re.sub(rb"\s+", b" ", content.replace(b"\0", b""))
+
+
 def _raises(function, *args, **kwargs) -> BaseException | None:
     try:
         function(*args, **kwargs)
-    except (Exception, SystemExit) as error:  # noqa: BLE001
+    except Exception as error:  # noqa: BLE001
         return error
     return None
 
 
-# --------------------------------------------------------------------------- packet grammar
-def _sample_packet(alternatives: str, speeches: str) -> str:
-    return (
-        "Meeting packet:\n\n<policy_decisions>\n"
-        "  <decision>\n    <id>d001</id>\n    <adopted_direction>tighter</adopted_direction>\n"
-        "    <type>rate decision</type>\n    <communication_subtype>none</communication_subtype>\n"
-        "    <description>Raise the funds rate to 5 &amp; 1/4 percent &lt;sic&gt;</description>\n"
-        "    <adopted_policy_evidence>\"the Committee ... 5-1/4\"</adopted_policy_evidence>\n"
-        "  </decision>\n"
-        "</policy_decisions>\n\n<alternatives>\n" + alternatives + "\n</alternatives>\n\n"
-        "meeting_date: 19970325\n\nSpeaker packet:\n\n<speeches>\n" + speeches + "\n</speeches>\n\n"
-        "<focus_speaker>\nSMITH\n</focus_speaker>\n\n"
-        "Score only this focus speaker and return the XML block only."
-    )
+def _at(second: int) -> str:
+    return f"2026-12-15T{10 + second // 3600:02d}:{second // 60 % 60:02d}:{second % 60:02d}Z"
+
+
+# --------------------------------------------------------------------------- the data
+def test_meeting_files_match_the_index():
+    meta = _json(DATA / "meta.json")
+    assert meta["tool"] == TOOL and meta["data_version"] == BUNDLE.data_version
+    assert len(BUNDLE.ids(SET_PRACTICE)) == 1 and BUNDLE.ids(SET_MAIN)
+    assert {path.stem for path in (DATA / "meetings").iterdir()} == set(BUNDLE.index)
+    assert len({entry["ymd"] for entry in BUNDLE.index.values()}) == len(BUNDLE.index), "a meeting appears twice"
+    for meeting_id, entry in BUNDLE.index.items():
+        meeting, info = data.load_meeting(meeting_id), BUNDLE.catalog[meeting_id]
+        for field in ("meeting_id", "ymd", "date", "set", "era", "words"):
+            assert entry[field] == meeting[field], (meeting_id, field)
+        assert entry["members"] == len(info.speakers) == len(set(info.speakers))
+        assert entry["decisions"] == len(info.decisions) == len(dict(info.decisions))
+        assert entry["scores"] == len(info.cells) == len(set(info.cells))
+        assert entry["words"] == sum(len(turn["text"].split()) for turn in meeting["turns"])
+        assert [turn["n"] for turn in meeting["turns"]] == list(range(1, len(meeting["turns"]) + 1))
+        roles = {person["speaker"]: person["role"] for person in meeting["participants"]}
+        firsts = []
+        for member in meeting["members"]:
+            own = [turn["n"] for turn in meeting["turns"] if turn["speaker"] == member["speaker"]]
+            assert (member["first"], member["statements"]) == (own[0], len(own)), (meeting_id, member["speaker"])
+            assert member["role"] == roles[member["speaker"]]
+            firsts.append(member["first"])
+        assert firsts == sorted(firsts), "members are listed in the order of their first statement"
+        assert "|" not in "".join(info.speakers) + "".join(dict(info.decisions)), "| separates the parts of a key"
+        # The reading pane counts characters as JavaScript does: the same as here unless a character needs two units.
+        assert all(ord(character) < 0x10000 for turn in meeting["turns"] for character in turn["text"])
+
+
+def test_what_is_shown_rebuilds_the_packet():
+    """Put together again, the parts laid out on the page are the text Claude
+    read, character for character."""
+    for meeting_id in BUNDLE.index:
+        meeting = data.load_meeting(meeting_id)
+        people = [f"{person['speaker']}: {person['role']}" for person in meeting["participants"]]
+        turns = [f"{turn['speaker']} ({turn['speech_id']}):\n{turn['text']}" for turn in meeting["turns"]]
+        blocks = {"policy_decisions": packet._render_decisions(meeting["decisions"]),
+                  "alternatives": packet._render_alternatives(meeting["alternatives"]),
+                  "participants": "\n".join(people), "policy_discussion": "\n\n".join(turns)}
+        decisions, alternatives, people, discussion = (f"<{tag}>\n{text}\n</{tag}>" for tag, text in blocks.items())
+        rebuilt = "\n\n".join(["Meeting packet:", decisions, alternatives, f"meeting_date: {meeting['ymd']}",
+                               "Discussion packet:", people, discussion])
+        assert rebuilt == meeting["packet"], meeting_id
+        # ... and the reading pane receives every statement as it is
+        turns, persons = data.load_reader_texts(meeting_id)
+        assert turns == [[turn["n"], turn["speaker"], turn["text"]] for turn in meeting["turns"]]
+        scored = {name for name, person in persons.items() if person["scored"]}
+        assert scored == set(BUNDLE.catalog[meeting_id].speakers)
+        assert {name: person["role"] for name, person in persons.items()} \
+            == {person["speaker"]: person["role"] for person in meeting["participants"]}
 
 
 def test_packet_grammar():
-    alternatives = (
-        "=== Alternative A ===\nDescription: Ease by 25 basis points.\n"
-        "Policy statement: The Committee decided today ...\n\n"
-        "=== Alternative B ===\nProposed directive: Maintain the existing degree of pressure.\n\n"
-        "=== Odd === label ===\nDescription: Description: nested prefix [DEL: x] $5 *stars*"
-    )
-    speeches = (
-        "[1] SMITH (19970325_100):\nI support alternative B.\n\n"
-        "[3] SMITH (19970325_140):\n[2] JONES (x): is what he said, and <b>this</b> costs $5 & more."
-    )
-    text = _sample_packet(alternatives, speeches)
-    parsed = packet.parse_user_packet(text)
-    assert packet.render_user_packet(parsed) == text
-    assert parsed["meeting_date"] == "19970325" and parsed["focus_speaker"] == "SMITH"
-    assert parsed["decisions"][0]["description"] == "Raise the funds rate to 5 & 1/4 percent <sic>"
-    assert [a["label"] for a in parsed["alternatives"]] == ["Alternative A", "Alternative B", "Odd === label"]
-    assert parsed["alternatives"][1]["description"] == "" and parsed["alternatives"][1]["proposed_directive"]
-    assert parsed["alternatives"][2]["description"].startswith("Description: nested")
-    assert [t["idx"] for t in parsed["speeches"]] == [1, 3]
-    assert parsed["speeches"][1]["text"].startswith("[2] JONES (x):")
-
-    none = packet.parse_user_packet(_sample_packet(packet.NO_ALTERNATIVES, packet.NO_SPEECHES))
-    assert none["alternatives"] is None and none["speeches"] is None
-    assert packet.render_user_packet(none) == _sample_packet(packet.NO_ALTERNATIVES, packet.NO_SPEECHES)
-
-    for broken in (text.replace("meeting_date: ", "meeting date: "),
-                   text + "\n",
-                   text.replace("  </decision>\n", "", 1),
-                   text.replace("=== Alternative B ===", "== Alternative B ==")):
-        assert isinstance(_raises(packet.parse_user_packet, broken), packet.PacketError), \
-            "a malformed packet was accepted"
-
+    decisions = ("  <decision>\n    <id>d001</id>\n    <adopted_direction>tighter</adopted_direction>\n"
+                 "    <type>rate decision</type>\n    <communication_subtype>none</communication_subtype>\n"
+                 "    <description>Raise the funds rate to 5 &amp; 1/4 percent &lt;sic&gt;</description>\n"
+                 "    <adopted_policy_evidence>\"the Committee ... 5-1/4\"</adopted_policy_evidence>\n  </decision>")
+    parsed = packet._parse_decisions(decisions)
+    assert parsed[0]["description"] == "Raise the funds rate to 5 & 1/4 percent <sic>"
+    assert packet._render_decisions(parsed) == decisions
+    alternatives = ("=== Alternative A ===\nDescription: Ease by 25 basis points.\n"
+                    "Policy statement: The Committee ...\n\n"
+                    "=== Odd === label ===\nDescription: Description: nested prefix [DEL: x] $5 *stars*")
+    parsed = packet._parse_alternatives(alternatives)
+    assert [one["label"] for one in parsed] == ["Alternative A", "Odd === label"]
+    assert parsed[1]["description"].startswith("Description: nested") and parsed[1]["proposed_directive"] == ""
+    assert packet._render_alternatives(parsed) == alternatives
+    assert packet._parse_alternatives(packet.NO_ALTERNATIVES) is None
+    assert packet._render_alternatives(None) == packet.NO_ALTERNATIVES
+    for function, broken in ((packet._parse_decisions, decisions.replace("  </decision>", "")),
+                             (packet._parse_decisions, decisions.replace("<type>", "<kind>")),
+                             (packet._parse_alternatives, alternatives.replace("=== Alternative", "== Alternative")),
+                             (packet._parse_alternatives, alternatives + "\nsomething else")):
+        assert isinstance(_raises(function, broken), packet.PacketError), "a malformed text was accepted"
     for raw in ("a & b", "<x>", "&amp;lt;", "5 &lt; 6 &amp;&amp; 7 &gt; 2", ""):
         assert packet.xml_unescape(packet.xml_escape(raw)) == raw
 
 
-# --------------------------------------------------------------------------- frozen data
-def test_frozen_items_rebuild_exactly():
-    """Every frozen item must rebuild, character for character, to the user
-    message the model received (its sha256 was recorded from the request file)."""
-    items = _items()
-    assert items, "no items in data/items: run build_data.py"
-    for item in items:
-        text = packet.render_user_packet({
-            "decisions": item["decisions"], "alternatives": item["alternatives"],
-            "meeting_date": item["ymd"], "speeches": item["speeches"],
-            "focus_speaker": item["stablespeaker"],
-        })
-        assert hashlib.sha256(text.encode("utf-8")).hexdigest() == item["packet_sha256"], item["item_id"]
-        assert packet.parse_user_packet(text)["focus_speaker"] == item["stablespeaker"]
+def test_files_are_loaded_once():
+    assert data.load_bundle() is BUNDLE
+    for meeting_id in BUNDLE.index:
+        assert data.load_meeting(meeting_id) is data.load_meeting(meeting_id)
+        assert data.load_reader_texts(meeting_id)[0] is data.load_reader_texts(meeting_id)[0], \
+            "the reading pane gets the same text on every run"
 
 
-def test_index_matches_items():
-    index = _json(DATA / "index.json")
-    meta = _json(DATA / "meta.json")
-    assert index["data_version"] == meta["data_version"] and len(index["data_version"]) == 12
-    items = {item["item_id"]: item for item in _items()}
-    assert set(items) == {entry["item_id"] for entry in index["items"]}
-    seen = set()
-    for entry in index["items"]:
-        item = items[entry["item_id"]]
-        for field in ("phase", "order", "ymd", "stablespeaker", "era"):
-            assert entry[field] == item[field], (entry["item_id"], field)
-        assert entry["decision_ids"] == [d["id"] for d in item["decisions"]]
-        assert entry["era"] == (POST_1994 if entry["ymd"] >= POST_1994_START else PRE_1994)
-        assert entry["phase"] in (PHASE_MAIN, PHASE_PRACTICE)
-        member_meeting = (entry["ymd"], entry["stablespeaker"])
-        assert member_meeting not in seen, f"{member_meeting} appears twice"
-        seen.add(member_meeting)
-        assert len(set(entry["decision_ids"])) == len(entry["decision_ids"]) >= 1
-        assert entry["n_turns"] == len(item["speeches"] or [])
-    for phase in (PHASE_MAIN, PHASE_PRACTICE):
-        orders = sorted(e["order"] for e in index["items"] if e["phase"] == phase)
-        assert orders == list(range(1, len(orders) + 1))
-    main = [e for e in index["items"] if e["phase"] == PHASE_MAIN]
-    assert meta["sample"]["main_items"] == len(main)
-    assert meta["sample"]["main_decisions"] == sum(len(e["decision_ids"]) for e in main)
-    assert meta["sample"]["main_words_total"] == sum(e["n_words"] for e in main)
-    # practice and main never share a meeting
-    practice_meetings = {e["ymd"] for e in index["items"] if e["phase"] == PHASE_PRACTICE}
-    assert not practice_meetings & {e["ymd"] for e in main}
+# --------------------------------------------------------------------------- instructions and manual
+def test_the_instructions_are_shown_word_for_word():
+    assert set(BUNDLE.instructions) == {entry["era"] for entry in BUNDLE.index.values()}
+    guides = set()
+    for era, instruction in BUNDLE.instructions.items():
+        guide = ui.direction_guide(instruction)
+        assert guide and guide in instruction and "# " not in guide
+        shown = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", ui.guide_html(guide).split("</summary>")[1]))
+        words = re.sub(r"\s+", " ", ui.esc(re.sub(r"^- ", "", guide, flags=re.M)))
+        assert shown.strip() == words.strip(), f"{era}: the layout changed a word of the direction guide"
+        guides.add(guide)
+    assert len(guides) == len(BUNDLE.instructions), "every era has its own direction guide"
+    for meeting_id in BUNDLE.index:
+        meeting = data.load_meeting(meeting_id)
+        text = ui.exact_text(BUNDLE.instructions[meeting["era"]], meeting["packet"])
+        assert text == BUNDLE.instructions[meeting["era"]] + "\n\n" + meeting["packet"]
 
 
-def test_main_sample_is_blind():
-    """Nothing the app can load may reveal the model's answer for a main item,
-    or which kind of member-meeting it is."""
-    index = _json(DATA / "index.json")
-    phases = {entry["item_id"]: entry["phase"] for entry in index["items"]}
-    practice_key = _json(DATA / "practice_key.json")
-    assert all(phases[item_id] == PHASE_PRACTICE for item_id in practice_key)
-    practice_ids = {i for i, phase in phases.items() if phase == PHASE_PRACTICE}
-    assert set(practice_key) == practice_ids
-    allowed = {"item_id", "phase", "order", "ymd", "stablespeaker", "era", "decisions", "alternatives",
-               "alternatives_note", "speeches", "speeches_note", "packet_sha256"}
-    decision_fields = {"id", "adopted_direction", "type", "communication_subtype", "description",
-                       "adopted_policy_evidence"}
-    for item in _items():
-        assert set(item) == allowed, item["item_id"]
-        for decision in item["decisions"]:
-            assert set(decision) == decision_fields, item["item_id"]
-    for entry in index["items"]:
-        assert set(entry) == {"item_id", "phase", "order", "ymd", "stablespeaker", "era",
-                              "decision_ids", "n_turns", "n_words"}
-    public = {path.name for path in DATA.iterdir()}
-    assert public == {"index.json", "instructions.json", "items", "meta.json", "practice_key.json"}, public
-    for name in ("index.json", "meta.json"):
-        text = (DATA / name).read_text(encoding="utf-8").lower()
-        for word in ("llm_", "member_score", "favored_direction", "stratum", "weight", "dovish", "hawkish",
-                     "category", "aligned", "no_evidence", '"seed"'):
-            assert word not in text, f"{name} mentions {word}"
-    ignore = (REPO / ".gitignore").read_text(encoding="utf-8").splitlines()
-    assert "private/" in ignore and "coded/" in ignore
+def test_the_manual_is_cut_at_its_headings():
+    text = (REPO / "CODER_MANUAL.md").read_text(encoding="utf-8")
+    sections = ui.manual_sections(text)
+    headings = [line[3:].strip() for line in text.splitlines() if line.startswith("## ")]
+    assert [heading for heading, _ in sections[1:]] == headings
+    together = " ".join(f"{heading} {body}" for heading, body in sections)
+    assert re.sub(r"[#\s]+", " ", together).strip() == re.sub(r"[#\s]+", " ", text).strip(), "no word is lost"
+    assert data.load_manual() == sections
+    assert ui.manual_sections("# Title\n\nHello.\n\n## One\n\na\n\n### Sub\n\nb\n\n## Two\nc\n") == [
+        ("Title", "Hello."), ("One", "a\n\n### Sub\n\nb"), ("Two", "c")]
 
 
-def test_published_files_do_not_describe_the_sample_by_the_models_answers():
-    """Published files must not say how many member-meetings the main sample
-    takes from each kind, and must not hold the secret that seeds the draw.
-    Both live in private/, which is never published; so does the list of
-    give-away phrases this check looks for (a list of them here would itself
-    give the design away). Every published text file is scanned, this one
-    included."""
-    assert not (REPO / "sample_config.py").exists(), "the sample plan belongs in private/"
-    plan_path, salt_path, phrase_path = (PRIVATE / name for name in
-                                         ("sample_plan.json", "sample_salt.txt", "blindness_phrases.txt"))
-    if not (plan_path.exists() and salt_path.exists() and phrase_path.exists()):
-        print("    (private/ not present: skipped)")
-        return
-    salt = salt_path.read_text(encoding="utf-8").strip()
-    phrases = [line.strip().lower() for line in phrase_path.read_text(encoding="utf-8").splitlines() if line.strip()]
-    counts = sorted(set(_json(plan_path)["per_" + "category"].values()))
-    for count in counts:  # the numbers of the plan, in the ways one would write them
-        phrases += [f"{count} per", f"{count} from each", f"{count} each", f"{count} of each", f"{count} in each"]
-    phrases.append("per_" + "category" + '": {')  # the plan itself, pasted
-    assert len(phrases) > 8
-    checked = 0
+def test_manual_quotes_the_instructions_exactly():
+    """Every passage the coder manual sets as a quotation (a Markdown
+    blockquote) must be in Claude's instruction for both eras, character for
+    character, so the manual cannot drift from it."""
+    quotes = [line[2:].strip() for line in
+              (REPO / "CODER_MANUAL.md").read_text(encoding="utf-8").splitlines() if line.startswith("> ")]
+    assert quotes, "expected the manual to quote the instructions"
+    for era, instruction in BUNDLE.instructions.items():
+        text = re.sub(r"\s+", " ", instruction)
+        for quote in quotes:
+            assert quote in text, f"{era}: not in the instruction: {quote[:70]}"
+
+
+def test_the_manual_names_what_is_on_the_page():
+    """Names of buttons, tabs and answers that the manual sends the coder to."""
+    manual = (REPO / "CODER_MANUAL.md").read_text(encoding="utf-8")
+    source = (REPO / "app.py").read_text(encoding="utf-8")
+    for name in ("Start coding", "Finish step 1", "Download save file", "Continue from a save file", "Not sure",
+                 "Policy discussion", "Decisions and alternatives", "Exactly what Claude read", "Manual",
+                 "Show in discussion"):
+        assert f"**{name}**" in manual and f'"{name}"' in source, name
+    for label in VERDICT_LABEL.values():
+        assert label.rstrip(" …") in manual, label
+    # the messages it explains under "Problems"
+    code = [path.read_text(encoding="utf-8") for path in (REPO / "app.py", *(REPO / "core").rglob("*.py"))]
+    joined = re.sub(r'"\s*\n\s*f?"', "", "\n".join(code))   # Python joins strings that follow each other
+    messages = re.findall(r'^\| "([^"|]+)" \|', manual, flags=re.M)
+    assert len(messages) >= 5
+    for message in messages:
+        for part in message.split(" ..."):
+            assert part.strip() in joined, message
+
+
+# --------------------------------------------------------------------------- Claude's answers
+ANSWERS = {"SMITH|d001": {"label": "tighter", "quote": "I would go further.", "note": "an invented note"},
+           "JONES|d001": {"label": "na", "quote": "", "note": "another invented note"}}
+
+
+def test_sealing():
+    key, other = reveal.new_key(), reveal.new_key()
+    sealed = reveal.seal(ANSWERS, key)
+    assert reveal.unseal(sealed, key) == ANSWERS and reveal.unseal(sealed, f" {key}\n") == ANSWERS
+    assert sealed == reveal.seal(ANSWERS, key), "a rebuild gives the same file"
+    for word in (b"SMITH", b"tighter", b"invented", b"label"):
+        assert word not in sealed
+    assert reveal.fits(sealed, key) and reveal.fits(sealed, f" {key}\n")
+    damaged = sealed[:-1] + bytes([sealed[-1] ^ 1])
+    for blob, wrong in ((sealed, other), (sealed, ""), (sealed, "no key"), (sealed, "ö"), (damaged, key),
+                        (b"", key), (b"FSR1", key), (b"{}" + sealed, key)):
+        assert isinstance(_raises(reveal.unseal, blob, wrong), reveal.RevealError) and not reveal.fits(blob, wrong)
+
+
+def _locked(meeting_id: str) -> Work:
+    """A coder who has answered everything for a meeting and finished step 1."""
+    work = start(Work(), meeting_id, _at(0))
+    for number, key in enumerate(BUNDLE.catalog[meeting_id].cells, 1):
+        work = answer(work, key, SCORE_OPTIONS[number % 4], False, _at(number))
+    return lock(work, BUNDLE.catalog[meeting_id], _at(1000))
+
+
+@contextmanager
+def _installation(sealed_with: str | None, secret: str | None = None, variable: str | None = None,
+                  file: str | None = None):
+    """An installation with invented answers for one meeting and keys in the given places."""
+    meeting_id = BUNDLE.ids(SET_MAIN)[0]
+    with tempfile.TemporaryDirectory() as folder:
+        folder = Path(folder)
+        if sealed_with:
+            (folder / f"{meeting_id}.bin").write_bytes(reveal.seal(ANSWERS, sealed_with))
+        if file is not None:
+            (folder / "key.txt").write_text(file, encoding="utf-8")
+        environment = {name: value for name, value in os.environ.items() if name != data.KEY_VARIABLE}
+        if variable is not None:
+            environment[data.KEY_VARIABLE] = variable
+        with (mock.patch.object(data, "REVEAL_DIR", folder), mock.patch.object(data, "KEY_FILE", folder / "key.txt"),
+              mock.patch.dict(os.environ, environment, clear=True),
+              mock.patch.object(data.st, "secrets", {} if secret is None else {data.KEY_SECRET: secret})):
+            yield meeting_id
+
+
+def test_missing_wrong_and_right_key():
+    key, other = reveal.new_key(), reveal.new_key()
+    work = _locked(BUNDLE.ids(SET_MAIN)[0])
+    for keys, opens in (({}, False), ({"secret": other}, False), ({"variable": "nonsense"}, False),
+                        ({"file": ""}, False), ({"secret": key}, True), ({"variable": key}, True),
+                        ({"file": key + "\n"}, True),
+                        ({"secret": other, "variable": "", "file": key}, True),
+                        ({"secret": key, "variable": other, "file": other}, True)):
+        with _installation(key, **keys) as meeting_id:
+            assert data.load_claude(work, meeting_id) == (ANSWERS if opens else None), sorted(keys)
+    with _installation(None, secret=key) as meeting_id:
+        assert data.load_claude(work, meeting_id) is None, "no sealed file"
+    with _installation(key, secret="a", variable="b", file="c\n"):
+        assert data.reveal_keys() == ["a", "b", "c"], "the order in which the keys are tried"
+
+
+def test_the_sign_in_page_can_tell_whether_step_2_will_work():
+    """Every sealed file needs a key that fits. Nothing is decrypted to find out."""
+    key, other = reveal.new_key(), reveal.new_key()
+    with tempfile.TemporaryDirectory() as folder:
+        folder = Path(folder)
+        for meeting_id in MAIN_AND_RESERVE:
+            (folder / f"{meeting_id}.bin").write_bytes(reveal.seal(ANSWERS, key))
+        with mock.patch.object(data, "REVEAL_DIR", folder), \
+                mock.patch.object(reveal, "_xor", side_effect=AssertionError("decrypted")):
+            for keys, ready in (([key], True), ([other, key], True), ([other], False), (["no key"], False),
+                                ([], False)):
+                with mock.patch.object(data, "reveal_keys", lambda keys=keys: keys):
+                    assert data.step2_ready() is ready
+            with mock.patch.object(data, "reveal_keys", lambda: [key]):
+                last = folder / f"{MAIN_AND_RESERVE[-1]}.bin"
+                sealed = last.read_bytes()
+                last.write_bytes(sealed[:-1] + bytes([sealed[-1] ^ 1]))
+                assert data.step2_ready() is False, "one damaged file"
+                last.unlink()
+                assert data.step2_ready() is False, "one missing file"
+
+
+def test_no_secrets_file_is_no_error():
+    """Streamlit raises when an app has no secrets at all."""
+    from streamlit.errors import StreamlitSecretNotFoundError
+
+    class NoSecrets:
+        def __getitem__(self, key):
+            raise StreamlitSecretNotFoundError("no secrets")
+
+    with _installation(None), mock.patch.object(data.st, "secrets", NoSecrets()):
+        assert data.reveal_keys() == []
+
+
+def test_practice_needs_no_key():
+    practice = BUNDLE.ids(SET_PRACTICE)[0]
+    with mock.patch.object(data, "reveal_keys", side_effect=AssertionError("no key is needed")):
+        claude = data.load_claude(_locked(practice), practice)
+    info = BUNDLE.catalog[practice]
+    assert set(claude) == {key.split("|", 1)[1] for key in info.cells}
+    for entry in claude.values():
+        assert set(entry) == {"label", "quote", "note"} and entry["label"] in SCORE_OPTIONS
+
+
+def test_claudes_answers_stay_closed_before_the_lock():
+    """No file with answers is opened, and no key is looked up, for a coder
+    whose first step is not locked. The same for every meeting."""
+    opened = []
+    real = Path.open
+
+    def spy(path, *args, **kwargs):
+        if path.parent == data.REVEAL_DIR or path == data.KEY_FILE:
+            opened.append(path)
+        return real(path, *args, **kwargs)
+
+    with mock.patch.object(Path, "open", spy), mock.patch.object(data, "reveal_keys", side_effect=AssertionError):
+        for meeting_id, info in BUNDLE.catalog.items():
+            all_but_one = Work()
+            for key in info.cells[:-1]:
+                all_but_one = answer(all_but_one, key, "same", False, _at(1))
+            complete = answer(all_but_one, info.cells[-1], "same", False, _at(2))
+            elsewhere = _locked(next(other for other in BUNDLE.catalog if other != meeting_id))
+            for work in (Work(), all_but_one, lock(all_but_one, info, _at(3)), complete, elsewhere):
+                assert isinstance(_raises(data.load_claude, work, meeting_id), PermissionError), meeting_id
+    assert opened == []
+
+
+# --------------------------------------------------------------------------- blindness of the repository
+def test_the_answers_in_the_repository_are_sealed():
+    expected = {f"{meeting_id}.json" for meeting_id in BUNDLE.ids(SET_PRACTICE)}
+    expected |= {f"{meeting_id}.bin" for meeting_id in MAIN_AND_RESERVE}
+    assert {path.name for path in (DATA / "reveal").iterdir()} == expected
+    assert {path.name for path in DATA.iterdir()} \
+        == {"index.json", "instructions.json", "meta.json", "meetings", "reveal"}
+    for meeting_id in MAIN_AND_RESERVE:
+        sealed = (DATA / "reveal" / f"{meeting_id}.bin").read_bytes()
+        assert sealed[:4] == b"FSR1"
+        assert len(zlib.compress(sealed, 9)) > 0.98 * len(sealed), "a sealed file has no structure left"
+        for name in (*BUNDLE.catalog[meeting_id].speakers, "label", "quote", "note", *SCORE_OPTIONS):
+            assert len(name) < 4 or name.encode() not in sealed
+    for meeting_id in BUNDLE.index:   # nothing about answers beside the packet and facts about its text
+        meeting = data.load_meeting(meeting_id)
+        assert set(meeting) == {"ymd", "date", "meeting_id", "set", "era", "words", "packet", "decisions",
+                                "alternatives", "participants", "turns", "members"}
+        assert all(set(member) == {"speaker", "role", "first", "statements"} for member in meeting["members"])
+        assert all(set(decision) == {"id", "adopted_direction", "type", "communication_subtype", "description",
+                                     "adopted_policy_evidence"} for decision in meeting["decisions"])
+        assert set(BUNDLE.index[meeting_id]) == {"meeting_id", "ymd", "date", "set", "era", "members", "decisions",
+                                                 "scores", "words"}
+    ignored = (REPO / ".gitignore").read_text(encoding="utf-8").splitlines()
+    assert {"private/", "coded/", ".streamlit/secrets.toml", "*reveal_key*", "*answer_key*"} <= set(ignored)
+
+
+def test_no_stray_tables_or_returned_files():
+    """Tables, spreadsheets, archives and the coders' returned files could hold Claude's answers, also in forms
+    that the next test cannot read. The repository needs none of them: outside data/ it holds code and texts."""
     for path in _published_files():
-        if path.suffix.lower() not in (".py", ".md", ".txt", ".toml", ".json", ".html", ".js", ""):
+        assert DATA in path.parents or path.name in (".gitignore", ".gitattributes") \
+            or path.suffix.lower() in TEXT_FILES - {".json"}, f"{path.relative_to(REPO)} does not belong here"
+
+
+def test_published_files_do_not_give_claudes_answers_away():
+    """With the private files at hand: no published file holds the key, a note of
+    Claude's on a main or reserve meeting, or a count of its answers. A failure
+    names the file and the kind of finding, never the finding."""
+    key_file, answer_file = PRIVATE / "reveal_key.txt", PRIVATE / "answer_key.csv"
+    if not (key_file.is_file() and answer_file.is_file()):
+        print("    (private/ is not here: skipped)")
+        return
+    key = key_file.read_text(encoding="utf-8").strip()
+    with answer_file.open(encoding="utf-8", newline="") as handle:
+        rows = [row for row in csv.DictReader(handle) if row["set"] != SET_PRACTICE]
+    assert {row["meeting_id"] for row in rows} == set(MAIN_AND_RESERVE)
+    notes = {row["v61_note"] for row in rows if len(row["v61_note"]) > 40}
+    # ... as they would stand in a text, in JSON and in a CSV, whatever the file is called
+    spellings = {_plain(form.encode("utf-8")) for note in notes
+                 for form in (note, json.dumps(note, ensure_ascii=False)[1:-1], note.replace('"', '""'))}
+    groups = [rows, [row for row in rows if row["set"] == SET_MAIN]]
+    groups += [[row for row in rows if row["meeting_id"] == meeting_id] for meeting_id in MAIN_AND_RESERVE]
+    words = {"easier": "easier", "same": "same", "tighter": "tighter", "na": "(?:na|no stance)"}
+    counts = set()
+    for group in groups:
+        for version in ("v61_label", "c5_label"):
+            for label, word in words.items():
+                count = sum(row[version] == label for row in group)
+                for number in (str(count) if count > 2 else None, rf"{round(100 * count / len(group))} ?(?:%|percent)"):
+                    if number:
+                        counts |= {rf"(?<![\d.,+-]){number} {word}\b", rf"\b{word}:? {number}(?![\d.,])"}
+    counted = re.compile("|".join(sorted(counts)), re.I)
+    searched = 0
+    for path in _published_files():
+        name, content = path.relative_to(REPO).as_posix(), path.read_bytes()
+        plain = _plain(content)
+        assert key.encode("ascii") not in plain, f"{name} holds the key"
+        assert not any(note in plain for note in spellings), f"{name} holds a note of Claude's"
+        if path.suffix.lower() not in TEXT_FILES:
             continue
-        text = path.read_text(encoding="utf-8", errors="replace")
-        assert salt not in text, f"{path.relative_to(REPO)} contains the sampling salt"
-        checked += 1
-        if DATA in path.parents:
-            continue  # transcript text: its fields are checked in test_main_sample_is_blind
-        lowered = text.lower()
-        for phrase in phrases:
-            assert phrase not in lowered, f"{path.relative_to(REPO)} contains a phrase listed in private/"
-    assert checked > 100
+        text = content.decode("utf-8", errors="replace")
+        if DATA not in path.parents:
+            assert not counted.search(text), f"{name} holds what looks like a count of Claude's answers"
+        searched += 1
+    assert searched > 15
 
 
+def test_the_page_is_neutral():
+    """The help texts use the words of Claude's instruction and nothing else, and
+    no style singles out an answer."""
+    assert SCORE_HELP == {
+        "easier": "The speaker's first choice is easier than the adopted decision.",
+        "same": "The speaker's first choice is the same as the adopted decision.",
+        "tighter": "The speaker's first choice is tighter than the adopted decision.",
+        "na": "The speaker's own words do not reveal a first choice on this decision.",
+    }
+    assert list(SCORE_SHORT) == SCORE_OPTIONS == list(SCORE_VALUE) and SCORE_SHORT["na"] == "No stance"
+    assert list(VERDICT_LABEL) == VERDICT_OPTIONS
+    core = [path for path in (REPO / "core").rglob("*") if path.suffix in (".py", ".html")]
+    for path in (REPO / "app.py", REPO / "CODER_MANUAL.md", *core):
+        text = path.read_text(encoding="utf-8").lower()
+        assert "dovish" not in text and "hawkish" not in text, path.name
+    styles = [ui.CSS, (REPO / "core" / "reader" / "index.html").read_text(encoding="utf-8").split("</style>")[0]]
+    for style in styles:
+        rules = re.sub(r"/\*.*?\*/|<!--.*?-->", "", style, flags=re.S).lower()
+        for word in ("easier", "tighter", "stance-", "verdict", "correct", "wrong"):
+            assert word not in rules, f"a style mentions {word}"
+
+
+# --------------------------------------------------------------------------- page elements
+DECISION = {"id": "d001", "adopted_direction": "tighter", "type": "communication",
+            "communication_subtype": "forward_guidance", "description": "<i>x</i> & y " + "long " * 40,
+            "adopted_policy_evidence": '"quote" <b>$5 *stars*</b> ' + "z" * 200}
+
+
+def test_display_is_escaped():
+    nasty = "<script>alert(1)</script> & \"x\" 'y'"
+    meeting = {"decisions": [DECISION, dict(DECISION, communication_subtype="none")], "alternatives": [
+        {"label": nasty, "description": nasty, "policy_statement": "", "proposed_directive": nasty}]}
+    cell = {"blind_label": "same", "blind_unsure": True}
+    shown = [ui.decision_html(DECISION, 1, 2, brief=True), ui.decision_html(DECISION, 1, 2, brief=False),
+             ui.decisions_html(meeting), ui.exact_html(nasty), ui.guide_html(f"{nasty}\n- {nasty}"),
+             ui.answers_html(cell, {"label": "na", "quote": nasty, "note": nasty}),
+             ui.agreed_html({nasty: [(nasty, "same")]})]
+    for html in shown:
+        assert "<script" not in html and "<i>" not in html and "<b>$5" not in html
+    assert "&lt;script&gt;alert(1)&lt;/script&gt; &amp; &quot;x&quot; &#x27;y&#x27;" in shown[3]
+    assert all("&lt;script&gt;" in html for html in shown[2:])
+    assert ui.decisions_html(dict(meeting, alternatives=None)).count(packet.NO_ALTERNATIVES) == 1
+
+
+def test_decisions_are_shown_in_full():
+    full, brief = (ui.decision_html(DECISION, 1, 2, brief=brief) for brief in (False, True))
+    for html in (full, brief):
+        assert ui.esc(DECISION["description"]) in html and ui.esc(DECISION["adopted_policy_evidence"]) in html
+        assert "Decision 1 of 2" in html and "d001" in html and "forward guidance" in html
+        assert "adopted_direction" not in html and "tighter" not in html, "that label is context, for the decisions tab"
+    assert ui.esc(DECISION["description"]) in full.split("<details")[0], "at first, the description is open"
+    assert ui.esc(DECISION["description"]) not in brief.split("</summary>")[0]
+    short = dict(DECISION, description="Hold the rate")
+    assert ui.decision_html(short, 1, 1, brief=True) == ui.decision_html(short, 1, 1, brief=False)
+    assert "full text and adopted wording" in brief.split("</summary>")[0], "says what a click opens"
+    for meeting_id in BUNDLE.index:
+        meeting = data.load_meeting(meeting_id)
+        html = ui.decisions_html(meeting).replace("</p><p>", " ")   # see test_draft_statements_...
+        for record in meeting["decisions"] + (meeting["alternatives"] or []):
+            assert all(ui.esc(value.replace("_", " ") if field == "communication_subtype" else value) in html
+                       for field, value in record.items() if value != "none"), (meeting_id, record.get("id"))
+
+
+def test_draft_statements_are_cut_at_their_numbers():
+    """For display only: put together again, the parts are the text."""
+    assert ui.numbered_parts("1. One, in 2. halves 2. Two [3. Three] 4. Four") \
+        == ["1. One, in", "2. halves 2. Two", "[3. Three]", "4. Four"], "a number counts once, and in its turn"
+    assert ui.numbered_parts("Draft {1. One 3. x 2. Two") == ["Draft", "{1. One 3. x", "2. Two"]
+    assert ui.numbered_parts("Raise the rate by 1. percent") == ["Raise the rate by", "1. percent"]
+    for plain in ("", "Raise it to 2. or 3. percent", "1. Only one", "No numbers at all."):
+        assert ui.numbered_parts(plain) == [plain]
+    numbered = 0
+    for meeting_id in BUNDLE.index:
+        for alternative in data.load_meeting(meeting_id)["alternatives"] or []:
+            for field, _ in ui._ALT_FIELDS:
+                parts = ui.numbered_parts(alternative[field])
+                assert " ".join(parts) == alternative[field], (meeting_id, alternative["label"], field)
+                numbered += len(parts) > 3
+    assert numbered > 5
+
+
+def test_small_text_helpers():
+    assert ui.md("a*b_c $x [y] :red[z]") == "a\\*b\\_c \\$x \\[y\\] \\:red\\[z\\]"
+    assert ui.plural(1, "score") == "1 score" and ui.plural(1234, "score") == "1,234 scores"
+    assert ui.shorten("one two three", 20) == "one two three" and ui.shorten("one two, three four", 9) == "one two …"
+    assert ui.short_role("President, Federal Reserve Bank of St. Louis") == "St. Louis Fed"
+    assert ui.short_role("President, Federal Reserve Bank of New York; Vice Chair of the Committee") \
+        == "New York Fed, Vice Chair of the Committee"
+    assert ui.short_role("Governor") == "Governor"
+    member = {"speaker": "BLACK", "role": "Governor"}
+    assert ui.member_label(member, "partly", "1 statement") == "◐ BLACK · 1 statement · Governor", \
+        "what may be cut off in a narrow window comes last"
+    assert [ui.listed(words) for words in (["1"], ["1", "2"], ["1", "2", "5"])] == ["1", "1 and 2", "1, 2 and 5"]
+    assert ui.missing_text({"BLACK": 2}) == "BLACK 2"
+    assert ui.missing_text({"BLACK": 2, "PARRY": 4, "BOEHNE": 4, "HELLER": 1}) == "BLACK 2, PARRY 4 and 2 more"
+
+
+def test_quotes_are_found_in_the_discussion():
+    turns = [[1, "SMITH", "I agree. Rates should rise, and soon."], [2, "JONES", "Rates should rise."],
+             [3, "SMITH", "I agree. We should move now; the risks are clear to all of us."]]
+
+    def passages(quote: str, speaker: str = "SMITH") -> list[tuple[int, str]]:
+        texts = {number: text for number, _, text in turns}
+        return [(number, texts[number][begin:end]) for number, begin, end in ui.locate_quote(turns, speaker, quote)]
+
+    assert passages("Rates should rise") == [(1, "Rates should rise")], "only the member's own words"
+    assert passages("We should move now ... clear to all") == [(3, "We should move now"), (3, "clear to all")]
+    assert passages("I agree. … the risks are clear") == [(3, "I agree."), (3, "the risks are clear")], \
+        "a short part is looked for where most of the quote stands"
+    assert passages("Rates should rise [...] We should move now") \
+        == [(1, "Rates should rise"), (3, "We should move now")]
+    assert passages("Rates should rise ... words nobody said") == [(1, "Rates should rise")]
+    assert passages("words nobody said") == passages("") == passages("...") == passages("I agree", "BROWN") == []
+
+
+def test_claudes_quotes_are_found():
+    """Every quote in the practice answers, and in the sealed ones where the key
+    is at hand (nothing about them is printed)."""
+    meetings = BUNDLE.ids(SET_PRACTICE)
+    if (PRIVATE / "reveal_key.txt").is_file():
+        meetings = list(BUNDLE.index)
+    else:
+        print("    (private/ is not here: practice answers only)")
+    for meeting_id in meetings:
+        claude = data.load_claude(_locked(meeting_id), meeting_id)
+        assert claude is not None and set(claude) == {key.split("|", 1)[1] for key in BUNDLE.catalog[meeting_id].cells}
+        turns = data.load_reader_texts(meeting_id)[0]
+        texts = {number: text for number, _, text in turns}
+        for key, entry in claude.items():
+            parts = ui.locate_quote(turns, key.split("|")[0], entry["quote"])
+            found = "".join(re.sub(r"\W", "", texts[number][begin:end]) for number, begin, end in parts)
+            assert found == re.sub(r"\W", "", entry["quote"]), f"meeting {meeting_id}: a quote is not found in full"
+
+
+# --------------------------------------------------------------------------- the coder's work
+INFO = storage.MeetingInfo("1", SET_MAIN, "20000101", ("SMITH", "JONES"),
+                           (("d001", "rate decision"), ("d003", "other")))
+SECOND = storage.MeetingInfo("2", SET_MAIN, "20010101", ("SMITH",), (("d002", "communication"),))
+CATALOG = {"1": INFO, "2": SECOND}
+CLAUDE = {"1|SMITH|d001": "tighter", "1|SMITH|d003": "na", "1|JONES|d001": "same", "1|JONES|d003": "same",
+          "2|SMITH|d002": "same"}
+S1, S3, J1, J3 = INFO.cells
+
+
+def _answered(labels=("easier", "same", "tighter", "same"), at: int = 1) -> Work:
+    """Everything answered in meeting 1: Claude agrees on the last one only."""
+    work = start(Work(), "1", _at(0))
+    for number, (key, label) in enumerate(zip(INFO.cells, labels)):
+        work = answer(work, key, label, number == 1, _at(at + number))
+    return work
+
+
+def _compared(at: int = 100, **labels) -> Work:
+    return show_claude(lock(_answered(**labels), INFO, _at(at)), INFO, CLAUDE, _at(at + 1))
+
+
+def _settled(at: int = 200) -> Work:
+    work = decide(_compared(), S1, "mine", CLAUDE[S1], "", "sure of it", _at(at))
+    work = decide(work, S3, "other", CLAUDE[S3], "easier", "", _at(at + 1))
+    return decide(work, J1, "claude", CLAUDE[J1], "", "", _at(at + 2))
+
+
+def test_the_steps_of_a_meeting():
+    work = start(Work(), "1", _at(0))
+    assert start(work, "1", _at(5)) is work, "the first start counts"
+    assert storage.unanswered(work, INFO.cells) == list(INFO.cells)
+    work = answer(work, S1, "easier", False, _at(1))
+    assert answer(work, S1, "easier", False, _at(2)) is work, "no change, no new time"
+    assert lock(work, INFO, _at(3)) is work and not work.locked("1"), "step 1 cannot be finished with gaps"
+    work = _answered()
+    assert work.cell(S3) == {"blind_label": "same", "blind_unsure": True, "blind_at": _at(2),
+                             "verdict": "", "final_label": "", "final_at": "", "comment": ""}
+    assert decide(work, S1, "mine", "tighter", "", "", _at(9)) is work, "no judgement before step 2"
+    assert isinstance(_raises(show_claude, work, INFO, CLAUDE, _at(9)), ValueError)
+
+    work = lock(work, INFO, _at(100))
+    assert work.locked("1") and not work.locked("2") and finish(work, INFO, _at(101)) is work
+    work = show_claude(work, INFO, CLAUDE, _at(101))
+    assert work.meeting("1")["claude_shown"] is True and show_claude(work, INFO, CLAUDE, _at(102)) is work
+    assert show_claude(_settled(), INFO, CLAUDE, _at(300)) == _settled(), "verdicts that fit stay"
+    assert work.cell(J3)["final_label"] == "same" and work.cell(J3)["verdict"] == "", "agreement is final at once"
+    assert storage.unsettled(work, INFO.cells) == [S1, S3, J1]
+    for verdict, other, final in (("mine", "", "easier"), ("both", "", "easier"), ("claude", "", "tighter"),
+                                  ("other", "", ""), ("other", "same", "same"), ("other", "easier", ""),
+                                  ("other", "tighter", ""), ("", "", "")):
+        judged = decide(work, S1, verdict, CLAUDE[S1], other, "", _at(110)).cell(S1)
+        assert (judged["verdict"], judged["final_label"]) == (verdict, final), (verdict, other)
+        assert judged["blind_label"] == "easier"
+    work = _settled()
+    still_open = decide(work, S1, "other", "tighter", "", "", _at(300))
+    assert finish(still_open, INFO, _at(301)) is still_open
+    work = finish(work, INFO, _at(301))
+    assert work.meeting("1")["step2_finished_at"] == _at(301) and finish(work, INFO, _at(302)) is work
+    assert decide(work, S1, "claude", "tighter", "", "", _at(303)) is work, "it would have to be reopened first"
+    again = reopen(work, "1", _at(304))
+    assert (again.meeting("1")["step2_finished_at"], again.meeting("1")["step2_changed_at"]) == ("", _at(304))
+    assert again.locked("1") and reopen(again, "1", _at(305)) is again
+    assert storage.latest_change(work) == _at(301) and storage.latest_change(again) == _at(304)
+    assert storage.latest_change(Work()) == ""
+
+
+def test_every_change_has_a_later_time():
+    """Two clicks in one second, or a clock that was set back: copies are merged by
+    these times, so the later change must have the later time all the same."""
+    for now in (_at(7), _at(2)):
+        work = answer(answer(Work(), S1, "easier", False, _at(7)), S1, "same", False, now)
+        assert work.cell(S1)["blind_at"] == _at(8)
+        work = answer(work, S1, "same", True, now)
+        assert work.cell(S1)["blind_at"] == _at(9)
+        work = set_note(set_note(Work(), "1|SMITH", "a", _at(59)), "1|SMITH", "b", now)
+        assert work.member("1|SMITH")["note_at"] == _at(60)
+        work = decide(_settled(), S1, "both", CLAUDE[S1], "", "", now)
+        assert work.cell(S1)["final_at"] == _at(201)
+        done = finish(work, INFO, _at(300))
+        opened = reopen(done, "1", now)
+        assert opened.meeting("1")["step2_changed_at"] == _at(301)
+        assert finish(opened, INFO, now).meeting("1")["step2_finished_at"] == _at(302)
+    assert storage._after("2026-12-31T23:59:59Z", "2026-12-31T23:59:59Z") == "2027-01-01T00:00:00Z"
+    assert storage._after("9999-12-31T23:59:59Z", _at(1)) == "9999-12-31T23:59:59Z", "no later time exists"
+    # no answer and no note is later than the lock
+    quick = answer(answer(_answered(), J3, "na", False, _at(4)), J3, "same", False, _at(4))
+    assert lock(quick, INFO, _at(4)).meeting("1")["step1_locked_at"] == quick.cell(J3)["blind_at"] == _at(6)
+    noted = set_note(set_note(_answered(), "1|JONES", "a", _at(50)), "1|JONES", "b", _at(50))
+    assert lock(noted, INFO, _at(50)).meeting("1")["step1_locked_at"] == _at(51)
+
+
+def test_a_locked_answer_never_changes():
+    """Whatever is clicked, restored or merged after the lock."""
+    def blind_answers(work: Work) -> dict[str, tuple]:
+        return {key: (work.cell(key)["blind_label"], work.cell(key)["blind_unsure"], work.cell(key)["blind_at"])
+                for key in INFO.cells}
+
+    def unchanged(work: Work) -> bool:
+        return blind_answers(work) == blind and work.meeting("1")["step1_locked_at"] == _at(100)
+
+    before = _compared()
+    blind = blind_answers(before)
+
+    assert unchanged(before)
+    for key in INFO.cells:
+        for label in (*SCORE_OPTIONS, ""):
+            assert answer(before, key, label, True, _at(500)) is before
+    assert set_note(before, "1|SMITH", "an afterthought", _at(500)) is before
+    assert storage.add_seconds(before, "1", 1, 60) is before, "nor does the time of step 1"
+    assert unchanged(decide(before, S1, "claude", "tighter", "", "", _at(500)))
+    assert unchanged(lock(before, INFO, _at(500))) and unchanged(show_claude(before, INFO, CLAUDE, _at(500)))
+    # copies with later answers: not locked, locked later, finished later
+    later = _answered(("same", "easier", "na", "na"), at=900)
+    locked_later = lock(later, INFO, _at(950))
+    compared_later = show_claude(locked_later, INFO, CLAUDE, _at(951))
+    for other in (later, locked_later, compared_later, _settled()):
+        assert unchanged(merge(before, other)) and unchanged(merge(other, before))
+    assert merge(before, later) is before
+    # the earliest lock wins, also when the other side was finished
+    finished = compared_later
+    for key in storage.unsettled(compared_later, INFO.cells):
+        finished = decide(finished, key, "mine", CLAUDE[key], "", "", _at(960))
+    finished = finish(finished, INFO, _at(970))
+    assert finished.meeting("1")["step2_finished_at"]
+    both = merge(finished, before)
+    assert unchanged(both) and both.meeting("1")["step2_finished_at"] == "", "its differences are open again"
+    assert both.cell(S1)["verdict"] == "", "a judgement on another blind answer is dropped"
+
+
+def test_verdicts_that_do_not_fit_claudes_answers():
+    """Only a file edited by hand can hold them. They have to be given again."""
+    done = finish(_settled(), INFO, _at(300))
+    for key, changes in ((S3, {"final_label": CLAUDE[S3]}),   # a "third" answer that is Claude's
+                         (J1, {"final_label": "easier"}),     # "Claude is right", and another answer
+                         (S1, {"verdict": ""}),               # no verdict, and an answer all the same
+                         (S1, {"verdict": "", "final_label": ""})):
+        work = replace(done, cells={**done.cells, key: dict(done.cell(key), **changes)})
+        shown = show_claude(work, INFO, CLAUDE, _at(400))
+        fits = shown.cell(key)["final_label"] == CLAUDE[key] and shown.cell(key)["verdict"] == "claude"
+        assert fits if key == J1 else storage.unsettled(shown, INFO.cells) == [key], (key, changes)
+        assert bool(shown.meeting("1")["step2_finished_at"]) == fits, "with an open difference it is not finished"
+        assert {name: cell["blind_label"] for name, cell in shown.cells.items()} \
+            == {name: cell["blind_label"] for name, cell in done.cells.items()}
+    # a verdict on a score where both agree means nothing
+    work = replace(done, cells={**done.cells, J3: dict(done.cell(J3), verdict="other", final_label="na")})
+    cell = show_claude(work, INFO, CLAUDE, _at(400)).cell(J3)
+    assert (cell["verdict"], cell["final_label"]) == ("", "same")
+
+
+def test_a_gap_in_a_locked_meeting():
+    """A damaged copy of a locked meeting is completed from another copy of the same lock, and from no other."""
+    whole = _compared()
+    damaged = replace(whole, cells={key: cell for key, cell in whole.cells.items() if key != S3})
+    for both in (merge(damaged, whole), merge(whole, damaged)):
+        assert both.cells == whole.cells
+    later = lock(_answered(("same", "easier", "na", "na"), at=900), INFO, _at(950))
+    for both in (merge(damaged, later), merge(later, damaged), merge(damaged, _answered())):
+        assert both.cell(S3)["blind_label"] == "" and both.cell(S1)["blind_label"] == "easier"
+
+
+def test_merging_before_the_lock():
+    old, new = _at(10), _at(20)
+    mine = answer(answer(Work(), S1, "same", False, old), S3, "na", False, new)
+    theirs = answer(answer(answer(Work(), S1, "tighter", True, new), S3, "easier", False, old), J1, "same", False, old)
+    both = merge(mine, theirs)
+    assert [both.cell(key)["blind_label"] for key in (S1, S3, J1)] == ["tighter", "na", "same"]
+    assert both.cell(S1)["blind_unsure"] is True and merge(theirs, mine).cells == both.cells
+    assert merge(both, mine) is both and merge(both, theirs) is both and merge(both, Work()) is both
+    for label in SCORE_OPTIONS:   # equal times: one of the two, and the same one in both tabs
+        tie = answer(Work(), S1, label, False, old)
+        assert merge(mine, tie).cell(S1) == merge(tie, mine).cell(S1) in (mine.cell(S1), tie.cell(S1))
+    timeless = replace(Work(), cells={S1: dict(tie.cell(S1), blind_at="")})   # a damaged file
+    assert merge(Work(), timeless).cells == merge(timeless, Work()).cells == timeless.cells, "better than no answer"
+    # an answer that was taken back later stays taken back
+    assert merge(answer(mine, S1, "", False, new), mine).cell(S1)["blind_label"] == ""
+    # notes, start and time
+    one = storage.add_seconds(start(set_note(mine, "1|SMITH", "first", old), "1", _at(5)), "1", 1, 100)
+    two = storage.add_seconds(start(set_note(theirs, "1|SMITH", "second", new), "1", _at(3)), "1", 1, 40.4)
+    both = merge(one, two)
+    assert both.member("1|SMITH") == {"note": "second", "note_at": new}
+    assert (both.meeting("1")["started_at"], both.meeting("1")["seconds_step1"]) == (_at(3), 100)
+
+
+def test_what_goes_with_a_lock():
+    """The notes and the time of step 1 are those of the copy that was locked first, like the answers."""
+    mine = storage.add_seconds(set_note(_answered(), "1|SMITH", "before the lock", _at(50)), "1", 1, 60)
+    theirs = storage.add_seconds(set_note(_answered(), "1|SMITH", "written later", _at(500)), "1", 1, 900)
+    theirs = set_note(theirs, "1|JONES", "only here", _at(501))
+    locked = lock(mine, INFO, _at(100))
+    for other in (theirs, lock(theirs, INFO, _at(600))):
+        for both in (merge(locked, other), merge(other, locked)):
+            assert both.members == {"1|SMITH": {"note": "before the lock", "note_at": _at(50)}}
+            assert both.meeting("1")["seconds_step1"] == 60 and both.meeting("1")["step1_locked_at"] == _at(100)
+
+
+def test_merging_step_2():
+    compared = _compared()
+    mine = decide(decide(compared, S1, "mine", "tighter", "", "", _at(210)), S3, "both", "na", "", "", _at(220))
+    theirs = decide(compared, S1, "claude", "tighter", "", "later", _at(230))
+    theirs = decide(theirs, S3, "claude", "na", "", "", _at(215))
+    both = merge(mine, theirs)
+    assert (both.cell(S1)["verdict"], both.cell(S1)["final_label"]) == ("claude", "tighter")
+    assert both.cell(S1)["comment"] == "later"
+    assert (both.cell(S3)["verdict"], both.cell(S3)["final_label"]) == ("both", "same")
+    assert merge(theirs, mine).cells == both.cells
+    # one copy went on to the end: that is the result, whichever side it is on
+    done = finish(_settled(), INFO, _at(300))
+    assert merge(compared, done) == done and merge(done, compared) is done
+    # the other copy stopped before the lock: nothing of the finished meeting is lost
+    assert merge(done, _answered()) is done and merge(_answered(), done).cells == done.cells
+
+
+def _downloaded(work: Work) -> Work:
+    """The coder downloads everything there is."""
+    return storage.downloaded(work, work)
+
+
+def test_a_meeting_that_was_reopened():
+    """It stays open when an older copy comes in, and an open difference opens a finished one."""
+    done = finish(_settled(), INFO, _at(300))
+    opened = reopen(done, "1", _at(310))
+    assert merge(done, opened) == opened and merge(opened, done) is opened
+    changed = decide(opened, S1, "both", CLAUDE[S1], "", "", _at(320))
+    again = finish(changed, INFO, _at(330))
+    for older in (done, opened, changed):
+        assert merge(older, again) == again and merge(again, older) is again
+    # on another computer the coder began to change a verdict that is finished here
+    elsewhere = decide(_settled(), S1, "other", CLAUDE[S1], "", "", _at(305))
+    both = merge(done, elsewhere)
+    assert both == merge(elsewhere, done) and storage.unsettled(both, INFO.cells) == [S1]
+    assert both.meeting("1")["step2_finished_at"] == ""
+    settled = decide(both, S1, "mine", CLAUDE[S1], "", "", _at(340))
+    assert merge(done, settled) == settled, "not finished again before the coder says so"
+
+
+def _random_history(rng: random.Random, work: Work, steps: int, clock: int, pace: tuple = (1, 5),
+                    states: list | None = None) -> tuple[Work, int]:
+    """A coder clicking around in two meetings. ``pace`` is the time between two
+    clicks (least and most seconds); ``states`` receives the work after each."""
+    for _ in range(steps):
+        clock += rng.randint(*pace)
+        info = rng.choice([INFO, INFO, SECOND])
+        key, now, meeting_id = rng.choice(info.cells), _at(clock), info.meeting_id
+        action = rng.random()
+        if action < 0.5:
+            work = start(work, meeting_id, now)
+            work = answer(work, key, rng.choice(SCORE_OPTIONS), rng.random() < 0.2, now)
+            work = decide(work, key, rng.choice(VERDICT_OPTIONS), CLAUDE[key], rng.choice(SCORE_OPTIONS), "", now) \
+                if work.cell(key)["blind_label"] != CLAUDE[key] else work
+        elif action < 0.6:
+            work = set_note(work, key.rsplit("|", 1)[0], rng.choice("abc"), now)
+        elif action < 0.75:
+            work = lock(work, info, now)
+            work = show_claude(work, info, CLAUDE, now) if work.locked(meeting_id) else work
+        elif action < 0.85:
+            work = finish(work, info, now)
+        elif action < 0.92:
+            work = reopen(work, meeting_id, now)
+        else:
+            work = rng.choice([_downloaded(work),
+                               storage.add_seconds(work, meeting_id, rng.choice([1, 2]), rng.randint(1, 90))])
+        if states is not None:
+            states.append(work)
+    return work, clock
+
+
+def test_an_older_state_adds_nothing():
+    """What a tab holds that only looks on, or what stood in the browser a while ago, merged with the newer state
+    of the same work: the newer one, whole, in either order, also with several clicks in one second. If not, such
+    a tab would have something to write, and could take back what the coder has just entered in the other one."""
+    rng, copy = random.Random(11), lambda work: _read(
+        storage.dump_save(work, "Ann Lee", "v1", CATALOG, bookkeeping=True)).work
+    reopened = 0
+    for number in range(1800):
+        begin, clock = ((Work(), 0), (_settled(), 300))[number % 2]
+        pace, states = ((1, 5), (0, 1), (-1, 1))[number % 3], [begin]
+        _random_history(rng, begin, rng.randint(2, 30), clock, pace, states)
+        older, newer = sorted(rng.sample(range(len(states)), 2))
+        older, newer = states[older], states[newer]
+        assert merge(newer, older) is newer and merge(older, newer) == newer
+        reopened += any(older.meeting(one)["step2_finished_at"] and not newer.meeting(one)["step2_finished_at"]
+                        for one in CATALOG)
+        if newer.cells or newer.members:
+            assert merge(older, copy(newer)) == copy(newer) == newer, "the same by way of the browser"
+    assert reopened > 20, "the test must reach the hardest case"
+
+
+def test_merging_any_two_copies():
+    """Two tabs that start from the same work and go their own ways, 1,500 times."""
+    rng = random.Random(7)
+    locked_twice = 0
+    for number in range(1500):
+        begin = (Work(), _answered())[number % 2]
+        common, clock = _random_history(rng, begin, rng.randint(0, 12), 10)
+        one, _ = _random_history(rng, common, rng.randint(0, 14), clock)
+        for apart in (0, 1000):   # first with changes at the very same time, then without any
+            two, _ = _random_history(rng, common, rng.randint(0, 14), clock + apart)
+            both = merge(one, two)
+            assert both == merge(two, one), "the order does not matter"
+            assert merge(both, one) is both and merge(both, two) is both, "merging again adds nothing"
+            assert merge(one, both) == both == merge(two, both), "both tabs hold the same after one exchange"
+        for info in CATALOG.values():
+            record, meeting_id = both.meeting(info.meeting_id), info.meeting_id
+            locks = [(work.meeting(meeting_id)["step1_locked_at"], work)
+                     for work in (one, two) if work.locked(meeting_id)]
+            locked_twice += len({at for at, _ in locks}) == 2
+            for key in info.cells:
+                cell, sides = both.cell(key), [one.cell(key), two.cell(key)]
+                blind = {name: cell[name] for name in ("blind_label", "blind_unsure", "blind_at")}
+                source = (min(locks, key=lambda entry: entry[0])[1].cell(key) if locks
+                          else max(sides, key=lambda side: side["blind_at"]))
+                assert blind == {name: source[name] for name in blind}
+                assert storage._follows(cell)
+                judgement = {name: cell[name] for name in ("verdict", "final_label", "comment")}
+                assert not cell["verdict"] or any(
+                    side["blind_label"] == cell["blind_label"] and judgement == {name: side[name] for name in judgement}
+                    for side in sides), "a judgement made on another blind answer"
+                if not record["claude_shown"]:
+                    assert cell["verdict"] == cell["final_label"] == cell["comment"] == ""
+            assert bool(locks) == both.locked(meeting_id)
+            if record["step2_finished_at"]:
+                assert both.locked(meeting_id) and not storage.unsettled(both, info.cells)
+    assert locked_twice > 100, "the test must reach the case it is about"
+
+
+def test_what_is_not_yet_downloaded():
+    """The reminder counts members whose answers are in no file the coder holds:
+    never too few, and not too many after a file was uploaded."""
+    work = answer(answer(Work(), S1, "same", False, _at(1)), "2|SMITH|d002", "na", False, _at(2))
+    assert work.undownloaded == {"1|SMITH", "2|SMITH"}
+    saved = _downloaded(work)
+    assert saved.undownloaded == frozenset() and saved.cells is work.cells and _downloaded(saved) is saved
+    after = set_note(saved, "1|JONES", "a note", _at(3))
+    assert after.undownloaded == {"1|JONES"}
+    # what was entered while the file was on its way is not in it
+    for late, whose in ((answer(work, S3, "same", False, _at(4)), "1|SMITH"),
+                        (set_note(work, "1|JONES", "x", _at(4)), "1|JONES"),
+                        (set_note(work, "2|SMITH", "x", _at(4)), "2|SMITH")):
+        assert storage.downloaded(late, work).undownloaded == {whose}
+        assert storage.downloaded(late, late).undownloaded == frozenset()
+    commented = decide(_settled(), S1, "mine", CLAUDE[S1], "", "typed just before", _at(500))
+    assert storage.downloaded(commented, _settled()).undownloaded == {"1|SMITH"}
+    assert storage.downloaded(after, Work()) is after, "a file that holds nothing of it changes nothing"
+    # every answer of a meeting is affected when the meeting is locked, finished or reopened
+    complete = _downloaded(_answered())
+    for changed in (lock(complete, INFO, _at(100)), finish(_downloaded(_settled()), INFO, _at(300)),
+                    reopen(_downloaded(finish(_settled(), INFO, _at(300))), "1", _at(310))):
+        assert changed.undownloaded == {"1|SMITH", "1|JONES"}
+    # the browser's copy knows what was downloaded; an uploaded file is itself one the coder holds
+    assert merge(Work(), after).undownloaded == {"1|JONES"}
+    upload = _downloaded(work)
+    assert merge(Work(), upload).undownloaded == frozenset() and merge(work, upload).undownloaded == frozenset()
+    newer = answer(work, S1, "tighter", False, _at(9))
+    assert merge(newer, upload).undownloaded == {"1|SMITH"}
+    # a member whose answers come from both sides is in no file as a whole
+    one, two = (_downloaded(answer(Work(), key, "same", False, _at(1))) for key in (S1, S3))
+    assert merge(one, two).undownloaded == {"1|SMITH"}
+
+
+# --------------------------------------------------------------------------- files
+def _full_example() -> Work:
+    work = storage.add_seconds(storage.add_seconds(finish(_settled(), INFO, _at(300)), "1", 2, 61.6), "2", 1, 30)
+    work = answer(work, "2|SMITH|d002", "na", False, _at(400))
+    return set_note(start(work, "2", _at(390)), "2|SMITH", 'said "B, shaded\ntoward C"; ½ – é', _at(410))
+
+
+def _read(text, coder: str = "Ann Lee", version: str = "v1") -> storage.Restored:
+    return storage.read_save(text, coder, version, CATALOG)
+
+
+def test_save_file_round_trip():
+    for work in (_full_example(), _answered(), _compared(), _settled(), answer(_answered(), S1, "", False, _at(50))):
+        text = storage.dump_save(work, "Ann Lee", "v1", CATALOG)
+        restored = _read(text)
+        assert restored.ignored == 0
+        assert restored.work == _downloaded(work), "everything is there, and the coder holds this file"
+        assert storage.dump_save(restored.work, "Ann Lee", "v1", CATALOG) == text, "saving it again gives the same file"
+        for content in (text.encode("utf-8"), b"\xef\xbb\xbf" + text.encode("utf-8")):
+            assert _read(content).work == restored.work
+        assert merge(Work(), restored.work).cells == work.cells
+        # the browser's copy adds the bookkeeping, and only that
+        copy = storage.dump_save(work, "Ann Lee", "v1", CATALOG, bookkeeping=True)
+        assert _read(copy).work == work
+    content = json.loads(storage.dump_save(_full_example(), "Ann Lee", "v1", CATALOG))
+    assert set(content) == {"metadata", "cells", "members", "meetings"}
+    assert content["metadata"] == {"tool": TOOL, "save_format": 2, "app_version": "2.0", "data_version": "v1",
+                                   "coder_id": "Ann Lee", "last_saved": _at(410), "scores": 5}
+    assert content["cells"][S3] == {"blind_label": "same", "blind_unsure": True, "blind_at": _at(2), "verdict": "other",
+                                    "final_label": "easier", "final_at": _at(201), "comment": ""}
+    assert content["meetings"]["1"] == {"started_at": _at(0), "step1_locked_at": _at(100), "claude_shown": True,
+                                        "step2_finished_at": _at(300), "step2_changed_at": _at(300),
+                                        "seconds_step1": 0, "seconds_step2": 62}
+    # the order in which things were entered does not show in the file
+    forward, backward = Work(), Work()
+    for number in range(4):
+        forward = answer(forward, INFO.cells[number], "same", False, _at(number))
+        backward = answer(backward, INFO.cells[3 - number], "same", False, _at(3 - number))
+    assert storage.dump_save(forward, "A B", "v1", CATALOG) == storage.dump_save(backward, "A B", "v1", CATALOG)
+
+
+def test_files_that_are_refused():
+    text = storage.dump_save(_full_example(), "Ann Lee", "v1", CATALOG)
+
+    def refusal(content, **who) -> str:
+        error = _raises(_read, content, **who)
+        assert isinstance(error, storage.SaveRefused), f"accepted: {str(content)[:60]}"
+        assert isinstance(error, storage.OtherVersion) == (who.get("version") is not None)
+        return str(error)
+
+    def changed(**metadata) -> str:
+        content = json.loads(text)
+        content["metadata"].update(metadata)
+        return json.dumps(content)
+
+    for junk in (None, "", "not json", b"\xff\xfe\x00", "[1, 2]", "7", "[" * 200_000, text[: len(text) // 2], "{}",
+                 json.dumps({"metadata": "x"}), '{"metadata": ' + "9" * 5000 + "}"):
+        assert "not a save file from this tool" in refusal(junk)
+    assert "different coding tool" in refusal(changed(tool="member_stance"))     # the C5 tool
+    # one person in any spelling, but nobody else
+    for spelling in ("ann  LEE", "Ann-Lee", " Ánn Lee "):
+        assert _read(text, coder=spelling).work.cells
+    message = refusal(text, coder="Bob Ray")
+    assert "belongs to “Ann Lee”" in message and "“Bob Ray”" in message
+    for nobody in (None, 7, "  "):
+        assert "does not say whose it is" in refusal(changed(coder_id=nobody))
+    assert "another version of the meetings" in refusal(text, version="v2")
+    assert isinstance(_raises(_read, changed(data_version=None)), storage.OtherVersion)
+    assert "belongs to" in str(_raises(_read, text, coder="Bob Ray", version="v2")), "whose file it is comes first"
+    assert "no saved answers" in refusal(storage.dump_save(Work(), "Ann Lee", "v1", CATALOG))
+
+
+def test_damaged_entries_are_repaired_or_ignored():
+    content = json.loads(storage.dump_save(_settled(), "Ann Lee", "v1", CATALOG))
+    cells = content["cells"]
+    cells["9|NOBODY|d001"] = cells[S1]
+    cells["1|SMITH|d999"] = {"blind_label": "same"}
+    cells["2|SMITH|d002"] = {"blind_label": "maybe", "blind_at": "yesterday", "blind_unsure": "yes"}
+    cells[J1] = dict(cells[J1], final_label="easier ", final_at=5, comment=["a"])
+    cells[S3] = dict(cells[S3], comment="cut here X")
+    content["members"] = {"1|SMITH": {"note": "x" * 10_000, "note_at": 7}, "1|NOBODY": {"note": "a"}, "1|JONES": "junk"}
+    content["meetings"]["1"].update(seconds_step1=float("nan"), seconds_step2=-5, started_at={"a": 1})
+    content["meetings"]["2"] = {"claude_shown": True, "step2_finished_at": _at(5), "seconds_step1": 1e400,
+                                "seconds_step2": 10 ** 400}
+    text = json.dumps(content, allow_nan=True).replace("cut here X", "cut here \\ud83d")
+    restored = _read(text)
+    assert restored.ignored == 5
+    work = restored.work
+    assert set(work.cells) == set(INFO.cells) and work.cell(S3)["comment"] == "cut here ?"
+    assert (work.cell(J1)["verdict"], work.cell(J1)["final_label"], work.cell(J1)["comment"]) == ("", "", ""), \
+        "a verdict without its answer has to be given again"
+    assert work.members == {"1|SMITH": {"note": "x" * storage.NOTE_LIMIT, "note_at": ""}}
+    assert [work.meeting("1")[name] for name in ("seconds_step1", "seconds_step2", "started_at")] == [0, 0, ""]
+    assert work.meeting("2")["step2_finished_at"] == "" and work.meeting("2")["claude_shown"] is False
+    # what was read can be saved, exported and merged again
+    assert "2" not in work.meetings, "nothing is left of that record"
+    assert _read(storage.dump_save(work, "Ann Lee", "v1", CATALOG, bookkeeping=True)).work == work
+    more = storage.add_seconds(work, "1", 2, 10 * storage.MAX_SECONDS)
+    assert _read(storage.dump_save(more, "Ann Lee", "v1", CATALOG, bookkeeping=True)).work == more
+    again = storage.dump_save(work, "Ann Lee", "v1", CATALOG)
+    json.loads(again.encode("utf-8"), parse_constant=lambda name: (_ for _ in ()).throw(ValueError(name)))
+    assert storage.dump_csv(work, "Ann Lee", "v1", CATALOG, set()).count("\n") == 5
+    assert merge(_settled(), work).cell(J1)["final_label"] == "same"
+
+
+def test_times_in_files():
+    """What no clock shows is no time: later changes are dated after the times that are there."""
+    for good in (_at(5), "2028-02-29T23:59:59Z", "9999-12-31T23:59:59Z"):
+        assert storage._time(good) == good
+    for bad in ("2026-02-30T10:00:00Z", "2026-12-15T25:00:00Z", "0000-12-31T23:59:59Z", "2026-12-15T10:00:00",
+                "2026-12-15 10:00:00Z", "٢٠٢٦-12-15T10:00:00Z", "", None, 5):
+        assert storage._time(bad) == "", bad
+    content = json.loads(storage.dump_save(finish(_settled(), INFO, _at(300)), "Ann Lee", "v1", CATALOG))
+    del content["meetings"]["1"]["step2_changed_at"]
+    work = _read(json.dumps(content)).work
+    assert work.meeting("1")["step2_changed_at"] == _at(300), "the end is a change"
+    assert reopen(work, "1", _at(5)).meeting("1")["step2_changed_at"] == _at(301)
+
+
+def test_judgements_need_the_lock():
+    """A hand-made file cannot bring step 2 into a meeting whose step 1 is open."""
+    content = json.loads(storage.dump_save(finish(_settled(), INFO, _at(300)), "Ann Lee", "v1", CATALOG))
+    content["meetings"]["1"]["step1_locked_at"] = ""
+    work = _read(json.dumps(content)).work
+    assert not work.locked("1") and work.meeting("1")["claude_shown"] is False
+    assert work.meeting("1")["step2_finished_at"] == ""
+    assert all(cell["verdict"] == cell["final_label"] == cell["comment"] == "" for cell in work.cells.values())
+    assert work.cell(S1)["blind_label"] == "easier"
+
+
+def _rows(work: Work, finished: set[str] = frozenset()) -> list[dict]:
+    text = storage.dump_csv(work, "Ann Lee", "v1", CATALOG, finished)
+    assert text.splitlines()[0] == ",".join(CSV_COLUMNS) and "\r" not in text
+    return list(csv.DictReader(io.StringIO(text)))
+
+
+def test_csv():
+    assert CSV_COLUMNS == (
+        "tool, data_version, app_version, coder_id, meeting_id, set, ymd, stablespeaker, decision_id, decision_type, "
+        "blind_label, blind_score, blind_unsure, blind_at, step1_locked_at, claude_shown, verdict, final_label, "
+        "final_score, changed, comment, member_note, seconds_step1, seconds_step2, meeting_finished").split(", ")
+    rows = _rows(_full_example(), {"1"})
+    assert [(row["meeting_id"], row["stablespeaker"], row["decision_id"]) for row in rows] \
+        == [tuple(key.split("|")) for key in INFO.cells + SECOND.cells], "in the order of the sample"
+    assert rows[0] == {
+        "tool": TOOL, "data_version": "v1", "app_version": "2.0", "coder_id": "Ann Lee", "meeting_id": "1",
+        "set": "main", "ymd": "20000101", "stablespeaker": "SMITH", "decision_id": "d001",
+        "decision_type": "rate decision", "blind_label": "easier", "blind_score": "-1", "blind_unsure": "False",
+        "blind_at": _at(1), "step1_locked_at": _at(100), "claude_shown": "True", "verdict": "mine",
+        "final_label": "easier", "final_score": "-1", "changed": "False", "comment": "sure of it",
+        "member_note": "", "seconds_step1": "0", "seconds_step2": "62", "meeting_finished": "True"}
+    chosen = ("blind_label", "blind_score", "blind_unsure", "verdict", "final_label", "final_score", "changed",
+              "meeting_finished")
+    assert [[row[name] for name in chosen] for row in rows[1:]] == [
+        ["same", "0", "True", "other", "easier", "-1", "True", "True"],
+        ["tighter", "1", "False", "claude", "same", "0", "True", "True"],
+        ["same", "0", "False", "", "same", "0", "False", "True"],
+        ["na", "", "False", "", "", "", "", "False"]]
+    assert rows[4]["member_note"] == 'said "B, shaded\ntoward C"; ½ – é'
+    # one row per answered score, before anything is locked too
+    partial = answer(answer(Work(), J1, "na", True, _at(1)), S1, "", True, _at(2))
+    rows = _rows(partial)
+    assert len(rows) == 1 and rows[0]["stablespeaker"] == "JONES" and rows[0]["blind_unsure"] == "True"
+    assert rows[0]["step1_locked_at"] == rows[0]["final_label"] == "" and rows[0]["claude_shown"] == "False"
+    assert _rows(Work()) == []
+    # a change to "no stance": a final answer without a score
+    row = _rows(decide(_compared(), S3, "claude", "na", "", "", _at(200)))[1]
+    assert (row["final_label"], row["final_score"], row["changed"]) == ("na", "", "True")
+
+
+def test_claudes_answers_are_in_no_file():
+    """The files hold the coder's answers and verdicts. Where the coder has not
+    taken over Claude's answer, nothing says what it was."""
+    work = _compared()
+    others = dict(CLAUDE, **{S1: "na", S3: "easier", J1: "easier"})
+    other = show_claude(lock(_answered(), INFO, _at(100)), INFO, others, _at(101))
+    for make in (lambda one: storage.dump_save(one, "Ann Lee", "v1", CATALOG),
+                 lambda one: storage.dump_save(one, "Ann Lee", "v1", CATALOG, bookkeeping=True),
+                 lambda one: storage.dump_csv(one, "Ann Lee", "v1", CATALOG, set())):
+        assert make(work) == make(other), "the file depends on Claude's answers"
+        kept = [decide(one, S1, "mine", claude[S1], "", "", _at(200))
+                for one, claude in ((work, CLAUDE), (other, others))]
+        assert make(kept[0]) == make(kept[1])
+
+
+def test_names():
+    slugify = storage.slugify
+    assert slugify("  Ann-Marie  O'Neil ") == "ann_marie_o_neil"
+    assert slugify("Ann Lee") == slugify("ann  lee") == "ann_lee"
+    assert slugify("José  Díaz") == slugify("jose diaz") == "jose_diaz"
+    assert slugify("!!") == "" and slugify("x") == "x" and slugify("?a?") == "a"
+    assert len(slugify("王")) < 2, "one letter is not a name, in any script"
+    assert re.fullmatch(r"u[0-9a-f]{12}", slugify("王伟")), "a name without Latin letters still gets an identity"
+    assert slugify("王伟") == slugify(" 王伟 ") == slugify("王 伟") != slugify("张三")
+    # one person, whatever the spelling ...
+    for one, other in (("Søren Ng", "Soren Ng"), ("Michał Nowak", "michal nowak"), ("Đặng Văn An", "Dang Van An"),
+                       ("Weiß", "Weiss"), ("Иван Lee", "иван  lee"), ("Иван Lee", "Иван Léé")):
+        assert slugify(one) == slugify(other), (one, other)
+    # ... and two people who share only the Latin part of their names stay two
+    for one, other in (("Иван Lee", "Мария Lee"), ("Иван Lee", "Lee"), ("张伟 Zhang", "张敏 Zhang")):
+        assert slugify(one) != slugify(other), (one, other)
+    assert len(slugify("Ж" + "a" * 90)) <= 60
+    assert storage.normalize_name("  Ann \t Lee ") == "Ann Lee" and storage.normalize_name(None) == ""
+    assert storage.export_filename("Ann Lee", "csv", "2026-12-12T10:00:05Z") == f"{TOOL}_ann_lee_20261212_100005.csv"
+    assert storage.export_filename("Ann Lee", "json", "") == f"{TOOL}_ann_lee.json"
+    assert re.fullmatch(r"\d{4}-\d\d-\d\dT\d\d:\d\d:\d\dZ", storage.utc_now())
+
+
+# --------------------------------------------------------------------------- the repository
 def test_text_files_use_lf_line_ends():
     """The data version is a hash of the data files, and requirements.txt is
     read on Linux: no published text file may contain a carriage return."""
     checked = 0
     for path in _published_files():
-        if path.suffix.lower() in (".py", ".md", ".txt", ".toml", ".json", ".html", ".js", ".csv") \
-                or path.name in (".gitignore", ".gitattributes"):
+        if path.suffix.lower() in TEXT_FILES or path.name in (".gitignore", ".gitattributes"):
             assert b"\r" not in path.read_bytes(), f"{path.relative_to(REPO)} has CR line ends"
             checked += 1
-    assert checked > 100
-
-
-def test_instructions_are_the_models():
-    instructions = _json(DATA / "instructions.json")
-    assert set(instructions) == {PRE_1994, POST_1994}
-    for era, entry in instructions.items():
-        text = entry["system"]
-        assert hashlib.sha256(text.encode("utf-8")).hexdigest() == PROMPT_SHA256[era] == entry["sha256"]
-        assert entry["direction_guide"] in text
-        rules, output_part = ui.split_instruction(text)
-        assert rules + "\n\n" + output_part == text
-        assert output_part.startswith("# Evidence and output")
-        # The reading layout must not change a single word.
-        for part in (text, rules, output_part, entry["direction_guide"]):
-            assert ui.instruction_plain(ui.instruction_html(part)) == ui.source_plain(part)
-        rendered = ui.instruction_html(text)
-        assert "<script" not in rendered.lower()
-        assert rendered.count("<h4>") == 4
-    assert instructions[PRE_1994]["direction_guide"] != instructions[POST_1994]["direction_guide"]
-
-
-def test_manual_quotes_the_instructions_exactly():
-    """Every passage the coder manual sets as a quotation (a Markdown
-    blockquote) must be in the model's instructions for both eras, character
-    for character, so the manual cannot drift from them."""
-    quotes = [line[2:].strip() for line in
-              (REPO / "CODER_MANUAL.md").read_text(encoding="utf-8").splitlines() if line.startswith("> ")]
-    assert len(quotes) >= 10, f"expected the manual to quote the instructions, found {len(quotes)}"
-    for era, entry in _json(DATA / "instructions.json").items():
-        text = re.sub(r"\s+", " ", entry["system"])
-        for quote in quotes:
-            assert quote in text, f"{era}: not in the instructions: {quote[:70]}"
-
-
-def test_app_texts_add_no_words_to_the_models_scale():
-    """The answer help uses the model's words (easier / the same / tighter).
-    Words the model was never given must not be offered to coders as glosses."""
-    for text in SCORE_HELP.values():
-        assert "dovish" not in text.lower() and "hawkish" not in text.lower()
-    source = (REPO / "app.py").read_text(encoding="utf-8").lower()
-    assert "dovish" not in source and "hawkish" not in source
-    manual = (REPO / "CODER_MANUAL.md").read_text(encoding="utf-8").lower()
-    assert "dovish" not in manual and "hawkish" not in manual
-
-
-# --------------------------------------------------------------------------- display helpers
-def test_display_is_escaped():
-    item = {"speeches": [{"idx": 1, "speaker": "SMITH", "speechid": "x_1",
-                          "text": 'Rates <b>must</b> rise & $5 is *not* enough. <script>alert(1)</script>'}]}
-    body, hits = ui.speeches_html(item, "")
-    assert hits == 0 and "<script>" not in body and "&lt;script&gt;" in body and "&amp;" in body
-    body, hits = ui.speeches_html(item, "RISE")
-    assert hits == 1 and "<mark>rise</mark>" in body
-    body, hits = ui.speeches_html(item, "& $5")
-    assert hits == 1 and "<mark>&amp; $5</mark>" in body
-    _, hits = ui.speeches_html(item, "a")  # too short to search
-    assert hits == 0
-    body, hits = ui.speeches_html(item, "amp")  # must not match inside an entity
-    assert hits == 0 and "<mark>" not in body
-    assert ui.speeches_html({"speeches": None, "speeches_note": packet.NO_SPEECHES})[0].count(packet.NO_SPEECHES) == 1
-    decision = {"id": "d001", "adopted_direction": "tighter", "type": "communication",
-                "communication_subtype": "forward_guidance", "description": "<i>x</i> & y",
-                "adopted_policy_evidence": '"quote" <b>'}
-    rendered = ui.decision_html(decision)
-    assert "<i>" not in rendered and "&lt;i&gt;x&lt;/i&gt; &amp; y" in rendered and "forward_guidance" in rendered
-    assert ui.format_meeting_date("19940322") == "March 22, 1994"
-    assert ui.format_meeting_date("bad") == "bad"
-    assert ui.md("a*b_c $x [y]") == "a\\*b\\_c \\$x \\[y\\]"
-
-
-# --------------------------------------------------------------------------- save files
-def _record(decision_id: str = "d001", label: str = "tighter", at: str = "2026-12-12T10:00:00Z") -> dict:
-    return {
-        "data_version": "abc123", "app_version": "1.0", "phase": PHASE_MAIN, "item_id": "M001",
-        "ymd": "20081216", "stablespeaker": "YELLEN", "decision_id": decision_id,
-        "decision_index": int(decision_id[1:]), "decision_type": "rate decision",
-        "human_label": label, "human_score": SCORE_VALUE[label],
-        "evidence_turns": "" if label == "na" else "2;5", "confidence": "high",
-        "notes": 'said "B, shaded toward C"', "item_notes": "", "seconds_on_item": 312,
-        "completed": True, "first_completed_at": at, "completed_at": at,
-    }
-
-
-def test_save_file_roundtrip():
-    records = {}
-    for decision_id, label in (("d001", "tighter"), ("d002", "na"), ("d003", "same"), ("d004", "easier")):
-        record = _record(decision_id, label)
-        records[storage.key_of(record)] = record
-    save = storage.build_save("Ann Lee", "abc123", records, "2026-12-12T09:00:00Z", saved_at="2026-12-12T09:45:00Z")
-    text = storage.dumps_save(save)
-    assert save["metadata"]["tool"] == TOOL and save["metadata"]["num_completed"] == 4
-    assert save["metadata"]["last_saved"] == "2026-12-12T09:45:00Z"
-    assert all(row["coder_id"] == "Ann Lee" and row["tool"] == TOOL for row in save["records"])
-    # the downloaded file depends on the answers only, and says nothing about downloads
-    assert text == storage.dumps_save(storage.build_save("Ann Lee", "abc123", dict(reversed(list(records.items()))),
-                                                         "2026-12-12T09:00:00Z", saved_at="2026-12-12T09:45:00Z"))
-    assert "downloaded" not in save["metadata"] and "last_downloaded_at" not in save["metadata"]
-
-    ok, message, restored = storage.parse_save(text)
-    assert ok, message
-    assert set(restored["records"]) == set(records) and restored["coder_id"] == "Ann Lee"
-    assert restored["row_coders"] == ["Ann Lee"]
-    assert restored["last_downloaded_at"] is None and restored["downloaded"] == {}
-    assert restored["started_at"] == "2026-12-12T09:00:00Z"
-
-    # the browser's copy adds the download bookkeeping
-    some = sorted(records)[:2]
-    marks = {key: records[key]["completed_at"] for key in some}
-    copy = storage.with_bookkeeping(save, dict(marks, **{"not|a|record": "x"}), "2026-12-12T09:30:00Z")
-    assert "downloaded" not in save["metadata"], "the save itself is left as it was"
-    ok, _, kept = storage.parse_save(storage.dumps_save(copy))
-    assert ok and kept["downloaded"] == marks and kept["last_downloaded_at"] == "2026-12-12T09:30:00Z"
-    assert set(kept["records"]) == set(records)
-    for key, record in records.items():
-        back = restored["records"][key]
-        for field in ("human_label", "human_score", "evidence_turns", "confidence", "notes",
-                      "seconds_on_item", "completed_at", "first_completed_at", "item_id", "phase",
-                      "data_version"):
-            assert back[field] == record[field], (key, field)
-        assert "coder_id" not in back and "tool" not in back
-    assert storage.parse_save(text.encode("utf-8"))[0]
-    assert storage.parse_save(b"\xef\xbb\xbf" + text.encode("utf-8"))[0]  # BOM from an editor
-
-    # A second save from the restored records is the same content.
-    again = storage.build_save("Ann Lee", "abc123", restored["records"], "2026-12-12T09:00:00Z")
-    assert again["records"] == save["records"]
-
-    rows = list(csv.DictReader(io.StringIO(storage.records_to_csv(records, "abc123", "Ann Lee"))))
-    assert list(rows[0].keys()) == RECORD_COLUMNS and len(rows) == 4
-    by_id = {row["decision_id"]: row for row in rows}
-    assert by_id["d001"]["human_score"] == "1" and by_id["d004"]["human_score"] == "-1"
-    assert by_id["d003"]["human_score"] == "0"
-    assert by_id["d002"]["human_score"] == "" and by_id["d002"]["human_label"] == "na"
-    assert by_id["d001"]["notes"] == 'said "B, shaded toward C"'
-    assert all(row["coder_id"] == "Ann Lee" and row["ymd"] == "20081216" for row in rows)
-    assert set(KEY_FIELDS) <= set(RECORD_COLUMNS)
-
-
-def test_restore_rejects_bad_files():
-    assert not storage.parse_save(None)[0]
-    assert not storage.parse_save("not json")[0]
-    assert not storage.parse_save(b"\xff\xfe\x00")[0]
-    assert not storage.parse_save("[1, 2]")[0]
-    assert not storage.parse_save("[" * 200_000)[0], "deeply nested JSON must be refused, not raise"
-    assert not storage.parse_save(json.dumps({"metadata": {"tool": "position_alignment"}, "records": [{}]}))[0]
-    assert not storage.parse_save(json.dumps({"metadata": {"tool": TOOL}, "records": []}))[0]
-    assert not storage.parse_save(json.dumps({"metadata": "x", "records": [_record()]}))[0]
-    good = _record()
-    bad_label = dict(_record("d002"), human_label="maybe")
-    no_key = dict(_record("d003"), decision_id="")
-    text = json.dumps({"metadata": {"tool": TOOL, "coder_id": "Ann Lee"},
-                       "records": [good, bad_label, no_key, "junk"]})
-    ok, message, restored = storage.parse_save(text)
-    assert ok and len(restored["records"]) == 1 and "3 unreadable" in message and restored["skipped"] == 3
-
-    # ownership: same person (any spelling) yes, another person no
-    assert storage.parse_save_for(text, "ann  LEE")[0]
-    assert storage.parse_save_for(text, "Ann-Lee")[0]
-    ok, message, restored = storage.parse_save_for(text, "Bob Ray")
-    assert not ok and restored is None and "Ann Lee" in message
-    # a file whose header has no name is judged by the names on its rows, and refused without any
-    rows_only = json.dumps({"metadata": {"tool": TOOL}, "records": [dict(good, coder_id="Ann  Lee")]})
-    assert storage.parse_save_for(rows_only, "ann lee")[0]
-    ok, message, _ = storage.parse_save_for(rows_only, "Bob Ray")
-    assert not ok and "Ann Lee" in message
-    for header in ({"tool": TOOL}, {"tool": TOOL, "coder_id": 7}, {"tool": TOOL, "coder_id": "  "}):
-        ok, message, _ = storage.parse_save_for(json.dumps({"metadata": header, "records": [good]}), "Ann Lee")
-        assert not ok and "does not say whose" in message
-    # half of a character pair (a file cut by another program) is replaced, so later saves cannot fail
-    cut = json.dumps({"metadata": {"tool": TOOL, "coder_id": "Ann Lee"}, "records": [dict(good, notes="cut ")]})
-    cut = cut.replace('"cut "', '"cut \\ud83d"')
-    ok, _, restored = storage.parse_save_for(cut, "Ann Lee")
-    assert ok and next(iter(restored["records"].values()))["notes"] == "cut ?"
-    storage.dumps_save(storage.build_save("Ann Lee", "v", restored["records"], None)).encode("utf-8")
-    assert storage.parse_drafts(json.dumps({"tool": TOOL, "data_version": "v", "drafts": {"M001": {"d001": {
-        "label": "same", "turns": [], "confidence": None, "notes": "x"}}}}).replace('"x"', '"x\\udc00"'), "v")[
-        "M001"]["d001"]["notes"] == "x?"
-
-
-def test_restore_repairs_derived_fields():
-    odd = dict(_record("d001", "na"), human_score=1, evidence_turns="[3], 1", confidence="certain",
-               notes=None, completed_at="2026-12-12T10:00:00Z")
-    mixed = dict(_record("d002", "easier"), human_score=float("nan"), evidence_turns="4;2;2")
-    ok, _, restored = storage.parse_save(json.dumps(
-        {"metadata": {"tool": TOOL}, "records": [odd, mixed]}, allow_nan=True))
-    assert ok
-    first = restored["records"]["20081216|YELLEN|d001"]
-    assert first["human_score"] is None and first["evidence_turns"] == "" and first["confidence"] is None
-    assert first["notes"] == ""
-    second = restored["records"]["20081216|YELLEN|d002"]
-    assert second["human_score"] == -1 and second["evidence_turns"] == "2;4"
-    text = storage.dumps_save(storage.build_save("A B", "v", restored["records"], None))
-    assert "NaN" not in text
-    json.loads(text, parse_constant=lambda name: (_ for _ in ()).throw(ValueError(name)))
-
-
-def test_restore_survives_hand_edited_values():
-    """A value that would make a later Save or the CSV export fail is repaired
-    when the file is read; no value may raise."""
-    wild = [
-        dict(_record("d001"), seconds_on_item="soon", decision_index="first", completed_at=20261212,
-             completed="yes", notes="x" * 10_000, item_notes=["a"], phase=None),
-        dict(_record("d002"), seconds_on_item=float("inf"), evidence_turns="9" * 400, confidence=["high"]),
-        dict(_record("d003"), seconds_on_item=-5, decision_index=1e400, evidence_turns=[2, 3],
-             first_completed_at={"a": 1}),
-        dict(_record("d004"), seconds_on_item=1e30, human_score="plus one", ymd=20081216),
-    ]
-    text = json.dumps({"metadata": {"tool": TOOL, "coder_id": 7, "started_at": 5, "last_saved": ["x"]},
-                       "records": wild}, allow_nan=True)
-    ok, message, restored = storage.parse_save(text)
-    assert ok, message
-    assert restored["coder_id"] == "" and restored["started_at"] is None
-    records = restored["records"]
-    assert len(records) == 4
-    one = records["20081216|YELLEN|d001"]
-    assert one["seconds_on_item"] == 0 and one["decision_index"] is None and one["completed_at"] == "20261212"
-    assert len(one["notes"]) == storage.NOTE_LIMIT and isinstance(one["item_notes"], str) and one["phase"] == ""
-    two = records["20081216|YELLEN|d002"]
-    assert two["seconds_on_item"] == 0 and two["evidence_turns"] == "" and two["confidence"] is None
-    three = records["20081216|YELLEN|d003"]
-    assert three["seconds_on_item"] == 0 and three["decision_index"] is None and three["evidence_turns"] == "2;3"
-    four = records["20081216|YELLEN|d004"]
-    assert four["seconds_on_item"] == 0 and four["human_score"] == 1 and four["ymd"] == "20081216"
-    # everything read back can be saved, exported and compared again
-    again = storage.dumps_save(storage.build_save("A B", "v", records, None))
-    json.loads(again, parse_constant=lambda name: (_ for _ in ()).throw(ValueError(name)))
-    assert storage.records_to_csv(records, "v", "A B").count("\n") == 5
-    session = {}
-    assert storage.merge_records(session, records)["added"] == 4
-    assert storage.safe_seconds("12.6") == 13 and storage.safe_seconds(None) == 0
-
-
-def test_merge_never_loses_newer_work():
-    older = _record("d001", "same", at="2026-12-12T10:00:00Z")
-    newer = _record("d001", "tighter", at="2026-12-12T11:00:00Z")
-    extra = _record("d002", "na", at="2026-12-12T09:00:00Z")
-    key, key2 = storage.key_of(older), storage.key_of(extra)
-
-    session = {key: dict(newer)}
-    counts = storage.merge_records(session, {key: dict(older), key2: dict(extra)})
-    assert counts == {"added": 1, "updated": 0, "kept": 1, "same": 0, "changed_keys": [key2]}
-    assert session[key]["human_label"] == "tighter" and key2 in session
-
-    session = {key: dict(older)}
-    counts = storage.merge_records(session, {key: dict(newer)})
-    assert counts == {"added": 0, "updated": 1, "kept": 0, "same": 0, "changed_keys": [key]}
-    assert session[key]["human_label"] == "tighter"
-
-    session = {key: dict(older)}
-    tie = dict(older, human_label="easier")
-    counts = storage.merge_records(session, {key: tie})
-    assert counts["same"] == 1 and counts["kept"] == 0 and counts["changed_keys"] == []
-    assert session[key]["human_label"] == "same", "on a tie the answer already in the session stays"
-
-    # an answer without a time counts as the oldest, whichever side it is on
-    undated = dict(older, completed_at=None, human_label="na")
-    session = {key: dict(older)}
-    assert storage.merge_records(session, {key: undated})["kept"] == 1
-    session = {key: dict(undated)}
-    assert storage.merge_records(session, {key: dict(older)})["updated"] == 1
-
-
-def test_names_and_turns():
-    assert storage.slugify("  Ann-Marie  O'Neil ") == "ann_marie_o_neil"
-    assert storage.slugify("Ann Lee") == storage.slugify("ann  lee") == "ann_lee"
-    assert storage.slugify("José  Díaz") == storage.slugify("jose diaz") == "jose_diaz"
-    assert storage.slugify("!!") == "" and storage.slugify("x") == "x" and storage.slugify("?a?") == "a"
-    assert len(storage.slugify("王")) < 2, "one letter is not a name, in any script"
-    other_script = storage.slugify("王伟")
-    assert re.fullmatch(r"u[0-9a-f]{12}", other_script), "a name without Latin letters still gets an identity"
-    assert other_script == storage.slugify(" 王伟 ") == storage.slugify("王 伟") != storage.slugify("张三")
-    # one person, whatever the spelling ...
-    for one, other in (("Søren Ng", "Soren Ng"), ("Michał Nowak", "michal nowak"), ("Đặng Văn An", "Dang Van An"),
-                       ("Weiß", "Weiss"), ("Иван Lee", "иван  lee"), ("Иван Lee", "Иван Léé")):
-        assert storage.slugify(one) == storage.slugify(other), (one, other)
-    # ... and two people who share only the Latin part of their names stay two
-    for one, other in (("Иван Lee", "Мария Lee"), ("Иван Lee", "Lee"), ("张伟 Zhang", "张敏 Zhang")):
-        assert storage.slugify(one) != storage.slugify(other), (one, other)
-    assert re.fullmatch(r"li_u[0-9a-f]{8}", storage.slugify("王伟 Li"))
-    assert len(storage.slugify("Ж" + "a" * 90)) <= 60
-    assert storage.normalize_name("  Ann \t Lee ") == "Ann Lee"
-    assert storage.turns_to_text([4, 2, 2, 10]) == "2;4;10" and storage.turns_to_text([]) == ""
-    assert storage.text_to_turns("2;4;10") == [2, 4, 10] and storage.text_to_turns(None) == []
-    assert storage.text_to_turns("3;" + "9" * 30) == [3]
-    name = storage.export_filename("Ann Lee", "json")
-    assert re.fullmatch(rf"{TOOL}_ann_lee_\d{{8}}_\d{{6}}\.json", name), name
-    # built from the time of the last save, so it changes only when the content does
-    assert storage.export_filename("Ann Lee", "csv", "2026-12-12T10:00:05Z") == f"{TOOL}_ann_lee_20261212_100005.csv"
-    assert set(SCORE_VALUE) == set(SCORE_OPTIONS)
-
-
-def test_unsaved_entries_roundtrip():
-    drafts = {"M003": {"d001": {"label": "tighter", "turns": [4, 2], "confidence": None, "notes": "leans to C"},
-                       "d002": {"label": None, "turns": [], "confidence": "low", "notes": ""},
-                       "_item_notes": "text cut off?"}}
-    text = storage.dumps_drafts("v1", drafts)
-    back = storage.parse_drafts(text, "v1")
-    assert back == {"M003": {"d001": {"label": "tighter", "turns": [2, 4], "confidence": None,
-                                      "notes": "leans to C"},
-                             "d002": {"label": None, "turns": [], "confidence": "low", "notes": ""},
-                             "_item_notes": "text cut off?"}}
-    assert storage.dumps_drafts("v1", {}) is None
-    assert storage.parse_drafts(text, "another version") == {}, "entries for another sample are dropped"
-    for junk in (None, "", "not json", "[1]", json.dumps({"tool": TOOL, "data_version": "v1", "drafts": [1]}),
-                 json.dumps({"tool": "x", "data_version": "v1", "drafts": drafts}), "[" * 200_000):
-        assert storage.parse_drafts(junk, "v1") == {}
-    odd = json.dumps({"tool": TOOL, "data_version": "v1", "drafts": {
-        "M001": {"d001": {"label": "maybe", "turns": ["2", 3, True, -1], "confidence": 5, "notes": 7},
-                 "d002": "junk"},
-        "M002": "junk", "M004": {}}})
-    assert storage.parse_drafts(odd, "v1") == {"M001": {
-        "d001": {"label": None, "turns": [3], "confidence": None, "notes": "7"}, "_item_notes": ""}}
-
-
-# --------------------------------------------------------------------------- comparison script
-def _load_compare():
-    import importlib.util
-
-    spec = importlib.util.spec_from_file_location("compare_to_llm", REPO / "analysis" / "compare_to_llm.py")
-    module = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(module)
-    return module
-
-
-def test_agreement_statistics():
-    import numpy as np
-
-    cmp = _load_compare()
-    # textbook Cohen's kappa: observed .70, expected .50, kappa .40
-    agree, kappa = cmp.agreement_and_kappa([[20, 5], [10, 15]])
-    assert abs(agree - 0.70) < 1e-12 and abs(kappa - 0.40) < 1e-12
-    agree, kappa = cmp.agreement_and_kappa([[10, 0], [0, 10]])
-    assert agree == 1.0 and kappa == 1.0
-    assert np.isnan(cmp.agreement_and_kappa([[5, 0], [0, 0]])[1])  # no variation: undefined
-    # linear weights: a one-step miss on three ordered categories earns half credit
-    table = [[10, 4, 1], [3, 20, 2], [0, 5, 15]]
-    observed, _ = cmp.agreement_and_kappa(table, linear=True)
-    assert abs(observed - (45 + 0.5 * (4 + 3 + 2 + 5)) / 60) < 1e-12
-
-    # every statistic of table_stats against a brute-force computation
-    rng = np.random.default_rng(1)
-    human = rng.integers(0, 4, 500)
-    model = np.where(rng.random(500) < 0.7, human, rng.integers(0, 4, 500))
-    weights = rng.uniform(0.5, 60, 500)
-    for w in (None, weights):
-        ww = np.ones(500) if w is None else w
-        stats = cmp.table_stats(cmp.confusion(human, model, w))
-        assert abs(stats["agree_4cat"] - np.average(human == model, weights=ww)) < 1e-12
-        both = (human < 3) & (model < 3)
-        hs, ms = human[both] - 1.0, model[both] - 1.0
-        assert abs(stats["corr_scored"] - cmp.weighted_corr(hs, ms, ww[both])) < 1e-12
-        assert abs(stats["agree_scored"] - np.average(hs == ms, weights=ww[both])) < 1e-12
-        assert abs(stats["sign_flip_share"] - np.average(hs * ms < 0, weights=ww[both])) < 1e-12
-        assert abs(stats["agree_detection"] - np.average((human < 3) == (model < 3), weights=ww)) < 1e-12
-        assert abs(stats["model_tighter_confirmed"]
-                   - ww[(model == 2) & (human == 2)].sum() / ww[model == 2].sum()) < 1e-12
-        assert abs(stats["human_easier_found"]
-                   - ww[(model == 0) & (human == 0)].sum() / ww[human == 0].sum()) < 1e-12
-    assert abs(cmp.weighted_corr(hs, ms) - np.corrcoef(hs, ms)[0, 1]) < 1e-12
-    assert "NaN" not in json.dumps(cmp.plain({"a": float("nan"), "b": (np.float64(1.5), np.int64(2))}),
-                                   allow_nan=False)
-
-    # corr_entry: the same numbers as weighted_corr, on the rows where both sides have a score
-    x = np.where(rng.random(300) < 0.2, np.nan, rng.integers(-1, 2, 300).astype(float))
-    y = np.where(rng.random(300) < 0.2, np.nan, np.where(rng.random(300) < 0.6, x, rng.integers(-1, 2, 300)))
-    w = rng.uniform(1, 100, 300)
-    clusters = rng.integers(0, 40, 300)
-    entry = cmp.corr_entry(x, y, w, clusters, draws=200)
-    keep = np.isfinite(x) & np.isfinite(y)
-    assert entry["n"] == int(keep.sum())
-    assert abs(entry["sample"] - np.corrcoef(x[keep], y[keep])[0, 1]) < 1e-12
-    assert abs(entry["population"] - cmp.weighted_corr(x[keep], y[keep], w[keep])) < 1e-12
-    low, high = entry["sample_interval"]
-    assert low < entry["sample"] < high
-
-
-def test_undefined_correlations_are_not_reported_as_zero():
-    """When one side gives the same answer on every jointly scored decision the
-    correlation is not defined; rounding must not turn that into 0.000."""
-    import numpy as np
-
-    cmp = _load_compare()
-    rng = np.random.default_rng(3)
-    for _ in range(300):
-        table = np.zeros((3, 3))
-        table[rng.integers(0, 3), :] = rng.uniform(0.1, 60, 3)   # the human side: one answer only
-        assert np.isnan(cmp.correlation_from_table(table))
-        assert np.isnan(cmp.correlation_from_table(table.T))
-    constant = np.full(50, 1 / 3)
-    varied = rng.normal(size=50)
-    weights = rng.uniform(0.5, 60, 50)
-    assert np.isnan(cmp.weighted_corr(constant, varied, weights))
-    assert np.isnan(cmp.weighted_corr(varied, constant))
-    entry = cmp.corr_entry(constant, varied, weights, np.arange(50) % 20, draws=100)
-    assert np.isnan(entry["sample"]) and entry["sample_interval"] is None
-    assert cmp.num(float("nan")).strip() == "n/a"
-
-
-def _comparison_fixture(folder: Path, key_version: str | None = None) -> tuple[dict, dict]:
-    """A small answer key (12 member-meetings x 3 decisions, plus one practice
-    item) and a coder's records that equal the model's answers."""
-    labels = ["easier", "same", "tighter", "na"]
-    key_rows, records = [], {}
-    for item in range(12):
-        era = "pre1994" if item < 6 else "post1994"
-        for decision in range(1, 4):
-            label = labels[(item + decision) % 4]
-            row = {"item_id": f"M{item + 1:03d}", "phase": "main", "order": item + 1,
-                   "ymd": f"19{85 + item}0101", "stablespeaker": "SMITH", "era": era,
-                   "decision_id": f"d{decision:03d}", "decision_index": decision,
-                   "decision_type": "rate decision" if decision == 1 else "other",
-                   "communication_subtype": "none", "description": f"decision {decision}",
-                   "llm_label": label, "llm_score": SCORE_VALUE[label], "llm_evidence": "q",
-                   "llm_comparison": "c", "category": "aligned", "weight": 10.0 + item,
-                   "meeting_in_development": item % 2 == 0, "same_meeting_earlier": 0}
-            if key_version:
-                row["data_version"] = key_version
-            key_rows.append(row)
-            record = dict(_record(row["decision_id"], label), ymd=row["ymd"], stablespeaker="SMITH",
-                          item_id=row["item_id"])
-            records[storage.key_of(record)] = record
-    practice = dict(_record("d009", "tighter"), ymd="19700101", stablespeaker="SMITH",
-                    phase=PHASE_PRACTICE, item_id="P01")
-    key_rows.append(dict(key_rows[0], item_id="P01", phase="practice", ymd="19700101", decision_id="d009",
-                         llm_label="same", llm_score=0, weight=""))
-    (folder / "coded").mkdir()
-    with open(folder / "key.csv", "w", encoding="utf-8", newline="") as handle:
-        writer = csv.DictWriter(handle, fieldnames=list(key_rows[0]))
-        writer.writeheader()
-        writer.writerows(key_rows)
-    return records, practice
-
-
-def _run_compare(cmp, folder: Path, *extra: str) -> str:
-    buffer = io.StringIO()
-    with contextlib.redirect_stdout(buffer):
-        assert cmp.main(["--coded", str(folder / "coded"), "--key", str(folder / "key.csv"),
-                         "--out", str(folder / "out"), *extra]) == 0
-    return buffer.getvalue()
-
-
-def _save(folder: Path, name: str, coder: str, records: dict) -> None:
-    (folder / "coded" / name).write_text(
-        storage.dumps_save(storage.build_save(coder, "v", records, None)), encoding="utf-8")
-
-
-def _at(records: dict, stamp: str, **changes) -> dict:
-    return {key: dict(record, completed_at=stamp, **changes) for key, record in records.items()}
-
-
-def test_comparison_end_to_end():
-    """A coder who gives the model's answers must come out at perfect
-    agreement; duplicates across files and practice rows must not be counted;
-    two spellings of one name are one coder, with a warning."""
-    import numpy as np
-
-    cmp = _load_compare()
-    with tempfile.TemporaryDirectory() as folder:
-        folder = Path(folder)
-        records, practice = _comparison_fixture(folder)
-        coded = folder / "coded"
-        # coder A: identical to the model (JSON and a duplicate CSV, plus a practice row)
-        everything = dict(records, **{storage.key_of(practice): practice})
-        _save(folder, "a.json", "Coder A", everything)
-        (coded / "a.csv").write_bytes(storage.records_to_csv(everything, "v", "Coder A").encode("utf-8-sig"))
-        # coder B: flips every 'same' to 'tighter', and an older file (other spelling) is superseded
-        flipped = {k: dict(r, human_label="tighter" if r["human_label"] == "same" else r["human_label"],
-                           completed_at="2026-12-12T12:00:00Z") for k, r in records.items()}
-        _save(folder, "b_new.json", "Coder B", flipped)
-        _save(folder, "b_old.json", "coder-b", _at(records, "2026-12-11T12:00:00Z", human_label="na"))
-        # things that must be listed as not read, without stopping the run
-        (coded / "notes.txt").write_text("not a coder file", encoding="utf-8")
-        (coded / "other.json").write_text(json.dumps({"metadata": {"tool": "another"}, "records": []}),
-                                          encoding="utf-8")
-        (coded / "old").mkdir()
-        (coded / "old" / "c.json").write_text(
-            storage.dumps_save(storage.build_save("Coder C", "v", records, None)), encoding="utf-8")
-        # one member-meeting is flagged in the (optional) private flags file
-        (folder / "item_flags.csv").write_text(
-            "ymd,stablespeaker,flag,label\n19850101,SMITH,seen_before,seen by a coder before\n", encoding="utf-8")
-
-        report = _run_compare(cmp, folder, "--draws", "50")
-        stats = _json(folder / "out" / "comparison_stats.json")
-        assert stats["coders"] == {"coder_a": "Coder A", "coder_b": "Coder B"}, "the sub-folder is not read"
-        a = stats["coder: Coder A"]
-        assert a["sample"]["n"] == 36 and a["sample"]["agree_4cat"] == 1.0
-        assert abs(a["sample"]["corr_scored"] - 1.0) < 1e-12 and a["population"]["agree_4cat"] == 1.0
-        assert a["member_meeting"]["sample"]["agree_sign"] == 1.0
-        assert abs(a["member_meeting"]["corr_mean"]["sample"] - 1.0) < 1e-12
-        b = stats["coder: Coder B"]
-        assert b["sample"]["n"] == 36, "the superseded file must not add rows"
-        assert abs(b["sample"]["agree_4cat"] - 27 / 36) < 1e-9
-        assert b["sample"]["model_tighter_confirmed"] == 1.0
-        assert stats["all coders pooled"]["sample"]["n"] == 72
-
-        layout = stats["correlations"]
-        rows = {"model vs human average", "model vs Coder A", "model vs Coder B", "human ceiling: Coder A vs Coder B"}
-        assert set(layout["decision"]) == set(layout["member_meeting"]) == rows
-        ceiling = layout["decision"]["human ceiling: Coder A vs Coder B"]
-        assert ceiling["n_decisions_in_common"] == 36 and abs(ceiling["agree_4cat"] - 27 / 36) < 1e-9
-        assert abs(layout["member_meeting"]["model vs Coder A"]["sample"] - 1.0) < 1e-12
-        assert layout["member_meeting"]["model vs Coder A"]["n"] == 12, "every member-meeting has a score"
-        # the member-meeting human average is the mean across coders of their member-meeting means
-        meetings = {}
-        for row in csv.DictReader(open(folder / "out" / "human_vs_llm_member_meetings.csv", encoding="utf-8-sig")):
-            meetings.setdefault(row["item_id"], []).append(row)
-        human = [np.mean([float(r["human_mean"]) for r in rows if r["human_mean"] != ""]) for rows in meetings.values()]
-        model = [float(rows[0]["llm_mean"]) for rows in meetings.values()]
-        assert abs(layout["member_meeting"]["model vs human average"]["sample"]
-                   - np.corrcoef(human, model)[0, 1]) < 1e-9
-
-        # every split pools the coders, says so, and also gives the paper-layout rows for its subset
-        era = "Meetings before February 1994 (directive era)"
-        assert stats[era]["pooled"] is True and stats[era]["sample"]["n"] == 36
-        assert set(stats[era]["correlations"]["decision"]) == rows
-        assert f"{era} (all coders pooled: one row per coder and decision)" in report
-        assert f"{era}: correlations in the paper's layout" in report
-        decisions = list(csv.DictReader(open(folder / "out" / "human_vs_llm_decisions.csv", encoding="utf-8-sig")))
-        early = {}
-        for row in decisions:
-            if row["era"] == "pre1994" and row["human_score"] != "" and row["llm_score"] != "":
-                early.setdefault((row["ymd"], row["decision_id"]), []).append(row)
-        averages = [np.mean([float(r["human_score"]) for r in rows]) for rows in early.values()]
-        model = [float(rows[0]["llm_score"]) for rows in early.values()]
-        assert abs(stats[era]["correlations"]["decision"]["model vs human average"]["sample"]
-                   - np.corrcoef(averages, model)[0, 1]) < 1e-9
-        flagged = "Without the 1 member-meeting seen by a coder before"
-        assert stats[flagged]["sample"]["n"] == 72 - 6 and flagged in report
-        assert {row["flags"] for row in decisions} == {"", "seen_before"}
-
-        assert "WARNING: these spellings were treated as ONE coder" in report
-        assert '"Coder B"' in report and '"coder-b"' in report
-        for name in ("a.json", "a.csv", "b_new.json", "b_old.json"):
-            assert f"read       {name}" in report
-        assert "not read   notes.txt" in report and "not read   old/" in report
-        assert "not read   other.json" in report
-        assert "1 practice answers (not used)" in report
-        # copies of an answer in a second file are not called replacements; real replacements are
-        assert "(36 rows are identical copies of an answer in another file of the same coder)" in report
-        assert "(36 earlier answers were replaced by a later save of the same coder and decision)" in report
-        assert len(decisions) == 72 and {row["coder"] for row in decisions} == {"Coder A", "Coder B"}
-        assert {row["human_score"] for row in decisions} <= {"-1", "0", "1", ""}, "whole-number scores"
-        disagreements = list(csv.DictReader(open(folder / "out" / "disagreements.csv", encoding="utf-8-sig")))
-        assert len(disagreements) == 9 and all(row["llm_evidence"] == "q" for row in disagreements)
-
-
-def test_comparison_handles_files_that_did_not_come_straight_from_the_app():
-    cmp = _load_compare()
-    with tempfile.TemporaryDirectory() as folder:
-        folder = Path(folder)
-        records, _ = _comparison_fixture(folder)
-        coded = folder / "coded"
-        # the final file, and an older one with no times and no 'completed' flag
-        _save(folder, "final.json", "Coder A", records)
-        undated = json.loads(storage.dumps_save(storage.build_save("Coder A", "v", records, None)))
-        for row in undated["records"]:
-            row["human_label"], row["completed_at"] = "na", None
-            row.pop("completed")
-            row.pop("phase")
-        (coded / "undated.json").write_text(json.dumps(undated), encoding="utf-8")
-        # a second coder's CSV, re-saved by a spreadsheet: ';' separators, Windows-1252
-        jose = _at(records, "2026-12-13T08:00:00Z")
-        rows = list(csv.reader(io.StringIO(storage.records_to_csv(jose, "v", "José García"))))
-        buffer = io.StringIO()
-        csv.writer(buffer, delimiter=";", lineterminator="\r\n").writerows(rows)
-        (coded / "resaved.csv").write_bytes(buffer.getvalue().encode("cp1252"))
-        # a third coder's CSV as UTF-16 with tabs (PowerShell, "Unicode text")
-        ming = _at(records, "2026-12-13T09:00:00Z")
-        rows = list(csv.reader(io.StringIO(storage.records_to_csv(ming, "v", "王明"))))
-        buffer = io.StringIO()
-        csv.writer(buffer, delimiter="\t", lineterminator="\r\n").writerows(rows)
-        (coded / "unicode.csv").write_bytes(buffer.getvalue().encode("utf-16"))
-        # rows coded against another version of the sample
-        strays = {}
-        for number in range(3):
-            stray = dict(_record(f"d00{number + 1}", "same"), ymd="20200101", stablespeaker="NOBODY",
-                         data_version="000000000000")
-            strays[storage.key_of(stray)] = stray
-        text = storage.dumps_save(storage.build_save("Coder D", "v", strays, None))
-        (coded / "strays.json").write_text(text, encoding="utf-8")
-
-        report = _run_compare(cmp, folder, "--draws", "0")
-        stats = _json(folder / "out" / "comparison_stats.json")
-        assert set(stats["coders"].values()) == {"Coder A", "José García", "王明"}
-        for coder in stats["coders"].values():
-            assert stats[f"coder: {coder}"]["sample"]["agree_4cat"] == 1.0, coder  # the undated file must not win
-        assert "read as Windows-1252 text with a detected separator" in report
-        assert "read as UTF-16 text with a detected separator" in report
-        assert "3 rows NOT IN THE ANSWER KEY ignored (data version 000000000000)" in report
-        for name in ("resaved.csv", "unicode.csv", "strays.json"):
-            (coded / name).unlink()
-
-        # a member-meeting with only some of its decisions is flagged and left out of that level
-        partial = {k: r for n, (k, r) in enumerate(records.items()) if n != 0}
-        _save(folder, "final.json", "Coder A", partial)
-        (coded / "undated.json").unlink()
-        report = _run_compare(cmp, folder, "--draws", "0")
-        stats = _json(folder / "out" / "comparison_stats.json")
-        assert "11 of 12 member-meetings complete" in report and "have only some of their decisions" in report
-        assert stats["coder: Coder A"]["sample"]["n"] == 35
-        assert stats["coder: Coder A"]["member_meeting"]["n"] == 11
-
-        # answers emptied by a spreadsheet program are reported, not silently counted as "scored everything"
-        blanked = storage.records_to_csv(records, "v", "Coder A").replace(",na,,", ",,,")
-        assert blanked.count(",,,") >= 9
-        (coded / "final.json").unlink()
-        (coded / "final.csv").write_text(blanked, encoding="utf-8")
-        report = _run_compare(cmp, folder, "--draws", "0")
-        assert "rows with an unknown answer ignored" in report
-        assert "decisions have no readable answer in any file of this coder" in report
-        (coded / "final.csv").unlink()
-        _save(folder, "final.json", "Coder A", records)
-
-        # a file that cannot be read stops the run and is named
-        (coded / "broken.json").write_text(text[: len(text) // 2], encoding="utf-8")
-        error = _raises(_run_compare, cmp, folder, "--draws", "0")
-        assert isinstance(error, SystemExit) and "broken.json" in str(error)
-        (coded / "broken.json").unlink()
-        (coded / "empty.csv").write_bytes(b"")
-        error = _raises(_run_compare, cmp, folder, "--draws", "0")
-        assert isinstance(error, SystemExit) and "empty.csv" in str(error)
-        (coded / "empty.csv").unlink()
-        nameless = json.loads(storage.dumps_save(storage.build_save("", "v", records, None)))
-        for row in nameless["records"]:
-            row["coder_id"] = ""
-        (coded / "nameless.json").write_text(json.dumps(nameless), encoding="utf-8")
-        error = _raises(_run_compare, cmp, folder, "--draws", "0")
-        assert isinstance(error, SystemExit) and "nameless.json" in str(error) and "coder name" in str(error)
-        (coded / "nameless.json").unlink()
-
-        # one person under two names (a name damaged in one file) is not counted as two coders
-        _save(folder, "copy.json", "Coder ?", records)
-        error = _raises(_run_compare, cmp, folder, "--draws", "0")
-        assert isinstance(error, SystemExit) and "they are one coder" in str(error)
-        assert "final.json" in str(error) and "copy.json" in str(error)
-        (coded / "copy.json").unlink()
-
-        # two files of one coder with different answers and the same save time: flagged
-        _save(folder, "other.json", "Coder A", {k: dict(r, human_label="same") for k, r in records.items()})
-        report = _run_compare(cmp, folder, "--draws", "0")
-        assert "decisions have DIFFERENT answers with the same save time in final.json, other.json" in report
-
-
-def test_comparison_checks_the_version_of_the_sample():
-    """Answers coded on another build of the sample are not mixed in silently."""
-    cmp = _load_compare()
-    with tempfile.TemporaryDirectory() as folder:
-        folder = Path(folder)
-        records, _ = _comparison_fixture(folder, key_version="abc123")
-        _save(folder, "a.json", "Coder A", records)                      # records carry data_version abc123
-        assert "Answer key: 36 decisions in 12 member-meetings (main sample), data version abc123" in \
-            _run_compare(cmp, folder, "--draws", "0")
-        pilot = _at(records, "2026-11-30T10:00:00Z", data_version="pilot0000001")
-        _save(folder, "b.json", "Pilot Pat", pilot)
-        error = _raises(_run_compare, cmp, folder, "--draws", "0")
-        assert isinstance(error, SystemExit) and "STOPPED" in str(error)
-        assert "Pilot Pat" in str(error) and "pilot0000001" in str(error) and "b.json" in str(error)
-        report = _run_compare(cmp, folder, "--draws", "0", "--accept-data-version", "pilot0000001")
-        assert "NOTE: 36 answers in 12 member-meetings were coded on data version pilot0000001" in report
-        assert "accepted on the command line" in report
-        # an answer that was saved as a practice answer (the model's answer was shown) is never used
-        shown = _at(records, "2026-11-29T10:00:00Z", phase=PHASE_PRACTICE, item_id="P07")
-        (folder / "coded" / "b.json").unlink()
-        _save(folder, "c.json", "Early Eve", shown)
-        report = _run_compare(cmp, folder, "--draws", "0")
-        assert "36 rows saved as PRACTICE answers on another build of the sample (not used)" in report
-        assert "Early Eve" not in _json(folder / "out" / "comparison_stats.json")["coders"].values()
-
-
-# --------------------------------------------------------------------------- the sample
-def test_sample_order_helper():
-    import build_data
-
-    keys = [f"1990010{n}__{s}" for n in range(1, 4) for s in ("A", "B", "C")] + ["19950101__Z"]
-    spread = build_data.spread_same_meeting(keys, 2)
-    assert sorted(spread) == sorted(keys)
-    for position, key in enumerate(spread[:-3]):  # the tail may not be able to keep the distance
-        assert key.split("__")[0] not in {k.split("__")[0] for k in spread[max(0, position - 2):position]}
-    assert build_data.spread_same_meeting(keys, 0) == keys
-    # the same salt and purpose give the same stream; another purpose, another stream
-    first = build_data.salted_rng("s" * 40, "order").sample(range(1000), 10)
-    assert first == build_data.salted_rng("s" * 40, "order").sample(range(1000), 10)
-    assert first != build_data.salted_rng("s" * 40, "main", "aligned").sample(range(1000), 10)
-    assert first != build_data.salted_rng("t" * 40, "order").sample(range(1000), 10)
-
-
-def test_development_list_needs_a_reason_on_every_line():
-    import build_data
-
-    original = build_data.DEVELOPMENT_FILE
-    with tempfile.TemporaryDirectory() as folder:
-        path = Path(folder) / "items.txt"
-        try:
-            build_data.DEVELOPMENT_FILE = path
-            path.write_text("# header\n19900101__A\t# KEY1_TUNE\n\n19900101__B # LAB_DEV;AUDIT60\n", encoding="utf-8")
-            assert build_data.read_development_items() == {"19900101__A": "KEY1_TUNE",
-                                                           "19900101__B": "LAB_DEV;AUDIT60"}
-            path.write_text("19900101__A\t# KEY1_TUNE\n19900101__B\n", encoding="utf-8")
-            error = _raises(build_data.read_development_items)
-            assert isinstance(error, SystemExit) and "19900101__B" in str(error)
-        finally:
-            build_data.DEVELOPMENT_FILE = original
-    listed = build_data.read_development_items()
-    assert len(listed) > 800
-
-
-def test_sample_design_if_available():
-    """Only on the machine that built the sample (private/ is not in the repo)."""
-    key_path = PRIVATE / "answer_key.csv"
-    frame_path = PRIVATE / "sample_frame.csv"
-    if not (key_path.exists() and frame_path.exists()):
-        print("    (private/ not present: skipped)")
-        return
-    import build_data
-
-    index = _json(DATA / "index.json")
-    meta = _json(DATA / "meta.json")
-    design = _json(PRIVATE / "sample_design.json")
-    plan = _json(PRIVATE / "sample_plan.json")
-    salt = (PRIVATE / "sample_salt.txt").read_text(encoding="utf-8").strip()
-    assert design["data_version"] == index["data_version"], "private/ and data/ are from different builds"
-    assert meta["sample"]["salt_sha256"] == hashlib.sha256(salt.encode("utf-8")).hexdigest()
-    assert re.fullmatch(r"[0-9a-f]{64}", salt), "a full-strength random salt: its SHA-256 is published"
-    with open(key_path, encoding="utf-8", newline="") as handle:
-        key_rows = list(csv.DictReader(handle))
-    with open(frame_path, encoding="utf-8", newline="") as handle:
-        frame = list(csv.DictReader(handle))
-
-    indexed = {(e["ymd"], e["stablespeaker"], d) for e in index["items"] for d in e["decision_ids"]}
-    assert {(r["ymd"], r["stablespeaker"], r["decision_id"]) for r in key_rows} == indexed
-    assert all(r["llm_label"] in SCORE_OPTIONS for r in key_rows)
-    assert all((r["weight"] != "") == (r["phase"] == PHASE_MAIN) for r in key_rows)
-    assert {r["data_version"] for r in key_rows} == {index["data_version"]}, "the key names the build it belongs to"
-
-    drawn = [r for r in frame if r["phase"] == PHASE_MAIN]
-    main = sorted((e for e in index["items"] if e["phase"] == PHASE_MAIN), key=lambda e: e["order"])
-    assert len(drawn) == len(main) == sum(plan["per_category"].values())
-    assert all(r["development"] == "" for r in drawn), "a prompt-development item is in the main sample"
-    assert all(r["eligible"] == "True" and r["in_window"] == "True" for r in drawn)
-    assert all(r["ymd"] >= str(plan["window_start"]) for r in drawn)
-    listed = {line.split("#")[0].strip() for line in
-              (REPO / "prompt_development_items.txt").read_text(encoding="utf-8").splitlines()} - {""}
-    assert len(listed) > 800 and not listed & {r["key"] for r in drawn}
-    eligible = [r for r in frame if r["eligible"] == "True"]
-    for category in design["categories"]:
-        name = category["category"]
-        count = sum(1 for r in drawn if r["category"] == name)
-        assert count == category["drawn"] == plan["per_category"][name]
-        assert category["eligible"] == sum(1 for r in eligible if r["category"] == name)
-        if count:
-            assert abs(category["weight"] - category["eligible"] / count) < 1e-9
-            weights = {float(r["weight"]) for r in key_rows if r["phase"] == PHASE_MAIN and r["category"] == name}
-            assert len(weights) == 1 and abs(weights.pop() - category["weight"]) < 1e-9
-
-    # The category of a member-meeting is the sign of the mean of the model's scores.
-    by_item: dict[str, list[dict]] = {}
-    for row in key_rows:
-        by_item.setdefault(row["item_id"], []).append(row)
-    for rows in by_item.values():
-        scores = [int(r["llm_score"]) for r in rows if r["llm_score"] != ""]
-        mean = sum(scores) / len(scores) if scores else None
-        expected = ("no_evidence" if mean is None else
-                    "dovish" if mean < 0 else "hawkish" if mean > 0 else "aligned")
-        assert {r["category"] for r in rows} == {expected}, rows[0]["item_id"]
-
-    # Blindness of the order: it is the salted shuffle of the SORTED list of drawn
-    # member-meetings (then same-meeting items are kept apart, which uses only the
-    # order and the dates), so it cannot depend on the category an item was drawn from.
-    order = [f"{e['ymd']}__{e['stablespeaker']}" for e in main]
-    expected = sorted(order)
-    build_data.salted_rng(salt, "order").shuffle(expected)
-    expected = build_data.spread_same_meeting(expected, int(plan.get("min_gap_same_meeting", 0)))
-    assert order == expected, "the item order is not the salted shuffle of the sorted member-meetings"
-    assert order != sorted(order)
-    # ... and the draw itself can be repeated only with the salt
-    for name, wanted in plan["per_category"].items():
-        pool = sorted(r["key"] for r in eligible if r["category"] == name)
-        picked = build_data.salted_rng(salt, "main", name).sample(pool, wanted)
-        assert set(picked) == {r["key"] for r in drawn if r["category"] == name}
-
-    practice = [r for r in frame if r["phase"] == PHASE_PRACTICE]
-    assert len(practice) == plan["practice_per_category"] * len(plan["per_category"])
-    assert not {r["key"] for r in practice} & {r["key"] for r in drawn}
-    assert not {r["ymd"] for r in practice} & {r["ymd"] for r in drawn}
-    assert all(r["in_window"] == "True" for r in practice)
-    # what the model answered for a speaker in practice must not colour a main item
-    speakers = [r["stablespeaker"] for r in practice]
-    assert len(set(speakers)) == len(speakers), "no speaker twice in practice"
-    assert not set(speakers) & {r["stablespeaker"] for r in drawn}, "no practice speaker is a main-sample speaker"
-    assert {r["era"] for r in practice} == {PRE_1994, POST_1994}, "both sets of instructions are practised"
-    assert build_data.draw_practice(
-        __import__("pandas").read_csv(frame_path, dtype={"ymd": str}, keep_default_na=False).assign(
-            in_window=lambda f: f["in_window"].astype(str) == "True",
-            is_development=lambda f: f["is_development"].astype(str) == "True"),
-        order, plan, salt) == [r["key"] for r in sorted(practice, key=lambda r: r["item_id"])]
-
-    # optional hand-kept flags must name member-meetings of the main sample
-    flags_path = PRIVATE / "item_flags.csv"
-    if flags_path.exists():
-        with open(flags_path, encoding="utf-8", newline="") as handle:
-            flags = list(csv.DictReader(handle))
-        sampled = {(r["ymd"], r["stablespeaker"]) for r in drawn}
-        assert flags and all((r["ymd"], r["stablespeaker"]) in sampled and r["flag"] and r["label"] for r in flags)
+    assert checked > 20
+
+
+def test_nothing_is_left_of_the_earlier_tool():
+    for gone in ("build_data.py", "data/items", "data/practice_key.json"):
+        assert not (REPO / gone).exists(), gone
+    words = ("practice_key", "build_data", "evidence_turns", "browser_drafts", "item_id", "human_label")
+    tests = [REPO / "tests" / name for name in ("test_app.py", "test_browser_backup.js", "test_reader.js")]
+    for path in (REPO / "app.py", *tests, *(REPO / "core").rglob("*.*")):
+        if path.suffix in TEXT_FILES:
+            text = path.read_text(encoding="utf-8")
+            assert not [word for word in words if word in text], path.relative_to(REPO)
 
 
 TESTS = [value for name, value in sorted(globals().items()) if name.startswith("test_") and callable(value)]

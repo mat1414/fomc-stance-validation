@@ -1,33 +1,26 @@
-"""Constants shared by the app, the data build, the tests and the analysis."""
+"""Constants shared by the app, the tests and the analysis."""
 
 from __future__ import annotations
 
-TOOL = "member_stance"
-APP_VERSION = "1.0"
-SAVE_FORMAT = 1
+TOOL = "member_stance_meetings"   # the same name as in data/meta.json
+APP_VERSION = "2.0"
+SAVE_FORMAT = 2
 
-PRE_1994 = "pre1994"
-POST_1994 = "post1994"
-POST_1994_START = "19940204"  # same cut-off as 13_member_stance_scores.py
+SET_PRACTICE = "practice"
+SET_MAIN = "main"
+SET_RESERVE = "reserve"
 
-PHASE_PRACTICE = "practice"
-PHASE_MAIN = "main"
-PHASE_LABEL = {
-    PHASE_PRACTICE: "Practice",
-    PHASE_MAIN: "Main sample",
-}
-
-# What the coder records for each decision. The numeric score is the model's
-# own scale: -1 easier, 0 same, +1 tighter, NA when no first choice is revealed.
-# The help texts use the model's own words ("easier", "the same", "tighter");
-# nothing is added to them.
+# What the coder records for each member and decision. The numeric score is
+# Claude's own scale: -1 easier, 0 same, +1 tighter, none when no first choice
+# is revealed. The help texts use the words of Claude's instruction ("easier",
+# "the same", "tighter"); nothing is added to them.
 SCORE_OPTIONS = ["easier", "same", "tighter", "na"]
 SCORE_VALUE = {"easier": -1, "same": 0, "tighter": 1, "na": None}
 SCORE_SHORT = {
     "easier": "Easier  −1",
     "same": "Same  0",
     "tighter": "Tighter  +1",
-    "na": "NA",
+    "na": "No stance",
 }
 SCORE_HELP = {
     "easier": "The speaker's first choice is easier than the adopted decision.",
@@ -36,38 +29,41 @@ SCORE_HELP = {
     "na": "The speaker's own words do not reveal a first choice on this decision.",
 }
 
-CONFIDENCE_LEVELS = ["high", "medium", "low"]
+# Step 2: the coder's judgement on a score where Claude's answer differs.
+VERDICT_OPTIONS = ["mine", "both", "claude", "other"]
+VERDICT_LABEL = {
+    "mine": "My answer is right",
+    "both": "Both can be defended; I keep mine",
+    "claude": "Claude is right; change mine",
+    "other": "Neither; the right answer is …",
+}
 
-# The model had to back every answer other than NA with an exact quote. The
-# coder's counterpart is the number(s) of the statement(s) that show the first
-# choice. Set to False to make that optional.
-REQUIRE_EVIDENCE_TURNS = True
-
-KEY_FIELDS = ["ymd", "stablespeaker", "decision_id"]
-
-# One row per coder x member x decision. Every row carries the full join key
-# back to member_stance.parquet, so a results file merges 1:1 onto the model's
-# scores without any other file.
-RECORD_COLUMNS = [
+# One row per answered score. Every row carries the full join key back to
+# member_stance.parquet (ymd, stablespeaker, decision_id).
+CSV_COLUMNS = [
     "tool",
     "data_version",
     "app_version",
     "coder_id",
-    "phase",
-    "item_id",
+    "meeting_id",
+    "set",
     "ymd",
     "stablespeaker",
     "decision_id",
-    "decision_index",
     "decision_type",
-    "human_label",
-    "human_score",
-    "evidence_turns",
-    "confidence",
-    "notes",
-    "item_notes",
-    "seconds_on_item",
-    "completed",
-    "first_completed_at",
-    "completed_at",
+    "blind_label",
+    "blind_score",
+    "blind_unsure",
+    "blind_at",
+    "step1_locked_at",
+    "claude_shown",
+    "verdict",
+    "final_label",
+    "final_score",
+    "changed",
+    "comment",
+    "member_note",
+    "seconds_step1",
+    "seconds_step2",
+    "meeting_finished",
 ]

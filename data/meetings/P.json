@@ -1,0 +1,675 @@
+{
+ "ymd": "20001219",
+ "date": "19 December 2000",
+ "packet": "Meeting packet:\n\n<policy_decisions>\n  <decision>\n    <id>d001</id>\n    <adopted_direction>easier</adopted_direction>\n    <type>communication</type>\n    <communication_subtype>economic_assessment</communication_subtype>\n    <description>Economic assessment: slowing growth from energy cost drag, eroding consumer confidence, earnings shortfalls, financial market stress; inflation risks persist but diminished by more moderate activity and stable longer-term inflation expectations; balance of risks weighted mainly toward economic weakness</description>\n    <adopted_policy_evidence>The drag on demand and profits from rising energy costs, as well as eroding consumer confidence, reports of substantial shortfalls in sales and earnings, and stress in some segments of the financial markets suggest that economic growth may be slowing further. While some inflation risks persist, they are diminished by the more moderate pace of economic activity and by the absence of any indication that longer-term inflation expectations have increased. … the risks are weighted mainly toward conditions that may generate economic weakness in the foreseeable future.</adopted_policy_evidence>\n  </decision>\n  <decision>\n    <id>d002</id>\n    <adopted_direction>neutral</adopted_direction>\n    <type>communication</type>\n    <communication_subtype>reaction_function</communication_subtype>\n    <description>Reaction function: Committee will continue to monitor closely the evolving economic situation</description>\n    <adopted_policy_evidence>The Committee will continue to monitor closely the evolving economic situation.</adopted_policy_evidence>\n  </decision>\n  <decision>\n    <id>d003</id>\n    <adopted_direction>neutral</adopted_direction>\n    <type>rate decision</type>\n    <communication_subtype>none</communication_subtype>\n    <description>Hold federal funds rate target at 6-1/2 percent</description>\n    <adopted_policy_evidence>decided to maintain the existing stance of monetary policy, keeping its target for the federal funds rate at 6-1/2 percent</adopted_policy_evidence>\n  </decision>\n</policy_decisions>\n\n<alternatives>\n=== Alternative A ===\nDescription: 25 basis point easing; federal funds rate decreased to around 6-1/4 percent. Described in paragraphs 11–12 as appropriate if the Committee thinks output growth is likely to slow appreciably more than envisioned in the staff forecast, or if the Committee believes the sustainable level of output is considerably higher than staff estimates. The directive wording below is the common template from Section 17; the relevant rate action for this alternative is DECREASING to 6-1/4 percent.\nProposed directive: The Federal Open Market Committee seeks monetary and financial conditions that will foster price stability and promote sustainable growth in output. To further its long-run objectives, the Committee in the immediate future seeks conditions in reserve markets consistent with maintaining/ INCREASING/DECREASING the federal funds rate at/TO an average of around ____ 6-1/2 percent.\n\n=== Alternative B ===\nDescription: Unchanged federal funds rate at 6-1/2 percent. Described in paragraphs 8–10 as appropriate if the Committee shares the staff's assessment that a period of subpar economic growth is likely and necessary to stabilize core inflation, or wishes to wait for more evidence to clarify the outlook. The directive wording below is the common template from Section 17; the relevant rate action for this alternative is maintaining at 6-1/2 percent.\nProposed directive: The Federal Open Market Committee seeks monetary and financial conditions that will foster price stability and promote sustainable growth in output. To further its long-run objectives, the Committee in the immediate future seeks conditions in reserve markets consistent with maintaining/ INCREASING/DECREASING the federal funds rate at/TO an average of around ____ 6-1/2 percent.\n\n=== Alternative C ===\nDescription: 25 basis point tightening; federal funds rate increased to around 6-3/4 percent. Described in paragraphs 13–14 as appropriate if the Committee judges that core inflation has already moved above the range consistent with effective price stability and that prospects for reversal under the current stance are small. The directive wording below is the common template from Section 17; the relevant rate action for this alternative is INCREASING to 6-3/4 percent.\nProposed directive: The Federal Open Market Committee seeks monetary and financial conditions that will foster price stability and promote sustainable growth in output. To further its long-run objectives, the Committee in the immediate future seeks conditions in reserve markets consistent with maintaining/ INCREASING/DECREASING the federal funds rate at/TO an average of around ____ 6-1/2 percent.\n\n=== Balance-of-Risks Option 1: Balanced Risks ===\nDescription: Balance-of-risks sentence option presented in Section 17(2) for inclusion in the press release. Reflects balanced risks with respect to both goals. Per paragraph 10, this option is what market participants anticipated the Committee would announce at this meeting.\nProposed directive: Against the background of its long-run goals of price stability and sustainable economic growth and of the information currently available, the Committee believes that the risks [ARE BALANCED WITH RESPECT TO PROSPECTS FOR BOTH GOALS] in the foreseeable future.\n\n=== Balance-of-Risks Option 2: Weighted Toward Heightened Inflation Pressures ===\nDescription: Balance-of-risks sentence option presented in Section 17(2) for inclusion in the press release. Retains the existing balance of risks statement weighted toward heightened inflation pressures. Per paragraph 9, the Committee might choose this if not yet convinced that growth is likely to move enough below potential to offset continuing inflation concerns.\nProposed directive: Against the background of its long-run goals of price stability and sustainable economic growth and of the information currently available, the Committee believes that the risks [continue to be weighted mainly toward conditions that may generate heightened inflation pressures] in the foreseeable future.\n\n=== Balance-of-Risks Option 3: Weighted Toward Economic Weakness ===\nDescription: Balance-of-risks sentence option presented in Section 17(2) for inclusion in the press release. Reflects risks weighted mainly toward conditions that may generate economic weakness. Per paragraphs 9–10 and 12, this option would lead investors to increase the amount and move forward the timing of expected easing; bond and equity markets would rally and the dollar would likely decline.\nProposed directive: Against the background of its long-run goals of price stability and sustainable economic growth and of the information currently available, the Committee believes that the risks [ARE WEIGHTED MAINLY TOWARD CONDITIONS THAT MAY GENERATE ECONOMIC WEAKNESS] in the foreseeable future.\n</alternatives>\n\nmeeting_date: 20001219\n\nDiscussion packet:\n\n<participants>\nKOHN: staff or other attendee\nGREENSPAN: Chair\nJORDAN: President, Federal Reserve Bank of Cleveland\nMCDONOUGH: President, Federal Reserve Bank of New York; Vice Chair of the Committee\nPOOLE: President, Federal Reserve Bank of St. Louis\nHOENIG: President, Federal Reserve Bank of Kansas City\nPARRY: President, Federal Reserve Bank of San Francisco\nMOSKOW: President, Federal Reserve Bank of Chicago\nGUYNN: President, Federal Reserve Bank of Atlanta\nSANTOMERO: President, Federal Reserve Bank of Philadelphia\nGRAMLICH: Governor\nMINEHAN: President, Federal Reserve Bank of Boston\nKELLEY: Governor\nSTERN: President, Federal Reserve Bank of Minneapolis\nBROADDUS: President, Federal Reserve Bank of Richmond\nANON: unidentified speaker or speakers\nFERGUSON: Vice Chair of the Board of Governors\nMEYER: Governor\nMCTEER: President, Federal Reserve Bank of Dallas\nBERNARD: staff or other attendee\n</participants>\n\n<policy_discussion>\nKOHN (20001219_1626):\nThe information becoming available in the few weeks since your last meeting has reinforced the perception that the economy has entered a period of adjustment of uncertain dynamics and dimensions. The Committee tightened policy from mid-1999 to mid- 2000 in order to slow economic expansion to a more sustainable pace. This downshifting probably could never have been as smooth a process as some had hoped for, as the inventory cycle now taking place in autos and elsewhere attests. But, in addition, the macroeconomic downshift has interacted with and has been amplified by other developments that appear to be sapping aggregate demand by considerably more than was anticipated a few months ago. One of these developments is the persistence of high energy prices, restraining household spending and business profits. Another is the emergence of credit problems for marginal business borrowers even before economic growth moderated, leading banks and other lenders to have become more cautious already. A final factor has been an apparent reassessment of the returns, at least in the near term, from producing, owning, and operating high-tech equipment. This reassessment is not only damping business and household spending on such equipment, but, through its effects on equity prices, it is curbing demand more broadly. Significantly, as Karen noted, many of the factors damping demand in the United States also appear to be at work in other countries; this has kept the dollar from depreciating much and will constrain the lift to net exports that might ordinarily accompany a weakening in domestic demand. In many respects, as Dave noted, there would seem to be some countervailing positive pressures that provide natural limits on the extent to which many of these factors will tend to reduce the growth of aggregate demand. Continuing underlying strength in structural productivity growth should support capital investment, income, and consumption; a number of the credit problems are the residue of lax lending standards in effect before the fall of 1998 that have since been firmed; and energy prices probably will move lower. Moreover, fiscal policy seems highly likely to move in a stimulative direction over coming years. However, these supportive elements are working against the interactions of slower growth, increasing risk aversion, declining equity prices, and eroding consumer and business confidence that could well weaken demand more than called for by an orderly adjustment to a more sustainable supply and demand balance. The strength of the forces restraining demand clearly has increased since your last meeting. As a consequence, the Committee's assessment of the balance of risks would seem likely to have shifted since that meeting, when you still saw inflation as the more important threat to achieving your long-term objectives, albeit by a smaller margin than at your previous meetings this year. The issues the Committee faces are by how much these risks have changed and what is the appropriate response. Announcing that the risks were balanced would suggest a relatively modest change in the Committee's perceptions of economic developments--slightly greater prospects for slower economic growth, and partly as a consequence, a little less inflation risk. This is what most market commentators expected you to do before the unfortunate Wall Street Journal article on Monday, and balanced risks are roughly consistent with the staff forecast. In that forecast a steady federal funds rate produces a gradual approach to the staff's estimate of a sustainable level of labor utilization, with core inflation holding at about current rates, helped by declining energy prices. Ordinarily, one might expect the real federal funds rate to decline as the unemployment rate rises toward its NAIRU in order to minimize overshooting. But in the staff forecast, the real funds rate implicitly is seen as not particularly high relative to its neutral level, and some continuing policy restraint is needed to damp the effects on demand of falling energy prices, a declining dollar, and more stimulative fiscal policy. Still, the Committee may see downside risks to the staff outlook for both inflation and output that it may want to take account of in its announcement or its action. Two key factors adding to pressures on prices and producing the rough balance in the staff forecast are the level of the NAIRU and the decline in the foreign exchange value of the dollar. If you judge the NAIRU as likely to be lower than does the staff, inflation would tend to diminish, despite the expected fall in the dollar, if economic activity does indeed expand more slowly than the growth of potential as projected by the staff. And, while you may believe that the dollar is more likely to fall than to rise over time given the current account deficit, the timing of any decline is unknowable. A steady dollar, as shown in the Greenbook simulation with the staff's NAIRU, produces noticeably less inflation and slower growth in 2002 than in the staff forecast. Moreover, in a situation apparently characterized by large and rapid shifts in business and consumer sentiment, in lender perceptions of risk, in financial asset prices, and in the interactions of financial markets and the real economy, judging the relationship of policy interest rates to economic outcomes is even more difficult than usual. In such an environment, the weak tone to some of the very recent evidence on economic developments, including the appreciable downward revisions to businesses' sales and earnings expectations, together with the decreases in equity prices and the rise in risk premiums that have characterized financial market responses to this information, may suggest that the current stance of policy entails a significant risk that the economy will be weaker than you will find acceptable. This seems to be the view implicit in financial market prices, which have built in expectations of more than a full percentage point of policy easing next year, beginning at the January meeting. If you were reasonably confident that policy would need to be eased before long, you might want to get started at this meeting. The tightening through last May was necessary in part to counter the effects of optimistic earnings expectations on investment and equity prices. The fading of this optimism and the projected edging lower of productivity growth may suggest that rates can now be reduced. The market value of equity prices has fallen nearly 10 percent since your May meeting. Though interest rates on mortgages and investment-grade debt have decreased since May, those on high-yield debt have risen and the dollar has appreciated a bit. With long-term inflation expectations perhaps dropping significantly, judging from the Treasury bond market, even those households and businesses facing lower nominal rates may be seeing little decline in real borrowing costs, if they have declined at all. Evidence on shorter-term inflation expectations is harder to extract from the markets. If such expectations also fall--a not unreasonable response to a weakening economy--the federal funds rate would need to be reduced at some point just to forestall a firming in policy in real terms. And, the spread of credit concerns increasingly into the investment- grade area may suggest a risk that credit restraint could become less selective and more pervasive. Lastly, if you believe the economy can, in fact, operate on a sustained basis at a lower rate of unemployment than in the staff forecast--even if that rate is a bit above the current level--a prompt easing could help to forestall an unnecessarily large rise in the unemployment rate. At the same time, flat or declining inflation expectations and softening labor markets should alleviate concerns about inflation. Against this background, the Committee may see little to be gained by waiting if it saw high odds that the growth of aggregate demand was still weakening. Circumstances that had become serious enough in a short time to require immediate action might also be serious enough to warrant an assessment that the risks going forward were weighted toward economic weakness even after policy was eased. The market reaction to a cut in rates coupled with unbalanced risks would be substantial, as market participants built in more and more rapid easing than they have to date. Previously, they may have been held back in their forecasts of the path of short-term rates by perceptions that the Federal Reserve would be constrained by its concerns about inflation and its assessment that the economic slowdown was not excessive. A more measured approach, even if the Committee were worried about the possibility of slower growth than in the staff forecast, would be to keep rates unchanged but announce that you now saw the risks as weighted toward economic weakness. One reason for adopting this approach is the starting point for the economy. It still is operating with very tight labor markets, near the lower end of plausible estimates of sustainable values, if not below. And by many measures, core inflation has edged higher, perhaps close to the upper end of the range of some Committee members' objective for inflation over time. In addition, if productivity growth is leveling out, cost pressures could mount in tight labor markets. In these circumstances, the Committee might want to proceed more deliberately in easing policy in order to gain greater assurance that labor market pressures would abate and inflation would be contained, even if it suspected that the NAIRU might not be far above the current level of the unemployment rate. The nature of the recent information might also counsel caution. A number of the more negative readings are from volatile, high frequency series; are qualitative, in the sense of being anecdotal or about confidence; or concern earnings and sales shortfalls that may be measured against expectations that may well have been unreachable in an economy growing at a sustainable pace. Indeed, many of the spending and employment data are consistent with continued reasonable economic expansion, albeit at a much slower rate than in the first half of the year and below potential. In the transition to a slower-growth economy, which the Committee had sought, it is likely to be especially difficult to sort out whether the new information represents excessive weakness or is mostly a by-product of the desired downshift. Lastly, financial markets continue to function reasonably well: they are by no means “seized up.” Better investment-grade firms have been able to access large volumes of credit at lower interest rates and have issued new equity. And, in contrast to the circumstances in 1990, financial intermediaries themselves remain sound, limiting the potential for concerns about their health to lead to general restrictions on credit availability. In these circumstances, you might want greater confirmation that the economy is slowing by more than you would find acceptable before lowering interest rates. Announcing a balance of risks toward economic weakness would itself help to buoy values in financial markets and thus, spending. Equity and bond prices should hold yesterday's gains and might rally further with the confirmation that the Committee recognized the greater potential for weak growth and, implicitly, was prepared to take action to deal with it. In this regard, if the Committee were concerned about downside risks to the economy, through this announcement it would realize a portion of the effects from an easing, without making the immediate commitment. Thank you, Mr. Chairman.\n\nGREENSPAN (20001219_1800):\nQuestions for Don?\n\nJORDAN (20001219_1801):\nTwo questions, Don, that may lead into one. At this time last year, we had a funds rate of 5-1/2 percent. We were really constrained then from doing anything because of Y2K, but we were learning at that time of upward revisions to growth, reinforced by the anecdotal information that things were coming in much stronger. We now know that we were halfway through a period of over 8 percent nominal spending growth on average for the four-quarter period. And, clearly, a 5-1/2 percent fed funds rate was not consistent with that. We agree about that. At the next three meetings we moved rather promptly and got the funds rate up to 6-1/2 percent. Once we got the rate to 6-1/2 percent, the differences among us were about whether it needed to go higher or not, and that had to do with the forecast. Now, certainly, if I had thought that the economy was going to continue at 8 plus percent nominal growth, I would have been in the camp, too, that felt our work was not done and that we should keep going. But in fact growth did decelerate. When I look at the current Greenbook, I see that we are now, including the forecast for next year, in a six-quarter period of 5 percent or a little less in nominal spending growth. And yet the Greenbook assumes that a 6-1/2 percent funds rate is consistent with nominal spending of 5 percent or less. How do I get to that assessment? How do I close that circle?\n\nKOHN (20001219_1816):\nDave might want to speak to this as well, but in the Greenbook forecast the 6-1/2 percent funds rate is slightly restrictive. It is consistent with the economy growing below the rate of potential, so the unemployment rate is rising. It is not greatly restrictive, but I think it's slightly restrictive. And as I noted in my remarks, the relatively high level of the nominal funds rate and the real funds rate is made necessary by the judgment that underlying structural productivity growth will remain relatively strong so that the equilibrium interest rate is relatively high. And there are forces, like more expansive fiscal policy--and in particular the assumption of a depreciating dollar, which puts upward pressure on prices and helps to cushion weakness in the United States-- that require a slightly restrictive stance of monetary policy.\n\nJORDAN (20001219_1825):\nThat leads into my second question because I read the Bluebook as saying that the reason for holding the funds rate at 6-1/2 percent is the desire to have the unemployment rate rise to 5 percent and to hold growth below potential. So, if you don't want to raise the unemployment rate and hold growth below potential, then you'd be in favor of reducing the rate. The only reason I saw in the Bluebook for holding the funds rate at 6-1/2 percent was to try to drive up the unemployment rate.\n\nKOHN (20001219_1831):\nIf you were absolutely certain about the course the economy was going to take and there was no uncertainty about the NAIRU or about the strength of demand--if you keyed in on these point forecasts as what you expected to happen--then I think that rationale would carry through. In other words, it would carry through if you just accepted everything in the Greenbook forecast. But there are a lot of uncertainties here. A major issue that was raised in the Bluebook was the degree of uncertainty and the extent to which it's very hard to interpret the incoming information. So in this circumstance, and with labor markets a little to the tight side--even if you didn't think the unemployment rate needed to go to 5 percent but you wanted a little daylight there to ease inflation pressures a bit--you might want to proceed with any easing a little cautiously. Even if you didn't intend to get the unemployment rate to 5 percent, waiting six weeks to reduce the federal funds rate until you had more confirmation about the evolving situation wouldn't make very much difference.\n\nJORDAN (20001219_1842):\nOne more brief follow-up question: Am I right that given the Greenbook forecast for inflation, nominal spending, trucks, and houses, and everything else, if the current unemployment rate were 5 percent, then you would say \"cut\"?\n\nKOHN (20001219_1845):\nAnd if the NAIRU were perceived to be 5 percent. Then that assessment probably would be more likely.\n\nGREENSPAN (20001219_1847):\nFurther questions for Don? Let me start then. There continues to be some divergence of views among Committee members, and those views have changed fairly significantly from where they were two meetings ago. Not only have the average and the median of those views moved, but I think the tails of the distribution have moved as well. Everybody has moved, and the changes are fairly uniform and predictable among the various members of this Committee. [Laughter] The rate of economic expansion has very clearly and unambiguously moved down dramatically from its pace of earlier this year, which was unsustainable, to a point where the general view among the members is that if it stabilized at its current level it would be sustainable. I emphasize the words “if it stabilized,” obviously, because the syllogism isn't that we had a high degree of unsustainable growth at the beginning of the year, that growth has moved down to a more sustainable pace, and therefore everything is fine. The key question, and one we really cannot answer, is whether the growth rate has stabilized. At this point we cannot know because growth has not been at its current rate long enough to exhibit evidence of what we would normally call stabilization. The problem, as I've indicated on numerous occasions and as a number of you have commented, is that we do not have the capability of reliably forecasting a recession. The reason may be expressed in the terminology that Dave Stockton used--in terms of “nonlinear events”--or in terms of the analogy that I have often employed in the last two or three years, namely that pressure may build up on a dam and nothing seems to be a problem. But at some point the dam starts to crumble and may do so fairly rapidly as the water rushes out of the system, as indeed confidence rushes out of the economic system. Our models do not forecast a recession because we build them and fit them in a linear manner so that the coefficients imply multiplier effects that are not sufficiently rapid to offset the other specifications of the models, namely the adjustment process. If we have an economy whose growth rate is declining, our models will have interest rates and costs of capital falling at speeds sufficiently rapid to engender a rebalancing of the economy--often before it falls into recession. We never actually see the nonlinear events in the model because they are defined out of the model. As we have observed on numerous occasions, such as the oil crises, we have never been able to use our model structures to forecast a recession out of an oil shock. We've had three oil shocks in recent decades that were followed by recessions. There are two possible explanations. Either strictly unrelated chance events occurred, which is possible, or our models cannot capture the changes that were going on. My own impression is that an oil shock does not necessarily mean we are going to get a recession, but I do think such a shock definitely weakens the structure of the economy. And when we add to the latest shock the natural gas/electric power generation problems that have emerged, we're clearly observing significant pressure on the economy. The negative effects of the energy shock have occurred essentially as a result of a withdrawal of demand through either the \"import tax\" that we're all familiar with, or as a consequence of increased domestic natural gas costs. Clearly, no matter what one thinks about the impact of rising energy prices on demand, the increased cost of energy is having an adverse effect on corporate profits. That's basically because the decline in the profit margins of nonfinancial, non- energy corporations appears to be greater than the improved margins of the energy corporations. Moreover, the apparent impact of these developments on the capital expenditures of the non-energy corporations does not seem to be fully offset by the obvious increases that we're seeing in capital outlays in the energy area. Part of the problem is the current restraint on the limited resources available to the energy sector, such as drilling rigs. But it is also a result of a very subdued response that we are seeing largely because the exploration and development budgets of the major energy corporations are to a very large extent related to the West Texas Intermediate oil price, depending on whether it is above or below the area of, say, $15 to $17 a barrel. In previous years when the price went up over $30, as it did in this particular run, those budgets were expanded very rapidly and were subsequently cut all the way back. The energy firms have stopped doing that. As a result, we are getting an asymmetrical macroeconomic response to the natural gas and electricity components of the cost increases, which have been quite substantial, needless to say. It strikes me that we will not know for a good number of weeks whether the underlying structure of confidence has been breached. We are at a point where we are going to learn whether that is indeed the case, because if confidence has not been breached, the normal recuperative processes, the normal rebalancing processes, will gradually eliminate the risk. Part of the problem is very obviously stock market price declines, and clearly the NASDAQ declines have a major impact on the investments of high-tech industries. I have gotten calls from a number of senior high-tech executives who are telling me that the market is dissolving rapidly before their eyes. But I suspect that a not inconceivable possibility is that what is dissolving in front of their eyes is their own personal net worth! [Laughter] That does bias one's view of what is happening in the world. So, we have to be a little careful about being seduced by those types of evaluations. I've been hearing the same sort of adjectives that all of you have heard used to describe everything that is going wrong. And indeed we ought to be very careful to recognize that if one could put hard numbers on the anecdotal data we now have, we would not be looking at a 2 percent plus growth rate in GDP. It would be closer to zero. How one reads that evidence is a question, which we have to consider. At this point I would say that the outlook is for a very significantly subdued rate of inflation and, if anything, pricing power in the corporate sector has been falling quite appreciably in the last six to eight weeks. There are some slightly disturbing price patterns in the consumer area. As you know, I don't like the CPI, so let's stay with the PCE implicit deflator. For the first time we are beginning to see some movement in the underlying rental components. Now, owner equivalent rent is not exactly a market price; it is based on a sample of market rentals. The ratio of rent to value of properties, which has been going down progressively quarter after quarter, now finally seems to be showing that the expansion in asset prices may be beginning to spill over into consumer prices. I think the medical cost increases we are seeing are real. They are dollar figures. But the division of medical costs between price and volume, I'm almost certain, is terribly biased toward an inflation that does not exist. In my view, the inflation rate for the noncorporate sector, which is well above that for the corporate sector, is not a reflection of real inflation in medical prices because there's very little evidence that the underlying structure of such prices is accelerating. Indeed, every analyst who does a microanalysis of a specific price category in the medical services area concludes that the data we see on medical price inflation are grossly overvalued. And with medical technology changing the way it is, we are having very little in the way of medical price inflation, if such inflation is measured properly. Even so, there is no question that we are seeing very significant inflation in medical costs, and to the extent that those costs feed into labor compensation they have an impact on prices. But, if anything, that process is not accelerating at this particular stage. And indeed what we're seeing in the implications for inflation expectations in the TIPS spreads is that irrespective of the price level from which we start, inflation expectations have clearly come down about 0.3 percentage point. How much of that truly represents an underlying decline in inflation expectations is an arguable issue because the TIPS implicit price deflator is fundamentally an arguable issue to begin with. In any event, when we look at what's going on in the economy and recognize that we have almost a “go/no go” possibility over the next number of weeks with respect to how this economic deterioration is going to play out, it seems pretty evident that what we want to be sure of, whatever we decide, is that we not end up with a symmetric or balanced risks statement. That is not the way it looks out there. If we were to decide to reduce the funds rate by 25 basis points today, which I don't think is a good idea, we still should adopt, in my judgment, a balance of risks statement weighted toward the down side. That's because with whatever move we make, whether it's 25 basis points or something else, a symmetric risks statement would imply that we have finished our adjustment process, and that conclusion in my judgment would be mistaken. So I think the real choices here are 25 basis points plus asymmetry toward the down side or zero change now with downside asymmetry and the understanding that it is quite conceivable that we may have to have a telephone conference and move the rate before the next meeting. That's because we may find in this interval the answer concerning whether or not the decline in the rate of economic growth has stabilized. What I conclude at the end of the day is that we need to recognize that we really do not know the answer for the intermediate period. I would encapsulate that into no change in the funds rate, but with a bias toward the down side and the recognition that, if the erosion continues, we very likely will have to move before the next meeting. And that move would be triggered, I would presume, by a telephone conference sometime in the early days of January--the first week or maybe the second week at the latest. Given the uncertainties that we face and the general tenor of what I've heard around the table this morning, that strikes me as the best thing that we should do for the moment. Vice Chair.\n\nMCDONOUGH (20001219_1959):\nMr. Chairman, I agree fully with both the conclusions you've reached and the reasoning for them. I believe that the most important thing in public life is to know what you don't know. And we don't in fact know enough at this point to move the rate downward. Doing so would be unwise, in my view, especially for the reasons I cited earlier. The markets are just too thin. But I think we have to have the balance of risks toward concern for economic weakness, and we have to be very flexible during the month of January as you have suggested.\n\nGREENSPAN (20001219_1966):\nPresident Poole.\n\nPOOLE (20001219_1967):\nMr. Chairman, as you know from my earlier comments, I would have preferred to reduce the federal funds rate at this meeting by 25 basis points. Let me try to put my position this way. On the issue of when to ease we can ask the question in two ways. Obviously, the market fully expects an easing at the beginning of next year, and one question to ask is what difference does it make if we ease now rather than wait. But we can put the question the other way around, what difference does it make if we wait six weeks? It's hard to imagine that six weeks makes any real difference. The extent to which it may make a difference has to have something to do with expectations and public attitudes. In my view, in terms of public attitudes and expectations about our policy moves, there are ample data in hand now to justify easing. That is, I don't think anyone would say that we are making a mistake by acting at this point. On the other hand, probably the single most prominent piece of information we're going to get that bears on this policy issue is the December employment report that will come out at the beginning of January. If that shows weakness--very low employment growth or a decline in employment--I think there will be a great deal of pressure, probably within the Committee and in the public at large, for us to respond. Quite frankly, I believe it would be better for us to anticipate that development rather than wait until we have such a piece of negative news. As I said before, I think there's ample space for rates to move up and not much space for them to move down. So, I would prefer to see us position ourselves in the middle, as I indicated earlier.\n\nGREENSPAN (20001219_1985):\nPresident Hoenig.\n\nHOENIG (20001219_1986):\nMr. Chairman, I too would prefer moving now. I think the funds rate is high and the effect has been to slow the economy as intended. In my view a quarter point reduction in the rate now would still leave us with a tight policy, one that continues to slow the economy, and yet it would recognize the risks that we've talked about around the table. I believe it is likely that we will have a conference call and that we will lower rates at that point. And certainly we can wait until then.\n\nGREENSPAN (20001219_1992):\nPresident Parry.\n\nPARRY (20001219_1993):\nMr. Chairman, I can certainly accept your recommendation. When I was thinking about that possibility at the end of last week, I was concerned that the markets might find it a bit confusing in terms of what we are trying to communicate. Ironically, as it turns out, the article that appeared in the Wall Street Journal may make that less of a problem. In addition, it seems to me that our press statement should be very carefully worded because my concern is that the markets might be a little confused about how weak we think the economy is and might raise the issue of why we didn't change the funds rate today. So, how our decision is written up could be an important element in terms of the success of your recommendation.\n\nGREENSPAN (20001219_2001):\nPresident Moskow.\n\nMOSKOW (20001219_2002):\nThank you, Mr. Chairman. I have a slight difference of opinion with my colleague, Mr. Parry, on the Wall Street Journal article. I consider that article very unfortunate because when leaks like that occur I think it makes us look bad as a central bank. We've had this discussion before. So, I don't see any good side to it. Getting back to the subject at hand, clearly we are in a situation where we're all concerned that the slowing that we wanted to see and are now seeing is going to be excessive. As you and others have pointed out, no one knows with certainty whether further weakening will occur because of the complexity of our economy and the interaction of the financial markets, consumer confidence, and all the other factors that we discussed. I agree that the anecdotes point to a much lower rate of growth than do our models at this time. But they are anecdotes, and I think we'd all like to see some more evidence in the data and other information we receive that would help clarify the situation. In a period of uncertainty like this, the incremental approach seems appropriate and I agree with your recommendation for no change in rates but an asymmetric statement that the risks are weighted toward economic weakness at this time.\n\nPARRY (20001219_2016):\nMr. Chairman, I thought the article was abominable.\n\nGREENSPAN (20001219_2017):\nNow you agree! So do I.\n\nPARRY (20001219_2018):\nOkay.\n\nGREENSPAN (20001219_2019):\nPresident Guynn.\n\nGUYNN (20001219_2020):\nMr. Chairman, I would prefer not to ease today. I don't know how you scored me on your note pad, but in the go-around I was trying to convey that I came with a view that a balanced risk statement would be the proper first move. My staff would tell you that we were debating until I left for the airport whether the slowdown was as broad as we were beginning to sense and whether the uneasiness was as great as we sensed and, therefore, whether the recommendation you made would be the appropriate move. Vice Chairman McDonough captured my view that an easing today--although I suspect that's where we are headed--is too much too soon. To the extent that part of what is going on is that people are recalibrating from expectations of 5, 6, and 7 percent GDP as related to housing and autos and cruise ships or whatever, I think that's something we ought to let play out. So I think your recommendation is the right one. Thank you, Mr. Chairman.\n\nGREENSPAN (20001219_2031):\nPresident Santomero.\n\nSANTOMERO (20001219_2032):\nI support your proposal for the reasons you stated, Mr. Chairman. As President McDonough indicated, it's also important that we recognize what we don't know and not communicate to the marketplace something that we didn't intend to convey by moving at this point.\n\nGREENSPAN (20001219_2036):\nGovernor Gramlich.\n\nGRAMLICH (20001219_2037):\nThank you, Mr. Chairman. As you know, the policy you suggested is not my first choice. Obviously, there is a lot of uncertainty out there, but I share the view of a few others around the table who think that we've seen enough to ease fairly soon. On the other hand, if we all agree to stand by our telephones, [Laughter] the policy you suggested \"morphs\" into what I would prefer, so I will support it on that basis. But I think we ought to be alert and stand by our telephones.\n\nGREENSPAN (20001219_2043):\nPresident Minehan.\n\nMINEHAN (20001219_2044):\nThank you, Mr. Chairman. I certainly don't want to be predictable but I suppose I am in this regard.\n\nGREENSPAN (20001219_2046):\nSorry about that! I was just reporting as a statistician.\n\nMINEHAN (20001219_2047):\nWhat do they say about consistency being the hobgoblin of something? I'm also not in favor of retaining any particular policy solely to move the unemployment rate up. I don't know where the NAIRU is; I don't know whether anyone really knows where it is right now. But I do continue to see resource constraints in labor markets, and they have been a constraint on growth for some industries. I think the current slowing could potentially lead to a resolution of this whole problem. Another issue that people have focused on relates to financial conditions--widening credit spreads and the level of real interest rates. I'm in harmony with Jack Guynn on the idea that credit markets right now are reflective of the last loans made when spreads were really narrow in 1997 and early 1998. And in an environment of generally healthy banking conditions, I don't view them as a problem. I think that bankable credits are getting banked. Where should real interest rates be? That's a tricky question when we're moving from a period of very rapid growth to one of slower growth in an environment of strong underlying productivity. So it's hard for me to look at the level of the fed funds rate right now and see it as a problem all by itself. I agree that we have to wait and see. I would have been able to vote for a balanced risk statement, but I can also go with a statement of the growing sense of uncertainty on the down side. I just think we ought not to let all the strength that's still in the economy be forgotten in the face of what are largely anecdotal and expectations-related data. They could turn if the market receives what we do today very favorably. So I think the wait-and-see attitude is the right one. Hopefully we won't have to stand by our telephones!\n\nGREENSPAN (20001219_2067):\nWell, you have to stand by, you just don't have to answer! [Laughter]\n\nMINEHAN (20001219_2069):\nNo, I intend on answering.\n\nGREENSPAN (20001219_2070):\nGovernor Kelley.\n\nKELLEY (20001219_2071):\nI support your recommendation, Mr. Chairman.\n\nGREENSPAN (20001219_2072):\nPresident Stern.\n\nSTERN (20001219_2073):\nI generally support your recommendation. Let me briefly make two other comments. First, I do share some of Bob Parry's concerns that a statement about risks weighted toward economic weakness is going to raise the question of why didn't we act now. Hopefully, we will have some language in the announcement that will at least give a sense of our reasons. Secondly, and this is a point I've made before, I think we soon ought to consider putting at least one nail in the NAIRU coffin. Not only has the economy failed to perform according to that framework in the last five or six years but, so far as I'm aware, going back 15 or 16 years there just is no evidence of an empirical relation between labor market conditions and inflation.\n\nGREENSPAN (20001219_2081):\nPresident Broaddus.\n\nBROADDUS (20001219_2082):\nMr. Chairman, let me say first that I can accept your proposal. I definitely recognize the downside risks and I am getting the same kinds of messages as everyone else. My preference would have been to have a balanced risk statement. My concern with this move is that it is not yet fully priced in the markets. And I think it will be seen by some as a fairly aggressive move toward ease in the context of an historically low unemployment rate and a labor market situation that is tight by historical standards. That could set up a series of expectations, which could put us in a box if confidence is not yet breached, to use your phrase, and the economy begins to show some strength going forward. But I can accept your proposal. I would recommend and would hope that the press statement that accompanies our announcement includes language making it clear that we are not yet panicking--that it's not a foregone conclusion that we're necessarily going to ease further. I guess that comment was predictable! [Laughter]\n\nMINEHAN (20001219_2093):\n\"We are not yet panicking!\"\n\nMCDONOUGH (20001219_2094):\nI don't think we will make you our press secretary!\n\nBROADDUS (20001219_2095):\nI'm expressing my preferences!\n\nGREENSPAN (20001219_2096):\nPresident Jordan.\n\nJORDAN (20001219_2097):\nThank you, Mr. Chairman. Jack Guynn said he was still debating when he left for the airport yesterday. I'm still debating now! Clearly, based on what I said earlier, if the reason for not lowering the funds rate is because we're waiting for the unemployment rate to go up, then I can't agree with that. So if the press statement is going to make any reference to continued tightness in the labor markets, then I would disagree with that. But I guess I won't know what the press statement is going to say until after we vote on this. So I may have to guess as to how it will--\n\nGREENSPAN (20001219_2103):\nI can tell you that the preliminary press statement does not include such a reference.\n\nJORDAN (20001219_2105):\nOkay. The other reason for not moving is because it's awkward to go from a balance of risks toward inflation to a balanced risks statement, which would seem to be out of tune with reality. I would find that troubling. And I've always thought that whenever we reached the point where we had to announce a balance of risks toward weakness and we didn't act, it was going to be a problem for us. It puts the burden on us to explain why we didn't do anything if we saw the balance of risks as weighted toward weakness. Why we didn't act is going to have to be explained, whether we do it in the press statement or in remarks people make subsequently.\n\nGREENSPAN (20001219_2112):\nMay I ask you a question? Why don't we have that problem, no matter which direction we see the risks, every time we move to an asymmetric statement?\n\nJORDAN (20001219_2115):\nThat's why I don't like being asymmetric!\n\nGREENSPAN (20001219_2116):\nOkay. Sorry! [Laughter]\n\nMCDONOUGH (20001219_2117):\nHe is very consistent.\n\nGREENSPAN (20001219_2118):\nI know!\n\nANON (20001219_2119):\nHe is very predictable. [Laughter]\n\nJORDAN (20001219_2120):\nAnd my final point, speaking of predictability, is that what apparently is expected out there is that we would change the language this time, and then everybody could read into that that we would change policy the next time. And I don't like being predictable. [Laughter] I would like to do the unpredictable thing--what is not fully anticipated in the market today--and that is to lower the rate. I think that would give us a lot more mileage than waiting to ease until after it's well anticipated that we will ease at the next meeting or in between meetings.\n\nGREENSPAN (20001219_2126):\nGovernor Ferguson.\n\nFERGUSON (20001219_2127):\nThank you, Mr. Chairman. I support your recommendation for the reason you put forward, which in some sense has tended to be forgotten as we've gone around the table. We are in a period, I believe, of great uncertainty. And I think it's not illegitimate for us to recognize some uncertainty by saying that we tend to think the risks are in one direction. On the other hand, it's not inappropriate to wait for a little confirmation. When we originally thought through this complex set of issues on the language and so forth, we all knew we might get in this position. And as abominable as that terrible article was in the Wall Street Journal, I think it did get the concept, and lo and behold the world did not fall apart. So I'm actually very comfortable with exactly where you are. It reflects uncertainty and it reflects the reality of a tough conversation. The markets will not think us foolish for not jumping based on what is anecdotal evidence, but we are warning them--or in some sense maybe comforting them--that we are awake and alive and if things work out in a certain way, we're prepared to respond. So I am quite comfortable with your proposal.\n\nGREENSPAN (20001219_2140):\nGovernor Meyer.\n\nMEYER (20001219_2141):\nThank you, Mr. Chairman. I support your recommendation. I continue to believe that a period of below-trend growth is constructive, but I'm mindful of the downside risks we face today. I think one reason for being cautious about moving immediately is that the markets already anticipate a move early next year and a cumulative easing of 100 basis points over the course of next year. I don't think we should do or say anything at this meeting that would disconfirm or unwind those expectations, but neither do I believe that it would be particularly constructive to escalate them further. So, I think this is the right move for now. But this period of uncertainty is a time when the incoming data may be very revealing, and an intermeeting move could certainly be a possibility.\n\nGREENSPAN (20001219_2150):\nPresident McTeer.\n\nMCTEER (20001219_2151):\nPredictably, let me say that a quarter point is not much, and I really think we need to get started earlier rather than later. I agree with most of what Bill Poole said about the current situation. One thing he said was that we are not going to learn much in early January except the employment-unemployment numbers. We actually had a decline in employment last month on the household measure. You once said, Mr. Chairman, that we always make one move too many. If we lowered the funds rate a quarter point now, we'd remove just half of our last increase. If we expect to act by telephone, I'm afraid it will look as if we decided at that point that we made a mistake today. On the other hand, I came into this meeting expecting the outcome to be a balanced risk statement and this is better than that! [Laughter]\n\nGREENSPAN (20001219_2160):\nI think a majority is in favor of no change in rates and the balance of risks toward the down side. Read the appropriate language.\n\nBERNARD (20001219_2162):\nThe wording is on page 14 of the Bluebook: \"The Federal Open Market Committee seeks monetary and financial conditions that will foster price stability and promote sustainable growth in output. To further its long-run objectives, the Committee in the immediate future seeks conditions in reserve markets consistent with maintaining the federal funds rate at an average of around 6-1/2 percent.\" And for the balance of risks sentence in the press release: \"Against the background of its long-run goals of price stability and sustainable economic growth, and of the information currently available, the Committee believes that the risks are weighted mainly toward conditions that may generate economic weakness in the foreseeable future.\"\n\nGREENSPAN (20001219_2170):\nCall the roll.\n\nBERNARD (20001219_2171):\nChairman Greenspan Yes Vice Chairman McDonough Yes President Broaddus Yes Governor Ferguson Yes Governor Gramlich Yes President Guynn Yes President Jordan Yes Governor Kelley Yes Governor Meyer Yes President Parry Yes\n\nGREENSPAN (20001219_2192):\nLet me indicate that the next meeting is going to be a rather long one because our agenda is quite lengthy. We will be meeting at 9 a.m. on both Tuesday and Wednesday, which is longer than usual, so I'll give you all a heads up. Let's go to lunch.\n\nKOHN (20001219_2195):\nThe announcement?\n\nGREENSPAN (20001219_2196):\nOh, I'm sorry. That tells you how hungry I am! [Laughter]\n\nGRAMLICH (20001219_2197):\nCould I suggest a change in one word?\n\nGREENSPAN (20001219_2198):\nSure.\n\nGRAMLICH (20001219_2199):\nThe seventh line begins with \"financial markets suggest that economic\"--it says \"growth\" and I'd like to substitute \"activity.\" The reason is that we are, I believe, still arguing and are mainly of the view that we continue to be in the midst of a productivity shock. I think this is more about activity than growth.\n\nGREENSPAN (20001219_2203):\nWhat's the opinion? Does anybody support that?\n\nGRAMLICH (20001219_2204):\nI'd rather be redundant than misleading.\n\nMCDONOUGH (20001219_2205):\nI think most people, unlike experts, understand growth more than activity.\n\nKOHN (20001219_2207):\nI don't know whether slowing activity actually means a decline.\n\nGREENSPAN (20001219_2208):\nSlowing activity means the level as distinct from--\n\nMINEHAN (20001219_2209):\nYes, as opposed to the growth.\n\nGREENSPAN (20001219_2210):\nWhat we basically would be saying is that the economy is going down. We don't have that view.\n\nMINEHAN (20001219_2212):\nWe think we have moderating growth.\n\nGREENSPAN (20001219_2213):\nFurther suggestions? If not, let's go to lunch. END OF MEETING\n</policy_discussion>",
+ "decisions": [
+  {
+   "id": "d001",
+   "adopted_direction": "easier",
+   "type": "communication",
+   "communication_subtype": "economic_assessment",
+   "description": "Economic assessment: slowing growth from energy cost drag, eroding consumer confidence, earnings shortfalls, financial market stress; inflation risks persist but diminished by more moderate activity and stable longer-term inflation expectations; balance of risks weighted mainly toward economic weakness",
+   "adopted_policy_evidence": "The drag on demand and profits from rising energy costs, as well as eroding consumer confidence, reports of substantial shortfalls in sales and earnings, and stress in some segments of the financial markets suggest that economic growth may be slowing further. While some inflation risks persist, they are diminished by the more moderate pace of economic activity and by the absence of any indication that longer-term inflation expectations have increased. … the risks are weighted mainly toward conditions that may generate economic weakness in the foreseeable future."
+  },
+  {
+   "id": "d002",
+   "adopted_direction": "neutral",
+   "type": "communication",
+   "communication_subtype": "reaction_function",
+   "description": "Reaction function: Committee will continue to monitor closely the evolving economic situation",
+   "adopted_policy_evidence": "The Committee will continue to monitor closely the evolving economic situation."
+  },
+  {
+   "id": "d003",
+   "adopted_direction": "neutral",
+   "type": "rate decision",
+   "communication_subtype": "none",
+   "description": "Hold federal funds rate target at 6-1/2 percent",
+   "adopted_policy_evidence": "decided to maintain the existing stance of monetary policy, keeping its target for the federal funds rate at 6-1/2 percent"
+  }
+ ],
+ "alternatives": [
+  {
+   "label": "Alternative A",
+   "description": "25 basis point easing; federal funds rate decreased to around 6-1/4 percent. Described in paragraphs 11–12 as appropriate if the Committee thinks output growth is likely to slow appreciably more than envisioned in the staff forecast, or if the Committee believes the sustainable level of output is considerably higher than staff estimates. The directive wording below is the common template from Section 17; the relevant rate action for this alternative is DECREASING to 6-1/4 percent.",
+   "policy_statement": "",
+   "proposed_directive": "The Federal Open Market Committee seeks monetary and financial conditions that will foster price stability and promote sustainable growth in output. To further its long-run objectives, the Committee in the immediate future seeks conditions in reserve markets consistent with maintaining/ INCREASING/DECREASING the federal funds rate at/TO an average of around ____ 6-1/2 percent."
+  },
+  {
+   "label": "Alternative B",
+   "description": "Unchanged federal funds rate at 6-1/2 percent. Described in paragraphs 8–10 as appropriate if the Committee shares the staff's assessment that a period of subpar economic growth is likely and necessary to stabilize core inflation, or wishes to wait for more evidence to clarify the outlook. The directive wording below is the common template from Section 17; the relevant rate action for this alternative is maintaining at 6-1/2 percent.",
+   "policy_statement": "",
+   "proposed_directive": "The Federal Open Market Committee seeks monetary and financial conditions that will foster price stability and promote sustainable growth in output. To further its long-run objectives, the Committee in the immediate future seeks conditions in reserve markets consistent with maintaining/ INCREASING/DECREASING the federal funds rate at/TO an average of around ____ 6-1/2 percent."
+  },
+  {
+   "label": "Alternative C",
+   "description": "25 basis point tightening; federal funds rate increased to around 6-3/4 percent. Described in paragraphs 13–14 as appropriate if the Committee judges that core inflation has already moved above the range consistent with effective price stability and that prospects for reversal under the current stance are small. The directive wording below is the common template from Section 17; the relevant rate action for this alternative is INCREASING to 6-3/4 percent.",
+   "policy_statement": "",
+   "proposed_directive": "The Federal Open Market Committee seeks monetary and financial conditions that will foster price stability and promote sustainable growth in output. To further its long-run objectives, the Committee in the immediate future seeks conditions in reserve markets consistent with maintaining/ INCREASING/DECREASING the federal funds rate at/TO an average of around ____ 6-1/2 percent."
+  },
+  {
+   "label": "Balance-of-Risks Option 1: Balanced Risks",
+   "description": "Balance-of-risks sentence option presented in Section 17(2) for inclusion in the press release. Reflects balanced risks with respect to both goals. Per paragraph 10, this option is what market participants anticipated the Committee would announce at this meeting.",
+   "policy_statement": "",
+   "proposed_directive": "Against the background of its long-run goals of price stability and sustainable economic growth and of the information currently available, the Committee believes that the risks [ARE BALANCED WITH RESPECT TO PROSPECTS FOR BOTH GOALS] in the foreseeable future."
+  },
+  {
+   "label": "Balance-of-Risks Option 2: Weighted Toward Heightened Inflation Pressures",
+   "description": "Balance-of-risks sentence option presented in Section 17(2) for inclusion in the press release. Retains the existing balance of risks statement weighted toward heightened inflation pressures. Per paragraph 9, the Committee might choose this if not yet convinced that growth is likely to move enough below potential to offset continuing inflation concerns.",
+   "policy_statement": "",
+   "proposed_directive": "Against the background of its long-run goals of price stability and sustainable economic growth and of the information currently available, the Committee believes that the risks [continue to be weighted mainly toward conditions that may generate heightened inflation pressures] in the foreseeable future."
+  },
+  {
+   "label": "Balance-of-Risks Option 3: Weighted Toward Economic Weakness",
+   "description": "Balance-of-risks sentence option presented in Section 17(2) for inclusion in the press release. Reflects risks weighted mainly toward conditions that may generate economic weakness. Per paragraphs 9–10 and 12, this option would lead investors to increase the amount and move forward the timing of expected easing; bond and equity markets would rally and the dollar would likely decline.",
+   "policy_statement": "",
+   "proposed_directive": "Against the background of its long-run goals of price stability and sustainable economic growth and of the information currently available, the Committee believes that the risks [ARE WEIGHTED MAINLY TOWARD CONDITIONS THAT MAY GENERATE ECONOMIC WEAKNESS] in the foreseeable future."
+  }
+ ],
+ "participants": [
+  {
+   "speaker": "KOHN",
+   "role": "staff or other attendee"
+  },
+  {
+   "speaker": "GREENSPAN",
+   "role": "Chair"
+  },
+  {
+   "speaker": "JORDAN",
+   "role": "President, Federal Reserve Bank of Cleveland"
+  },
+  {
+   "speaker": "MCDONOUGH",
+   "role": "President, Federal Reserve Bank of New York; Vice Chair of the Committee"
+  },
+  {
+   "speaker": "POOLE",
+   "role": "President, Federal Reserve Bank of St. Louis"
+  },
+  {
+   "speaker": "HOENIG",
+   "role": "President, Federal Reserve Bank of Kansas City"
+  },
+  {
+   "speaker": "PARRY",
+   "role": "President, Federal Reserve Bank of San Francisco"
+  },
+  {
+   "speaker": "MOSKOW",
+   "role": "President, Federal Reserve Bank of Chicago"
+  },
+  {
+   "speaker": "GUYNN",
+   "role": "President, Federal Reserve Bank of Atlanta"
+  },
+  {
+   "speaker": "SANTOMERO",
+   "role": "President, Federal Reserve Bank of Philadelphia"
+  },
+  {
+   "speaker": "GRAMLICH",
+   "role": "Governor"
+  },
+  {
+   "speaker": "MINEHAN",
+   "role": "President, Federal Reserve Bank of Boston"
+  },
+  {
+   "speaker": "KELLEY",
+   "role": "Governor"
+  },
+  {
+   "speaker": "STERN",
+   "role": "President, Federal Reserve Bank of Minneapolis"
+  },
+  {
+   "speaker": "BROADDUS",
+   "role": "President, Federal Reserve Bank of Richmond"
+  },
+  {
+   "speaker": "ANON",
+   "role": "unidentified speaker or speakers"
+  },
+  {
+   "speaker": "FERGUSON",
+   "role": "Vice Chair of the Board of Governors"
+  },
+  {
+   "speaker": "MEYER",
+   "role": "Governor"
+  },
+  {
+   "speaker": "MCTEER",
+   "role": "President, Federal Reserve Bank of Dallas"
+  },
+  {
+   "speaker": "BERNARD",
+   "role": "staff or other attendee"
+  }
+ ],
+ "turns": [
+  {
+   "speaker": "KOHN",
+   "speech_id": "20001219_1626",
+   "text": "The information becoming available in the few weeks since your last meeting has reinforced the perception that the economy has entered a period of adjustment of uncertain dynamics and dimensions. The Committee tightened policy from mid-1999 to mid- 2000 in order to slow economic expansion to a more sustainable pace. This downshifting probably could never have been as smooth a process as some had hoped for, as the inventory cycle now taking place in autos and elsewhere attests. But, in addition, the macroeconomic downshift has interacted with and has been amplified by other developments that appear to be sapping aggregate demand by considerably more than was anticipated a few months ago. One of these developments is the persistence of high energy prices, restraining household spending and business profits. Another is the emergence of credit problems for marginal business borrowers even before economic growth moderated, leading banks and other lenders to have become more cautious already. A final factor has been an apparent reassessment of the returns, at least in the near term, from producing, owning, and operating high-tech equipment. This reassessment is not only damping business and household spending on such equipment, but, through its effects on equity prices, it is curbing demand more broadly. Significantly, as Karen noted, many of the factors damping demand in the United States also appear to be at work in other countries; this has kept the dollar from depreciating much and will constrain the lift to net exports that might ordinarily accompany a weakening in domestic demand. In many respects, as Dave noted, there would seem to be some countervailing positive pressures that provide natural limits on the extent to which many of these factors will tend to reduce the growth of aggregate demand. Continuing underlying strength in structural productivity growth should support capital investment, income, and consumption; a number of the credit problems are the residue of lax lending standards in effect before the fall of 1998 that have since been firmed; and energy prices probably will move lower. Moreover, fiscal policy seems highly likely to move in a stimulative direction over coming years. However, these supportive elements are working against the interactions of slower growth, increasing risk aversion, declining equity prices, and eroding consumer and business confidence that could well weaken demand more than called for by an orderly adjustment to a more sustainable supply and demand balance. The strength of the forces restraining demand clearly has increased since your last meeting. As a consequence, the Committee's assessment of the balance of risks would seem likely to have shifted since that meeting, when you still saw inflation as the more important threat to achieving your long-term objectives, albeit by a smaller margin than at your previous meetings this year. The issues the Committee faces are by how much these risks have changed and what is the appropriate response. Announcing that the risks were balanced would suggest a relatively modest change in the Committee's perceptions of economic developments--slightly greater prospects for slower economic growth, and partly as a consequence, a little less inflation risk. This is what most market commentators expected you to do before the unfortunate Wall Street Journal article on Monday, and balanced risks are roughly consistent with the staff forecast. In that forecast a steady federal funds rate produces a gradual approach to the staff's estimate of a sustainable level of labor utilization, with core inflation holding at about current rates, helped by declining energy prices. Ordinarily, one might expect the real federal funds rate to decline as the unemployment rate rises toward its NAIRU in order to minimize overshooting. But in the staff forecast, the real funds rate implicitly is seen as not particularly high relative to its neutral level, and some continuing policy restraint is needed to damp the effects on demand of falling energy prices, a declining dollar, and more stimulative fiscal policy. Still, the Committee may see downside risks to the staff outlook for both inflation and output that it may want to take account of in its announcement or its action. Two key factors adding to pressures on prices and producing the rough balance in the staff forecast are the level of the NAIRU and the decline in the foreign exchange value of the dollar. If you judge the NAIRU as likely to be lower than does the staff, inflation would tend to diminish, despite the expected fall in the dollar, if economic activity does indeed expand more slowly than the growth of potential as projected by the staff. And, while you may believe that the dollar is more likely to fall than to rise over time given the current account deficit, the timing of any decline is unknowable. A steady dollar, as shown in the Greenbook simulation with the staff's NAIRU, produces noticeably less inflation and slower growth in 2002 than in the staff forecast. Moreover, in a situation apparently characterized by large and rapid shifts in business and consumer sentiment, in lender perceptions of risk, in financial asset prices, and in the interactions of financial markets and the real economy, judging the relationship of policy interest rates to economic outcomes is even more difficult than usual. In such an environment, the weak tone to some of the very recent evidence on economic developments, including the appreciable downward revisions to businesses' sales and earnings expectations, together with the decreases in equity prices and the rise in risk premiums that have characterized financial market responses to this information, may suggest that the current stance of policy entails a significant risk that the economy will be weaker than you will find acceptable. This seems to be the view implicit in financial market prices, which have built in expectations of more than a full percentage point of policy easing next year, beginning at the January meeting. If you were reasonably confident that policy would need to be eased before long, you might want to get started at this meeting. The tightening through last May was necessary in part to counter the effects of optimistic earnings expectations on investment and equity prices. The fading of this optimism and the projected edging lower of productivity growth may suggest that rates can now be reduced. The market value of equity prices has fallen nearly 10 percent since your May meeting. Though interest rates on mortgages and investment-grade debt have decreased since May, those on high-yield debt have risen and the dollar has appreciated a bit. With long-term inflation expectations perhaps dropping significantly, judging from the Treasury bond market, even those households and businesses facing lower nominal rates may be seeing little decline in real borrowing costs, if they have declined at all. Evidence on shorter-term inflation expectations is harder to extract from the markets. If such expectations also fall--a not unreasonable response to a weakening economy--the federal funds rate would need to be reduced at some point just to forestall a firming in policy in real terms. And, the spread of credit concerns increasingly into the investment- grade area may suggest a risk that credit restraint could become less selective and more pervasive. Lastly, if you believe the economy can, in fact, operate on a sustained basis at a lower rate of unemployment than in the staff forecast--even if that rate is a bit above the current level--a prompt easing could help to forestall an unnecessarily large rise in the unemployment rate. At the same time, flat or declining inflation expectations and softening labor markets should alleviate concerns about inflation. Against this background, the Committee may see little to be gained by waiting if it saw high odds that the growth of aggregate demand was still weakening. Circumstances that had become serious enough in a short time to require immediate action might also be serious enough to warrant an assessment that the risks going forward were weighted toward economic weakness even after policy was eased. The market reaction to a cut in rates coupled with unbalanced risks would be substantial, as market participants built in more and more rapid easing than they have to date. Previously, they may have been held back in their forecasts of the path of short-term rates by perceptions that the Federal Reserve would be constrained by its concerns about inflation and its assessment that the economic slowdown was not excessive. A more measured approach, even if the Committee were worried about the possibility of slower growth than in the staff forecast, would be to keep rates unchanged but announce that you now saw the risks as weighted toward economic weakness. One reason for adopting this approach is the starting point for the economy. It still is operating with very tight labor markets, near the lower end of plausible estimates of sustainable values, if not below. And by many measures, core inflation has edged higher, perhaps close to the upper end of the range of some Committee members' objective for inflation over time. In addition, if productivity growth is leveling out, cost pressures could mount in tight labor markets. In these circumstances, the Committee might want to proceed more deliberately in easing policy in order to gain greater assurance that labor market pressures would abate and inflation would be contained, even if it suspected that the NAIRU might not be far above the current level of the unemployment rate. The nature of the recent information might also counsel caution. A number of the more negative readings are from volatile, high frequency series; are qualitative, in the sense of being anecdotal or about confidence; or concern earnings and sales shortfalls that may be measured against expectations that may well have been unreachable in an economy growing at a sustainable pace. Indeed, many of the spending and employment data are consistent with continued reasonable economic expansion, albeit at a much slower rate than in the first half of the year and below potential. In the transition to a slower-growth economy, which the Committee had sought, it is likely to be especially difficult to sort out whether the new information represents excessive weakness or is mostly a by-product of the desired downshift. Lastly, financial markets continue to function reasonably well: they are by no means “seized up.” Better investment-grade firms have been able to access large volumes of credit at lower interest rates and have issued new equity. And, in contrast to the circumstances in 1990, financial intermediaries themselves remain sound, limiting the potential for concerns about their health to lead to general restrictions on credit availability. In these circumstances, you might want greater confirmation that the economy is slowing by more than you would find acceptable before lowering interest rates. Announcing a balance of risks toward economic weakness would itself help to buoy values in financial markets and thus, spending. Equity and bond prices should hold yesterday's gains and might rally further with the confirmation that the Committee recognized the greater potential for weak growth and, implicitly, was prepared to take action to deal with it. In this regard, if the Committee were concerned about downside risks to the economy, through this announcement it would realize a portion of the effects from an easing, without making the immediate commitment. Thank you, Mr. Chairman.",
+   "n": 1
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "20001219_1800",
+   "text": "Questions for Don?",
+   "n": 2
+  },
+  {
+   "speaker": "JORDAN",
+   "speech_id": "20001219_1801",
+   "text": "Two questions, Don, that may lead into one. At this time last year, we had a funds rate of 5-1/2 percent. We were really constrained then from doing anything because of Y2K, but we were learning at that time of upward revisions to growth, reinforced by the anecdotal information that things were coming in much stronger. We now know that we were halfway through a period of over 8 percent nominal spending growth on average for the four-quarter period. And, clearly, a 5-1/2 percent fed funds rate was not consistent with that. We agree about that. At the next three meetings we moved rather promptly and got the funds rate up to 6-1/2 percent. Once we got the rate to 6-1/2 percent, the differences among us were about whether it needed to go higher or not, and that had to do with the forecast. Now, certainly, if I had thought that the economy was going to continue at 8 plus percent nominal growth, I would have been in the camp, too, that felt our work was not done and that we should keep going. But in fact growth did decelerate. When I look at the current Greenbook, I see that we are now, including the forecast for next year, in a six-quarter period of 5 percent or a little less in nominal spending growth. And yet the Greenbook assumes that a 6-1/2 percent funds rate is consistent with nominal spending of 5 percent or less. How do I get to that assessment? How do I close that circle?",
+   "n": 3
+  },
+  {
+   "speaker": "KOHN",
+   "speech_id": "20001219_1816",
+   "text": "Dave might want to speak to this as well, but in the Greenbook forecast the 6-1/2 percent funds rate is slightly restrictive. It is consistent with the economy growing below the rate of potential, so the unemployment rate is rising. It is not greatly restrictive, but I think it's slightly restrictive. And as I noted in my remarks, the relatively high level of the nominal funds rate and the real funds rate is made necessary by the judgment that underlying structural productivity growth will remain relatively strong so that the equilibrium interest rate is relatively high. And there are forces, like more expansive fiscal policy--and in particular the assumption of a depreciating dollar, which puts upward pressure on prices and helps to cushion weakness in the United States-- that require a slightly restrictive stance of monetary policy.",
+   "n": 4
+  },
+  {
+   "speaker": "JORDAN",
+   "speech_id": "20001219_1825",
+   "text": "That leads into my second question because I read the Bluebook as saying that the reason for holding the funds rate at 6-1/2 percent is the desire to have the unemployment rate rise to 5 percent and to hold growth below potential. So, if you don't want to raise the unemployment rate and hold growth below potential, then you'd be in favor of reducing the rate. The only reason I saw in the Bluebook for holding the funds rate at 6-1/2 percent was to try to drive up the unemployment rate.",
+   "n": 5
+  },
+  {
+   "speaker": "KOHN",
+   "speech_id": "20001219_1831",
+   "text": "If you were absolutely certain about the course the economy was going to take and there was no uncertainty about the NAIRU or about the strength of demand--if you keyed in on these point forecasts as what you expected to happen--then I think that rationale would carry through. In other words, it would carry through if you just accepted everything in the Greenbook forecast. But there are a lot of uncertainties here. A major issue that was raised in the Bluebook was the degree of uncertainty and the extent to which it's very hard to interpret the incoming information. So in this circumstance, and with labor markets a little to the tight side--even if you didn't think the unemployment rate needed to go to 5 percent but you wanted a little daylight there to ease inflation pressures a bit--you might want to proceed with any easing a little cautiously. Even if you didn't intend to get the unemployment rate to 5 percent, waiting six weeks to reduce the federal funds rate until you had more confirmation about the evolving situation wouldn't make very much difference.",
+   "n": 6
+  },
+  {
+   "speaker": "JORDAN",
+   "speech_id": "20001219_1842",
+   "text": "One more brief follow-up question: Am I right that given the Greenbook forecast for inflation, nominal spending, trucks, and houses, and everything else, if the current unemployment rate were 5 percent, then you would say \"cut\"?",
+   "n": 7
+  },
+  {
+   "speaker": "KOHN",
+   "speech_id": "20001219_1845",
+   "text": "And if the NAIRU were perceived to be 5 percent. Then that assessment probably would be more likely.",
+   "n": 8
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "20001219_1847",
+   "text": "Further questions for Don? Let me start then. There continues to be some divergence of views among Committee members, and those views have changed fairly significantly from where they were two meetings ago. Not only have the average and the median of those views moved, but I think the tails of the distribution have moved as well. Everybody has moved, and the changes are fairly uniform and predictable among the various members of this Committee. [Laughter] The rate of economic expansion has very clearly and unambiguously moved down dramatically from its pace of earlier this year, which was unsustainable, to a point where the general view among the members is that if it stabilized at its current level it would be sustainable. I emphasize the words “if it stabilized,” obviously, because the syllogism isn't that we had a high degree of unsustainable growth at the beginning of the year, that growth has moved down to a more sustainable pace, and therefore everything is fine. The key question, and one we really cannot answer, is whether the growth rate has stabilized. At this point we cannot know because growth has not been at its current rate long enough to exhibit evidence of what we would normally call stabilization. The problem, as I've indicated on numerous occasions and as a number of you have commented, is that we do not have the capability of reliably forecasting a recession. The reason may be expressed in the terminology that Dave Stockton used--in terms of “nonlinear events”--or in terms of the analogy that I have often employed in the last two or three years, namely that pressure may build up on a dam and nothing seems to be a problem. But at some point the dam starts to crumble and may do so fairly rapidly as the water rushes out of the system, as indeed confidence rushes out of the economic system. Our models do not forecast a recession because we build them and fit them in a linear manner so that the coefficients imply multiplier effects that are not sufficiently rapid to offset the other specifications of the models, namely the adjustment process. If we have an economy whose growth rate is declining, our models will have interest rates and costs of capital falling at speeds sufficiently rapid to engender a rebalancing of the economy--often before it falls into recession. We never actually see the nonlinear events in the model because they are defined out of the model. As we have observed on numerous occasions, such as the oil crises, we have never been able to use our model structures to forecast a recession out of an oil shock. We've had three oil shocks in recent decades that were followed by recessions. There are two possible explanations. Either strictly unrelated chance events occurred, which is possible, or our models cannot capture the changes that were going on. My own impression is that an oil shock does not necessarily mean we are going to get a recession, but I do think such a shock definitely weakens the structure of the economy. And when we add to the latest shock the natural gas/electric power generation problems that have emerged, we're clearly observing significant pressure on the economy. The negative effects of the energy shock have occurred essentially as a result of a withdrawal of demand through either the \"import tax\" that we're all familiar with, or as a consequence of increased domestic natural gas costs. Clearly, no matter what one thinks about the impact of rising energy prices on demand, the increased cost of energy is having an adverse effect on corporate profits. That's basically because the decline in the profit margins of nonfinancial, non- energy corporations appears to be greater than the improved margins of the energy corporations. Moreover, the apparent impact of these developments on the capital expenditures of the non-energy corporations does not seem to be fully offset by the obvious increases that we're seeing in capital outlays in the energy area. Part of the problem is the current restraint on the limited resources available to the energy sector, such as drilling rigs. But it is also a result of a very subdued response that we are seeing largely because the exploration and development budgets of the major energy corporations are to a very large extent related to the West Texas Intermediate oil price, depending on whether it is above or below the area of, say, $15 to $17 a barrel. In previous years when the price went up over $30, as it did in this particular run, those budgets were expanded very rapidly and were subsequently cut all the way back. The energy firms have stopped doing that. As a result, we are getting an asymmetrical macroeconomic response to the natural gas and electricity components of the cost increases, which have been quite substantial, needless to say. It strikes me that we will not know for a good number of weeks whether the underlying structure of confidence has been breached. We are at a point where we are going to learn whether that is indeed the case, because if confidence has not been breached, the normal recuperative processes, the normal rebalancing processes, will gradually eliminate the risk. Part of the problem is very obviously stock market price declines, and clearly the NASDAQ declines have a major impact on the investments of high-tech industries. I have gotten calls from a number of senior high-tech executives who are telling me that the market is dissolving rapidly before their eyes. But I suspect that a not inconceivable possibility is that what is dissolving in front of their eyes is their own personal net worth! [Laughter] That does bias one's view of what is happening in the world. So, we have to be a little careful about being seduced by those types of evaluations. I've been hearing the same sort of adjectives that all of you have heard used to describe everything that is going wrong. And indeed we ought to be very careful to recognize that if one could put hard numbers on the anecdotal data we now have, we would not be looking at a 2 percent plus growth rate in GDP. It would be closer to zero. How one reads that evidence is a question, which we have to consider. At this point I would say that the outlook is for a very significantly subdued rate of inflation and, if anything, pricing power in the corporate sector has been falling quite appreciably in the last six to eight weeks. There are some slightly disturbing price patterns in the consumer area. As you know, I don't like the CPI, so let's stay with the PCE implicit deflator. For the first time we are beginning to see some movement in the underlying rental components. Now, owner equivalent rent is not exactly a market price; it is based on a sample of market rentals. The ratio of rent to value of properties, which has been going down progressively quarter after quarter, now finally seems to be showing that the expansion in asset prices may be beginning to spill over into consumer prices. I think the medical cost increases we are seeing are real. They are dollar figures. But the division of medical costs between price and volume, I'm almost certain, is terribly biased toward an inflation that does not exist. In my view, the inflation rate for the noncorporate sector, which is well above that for the corporate sector, is not a reflection of real inflation in medical prices because there's very little evidence that the underlying structure of such prices is accelerating. Indeed, every analyst who does a microanalysis of a specific price category in the medical services area concludes that the data we see on medical price inflation are grossly overvalued. And with medical technology changing the way it is, we are having very little in the way of medical price inflation, if such inflation is measured properly. Even so, there is no question that we are seeing very significant inflation in medical costs, and to the extent that those costs feed into labor compensation they have an impact on prices. But, if anything, that process is not accelerating at this particular stage. And indeed what we're seeing in the implications for inflation expectations in the TIPS spreads is that irrespective of the price level from which we start, inflation expectations have clearly come down about 0.3 percentage point. How much of that truly represents an underlying decline in inflation expectations is an arguable issue because the TIPS implicit price deflator is fundamentally an arguable issue to begin with. In any event, when we look at what's going on in the economy and recognize that we have almost a “go/no go” possibility over the next number of weeks with respect to how this economic deterioration is going to play out, it seems pretty evident that what we want to be sure of, whatever we decide, is that we not end up with a symmetric or balanced risks statement. That is not the way it looks out there. If we were to decide to reduce the funds rate by 25 basis points today, which I don't think is a good idea, we still should adopt, in my judgment, a balance of risks statement weighted toward the down side. That's because with whatever move we make, whether it's 25 basis points or something else, a symmetric risks statement would imply that we have finished our adjustment process, and that conclusion in my judgment would be mistaken. So I think the real choices here are 25 basis points plus asymmetry toward the down side or zero change now with downside asymmetry and the understanding that it is quite conceivable that we may have to have a telephone conference and move the rate before the next meeting. That's because we may find in this interval the answer concerning whether or not the decline in the rate of economic growth has stabilized. What I conclude at the end of the day is that we need to recognize that we really do not know the answer for the intermediate period. I would encapsulate that into no change in the funds rate, but with a bias toward the down side and the recognition that, if the erosion continues, we very likely will have to move before the next meeting. And that move would be triggered, I would presume, by a telephone conference sometime in the early days of January--the first week or maybe the second week at the latest. Given the uncertainties that we face and the general tenor of what I've heard around the table this morning, that strikes me as the best thing that we should do for the moment. Vice Chair.",
+   "n": 9
+  },
+  {
+   "speaker": "MCDONOUGH",
+   "speech_id": "20001219_1959",
+   "text": "Mr. Chairman, I agree fully with both the conclusions you've reached and the reasoning for them. I believe that the most important thing in public life is to know what you don't know. And we don't in fact know enough at this point to move the rate downward. Doing so would be unwise, in my view, especially for the reasons I cited earlier. The markets are just too thin. But I think we have to have the balance of risks toward concern for economic weakness, and we have to be very flexible during the month of January as you have suggested.",
+   "n": 10
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "20001219_1966",
+   "text": "President Poole.",
+   "n": 11
+  },
+  {
+   "speaker": "POOLE",
+   "speech_id": "20001219_1967",
+   "text": "Mr. Chairman, as you know from my earlier comments, I would have preferred to reduce the federal funds rate at this meeting by 25 basis points. Let me try to put my position this way. On the issue of when to ease we can ask the question in two ways. Obviously, the market fully expects an easing at the beginning of next year, and one question to ask is what difference does it make if we ease now rather than wait. But we can put the question the other way around, what difference does it make if we wait six weeks? It's hard to imagine that six weeks makes any real difference. The extent to which it may make a difference has to have something to do with expectations and public attitudes. In my view, in terms of public attitudes and expectations about our policy moves, there are ample data in hand now to justify easing. That is, I don't think anyone would say that we are making a mistake by acting at this point. On the other hand, probably the single most prominent piece of information we're going to get that bears on this policy issue is the December employment report that will come out at the beginning of January. If that shows weakness--very low employment growth or a decline in employment--I think there will be a great deal of pressure, probably within the Committee and in the public at large, for us to respond. Quite frankly, I believe it would be better for us to anticipate that development rather than wait until we have such a piece of negative news. As I said before, I think there's ample space for rates to move up and not much space for them to move down. So, I would prefer to see us position ourselves in the middle, as I indicated earlier.",
+   "n": 12
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "20001219_1985",
+   "text": "President Hoenig.",
+   "n": 13
+  },
+  {
+   "speaker": "HOENIG",
+   "speech_id": "20001219_1986",
+   "text": "Mr. Chairman, I too would prefer moving now. I think the funds rate is high and the effect has been to slow the economy as intended. In my view a quarter point reduction in the rate now would still leave us with a tight policy, one that continues to slow the economy, and yet it would recognize the risks that we've talked about around the table. I believe it is likely that we will have a conference call and that we will lower rates at that point. And certainly we can wait until then.",
+   "n": 14
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "20001219_1992",
+   "text": "President Parry.",
+   "n": 15
+  },
+  {
+   "speaker": "PARRY",
+   "speech_id": "20001219_1993",
+   "text": "Mr. Chairman, I can certainly accept your recommendation. When I was thinking about that possibility at the end of last week, I was concerned that the markets might find it a bit confusing in terms of what we are trying to communicate. Ironically, as it turns out, the article that appeared in the Wall Street Journal may make that less of a problem. In addition, it seems to me that our press statement should be very carefully worded because my concern is that the markets might be a little confused about how weak we think the economy is and might raise the issue of why we didn't change the funds rate today. So, how our decision is written up could be an important element in terms of the success of your recommendation.",
+   "n": 16
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "20001219_2001",
+   "text": "President Moskow.",
+   "n": 17
+  },
+  {
+   "speaker": "MOSKOW",
+   "speech_id": "20001219_2002",
+   "text": "Thank you, Mr. Chairman. I have a slight difference of opinion with my colleague, Mr. Parry, on the Wall Street Journal article. I consider that article very unfortunate because when leaks like that occur I think it makes us look bad as a central bank. We've had this discussion before. So, I don't see any good side to it. Getting back to the subject at hand, clearly we are in a situation where we're all concerned that the slowing that we wanted to see and are now seeing is going to be excessive. As you and others have pointed out, no one knows with certainty whether further weakening will occur because of the complexity of our economy and the interaction of the financial markets, consumer confidence, and all the other factors that we discussed. I agree that the anecdotes point to a much lower rate of growth than do our models at this time. But they are anecdotes, and I think we'd all like to see some more evidence in the data and other information we receive that would help clarify the situation. In a period of uncertainty like this, the incremental approach seems appropriate and I agree with your recommendation for no change in rates but an asymmetric statement that the risks are weighted toward economic weakness at this time.",
+   "n": 18
+  },
+  {
+   "speaker": "PARRY",
+   "speech_id": "20001219_2016",
+   "text": "Mr. Chairman, I thought the article was abominable.",
+   "n": 19
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "20001219_2017",
+   "text": "Now you agree! So do I.",
+   "n": 20
+  },
+  {
+   "speaker": "PARRY",
+   "speech_id": "20001219_2018",
+   "text": "Okay.",
+   "n": 21
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "20001219_2019",
+   "text": "President Guynn.",
+   "n": 22
+  },
+  {
+   "speaker": "GUYNN",
+   "speech_id": "20001219_2020",
+   "text": "Mr. Chairman, I would prefer not to ease today. I don't know how you scored me on your note pad, but in the go-around I was trying to convey that I came with a view that a balanced risk statement would be the proper first move. My staff would tell you that we were debating until I left for the airport whether the slowdown was as broad as we were beginning to sense and whether the uneasiness was as great as we sensed and, therefore, whether the recommendation you made would be the appropriate move. Vice Chairman McDonough captured my view that an easing today--although I suspect that's where we are headed--is too much too soon. To the extent that part of what is going on is that people are recalibrating from expectations of 5, 6, and 7 percent GDP as related to housing and autos and cruise ships or whatever, I think that's something we ought to let play out. So I think your recommendation is the right one. Thank you, Mr. Chairman.",
+   "n": 23
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "20001219_2031",
+   "text": "President Santomero.",
+   "n": 24
+  },
+  {
+   "speaker": "SANTOMERO",
+   "speech_id": "20001219_2032",
+   "text": "I support your proposal for the reasons you stated, Mr. Chairman. As President McDonough indicated, it's also important that we recognize what we don't know and not communicate to the marketplace something that we didn't intend to convey by moving at this point.",
+   "n": 25
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "20001219_2036",
+   "text": "Governor Gramlich.",
+   "n": 26
+  },
+  {
+   "speaker": "GRAMLICH",
+   "speech_id": "20001219_2037",
+   "text": "Thank you, Mr. Chairman. As you know, the policy you suggested is not my first choice. Obviously, there is a lot of uncertainty out there, but I share the view of a few others around the table who think that we've seen enough to ease fairly soon. On the other hand, if we all agree to stand by our telephones, [Laughter] the policy you suggested \"morphs\" into what I would prefer, so I will support it on that basis. But I think we ought to be alert and stand by our telephones.",
+   "n": 27
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "20001219_2043",
+   "text": "President Minehan.",
+   "n": 28
+  },
+  {
+   "speaker": "MINEHAN",
+   "speech_id": "20001219_2044",
+   "text": "Thank you, Mr. Chairman. I certainly don't want to be predictable but I suppose I am in this regard.",
+   "n": 29
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "20001219_2046",
+   "text": "Sorry about that! I was just reporting as a statistician.",
+   "n": 30
+  },
+  {
+   "speaker": "MINEHAN",
+   "speech_id": "20001219_2047",
+   "text": "What do they say about consistency being the hobgoblin of something? I'm also not in favor of retaining any particular policy solely to move the unemployment rate up. I don't know where the NAIRU is; I don't know whether anyone really knows where it is right now. But I do continue to see resource constraints in labor markets, and they have been a constraint on growth for some industries. I think the current slowing could potentially lead to a resolution of this whole problem. Another issue that people have focused on relates to financial conditions--widening credit spreads and the level of real interest rates. I'm in harmony with Jack Guynn on the idea that credit markets right now are reflective of the last loans made when spreads were really narrow in 1997 and early 1998. And in an environment of generally healthy banking conditions, I don't view them as a problem. I think that bankable credits are getting banked. Where should real interest rates be? That's a tricky question when we're moving from a period of very rapid growth to one of slower growth in an environment of strong underlying productivity. So it's hard for me to look at the level of the fed funds rate right now and see it as a problem all by itself. I agree that we have to wait and see. I would have been able to vote for a balanced risk statement, but I can also go with a statement of the growing sense of uncertainty on the down side. I just think we ought not to let all the strength that's still in the economy be forgotten in the face of what are largely anecdotal and expectations-related data. They could turn if the market receives what we do today very favorably. So I think the wait-and-see attitude is the right one. Hopefully we won't have to stand by our telephones!",
+   "n": 31
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "20001219_2067",
+   "text": "Well, you have to stand by, you just don't have to answer! [Laughter]",
+   "n": 32
+  },
+  {
+   "speaker": "MINEHAN",
+   "speech_id": "20001219_2069",
+   "text": "No, I intend on answering.",
+   "n": 33
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "20001219_2070",
+   "text": "Governor Kelley.",
+   "n": 34
+  },
+  {
+   "speaker": "KELLEY",
+   "speech_id": "20001219_2071",
+   "text": "I support your recommendation, Mr. Chairman.",
+   "n": 35
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "20001219_2072",
+   "text": "President Stern.",
+   "n": 36
+  },
+  {
+   "speaker": "STERN",
+   "speech_id": "20001219_2073",
+   "text": "I generally support your recommendation. Let me briefly make two other comments. First, I do share some of Bob Parry's concerns that a statement about risks weighted toward economic weakness is going to raise the question of why didn't we act now. Hopefully, we will have some language in the announcement that will at least give a sense of our reasons. Secondly, and this is a point I've made before, I think we soon ought to consider putting at least one nail in the NAIRU coffin. Not only has the economy failed to perform according to that framework in the last five or six years but, so far as I'm aware, going back 15 or 16 years there just is no evidence of an empirical relation between labor market conditions and inflation.",
+   "n": 37
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "20001219_2081",
+   "text": "President Broaddus.",
+   "n": 38
+  },
+  {
+   "speaker": "BROADDUS",
+   "speech_id": "20001219_2082",
+   "text": "Mr. Chairman, let me say first that I can accept your proposal. I definitely recognize the downside risks and I am getting the same kinds of messages as everyone else. My preference would have been to have a balanced risk statement. My concern with this move is that it is not yet fully priced in the markets. And I think it will be seen by some as a fairly aggressive move toward ease in the context of an historically low unemployment rate and a labor market situation that is tight by historical standards. That could set up a series of expectations, which could put us in a box if confidence is not yet breached, to use your phrase, and the economy begins to show some strength going forward. But I can accept your proposal. I would recommend and would hope that the press statement that accompanies our announcement includes language making it clear that we are not yet panicking--that it's not a foregone conclusion that we're necessarily going to ease further. I guess that comment was predictable! [Laughter]",
+   "n": 39
+  },
+  {
+   "speaker": "MINEHAN",
+   "speech_id": "20001219_2093",
+   "text": "\"We are not yet panicking!\"",
+   "n": 40
+  },
+  {
+   "speaker": "MCDONOUGH",
+   "speech_id": "20001219_2094",
+   "text": "I don't think we will make you our press secretary!",
+   "n": 41
+  },
+  {
+   "speaker": "BROADDUS",
+   "speech_id": "20001219_2095",
+   "text": "I'm expressing my preferences!",
+   "n": 42
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "20001219_2096",
+   "text": "President Jordan.",
+   "n": 43
+  },
+  {
+   "speaker": "JORDAN",
+   "speech_id": "20001219_2097",
+   "text": "Thank you, Mr. Chairman. Jack Guynn said he was still debating when he left for the airport yesterday. I'm still debating now! Clearly, based on what I said earlier, if the reason for not lowering the funds rate is because we're waiting for the unemployment rate to go up, then I can't agree with that. So if the press statement is going to make any reference to continued tightness in the labor markets, then I would disagree with that. But I guess I won't know what the press statement is going to say until after we vote on this. So I may have to guess as to how it will--",
+   "n": 44
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "20001219_2103",
+   "text": "I can tell you that the preliminary press statement does not include such a reference.",
+   "n": 45
+  },
+  {
+   "speaker": "JORDAN",
+   "speech_id": "20001219_2105",
+   "text": "Okay. The other reason for not moving is because it's awkward to go from a balance of risks toward inflation to a balanced risks statement, which would seem to be out of tune with reality. I would find that troubling. And I've always thought that whenever we reached the point where we had to announce a balance of risks toward weakness and we didn't act, it was going to be a problem for us. It puts the burden on us to explain why we didn't do anything if we saw the balance of risks as weighted toward weakness. Why we didn't act is going to have to be explained, whether we do it in the press statement or in remarks people make subsequently.",
+   "n": 46
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "20001219_2112",
+   "text": "May I ask you a question? Why don't we have that problem, no matter which direction we see the risks, every time we move to an asymmetric statement?",
+   "n": 47
+  },
+  {
+   "speaker": "JORDAN",
+   "speech_id": "20001219_2115",
+   "text": "That's why I don't like being asymmetric!",
+   "n": 48
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "20001219_2116",
+   "text": "Okay. Sorry! [Laughter]",
+   "n": 49
+  },
+  {
+   "speaker": "MCDONOUGH",
+   "speech_id": "20001219_2117",
+   "text": "He is very consistent.",
+   "n": 50
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "20001219_2118",
+   "text": "I know!",
+   "n": 51
+  },
+  {
+   "speaker": "ANON",
+   "speech_id": "20001219_2119",
+   "text": "He is very predictable. [Laughter]",
+   "n": 52
+  },
+  {
+   "speaker": "JORDAN",
+   "speech_id": "20001219_2120",
+   "text": "And my final point, speaking of predictability, is that what apparently is expected out there is that we would change the language this time, and then everybody could read into that that we would change policy the next time. And I don't like being predictable. [Laughter] I would like to do the unpredictable thing--what is not fully anticipated in the market today--and that is to lower the rate. I think that would give us a lot more mileage than waiting to ease until after it's well anticipated that we will ease at the next meeting or in between meetings.",
+   "n": 53
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "20001219_2126",
+   "text": "Governor Ferguson.",
+   "n": 54
+  },
+  {
+   "speaker": "FERGUSON",
+   "speech_id": "20001219_2127",
+   "text": "Thank you, Mr. Chairman. I support your recommendation for the reason you put forward, which in some sense has tended to be forgotten as we've gone around the table. We are in a period, I believe, of great uncertainty. And I think it's not illegitimate for us to recognize some uncertainty by saying that we tend to think the risks are in one direction. On the other hand, it's not inappropriate to wait for a little confirmation. When we originally thought through this complex set of issues on the language and so forth, we all knew we might get in this position. And as abominable as that terrible article was in the Wall Street Journal, I think it did get the concept, and lo and behold the world did not fall apart. So I'm actually very comfortable with exactly where you are. It reflects uncertainty and it reflects the reality of a tough conversation. The markets will not think us foolish for not jumping based on what is anecdotal evidence, but we are warning them--or in some sense maybe comforting them--that we are awake and alive and if things work out in a certain way, we're prepared to respond. So I am quite comfortable with your proposal.",
+   "n": 55
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "20001219_2140",
+   "text": "Governor Meyer.",
+   "n": 56
+  },
+  {
+   "speaker": "MEYER",
+   "speech_id": "20001219_2141",
+   "text": "Thank you, Mr. Chairman. I support your recommendation. I continue to believe that a period of below-trend growth is constructive, but I'm mindful of the downside risks we face today. I think one reason for being cautious about moving immediately is that the markets already anticipate a move early next year and a cumulative easing of 100 basis points over the course of next year. I don't think we should do or say anything at this meeting that would disconfirm or unwind those expectations, but neither do I believe that it would be particularly constructive to escalate them further. So, I think this is the right move for now. But this period of uncertainty is a time when the incoming data may be very revealing, and an intermeeting move could certainly be a possibility.",
+   "n": 57
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "20001219_2150",
+   "text": "President McTeer.",
+   "n": 58
+  },
+  {
+   "speaker": "MCTEER",
+   "speech_id": "20001219_2151",
+   "text": "Predictably, let me say that a quarter point is not much, and I really think we need to get started earlier rather than later. I agree with most of what Bill Poole said about the current situation. One thing he said was that we are not going to learn much in early January except the employment-unemployment numbers. We actually had a decline in employment last month on the household measure. You once said, Mr. Chairman, that we always make one move too many. If we lowered the funds rate a quarter point now, we'd remove just half of our last increase. If we expect to act by telephone, I'm afraid it will look as if we decided at that point that we made a mistake today. On the other hand, I came into this meeting expecting the outcome to be a balanced risk statement and this is better than that! [Laughter]",
+   "n": 59
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "20001219_2160",
+   "text": "I think a majority is in favor of no change in rates and the balance of risks toward the down side. Read the appropriate language.",
+   "n": 60
+  },
+  {
+   "speaker": "BERNARD",
+   "speech_id": "20001219_2162",
+   "text": "The wording is on page 14 of the Bluebook: \"The Federal Open Market Committee seeks monetary and financial conditions that will foster price stability and promote sustainable growth in output. To further its long-run objectives, the Committee in the immediate future seeks conditions in reserve markets consistent with maintaining the federal funds rate at an average of around 6-1/2 percent.\" And for the balance of risks sentence in the press release: \"Against the background of its long-run goals of price stability and sustainable economic growth, and of the information currently available, the Committee believes that the risks are weighted mainly toward conditions that may generate economic weakness in the foreseeable future.\"",
+   "n": 61
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "20001219_2170",
+   "text": "Call the roll.",
+   "n": 62
+  },
+  {
+   "speaker": "BERNARD",
+   "speech_id": "20001219_2171",
+   "text": "Chairman Greenspan Yes Vice Chairman McDonough Yes President Broaddus Yes Governor Ferguson Yes Governor Gramlich Yes President Guynn Yes President Jordan Yes Governor Kelley Yes Governor Meyer Yes President Parry Yes",
+   "n": 63
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "20001219_2192",
+   "text": "Let me indicate that the next meeting is going to be a rather long one because our agenda is quite lengthy. We will be meeting at 9 a.m. on both Tuesday and Wednesday, which is longer than usual, so I'll give you all a heads up. Let's go to lunch.",
+   "n": 64
+  },
+  {
+   "speaker": "KOHN",
+   "speech_id": "20001219_2195",
+   "text": "The announcement?",
+   "n": 65
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "20001219_2196",
+   "text": "Oh, I'm sorry. That tells you how hungry I am! [Laughter]",
+   "n": 66
+  },
+  {
+   "speaker": "GRAMLICH",
+   "speech_id": "20001219_2197",
+   "text": "Could I suggest a change in one word?",
+   "n": 67
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "20001219_2198",
+   "text": "Sure.",
+   "n": 68
+  },
+  {
+   "speaker": "GRAMLICH",
+   "speech_id": "20001219_2199",
+   "text": "The seventh line begins with \"financial markets suggest that economic\"--it says \"growth\" and I'd like to substitute \"activity.\" The reason is that we are, I believe, still arguing and are mainly of the view that we continue to be in the midst of a productivity shock. I think this is more about activity than growth.",
+   "n": 69
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "20001219_2203",
+   "text": "What's the opinion? Does anybody support that?",
+   "n": 70
+  },
+  {
+   "speaker": "GRAMLICH",
+   "speech_id": "20001219_2204",
+   "text": "I'd rather be redundant than misleading.",
+   "n": 71
+  },
+  {
+   "speaker": "MCDONOUGH",
+   "speech_id": "20001219_2205",
+   "text": "I think most people, unlike experts, understand growth more than activity.",
+   "n": 72
+  },
+  {
+   "speaker": "KOHN",
+   "speech_id": "20001219_2207",
+   "text": "I don't know whether slowing activity actually means a decline.",
+   "n": 73
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "20001219_2208",
+   "text": "Slowing activity means the level as distinct from--",
+   "n": 74
+  },
+  {
+   "speaker": "MINEHAN",
+   "speech_id": "20001219_2209",
+   "text": "Yes, as opposed to the growth.",
+   "n": 75
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "20001219_2210",
+   "text": "What we basically would be saying is that the economy is going down. We don't have that view.",
+   "n": 76
+  },
+  {
+   "speaker": "MINEHAN",
+   "speech_id": "20001219_2212",
+   "text": "We think we have moderating growth.",
+   "n": 77
+  },
+  {
+   "speaker": "GREENSPAN",
+   "speech_id": "20001219_2213",
+   "text": "Further suggestions? If not, let's go to lunch. END OF MEETING",
+   "n": 78
+  }
+ ],
+ "members": [
+  {
+   "speaker": "GREENSPAN",
+   "role": "Chair",
+   "first": 2,
+   "statements": 33
+  },
+  {
+   "speaker": "JORDAN",
+   "role": "President, Federal Reserve Bank of Cleveland",
+   "first": 3,
+   "statements": 7
+  },
+  {
+   "speaker": "POOLE",
+   "role": "President, Federal Reserve Bank of St. Louis",
+   "first": 12,
+   "statements": 1
+  },
+  {
+   "speaker": "HOENIG",
+   "role": "President, Federal Reserve Bank of Kansas City",
+   "first": 14,
+   "statements": 1
+  },
+  {
+   "speaker": "MOSKOW",
+   "role": "President, Federal Reserve Bank of Chicago",
+   "first": 18,
+   "statements": 1
+  },
+  {
+   "speaker": "GUYNN",
+   "role": "President, Federal Reserve Bank of Atlanta",
+   "first": 23,
+   "statements": 1
+  },
+  {
+   "speaker": "SANTOMERO",
+   "role": "President, Federal Reserve Bank of Philadelphia",
+   "first": 25,
+   "statements": 1
+  },
+  {
+   "speaker": "GRAMLICH",
+   "role": "Governor",
+   "first": 27,
+   "statements": 4
+  }
+ ],
+ "words": 7576,
+ "meeting_id": "P",
+ "set": "practice",
+ "era": "post1994"
+}

@@ -2,6 +2,17 @@
 # and the coders' returned files.
 private/
 coded/
+# ... nor a copy of them that ended up elsewhere
+.streamlit/secrets.toml
+*reveal_key*
+*answer_key*
+sample_frame*
+member_stance_meetings_*
+results/
+claude_errors*
+scores*
+member_meetings*
+version_differences*
 
 # Local tooling
 .claude/

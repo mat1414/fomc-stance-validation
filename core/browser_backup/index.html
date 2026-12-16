@@ -1,50 +1,54 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <!--
   Browser-side backup of a coder's work, kept in window.localStorage.
 
   A hand-written Streamlit component: one static file, no build step, no
-  third-party code, no network requests. It is used twice on the page:
+  third-party code, no network requests.
 
-  mode "save"    the coder's save file (every answer they have saved)
-  mode "drafts"  the coder's unsaved entries (answers typed, Save not yet pressed)
-
-  Python passes on every rerun (see __init__.py):
+  Python passes (see __init__.py):
     ns, slug     namespace and key-safe coder name ("" while nobody is signed in)
+    version      version of the meetings; saves of another version are never touched
     nonce        a token that is new in every server session; every value the
                  component sends back carries it, so Python can tell a fresh
                  answer from one left over from an earlier session of this page
-    coder_name   the name as typed (remembered to pre-fill the sign-in box)
-    payload      text to store, or null
+    coder_name   the name as typed (remembered for the "Continue as ..." button)
+    payload      the save file to store, or null
     stamp        changes whenever the payload changes
-    merged       true once Python has taken in the save report (in drafts mode
-                 the stored entries are reported only then, so that the two
-                 reports do not arrive on top of each other)
-    ready        (drafts) true once Python has taken in the drafts report
+    taken        id of the last report that Python has merged into the session
+    held         the payload says just what that report said: there is nothing to write
+    leaving      the coder is signing out: say when the payload has been written
     *_text       status lines to show
 
   Storage keys:
-    <ns>::last_coder          name of the coder who last used this browser
-    <ns>::save::<slug>        that coder's newest save file
-    <ns>::save::<slug>::prev  an earlier generation: what was stored before this
-                              page's first write, or what another tab had written
+    <ns>::last_coder                    name of the coder who last used this browser
+    <ns>::save::<slug>::<version>       that coder's newest save file
+    <ns>::save::<slug>::<version>::prev what was stored before this page's first write
 
-  Several tabs of one coder. A page that finds a save it did not write itself
-  (another tab or window saved in between) never replaces it: from then on it
-  writes the union of what is stored and its own save, per decision the answer
-  saved last, which is the rule Python uses when it merges. So no tab can
-  remove another tab's answers from the browser, however many are open.
-    <ns>::draft::<slug>       that coder's unsaved entries
+  Nothing is written over a save that Python has not seen. At sign-in the
+  component reports what the browser holds and writes only after Python has
+  merged it (taken). The same happens when another tab or window has saved in
+  between: whenever the page is drawn, and as soon as the browser tells of a
+  change, the stored text is compared with the one this page last read or wrote,
+  and a different one is reported. So no tab can remove another tab's answers or
+  go on with outdated ones, and the rules for merging two copies are in one
+  place only (core/storage.py).
+
+  A tab in which nothing is entered takes in what the others save and writes
+  nothing (held): the tab that is being used never hears of it. Should two tabs
+  have written at the same moment, the one whose save was replaced writes again
+  after the merge, unless the other's save holds everything. It does so a few
+  times at most: tabs that could never agree must not keep each other busy.
 
   What the component sends back:
-    {kind:"report", ...}   once per sign-in, before any write: what this browser holds
-    {kind:"status", ...}   after Python has merged the report (this replaces the
-                           large report value) and again whenever the outcome of
-                           a write changes: written stamp, error, or the discovery
-                           that another tab wrote in between
-    {kind:"drafts", ...}   once per sign-in: the stored unsaved entries
+    {kind:"report", id, ...}   what this browser holds
+    {kind:"status", ...}       in its place once the report was merged (the report is
+                               large and would otherwise travel with every click), and
+                               again when a write starts or stops failing. A write
+                               that succeeds sends nothing, except while the coder
+                               is signing out: then its stamp is sent (written).
 -->
 <style>
   html, body {
@@ -58,34 +62,29 @@
 </style>
 </head>
 <body>
-<div id="status"></div>
+<div id="status" role="status"></div>
 <script>
 (function () {
   "use strict";
-  var reported = {};          // "<mode>|<slug>|<nonce>" -> true once the stored content was reported
-  var lastText = {};          // storage key -> the text this page last read or wrote there
-  var keptPrev = {};          // storage key -> true once this page preserved the earlier content
-  var lastWrittenStamp = {};  // storage key -> stamp of the last successful write
-  var writeError = {};        // storage key -> name of the last write error, or null
-  var foreign = {};           // storage key -> true if another tab or window wrote in between
-  var lastStatus = null;      // the last status sent, as text, so it is not sent twice
+  // What this page knows about the coder who is signed in; starts anew with every sign-in.
+  var session = null;
+  var latest = null;     // what Python last passed
 
   function send(type, data) {
-    var msg = { isStreamlitMessage: true, type: type };
-    if (data) { for (var k in data) { if (Object.prototype.hasOwnProperty.call(data, k)) { msg[k] = data[k]; } } }
-    window.parent.postMessage(msg, "*");
+    var message = { isStreamlitMessage: true, type: type };
+    for (var name in data) { message[name] = data[name]; }
+    window.parent.postMessage(message, "*");
   }
   function setValue(value) {
+    value.slug = session.slug;
+    value.nonce = session.nonce;
     send("streamlit:setComponentValue", { value: value, dataType: "json" });
   }
-  function setHeight() {
+  function showStatus(text, kind) {
+    var line = document.getElementById("status");
+    line.textContent = text || "";
+    line.className = kind || "";
     send("streamlit:setFrameHeight", { height: document.body.scrollHeight });
-  }
-  function setStatus(text, cls) {
-    var el = document.getElementById("status");
-    el.textContent = text || "";
-    el.className = cls || "";
-    setHeight();
   }
   function storageOk() {
     try {
@@ -99,142 +98,135 @@
     try { return window.localStorage.getItem(key); } catch (e) { return null; }
   }
 
-  // ----------------------------------------------------------------- unsaved entries
-  function renderDrafts(args, ok) {
-    var slug = args.slug || "";
-    if (!slug) { return; }
-    var key = (args.ns || "fomc") + "::draft::" + slug;
-    var id = "drafts|" + slug + "|" + (args.nonce || "");
-    if (!reported[id] && args.merged) {
-      reported[id] = true;
-      setValue({ kind: "drafts", slug: slug, nonce: args.nonce || "", payload: ok ? read(key) : null });
-    }
-    // Never touch the stored entries before Python has had the chance to restore them.
-    if (!ok || !args.ready || args.stamp === lastWrittenStamp[key]) { return; }
+  // A save of the same coder for another version of the meetings, if this browser holds one.
+  function otherVersion(prefix, ownKey) {
     try {
-      if (args.payload) { window.localStorage.setItem(key, args.payload); }
-      else { window.localStorage.removeItem(key); }
-      lastWrittenStamp[key] = args.stamp;
-    } catch (e) { /* unsaved entries are a convenience; the save file is what matters */ }
+      for (var i = 0; i < window.localStorage.length; i += 1) {
+        var key = window.localStorage.key(i);
+        if (key.indexOf(prefix) === 0 && key.indexOf(ownKey) !== 0 && !/::prev$/.test(key)) { return read(key); }
+      }
+    } catch (e) { /* nothing to report */ }
+    return null;
   }
 
-  // ----------------------------------------------------------------- the save file
-  // Two save files as one: every record of both, per decision the one saved last
-  // (the rule of storage.merge_records). null if either is not a save file.
-  function mergeSaves(storedText, newText) {
-    try {
-      var stored = JSON.parse(storedText), fresh = JSON.parse(newText);
-      if (!stored || !fresh || !Array.isArray(stored.records) || !Array.isArray(fresh.records)) { return null; }
-      var byKey = {}, order = [];
-      var put = function (record) {
-        if (!record || typeof record !== "object") { return; }
-        var key = record.ymd + "|" + record.stablespeaker + "|" + record.decision_id;
-        var have = byKey[key];
-        if (!have) { order.push(key); byKey[key] = record; }
-        else if (String(record.completed_at || "") > String(have.completed_at || "")) { byKey[key] = record; }
-      };
-      fresh.records.forEach(put);
-      stored.records.forEach(put);
-      fresh.records = order.map(function (key) { return byKey[key]; });
-      return JSON.stringify(fresh);
-    } catch (e) { return null; }
+  function begin(args) {
+    var slug = args.slug || "", prefix = args.ns + "::save::" + slug + "::";
+    session = {
+      slug: slug, nonce: args.nonce, prefix: prefix, key: prefix + args.version,
+      known: null,       // the stored save as this page last read or wrote it
+      report: "",        // id of the last report sent
+      written: null,     // stamp of what the browser holds, as far as this page knows
+      last: null,        // stamp of this page's last successful write ...
+      times: 0,          // ... and how often that stamp was written
+      keptPrev: false,   // the save found at sign-in has been kept as ::prev
+      error: null,       // why the last write failed
+      foreign: false,    // another tab or window has saved too
+      status: ""         // the last status sent, so that it is not sent twice
+    };
   }
 
-  function renderSave(args, ok) {
-    var ns = args.ns || "fomc";
-    var slug = args.slug || "";
-    var nonce = args.nonce || "";
-    var saveKey = ns + "::save::" + slug;
-    var id = "save|" + slug + "|" + nonce;
+  function report(args, ok) {
+    var stored = ok && session.slug;
+    session.known = stored ? read(session.key) : null;
+    session.written = null;   // what this page wrote is not there any more, if it ever was
+    session.report = Date.now().toString(36) + Math.random().toString(36).slice(2);
+    session.status = "";
+    setValue({
+      kind: "report", id: session.report, available: ok, foreign: session.foreign,
+      last_coder: ok ? read(args.ns + "::last_coder") : null,
+      payload: session.known,
+      previous: stored ? read(session.key + "::prev") : null,
+      other_version: stored ? otherVersion(session.prefix, session.key) : null
+    });
+  }
 
-    // 1) Report what this browser already holds, once per sign-in, BEFORE any write.
-    if (!reported[id]) {
-      reported[id] = true;
-      var stored = (ok && slug) ? read(saveKey) : null;
-      if (slug) { lastText[saveKey] = stored; }
-      lastStatus = null;
-      setValue({
-        kind: "report", slug: slug, nonce: nonce, available: ok,
-        last_coder: ok ? read(ns + "::last_coder") : null,
-        payload: stored,
-        previous: (ok && slug) ? read(saveKey + "::prev") : null
-      });
+  function rememberName(args) {
+    try {
+      if (args.coder_name && read(args.ns + "::last_coder") !== args.coder_name) {
+        window.localStorage.setItem(args.ns + "::last_coder", args.coder_name);
+      }
+    } catch (e) { /* remembering the name is a convenience only */ }
+  }
+
+  // Does the browser hold a save that Python has not seen? Then hand it over.
+  function foreignSave(args) {
+    var stored = read(session.key);
+    if (stored === null || stored === session.known) { return false; }
+    session.foreign = true;
+    report(args, true);
+    return true;
+  }
+
+  function write(args) {
+    var before = read(session.key);
+    try {
+      window.localStorage.setItem(session.key, args.payload);
+      session.known = args.payload;
+      session.written = args.stamp;
+      session.times = args.stamp === session.last ? session.times + 1 : 1;
+      session.last = args.stamp;
+      session.error = null;
+      if (before !== null && before !== args.payload && !session.keptPrev) {
+        // An extra copy of the earlier generation; it may fail when storage is nearly full.
+        try { window.localStorage.setItem(session.key + "::prev", before); } catch (e) { /* no room */ }
+      }
+      session.keptPrev = true;
+    } catch (e) {
+      session.error = e.name || "error";
     }
-    if (!slug) { setStatus("", ""); return; }
+  }
 
+  // Is the last report merged, so that this page and the session know the same?
+  function settled(args) {
+    return Boolean(session && session.slug) && args.taken === session.report;
+  }
+
+  function render(args) {
+    var ok = storageOk();
+    latest = args;
+    if (!session || session.slug !== (args.slug || "") || session.nonce !== args.nonce) {
+      begin(args);
+      report(args, ok);
+    }
+    if (!session.slug) { showStatus("", ""); return; }
     if (ok) {
-      try {
-        if (args.coder_name && read(ns + "::last_coder") !== args.coder_name) {
-          window.localStorage.setItem(ns + "::last_coder", args.coder_name);
-        }
-      } catch (e) { /* remembering the name is a convenience only */ }
-
-      // 2) Write the newest save if this stamp has not been written yet.
-      if (args.payload && args.stamp && args.stamp !== lastWrittenStamp[saveKey]) {
-        try {
-          var before = read(saveKey);
-          var differs = !!before && before !== args.payload;
-          // Another tab or window saved since this page last looked.
-          var isForeign = differs && before !== lastText[saveKey];
-          if (isForeign) { foreign[saveKey] = true; }
-          // Once another tab is saving too, never replace what is stored: merge into it.
-          var text = (differs && foreign[saveKey]) ? mergeSaves(before, args.payload) : null;
-          if (isForeign && text === null) {
-            // Cannot merge (not a save file): copy the other page's work before it is replaced.
-            window.localStorage.setItem(saveKey + "::prev", before);
-          }
-          if (text === null) { text = args.payload; }
-          window.localStorage.setItem(saveKey, text);
-          if (differs && (isForeign || !keptPrev[saveKey])) {
-            // An earlier generation as an extra copy. What it holds is also in the save just
-            // written (merged here, or by Python at sign-in), so it may fail when storage is full.
-            try { window.localStorage.setItem(saveKey + "::prev", before); } catch (e) { /* no room */ }
-          }
-          keptPrev[saveKey] = true;
-          lastText[saveKey] = text;
-          lastWrittenStamp[saveKey] = args.stamp;
-          writeError[saveKey] = null;
-        } catch (e) {
-          writeError[saveKey] = e.name || "error";
-        }
+      rememberName(args);
+      if (settled(args) && !foreignSave(args) && args.payload) {
+        var missing = read(session.key) === null;   // nothing was stored yet, or it was cleared by hand
+        if (args.held) { session.written = args.stamp; session.error = null; }
+        var enough = args.stamp === session.last && session.times >= 3 && !args.leaving;
+        if ((args.stamp !== session.written || missing) && !enough) { write(args); }
       }
     }
 
-    // 3) The line the coder sees.
     if (!ok) {
-      setStatus(args.blocked_text || "Browser backup is not available.", "warn");
-    } else if (writeError[saveKey]) {
-      setStatus((args.fail_text || "Browser backup failed") + " (" + writeError[saveKey] + ")", "warn");
-    } else if (foreign[saveKey]) {
-      setStatus(args.foreign_text || "Also saved from another tab or window.", "warn");
-    } else if (args.stamp && lastWrittenStamp[saveKey] === args.stamp) {
-      setStatus("✓ " + (args.ok_text || "Backed up in this browser"), "ok");
+      showStatus(args.blocked_text, "warn");
+    } else if (session.error) {
+      showStatus(args.fail_text + " (" + session.error + ")", "warn");
+    } else if (session.foreign) {
+      showStatus(args.foreign_text, "warn");
+    } else if (args.stamp && session.written === args.stamp) {
+      showStatus("✓ " + args.ok_text, "ok");
     } else {
-      setStatus(args.idle_text || "", "");
+      showStatus(args.idle_text, "");
     }
 
-    // 4) Once Python has merged the report, replace that (large) value by a small
-    //    status, and send a new one whenever the outcome of a write changes.
-    if (args.merged) {
-      var status = {
-        kind: "status", slug: slug, nonce: nonce, available: ok,
-        written: lastWrittenStamp[saveKey] || null,
-        error: writeError[saveKey] || null,
-        foreign: !!foreign[saveKey]
-      };
+    if (settled(args)) {
+      var status = { kind: "status", available: ok, error: session.error, foreign: session.foreign };
+      if (args.leaving) { status.written = session.written; }
       var text = JSON.stringify(status);
-      if (text !== lastStatus) { lastStatus = text; setValue(status); }
+      if (text !== session.status) { session.status = text; setValue(status); }
     }
   }
 
   window.addEventListener("message", function (event) {
-    if (!event.data || event.data.type !== "streamlit:render") { return; }
-    var args = event.data.args || {};
-    var ok = storageOk();
-    if (args.mode === "drafts") { renderDrafts(args, ok); } else { renderSave(args, ok); }
+    if (event.data && event.data.type === "streamlit:render") { render(event.data.args); }
+  });
+  // Another tab has saved: this one must not go on with outdated answers.
+  window.addEventListener("storage", function (event) {
+    if (latest && settled(latest) && event.key === session.key) { foreignSave(latest); }
   });
   send("streamlit:componentReady", { apiVersion: 1 });
-  setHeight();
 })();
 </script>
 </body>

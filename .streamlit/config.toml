@@ -17,3 +17,10 @@ disconnectedSessionTTL = 14400
 
 [browser]
 gatherUsageStats = false
+
+[global]
+# The browser keeps large messages (here the reading pane's text) and the server
+# sends only their fingerprint when they come again. By default the browser drops
+# them after two runs of the app; on a slow line the server could then refer to
+# one that is gone, and Streamlit froze the page for good.
+maxCachedMessageAge = 100
