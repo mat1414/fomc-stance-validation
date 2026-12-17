@@ -488,24 +488,6 @@
  ],
  "members": [
   {
-   "speaker": "GREENSPAN",
-   "role": "Chair",
-   "first": 2,
-   "statements": 25
-  },
-  {
-   "speaker": "JORDAN",
-   "role": "President, Federal Reserve Bank of Cleveland",
-   "first": 11,
-   "statements": 5
-  },
-  {
-   "speaker": "FERGUSON",
-   "role": "Vice Chair of the Board of Governors",
-   "first": 17,
-   "statements": 3
-  },
-  {
    "speaker": "MCDONOUGH",
    "role": "President, Federal Reserve Bank of New York; Vice Chair of the Committee",
    "first": 22,
@@ -515,18 +497,6 @@
    "speaker": "HOENIG",
    "role": "President, Federal Reserve Bank of Kansas City",
    "first": 24,
-   "statements": 1
-  },
-  {
-   "speaker": "GUYNN",
-   "role": "President, Federal Reserve Bank of Atlanta",
-   "first": 26,
-   "statements": 1
-  },
-  {
-   "speaker": "POOLE",
-   "role": "President, Federal Reserve Bank of St. Louis",
-   "first": 28,
    "statements": 1
   },
   {
@@ -548,44 +518,33 @@
    "statements": 1
   },
   {
-   "speaker": "BROADDUS",
-   "role": "President, Federal Reserve Bank of Richmond",
-   "first": 38,
-   "statements": 1
-  },
-  {
-   "speaker": "MEYER",
-   "role": "Governor",
-   "first": 44,
-   "statements": 1
-  },
-  {
-   "speaker": "KELLEY",
-   "role": "Governor",
-   "first": 46,
-   "statements": 1
-  },
-  {
-   "speaker": "MINEHAN",
-   "role": "President, Federal Reserve Bank of Boston",
-   "first": 48,
-   "statements": 1
-  },
-  {
    "speaker": "STERN",
    "role": "President, Federal Reserve Bank of Minneapolis",
    "first": 50,
-   "statements": 1
-  },
-  {
-   "speaker": "MCTEER",
-   "role": "President, Federal Reserve Bank of Dallas",
-   "first": 52,
    "statements": 1
   }
  ],
  "words": 7425,
  "meeting_id": "2",
  "set": "main",
- "era": "post1994"
+ "era": "post1994",
+ "called": {
+  "GREENSPAN": "Alan",
+  "JORDAN": "Jerry",
+  "FERGUSON": "Roger",
+  "MCDONOUGH": "Bill",
+  "HOENIG": "Tom",
+  "GUYNN": "Jack",
+  "POOLE": "Bill",
+  "GRAMLICH": "Ned",
+  "PARRY": "Bob",
+  "MOSKOW": "Mike",
+  "BROADDUS": "Al",
+  "MEYER": "Larry",
+  "KELLEY": "Mike",
+  "MINEHAN": "Cathy",
+  "STERN": "Gary",
+  "MCTEER": "Bob",
+  "BERNARD": "Norm"
+ }
 }

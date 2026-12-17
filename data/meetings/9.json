@@ -1144,63 +1144,9 @@
  ],
  "members": [
   {
-   "speaker": "GREENSPAN",
-   "role": "Chair",
-   "first": 2,
-   "statements": 47
-  },
-  {
-   "speaker": "PARRY",
-   "role": "President, Federal Reserve Bank of San Francisco",
-   "first": 3,
-   "statements": 11
-  },
-  {
-   "speaker": "JORDAN",
-   "role": "President, Federal Reserve Bank of Cleveland",
-   "first": 5,
-   "statements": 4
-  },
-  {
-   "speaker": "MOSKOW",
-   "role": "President, Federal Reserve Bank of Chicago",
-   "first": 9,
-   "statements": 7
-  },
-  {
-   "speaker": "MINEHAN",
-   "role": "President, Federal Reserve Bank of Boston",
-   "first": 14,
-   "statements": 9
-  },
-  {
    "speaker": "MCTEER",
    "role": "President, Federal Reserve Bank of Dallas",
    "first": 17,
-   "statements": 3
-  },
-  {
-   "speaker": "FERGUSON",
-   "role": "Vice Chair of the Board of Governors",
-   "first": 20,
-   "statements": 29
-  },
-  {
-   "speaker": "HOENIG",
-   "role": "President, Federal Reserve Bank of Kansas City",
-   "first": 22,
-   "statements": 2
-  },
-  {
-   "speaker": "MCDONOUGH",
-   "role": "President, Federal Reserve Bank of New York; Vice Chair of the Committee",
-   "first": 24,
-   "statements": 10
-  },
-  {
-   "speaker": "POOLE",
-   "role": "President, Federal Reserve Bank of St. Louis",
-   "first": 26,
    "statements": 3
   },
   {
@@ -1222,12 +1168,6 @@
    "statements": 1
   },
   {
-   "speaker": "SANTOMERO",
-   "role": "President, Federal Reserve Bank of Philadelphia",
-   "first": 44,
-   "statements": 4
-  },
-  {
    "speaker": "BROADDUS",
    "role": "President, Federal Reserve Bank of Richmond",
    "first": 48,
@@ -1238,16 +1178,32 @@
    "role": "Governor",
    "first": 50,
    "statements": 2
-  },
-  {
-   "speaker": "OLSON",
-   "role": "Governor",
-   "first": 56,
-   "statements": 2
   }
  ],
  "words": 12661,
  "meeting_id": "9",
  "set": "reserve",
- "era": "post1994"
+ "era": "post1994",
+ "called": {
+  "KOHN": "Don",
+  "GREENSPAN": "Alan",
+  "PARRY": "Bob",
+  "JORDAN": "Jerry",
+  "MOSKOW": "Mike",
+  "MINEHAN": "Cathy",
+  "MCTEER": "Bob",
+  "FERGUSON": "Roger",
+  "HOENIG": "Tom",
+  "MCDONOUGH": "Bill",
+  "POOLE": "Bill",
+  "STERN": "Gary",
+  "GUYNN": "Jack",
+  "GRAMLICH": "Ned",
+  "SANTOMERO": "Tony",
+  "BROADDUS": "Al",
+  "BIES": "Susan",
+  "OLSON": "Mark",
+  "BERNARD": "Norm",
+  "MATTINGLY": "Virgil"
+ }
 }

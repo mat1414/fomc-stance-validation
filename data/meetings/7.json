@@ -1762,58 +1762,10 @@
    "statements": 84
   },
   {
-   "speaker": "BLACK",
-   "role": "President, Federal Reserve Bank of Richmond",
-   "first": 3,
-   "statements": 8
-  },
-  {
-   "speaker": "SEGER",
-   "role": "Governor",
-   "first": 10,
-   "statements": 10
-  },
-  {
    "speaker": "KELLEY",
    "role": "Governor",
    "first": 17,
    "statements": 4
-  },
-  {
-   "speaker": "MELZER",
-   "role": "President, Federal Reserve Bank of St. Louis",
-   "first": 22,
-   "statements": 7
-  },
-  {
-   "speaker": "PARRY",
-   "role": "President, Federal Reserve Bank of San Francisco",
-   "first": 25,
-   "statements": 16
-  },
-  {
-   "speaker": "BOYKIN",
-   "role": "President, Federal Reserve Bank of Dallas",
-   "first": 27,
-   "statements": 2
-  },
-  {
-   "speaker": "BOEHNE",
-   "role": "President, Federal Reserve Bank of Philadelphia",
-   "first": 30,
-   "statements": 24
-  },
-  {
-   "speaker": "HELLER",
-   "role": "Governor",
-   "first": 35,
-   "statements": 21
-  },
-  {
-   "speaker": "JOHNSON",
-   "role": "Vice Chair of the Board of Governors",
-   "first": 49,
-   "statements": 15
   },
   {
    "speaker": "FORRESTAL",
@@ -1822,34 +1774,10 @@
    "statements": 2
   },
   {
-   "speaker": "KEEHN",
-   "role": "President, Federal Reserve Bank of Chicago",
-   "first": 84,
-   "statements": 1
-  },
-  {
-   "speaker": "STERN",
-   "role": "President, Federal Reserve Bank of Minneapolis",
-   "first": 88,
-   "statements": 5
-  },
-  {
    "speaker": "GUFFEY",
    "role": "President, Federal Reserve Bank of Kansas City",
    "first": 106,
    "statements": 1
-  },
-  {
-   "speaker": "CORRIGAN",
-   "role": "President, Federal Reserve Bank of New York; Vice Chair of the Committee",
-   "first": 108,
-   "statements": 10
-  },
-  {
-   "speaker": "ANGELL",
-   "role": "Governor",
-   "first": 112,
-   "statements": 9
   },
   {
    "speaker": "MORRIS",
@@ -1867,5 +1795,28 @@
  "words": 10905,
  "meeting_id": "7",
  "set": "reserve",
- "era": "pre1994"
+ "era": "pre1994",
+ "called": {
+  "KOHN": "Don",
+  "GREENSPAN": "Alan",
+  "BLACK": "Bob",
+  "SEGER": "Martha",
+  "KELLEY": "Mike",
+  "MELZER": "Tom",
+  "PARRY": "Bob",
+  "BOYKIN": "Bob",
+  "BOEHNE": "Ed",
+  "HELLER": "Bob",
+  "JOHNSON": "Manley",
+  "STERNLIGHT": "Peter",
+  "FORRESTAL": "Bob",
+  "KEEHN": "Si",
+  "STERN": "Gary",
+  "GUFFEY": "Roger",
+  "CORRIGAN": "Jerry",
+  "ANGELL": "Wayne",
+  "MORRIS": "Frank",
+  "HOSKINS": "Lee",
+  "BERNARD": "Norm"
+ }
 }

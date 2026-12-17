@@ -2078,34 +2078,10 @@
    "statements": 115
   },
   {
-   "speaker": "ROSENGREN",
-   "role": "President, Federal Reserve Bank of Boston",
-   "first": 3,
-   "statements": 5
-  },
-  {
-   "speaker": "DUDLEY",
-   "role": "President, Federal Reserve Bank of New York; Vice Chair of the Committee",
-   "first": 7,
-   "statements": 20
-  },
-  {
    "speaker": "FISHER",
    "role": "President, Federal Reserve Bank of Dallas",
    "first": 19,
    "statements": 14
-  },
-  {
-   "speaker": "DUKE",
-   "role": "Governor",
-   "first": 35,
-   "statements": 4
-  },
-  {
-   "speaker": "STEIN",
-   "role": "Governor",
-   "first": 37,
-   "statements": 5
   },
   {
    "speaker": "POWELL",
@@ -2126,68 +2102,42 @@
    "statements": 16
   },
   {
-   "speaker": "LACKER",
-   "role": "President, Federal Reserve Bank of Richmond",
-   "first": 82,
-   "statements": 27
-  },
-  {
-   "speaker": "LOCKHART",
-   "role": "President, Federal Reserve Bank of Atlanta",
-   "first": 91,
-   "statements": 5
-  },
-  {
-   "speaker": "WILLIAMS",
-   "role": "President, Federal Reserve Bank of San Francisco",
-   "first": 93,
-   "statements": 5
-  },
-  {
-   "speaker": "KOCHERLAKOTA",
-   "role": "President, Federal Reserve Bank of Minneapolis",
-   "first": 97,
-   "statements": 11
-  },
-  {
-   "speaker": "PLOSSER",
-   "role": "President, Federal Reserve Bank of Philadelphia",
-   "first": 101,
-   "statements": 4
-  },
-  {
-   "speaker": "EVANS",
-   "role": "President, Federal Reserve Bank of Chicago",
-   "first": 103,
-   "statements": 16
-  },
-  {
-   "speaker": "GEORGE",
-   "role": "President, Federal Reserve Bank of Kansas City",
-   "first": 109,
-   "statements": 3
-  },
-  {
    "speaker": "PIANALTO",
    "role": "President, Federal Reserve Bank of Cleveland",
    "first": 111,
    "statements": 3
-  },
-  {
-   "speaker": "YELLEN",
-   "role": "Vice Chair of the Board of Governors",
-   "first": 124,
-   "statements": 4
-  },
-  {
-   "speaker": "TARULLO",
-   "role": "Governor",
-   "first": 128,
-   "statements": 5
   }
  ],
  "words": 39021,
  "meeting_id": "8",
  "set": "reserve",
- "era": "post1994"
+ "era": "post1994",
+ "called": {
+  "ENGLISH": "Bill",
+  "BERNANKE": "Ben",
+  "ROSENGREN": "Eric",
+  "POTTER": "Simon",
+  "DUDLEY": "Bill",
+  "FISHER": "Richard",
+  "LOGAN": "Lorie",
+  "DUKE": "Betsy",
+  "STEIN": "Jeremy",
+  "POWELL": "Jay",
+  "RASKIN": "Sarah",
+  "BULLARD": "Jim",
+  "WILCOX": "David",
+  "REIFSCHNEIDER": "Dave",
+  "LACKER": "Jeff",
+  "LOCKHART": "Dennis",
+  "WILLIAMS": "John",
+  "KOCHERLAKOTA": "Narayana",
+  "PLOSSER": "Charlie",
+  "EVANS": "Charlie",
+  "GEORGE": "Esther",
+  "PIANALTO": "Sandy",
+  "YELLEN": "Janet",
+  "TARULLO": "Dan",
+  "DANKER": "Debbie",
+  "KAMIN": "Steve"
+ }
 }

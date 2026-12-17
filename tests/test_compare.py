@@ -410,7 +410,7 @@ def test_intervals_are_honest_about_few_meetings():
         assert (row["lowest_without_a_meeting"], row["highest_without_a_meeting"]) == ("0.75", "0.8125")
         assert "75.0% (without 1) to 81.2% (without 2)" in first and "(a) Not defined" not in first
         assert "when one meeting is left out" in first and "(without 3)" in first and "v6.1 minus C5" in first
-        assert "With fewer than six meetings the intervals are too narrow" in first
+        assert "In simulations with three meetings of six members each, the intervals" in first
         block = first.split("3. HOW PRECISE")[1].split("  Same answer, all four categories\n")[1]
         difference = next(line for line in block.splitlines() if "v6.1 minus C5" in line).split()[3]
         both = [folder.statistic("same_answer", version)["value"] for version in ("v6.1", "C5")]
@@ -439,6 +439,8 @@ def test_results_that_hang_on_one_meeting_say_so():
         folder.run(draws=300)
         precise = folder.report().split("3. HOW PRECISE")[1].split("4. WHERE")[0]
         assert "n/a without 2" in precise and "none (a)" in precise and "(a) Not defined in a tenth" in precise
+        table = (folder.results / "validation_table.tex").read_text(encoding="utf-8")
+        assert "95 percent" not in table and "none" not in table, "no sentence about intervals that are not there"
 
 
 # --------------------------------------------------------------------------- v6.1 against C5, step 2, groups
@@ -876,7 +878,10 @@ def test_table_for_the_paper():
         assert rows[2].startswith("& ($n=17$) & ")
         assert rows[5].startswith(r"Same answer, all four categories & 79.2\% & ")
         assert "kappa" not in table.lower(), "the paper's build refuses a table that mentions it"
-        assert "one human coder on 24 member--decision pairs from three FOMC meetings" in table
+        assert "one human coder on 24 member--decision pairs from three FOMC meetings, with four randomly drawn " \
+            "members at each." in table
+        assert "The coder was asked to read the statements of the drawn members and the Chair, with the rest of the " \
+            "discussion at hand." in table
         assert "The coder scored a meeting before seeing Claude's scores for it, having seen its scores and reasons " \
             "for a practice meeting and for the meetings before." in table
         assert "no human ceiling is available" in table and table.count("{") == table.count("}")
@@ -891,12 +896,16 @@ def test_the_table_with_negative_numbers():
         assert re.search(r"All decisions \(\$r\$\) & \$-0\.\d{3}\$ & ", table)
         assert not re.search(r"[^$-]-\d", table.replace(r"\vspace{-10pt}", "")), "a hyphen instead of a minus sign"
         ends = []
-        for name in ("r_scores", "r_means"):
+        for name in ("r_scores", "r_means", "same_answer"):
             for version in ("v6.1", "C5"):
                 row = folder.statistic(name, version)
                 ends.append(cm.in_math(cm.brackets(name, (row["interval_low"], row["interval_high"]))))
-        assert (f"are {ends[0]} and {ends[1]} for all decisions, and {ends[2]} and {ends[3]} for the member-meeting"
-                in table) and len(set(ends)) == 4
+        assert (f"The nominal 95 percent intervals for v6.1 and C5, from a bootstrap over meetings and members, are "
+                f"{ends[0]} and {ends[1]} for all decisions, {ends[2]} and {ends[3]} for the member-meeting mean, and "
+                f"{ends[4]} and {ends[5]} percent for the same answer.") in table and len(set(ends)) == 6
+        assert ("In simulations with three meetings, and an earlier version of the measure (C5) in the place of the "
+                "coder, such intervals held the true percentage in 89 percent of the samples, but the true correlation "
+                "in only 72 to 76 percent.") in table
 
 
 def test_what_the_screen_says_of_several_coders():
@@ -918,9 +927,18 @@ def test_the_warning_fits_the_number_of_meetings():
         key = cm.load_key(folder.key, cm.read_json(folder.root / "data" / "index.json"))
         rows, _, _ = cm.load_coded(folder.root / "coded", VERSION, key)
         panel = cm.make_panels(cm.build_sample(rows[rows["set"] != "practice"], key), 50)[0]
-        six, five = (" ".join(" ".join(cm.uncertainty_lines(panel, meetings, 50)).split()) for meetings in (6, 5))
-        assert "89% to 95% of the time" in six and "83% to 90%" not in six
-        assert "83% to 90% of the time" in five and "89% to 95%" not in five
+        for meetings, simulated, percentages, correlations, others in (
+                (3, "three", 89, "72 to 76", "76 to 87"), (4, "three", 89, "72 to 76", "76 to 87"),
+                (5, "six", 94, "84 to 89", "89 to 93"), (6, "six", 94, "84 to 89", "89 to 93"),
+                (7, "six", 94, "84 to 89", "89 to 93"), (8, "nine", 96, "89 to 94", "91 to 96"),
+                (9, "nine", 96, "89 to 94", "91 to 96")):
+            said = " ".join(" ".join(cm.uncertainty_lines(panel, meetings, 50)).split())
+            assert (f"In simulations with {simulated} meetings of six members each, the intervals of the two "
+                    f"percentages below held the true value in {percentages}% of the samples, those of the other "
+                    f"percentages in part 2 in {others}%, and those of the correlations in only {correlations}%"
+                    ) in said, meetings
+            assert f"with {simulated} meetings those of the correlations held the true value in only {correlations}%" \
+                in " ".join(" ".join(cm.precision_lines(meetings)).split()), "the screen warns too"
 
 
 def test_the_real_key_if_it_is_here():

@@ -1,4 +1,4 @@
-"""Draw the meetings and write the data files of the meeting-based coding tool.
+"""Draw the meetings and their members and write the data files of the coding tool.
 
 Run from this folder, on a machine that has the project's Dropbox folder:
 
@@ -7,17 +7,22 @@ Run from this folder, on a machine that has the project's Dropbox folder:
 Reads (never writes) the requests and scores of the full-discussion measure
 (``stance_full_discussion``, run ``full_v61``) and the C5 scores. Writes
 
-    data/            public: the meetings as Claude read them, the instruction,
-                     Claude's answers for the practice meeting in clear and for
-                     all other meetings encrypted (core/reveal.py)
+    data/            public: the meetings as Claude read them, the members to
+                     score, the instruction, Claude's answers for the practice
+                     meeting in clear and for all other meetings encrypted
+                     (core/reveal.py)
     private/meetings/  never committed: the key, the answer key used by the
                      comparison script, the sampling frame
 
 The draw. The frame is every meeting of the paper's window (from October 1982)
 that was not used to write, tune, audit or test either version of the prompt.
 Meetings are drawn with equal chance within three periods, with a fixed seed:
-two per period form the main sample, one more per period is held in reserve.
-Nothing about anybody's scores enters the draw.
+two per period form the main sample, one more per period is held in reserve. At
+each drawn meeting six of the members who spoke in the policy discussion are drawn,
+again with equal chance and a fixed seed (``draw_members``); coders score these on
+every adopted decision that the measure scores (not those on ranges for a whole year for
+the growth of money and debt). Nothing about anybody's scores enters either draw. Only
+for the practice meeting the members are chosen, so that all four answers occur.
 """
 
 from __future__ import annotations
@@ -33,6 +38,7 @@ from pathlib import Path
 import pandas as pd
 
 from core import reveal
+from core.config import ROLE_CHAIR
 from core.packet import _parse_alternatives, _parse_decisions, _render_alternatives, _render_decisions
 
 HERE = Path(__file__).resolve().parent
@@ -50,12 +56,26 @@ PERIODS = [("October 1982 to January 1994", WINDOW_START, "19940203"),
            ("February 1994 to 2007", "19940204", "20071231"),
            ("2008 to 2020", "20080101", "20201231")]
 MAIN_PER_PERIOD, RESERVE_PER_PERIOD = 2, 1
+MEMBERS_PER_MEETING = 6
 # An earlier coder saw Claude's scores (on older measures) for this meeting.
 EXCLUDED = {"19940816": "seen with Claude's scores by an earlier coder"}
 PRACTICE = "20001219"          # from the prompt-development set, so never in the frame
-N_PRACTICE_MEMBERS = 8
 KEY = ["ymd", "stablespeaker", "decision_id"]
 LABEL = {-1: "easier", 0: "same", 1: "tighter"}
+# What the speakers of these meetings are called in the room, where first names are used. The packet has last names
+# only; the reading pane adds these.
+CALLED = dict(pair.split(":") for pair in """
+    ANGELL:Wayne BERNANKE:Ben BERNARD:Norm BIES:Susan BLACK:Bob BOEHNE:Ed BOYKIN:Bob BRAINARD:Lael BROADDUS:Al
+    BULLARD:Jim CORRIGAN:Jerry CROSS:Sam DANKER:Debbie DUDLEY:Bill DUKE:Betsy ENGLISH:Bill EVANS:Charlie
+    FERGUSON:Roger FISCHER:Stan FISHER:Richard FORRESTAL:Bob GEORGE:Esther GRAMLICH:Ned GREENE:Gretchen GREENSPAN:Alan
+    GUFFEY:Roger GUYNN:Jack HELLER:Bob HOENIG:Tom HOLCOMB:Helen HOSKINS:Lee JOHNSON:Manley JORDAN:Jerry KAMIN:Steve
+    KEEHN:Si KELLEY:Mike KOCHERLAKOTA:Narayana KOHN:Don LACKER:Jeff LAUBACH:Thomas LAWARE:John LOCKHART:Dennis
+    LOGAN:Lorie LUECKE:Matt MATTINGLY:Virgil MCDONOUGH:Bill MCTEER:Bob MELZER:Tom MESTER:Loretta MEYER:Larry
+    MINEHAN:Cathy MORRIS:Frank MOSKOW:Mike MULLINS:David OLSON:Mark PARRY:Bob PHILLIPS:Susan PIANALTO:Sandy
+    PLOSSER:Charlie POOLE:Bill POTTER:Simon POWELL:Jay PRELL:Mike PRICHARD:Blake RASKIN:Sarah REIFSCHNEIDER:Dave
+    RIVLIN:Alice ROSENGREN:Eric SANTOMERO:Tony SEGER:Martha STEIN:Jeremy STERN:Gary STERNLIGHT:Peter SYRON:Dick
+    TARULLO:Dan TRUMAN:Ted VOLCKER:Paul WASCHER:Bill WILCOX:David WILLIAMS:John YELLEN:Janet
+""".split())
 MONTHS = "January February March April May June July August September October November December".split()
 
 _HEAD = "Meeting packet:\n\n<policy_decisions>\n"
@@ -88,6 +108,14 @@ def draw(meetings: list[str]) -> tuple[list[str], list[str], list[dict]]:
     rng.shuffle(main)
     rng.shuffle(reserve)
     return main, reserve, frame
+
+
+def draw_members(ymd: str, speakers: list[str]) -> list[str]:
+    """The members to score at a meeting, drawn from all who spoke. The draw depends on the seed, the date and the
+    names only, so it can be repeated from the published files."""
+    pool = sorted(speakers)
+    random.Random(f"{SEED} {ymd}").shuffle(pool)
+    return pool[:MEMBERS_PER_MEETING]
 
 
 def section(text: str, tag: str) -> str:
@@ -165,7 +193,7 @@ def practice_members(meeting: dict, table: pd.DataFrame) -> list[str]:
     picked: list[str] = []
     for wanted in ("tighter", "easier", "na", "same") * 4:
         choice = next((s for s in order if s in clean and wanted in clean[s] and s not in picked), None)
-        if choice and len(picked) < N_PRACTICE_MEMBERS:
+        if choice and len(picked) < MEMBERS_PER_MEETING:
             picked.append(choice)
     return [s for s in order if s in picked]
 
@@ -197,9 +225,13 @@ def main() -> None:
         era = "pre1994" if ymd < "19940204" else "post1994"
         if instructions.setdefault(era, meeting["instruction"]) != meeting.pop("instruction"):
             raise ValueError(f"{ymd}: unexpected instruction text")
-        coded = practice_members(meeting, table) if group == "practice" else [m["speaker"] for m in meeting["members"]]
+        present = [m["speaker"] for m in meeting["members"]]
+        coded = practice_members(meeting, table) if group == "practice" else draw_members(ymd, present)
         meeting["members"] = [m for m in meeting["members"] if m["speaker"] in coded]
-        meeting.update(meeting_id=meeting_id, set=group, era=era)
+        chair, = (p["speaker"] for p in meeting["participants"] if p["role"] == ROLE_CHAIR)
+        to_read = sum(len(t["text"].split()) for t in meeting["turns"] if t["speaker"] in {*coded, chair})
+        called = {p["speaker"]: CALLED[p["speaker"]] for p in meeting["participants"] if p["speaker"] in CALLED}
+        meeting.update(meeting_id=meeting_id, set=group, era=era, called=called)
         rows = table[table.ymd.eq(ymd) & table.stablespeaker.isin(coded)]
         ids = [d["id"] for d in meeting["decisions"]]
         if len(rows) != len(coded) * len(ids) or set(rows.decision_id) != set(ids):
@@ -212,8 +244,8 @@ def main() -> None:
             write_json(DATA / "reveal" / "P.json", shown)
         else:
             (DATA / "reveal" / f"{meeting_id}.bin").write_bytes(reveal.seal(shown, key))
-        index.append(dict(meeting_id=meeting_id, ymd=ymd, date=meeting["date"], set=group, era=era, members=len(coded),
-                          decisions=len(ids), scores=len(rows), words=meeting["words"]))
+        index.append(dict(meeting_id=meeting_id, ymd=ymd, date=meeting["date"], set=group, era=era, present=len(present),
+                          members=len(coded), decisions=len(ids), scores=len(rows), words=meeting["words"], to_read=to_read))
         answers.append(rows.assign(meeting_id=meeting_id, set=group))
     version = digest.hexdigest()[:12]
     write_json(DATA / "index.json", index)
@@ -237,10 +269,12 @@ def main() -> None:
     in_frame = sum(f["in_frame"] for f in frame)
     print(f"data version {version}; frame {in_frame} of {len(frame)} meetings")
     for row in index:
-        print(f"  {row['meeting_id']:>2s} {row['set']:8s} {row['date']:>18s}: {row['members']} members x {row['decisions']} decisions = {row['scores']} scores, {row['words']:,} words")
+        print(f"  {row['meeting_id']:>2s} {row['set']:8s} {row['date']:>18s}: {row['members']} of {row['present']} members x {row['decisions']} decisions = "
+              f"{row['scores']} scores, {row['to_read']:,} of {row['words']:,} words to read")
     for group in ("main", "reserve"):
         part = [r for r in index if r["set"] == group]
-        print(f"  {group}: {len(part)} meetings, {sum(r['scores'] for r in part)} scores, {sum(r['words'] for r in part):,} words")
+        print(f"  {group}: {len(part)} meetings, {sum(r['scores'] for r in part)} scores, {sum(r['to_read'] for r in part):,} of "
+              f"{sum(r['words'] for r in part):,} words to read")
 
 
 if __name__ == "__main__":

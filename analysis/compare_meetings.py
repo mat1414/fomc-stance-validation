@@ -39,10 +39,10 @@ are averages of the coders' own values. Human ceiling: the same statistics betwe
 meetings both finished.
 
 Intervals come from a bootstrap that resamples the meetings and then, within each drawn meeting, its
-members, because the scores of one meeting, and of one member, are not independent. In simulations of
-this design (six meetings drawn as in build_meetings.py, C5 in the place of a coder) the nominal 95%
-intervals of the four main statistics held the value for the whole pool of meetings in 89% to 95% of the
-samples; with three meetings, in 83% to 90%.
+members, because the scores of one meeting, and of one member, are not independent. COVERAGE says how
+often the nominal 95% intervals held the value for the whole pool of meetings in simulations of this
+design (meetings and six members each drawn as in build_meetings.py, C5 in the place of a coder, 2,000
+samples at a time). Those of the correlations are too narrow.
 
 Needs pandas and numpy only.
 """
@@ -91,6 +91,10 @@ DRAWS = 2000
 SEED = 20261215
 MIN_PAIRS = 3        # no correlation from fewer pairs, as in the paper's validation
 MIN_MEETINGS = 3     # fewer meetings do not show how much results differ between meetings
+# In how many percent of the simulated samples that gave an interval it held the true value. Meetings -> the two
+# percentages among the main statistics, the correlations, the other percentages of the report. With three meetings
+# three samples in ten gave no interval for a correlation.
+COVERAGE = {9: ("96", "89 to 94", "91 to 96"), 6: ("94", "84 to 89", "89 to 93"), 3: ("89", "72 to 76", "76 to 87")}
 TOLERANCE = 1e-12    # a variance below this is zero: the correlation is not defined
 
 FINISHED = "finished"
@@ -884,13 +888,22 @@ def average_lines(sample: Sample, draws: int) -> list[str]:
     return lines
 
 
+def coverage(meetings: int) -> tuple[str, str, str, str]:
+    """The simulation nearest to this number of meetings: its meetings in words, and its entries of COVERAGE."""
+    simulated = min(COVERAGE, key=lambda number: abs(number - meetings))
+    return amount(simulated, "meeting", in_words=True), *COVERAGE[simulated]
+
+
 def precision_lines(meetings: int) -> list[str]:
     """What the number of meetings means for the intervals."""
     these = amount(meetings, "meeting", in_words=True).capitalize()
     if meetings < MIN_MEETINGS:
         return [f"  {these}: too few to show how much results differ between meetings, so there are no intervals."]
-    return [f"  {these} give wide intervals: read the brackets (95%), not the third decimal. More meetings narrow",
-            "  them; a second coder on the same meetings hardly does."]
+    simulated, _, correlations, _ = coverage(meetings)
+    return [f"  {these} give wide intervals: read the brackets, not the third decimal. Nominally they are 95%",
+            f"  intervals; in simulations with {simulated} those of the correlations held the true value in only",
+            f"  {correlations}% of the samples. More meetings narrow them. A second coder gives a human benchmark, but",
+            "  does not replace more meetings."]
 
 
 def uncertainty_lines(panel: Panel, meetings: int, draws: int) -> list[str]:
@@ -900,15 +913,13 @@ def uncertainty_lines(panel: Panel, meetings: int, draws: int) -> list[str]:
         return lines
     v61, c5 = (panel.results[heading] for heading in VERSIONS.values())
     columns = panel.results | {"v6.1 minus C5": {name: v61[name].minus(c5[name]) for name in MAIN_ROWS}}
-    if meetings >= 6:
-        coverage = ["  In simulations with six meetings the intervals held the true value 89% to 95% of the time: if",
-                    "  anything they are a little too narrow."]
-    else:
-        coverage = ["  With fewer than six meetings the intervals are too narrow: in simulations with three they held",
-                    "  the true value only 83% to 90% of the time."]
+    simulated, percentages, correlations, others = coverage(meetings)
     lines += ["  The scores of one meeting, and of one member, are not independent. The bootstrap therefore resamples",
               f"  the meetings and, within each drawn meeting, its members ({draws:,} draws, fixed seed).",
-              *coverage, "",
+              f"  In simulations with {simulated} of six members each, the intervals of the two percentages below held",
+              f"  the true value in {percentages}% of the samples, those of the other percentages in part 2 in "
+              f"{others}%, and",
+              f"  those of the correlations in only {correlations}%: these are too narrow.", "",
               f"  {panel.title:36s}{'value':>8s}   {'95% interval':16s}when one meeting is left out"]
     reasons = {"none (a)": "Not defined in a tenth of the draws or more: the result hangs on too few scores.",
                "none (b)": "The coders have fewer than three meetings in common."}
@@ -997,14 +1008,20 @@ def latex_note(panel: Panel, sample: Sample, shown: bool) -> str:
     """What a reader of the table must know; it names no coder. ``shown``: whether the coders saw Claude's
     scores of finished meetings."""
     coders, meetings = len(sample.coders), len(sample.meetings())
+    members = set(sample.scores.groupby("meeting_id")["stablespeaker"].nunique())   # the same number at every meeting
+    drawn = (amount(min(members), "randomly drawn member", in_words=True) if len(members) == 1
+             else "randomly drawn members")
     each = [int((answers != UNANSWERED).sum()) for answers in sample.coders.values()]
     who = "The coder" if coders == 1 else "Each coder"
     sentences = [
         f"The table compares Claude's scores with those of {amount(coders, 'human coder', in_words=True)} on "
-        f"{len(sample.scores)} member--decision pairs from {amount(meetings, 'FOMC meeting', in_words=True)}.",
+        f"{len(sample.scores)} member--decision pairs from {amount(meetings, 'FOMC meeting', in_words=True)}, with "
+        f"{drawn} at each.",
         f"{who} scored a meeting before seeing Claude's scores for it, having seen its scores and reasons for "
         + ("a practice meeting and for the meetings before." if shown else "a practice meeting only."),
-        "In v6.1 Claude reads the whole policy discussion, in C5 only the member's own statements.",
+        "In v6.1 Claude reads the whole policy discussion, in C5 only the member's own statements. "
+        f"{who} was asked to read the statements of the drawn members and the Chair, with the rest of the "
+        "discussion at hand.",
         "Correlations use numeric scores (easier=$-1$, same=0, tighter=1) where both sides find a stance; the "
         "member-meeting mean averages a member's scored decisions at a meeting.",
         "The four categories are easier, same, tighter, and no stance; ``Stance detected'' is the percentage of "
@@ -1023,12 +1040,18 @@ def latex_note(panel: Panel, sample: Sample, shown: bool) -> str:
                             if shared < len(sample.scores) else "") + ".")
     else:
         sentences.append("No pair was scored by two coders, so no human ceiling is available.")
-    intervals = {name: [in_math(brackets(name, panel.results[heading][name].interval()))
-                        for heading in VERSIONS.values()] for name in ("r_scores", "r_means")}
-    if all(all(pair) for pair in intervals.values()):
-        sentences.append("The 95 percent intervals for v6.1 and C5, from a bootstrap over meetings and members, are "
-                         f"{' and '.join(intervals['r_scores'])} for all decisions, and "
-                         f"{' and '.join(intervals['r_means'])} for the member-meeting mean.")
+    intervals = {name: " and ".join(in_math(brackets(name, panel.results[heading][name].interval())) or "none"
+                                    for heading in VERSIONS.values())
+                 for name in ("r_scores", "r_means", "same_answer")}
+    if not any("none" in pair for pair in intervals.values()):
+        simulated, percentages, correlations, _ = coverage(meetings)
+        sentences += [
+            "The nominal 95 percent intervals for v6.1 and C5, from a bootstrap over meetings and members, are "
+            f"{intervals['r_scores']} for all decisions, {intervals['r_means']} for the member-meeting mean, and "
+            f"{intervals['same_answer']} percent for the same answer.",
+            f"In simulations with {simulated}, and an earlier version of the measure (C5) in the place of the coder, "
+            f"such intervals held the true percentage in {percentages} percent of the samples, but the true correlation "
+            f"in only {correlations} percent."]
     return " ".join(sentences)
 
 

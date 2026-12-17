@@ -2352,27 +2352,9 @@
    "statements": 65
   },
   {
-   "speaker": "MORRIS",
-   "role": "President, Federal Reserve Bank of Boston",
-   "first": 6,
-   "statements": 8
-  },
-  {
-   "speaker": "JOHNSON",
-   "role": "Vice Chair of the Board of Governors",
-   "first": 8,
-   "statements": 31
-  },
-  {
    "speaker": "BLACK",
    "role": "President, Federal Reserve Bank of Richmond",
    "first": 10,
-   "statements": 15
-  },
-  {
-   "speaker": "HELLER",
-   "role": "Governor",
-   "first": 11,
    "statements": 15
   },
   {
@@ -2382,50 +2364,42 @@
    "statements": 8
   },
   {
-   "speaker": "MELZER",
-   "role": "President, Federal Reserve Bank of St. Louis",
-   "first": 37,
-   "statements": 17
-  },
-  {
    "speaker": "SEGER",
    "role": "Governor",
    "first": 53,
    "statements": 3
   },
   {
-   "speaker": "STERN",
-   "role": "President, Federal Reserve Bank of Minneapolis",
-   "first": 68,
-   "statements": 7
-  },
-  {
-   "speaker": "CORRIGAN",
-   "role": "President, Federal Reserve Bank of New York; Vice Chair of the Committee",
-   "first": 92,
-   "statements": 27
-  },
-  {
-   "speaker": "GUFFEY",
-   "role": "President, Federal Reserve Bank of Kansas City",
-   "first": 116,
-   "statements": 4
-  },
-  {
    "speaker": "KEEHN",
    "role": "President, Federal Reserve Bank of Chicago",
    "first": 126,
    "statements": 4
-  },
-  {
-   "speaker": "PARRY",
-   "role": "President, Federal Reserve Bank of San Francisco",
-   "first": 212,
-   "statements": 5
   }
  ],
  "words": 9889,
  "meeting_id": "5",
  "set": "main",
- "era": "pre1994"
+ "era": "pre1994",
+ "called": {
+  "VOLCKER": "Paul",
+  "KOHN": "Don",
+  "ANGELL": "Wayne",
+  "MORRIS": "Frank",
+  "JOHNSON": "Manley",
+  "BLACK": "Bob",
+  "HELLER": "Bob",
+  "BOEHNE": "Ed",
+  "MELZER": "Tom",
+  "SEGER": "Martha",
+  "STERN": "Gary",
+  "STERNLIGHT": "Peter",
+  "CORRIGAN": "Jerry",
+  "PRELL": "Mike",
+  "GUFFEY": "Roger",
+  "KEEHN": "Si",
+  "BERNARD": "Norm",
+  "CROSS": "Sam",
+  "TRUMAN": "Ted",
+  "PARRY": "Bob"
+ }
 }

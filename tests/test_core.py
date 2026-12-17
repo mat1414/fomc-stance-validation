@@ -29,9 +29,12 @@ REPO = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO))
 logging.getLogger("streamlit").setLevel(logging.ERROR)
 
+from build_meetings import CALLED, MEMBERS_PER_MEETING, draw_members  # noqa: E402
 from core import data, packet, reveal, storage, ui  # noqa: E402
 from core.config import (  # noqa: E402
+    APP_VERSION,
     CSV_COLUMNS,
+    ROLE_CHAIR,
     SCORE_HELP,
     SCORE_OPTIONS,
     SCORE_SHORT,
@@ -52,6 +55,7 @@ MAIN_AND_RESERVE = BUNDLE.ids(SET_MAIN) + BUNDLE.ids(SET_RESERVE)
 # Folders that are not part of the published repository.
 NOT_PUBLISHED = {".git", ".claude", "private", "coded", "__pycache__", ".venv", "venv", ".pytest_cache"}
 TEXT_FILES = {".py", ".md", ".txt", ".toml", ".json", ".html", ".js"}
+NOT_MEMBERS = {"staff or other attendee", "unidentified speaker or speakers"}   # roles in the packet
 
 
 def _json(path: Path):
@@ -92,7 +96,7 @@ def test_meeting_files_match_the_index():
         meeting, info = data.load_meeting(meeting_id), BUNDLE.catalog[meeting_id]
         for field in ("meeting_id", "ymd", "date", "set", "era", "words"):
             assert entry[field] == meeting[field], (meeting_id, field)
-        assert entry["members"] == len(info.speakers) == len(set(info.speakers))
+        assert entry["members"] == len(info.speakers) == len(set(info.speakers)) == MEMBERS_PER_MEETING
         assert entry["decisions"] == len(info.decisions) == len(dict(info.decisions))
         assert entry["scores"] == len(info.cells) == len(set(info.cells))
         assert entry["words"] == sum(len(turn["text"].split()) for turn in meeting["turns"])
@@ -105,9 +109,71 @@ def test_meeting_files_match_the_index():
             assert member["role"] == roles[member["speaker"]]
             firsts.append(member["first"])
         assert firsts == sorted(firsts), "members are listed in the order of their first statement"
+        read = {*info.speakers, *(name for name, role in roles.items() if role == ROLE_CHAIR)}
+        assert entry["to_read"] == sum(len(turn["text"].split()) for turn in meeting["turns"]
+                                       if turn["speaker"] in read)
         assert "|" not in "".join(info.speakers) + "".join(dict(info.decisions)), "| separates the parts of a key"
         # The reading pane counts characters as JavaScript does: the same as here unless a character needs two units.
         assert all(ord(character) < 0x10000 for turn in meeting["turns"] for character in turn["text"])
+
+
+def test_the_members_are_those_of_the_draw():
+    """Nobody has picked them: the published files are enough to repeat the draw. (In the practice meeting they are
+    picked, as the README says.)"""
+    for meeting_id, entry in BUNDLE.index.items():
+        present = [person["speaker"] for person in data.load_meeting(meeting_id)["participants"]
+                   if person["role"] not in NOT_MEMBERS]
+        assert entry["present"] == len(present) and set(BUNDLE.catalog[meeting_id].speakers) <= set(present)
+        if entry["set"] != SET_PRACTICE:
+            assert set(draw_members(entry["ymd"], present)) == set(BUNDLE.catalog[meeting_id].speakers), meeting_id
+
+
+def test_first_names_fit_the_discussions():
+    """Where a speaker is mentioned with both names ("Jerry Corrigan"), the first one is that of the table."""
+    titles = {"President", "Presidents", "Governor", "Chairman", "Chair"}
+    formal, found = {"Donald": "Don"}, 0
+    for meeting_id in BUNDLE.index:
+        meeting = data.load_meeting(meeting_id)
+        discussion = " ".join(turn["text"] for turn in meeting["turns"])
+        for speaker, called in meeting["called"].items():
+            last = re.sub("^Mc.", lambda start: "Mc" + start.group()[2:].upper(), speaker.capitalize())
+            for first in set(re.findall(rf"\b([A-Z][a-z]+) (?:[A-Z]\. )?{last}\b", discussion)) - titles:
+                assert called == formal.get(first, first), (meeting_id, speaker, first)
+                found += 1
+    assert found > 25
+
+
+def test_the_draw_of_members():
+    names = [f"MEMBER {number}" for number in range(15)]
+    drawn = draw_members("20000101", names)
+    assert len(set(drawn)) == MEMBERS_PER_MEETING and set(drawn) <= set(names)
+    assert draw_members("20000101", names[::-1]) == drawn, "the order of the names does not matter"
+    assert names == [f"MEMBER {number}" for number in range(15)], "the list it is given stays as it is"
+    times = dict.fromkeys(names, 0)
+    for day in range(5000):
+        for name in draw_members(str(day), names):
+            times[name] += 1
+    assert all(abs(count / 5000 - MEMBERS_PER_MEETING / 15) < 0.03 for count in times.values()), "equal chances"
+    assert sorted(draw_members("20000101", names[:4])) == names[:4], "everybody, where fewer spoke"
+
+
+def test_the_texts_describe_this_sample():
+    """The README's table and the numbers in the manual are those of the data."""
+    readme, manual = ((REPO / name).read_text(encoding="utf-8") for name in ("README.md", "CODER_MANUAL.md"))
+    for meeting_id, entry in BUNDLE.index.items():
+        date = entry["date"] + (" (reserve)" if entry["set"] == SET_RESERVE else "")
+        assert (f"| {meeting_id} | {date} | {entry['members']} of {entry['present']} | {entry['decisions']} | "
+                f"{entry['scores']} | {entry['to_read']:,} of {entry['words']:,} |") in readme, meeting_id
+    main = [BUNDLE.index[meeting_id] for meeting_id in BUNDLE.ids(SET_MAIN)]
+    scores, to_read, words = (sum(entry[name] for entry in main) for name in ("scores", "to_read", "words"))
+    for text in (readme, manual):
+        text = re.sub(r"\s+", " ", text)
+        assert f"{scores} scores" in text and f"about {round(to_read, -3):,} words" in text
+        assert f"{round(words, -3):,}" in text
+    *others, longest = sorted(main, key=lambda entry: entry["to_read"])
+    assert (f"from {round(others[0]['to_read'], -2):,} to {round(others[-1]['to_read'], -2):,} words in "
+            f"five of the meetings, and {round(longest['to_read'], -2):,} in meeting {longest['meeting_id']}") \
+        in re.sub(r"\s+", " ", manual)
 
 
 def test_what_is_shown_rebuilds_the_packet():
@@ -127,10 +193,17 @@ def test_what_is_shown_rebuilds_the_packet():
         # ... and the reading pane receives every statement as it is
         turns, persons = data.load_reader_texts(meeting_id)
         assert turns == [[turn["n"], turn["speaker"], turn["text"]] for turn in meeting["turns"]]
-        scored = {name for name, person in persons.items() if person["scored"]}
+        scored, aside = ({name for name, person in persons.items() if person[mark]} for mark in ("scored", "aside"))
         assert scored == set(BUNDLE.catalog[meeting_id].speakers)
+        chair, = (name for name, person in persons.items() if person["role"] == ROLE_CHAIR)
+        assert aside == set(persons) - scored - {chair}, "everybody else is folded at first"
         assert {name: person["role"] for name, person in persons.items()} \
             == {person["speaker"]: person["role"] for person in meeting["participants"]}
+        # the first names are the only addition: for almost everybody, and for nobody who was not there
+        assert {name: person["called"] for name, person in persons.items() if person["called"]} == meeting["called"]
+        assert all(re.fullmatch("[A-Z][a-z]+", called) and CALLED[name] == called
+                   for name, called in meeting["called"].items())
+        assert len(persons) - len(meeting["called"]) <= 3, meeting_id
 
 
 def test_packet_grammar():
@@ -240,6 +313,9 @@ def test_sealing():
     sealed = reveal.seal(ANSWERS, key)
     assert reveal.unseal(sealed, key) == ANSWERS and reveal.unseal(sealed, f" {key}\n") == ANSWERS
     assert sealed == reveal.seal(ANSWERS, key), "a rebuild gives the same file"
+    assert len(sealed) == len(reveal.seal({}, key)) and len(sealed) > 8000, "the length says nothing"
+    noise = random.Random(1).randbytes(9000).hex()   # more than one block
+    assert reveal.unseal(reveal.seal({"a": noise}, key), key) == {"a": noise}
     for word in (b"SMITH", b"tighter", b"invented", b"label"):
         assert word not in sealed
     assert reveal.fits(sealed, key) and reveal.fits(sealed, f" {key}\n")
@@ -367,6 +443,8 @@ def test_the_answers_in_the_repository_are_sealed():
     assert {path.name for path in (DATA / "reveal").iterdir()} == expected
     assert {path.name for path in DATA.iterdir()} \
         == {"index.json", "instructions.json", "meta.json", "meetings", "reveal"}
+    sizes = {(DATA / "reveal" / f"{meeting_id}.bin").stat().st_size for meeting_id in MAIN_AND_RESERVE}
+    assert len(sizes) == 1, "the size of a file would be a hint about what is in it"
     for meeting_id in MAIN_AND_RESERVE:
         sealed = (DATA / "reveal" / f"{meeting_id}.bin").read_bytes()
         assert sealed[:4] == b"FSR1"
@@ -376,12 +454,12 @@ def test_the_answers_in_the_repository_are_sealed():
     for meeting_id in BUNDLE.index:   # nothing about answers beside the packet and facts about its text
         meeting = data.load_meeting(meeting_id)
         assert set(meeting) == {"ymd", "date", "meeting_id", "set", "era", "words", "packet", "decisions",
-                                "alternatives", "participants", "turns", "members"}
+                                "alternatives", "participants", "turns", "members", "called"}
         assert all(set(member) == {"speaker", "role", "first", "statements"} for member in meeting["members"])
         assert all(set(decision) == {"id", "adopted_direction", "type", "communication_subtype", "description",
                                      "adopted_policy_evidence"} for decision in meeting["decisions"])
-        assert set(BUNDLE.index[meeting_id]) == {"meeting_id", "ymd", "date", "set", "era", "members", "decisions",
-                                                 "scores", "words"}
+        assert set(BUNDLE.index[meeting_id]) == {"meeting_id", "ymd", "date", "set", "era", "present", "members",
+                                                 "decisions", "scores", "words", "to_read"}
     ignored = (REPO / ".gitignore").read_text(encoding="utf-8").splitlines()
     assert {"private/", "coded/", ".streamlit/secrets.toml", "*reveal_key*", "*answer_key*"} <= set(ignored)
 
@@ -957,7 +1035,7 @@ def test_save_file_round_trip():
         assert _read(copy).work == work
     content = json.loads(storage.dump_save(_full_example(), "Ann Lee", "v1", CATALOG))
     assert set(content) == {"metadata", "cells", "members", "meetings"}
-    assert content["metadata"] == {"tool": TOOL, "save_format": 2, "app_version": "2.0", "data_version": "v1",
+    assert content["metadata"] == {"tool": TOOL, "save_format": 2, "app_version": APP_VERSION, "data_version": "v1",
                                    "coder_id": "Ann Lee", "last_saved": _at(410), "scores": 5}
     assert content["cells"][S3] == {"blind_label": "same", "blind_unsure": True, "blind_at": _at(2), "verdict": "other",
                                     "final_label": "easier", "final_at": _at(201), "comment": ""}
@@ -1076,7 +1154,7 @@ def test_csv():
     assert [(row["meeting_id"], row["stablespeaker"], row["decision_id"]) for row in rows] \
         == [tuple(key.split("|")) for key in INFO.cells + SECOND.cells], "in the order of the sample"
     assert rows[0] == {
-        "tool": TOOL, "data_version": "v1", "app_version": "2.0", "coder_id": "Ann Lee", "meeting_id": "1",
+        "tool": TOOL, "data_version": "v1", "app_version": APP_VERSION, "coder_id": "Ann Lee", "meeting_id": "1",
         "set": "main", "ymd": "20000101", "stablespeaker": "SMITH", "decision_id": "d001",
         "decision_type": "rate decision", "blind_label": "easier", "blind_score": "-1", "blind_unsure": "False",
         "blind_at": _at(1), "step1_locked_at": _at(100), "claude_shown": "True", "verdict": "mine",

@@ -5,10 +5,12 @@
   "date": "19 December 2000",
   "set": "practice",
   "era": "post1994",
-  "members": 8,
+  "present": 17,
+  "members": 6,
   "decisions": 3,
-  "scores": 24,
-  "words": 7576
+  "scores": 18,
+  "words": 7576,
+  "to_read": 3571
  },
  {
   "meeting_id": "1",
@@ -16,10 +18,12 @@
   "date": "17 June 2015",
   "set": "main",
   "era": "post1994",
-  "members": 15,
+  "present": 15,
+  "members": 6,
   "decisions": 5,
-  "scores": 75,
-  "words": 22013
+  "scores": 30,
+  "words": 22013,
+  "to_read": 7504
  },
  {
   "meeting_id": "2",
@@ -27,10 +31,12 @@
   "date": "16 May 2000",
   "set": "main",
   "era": "post1994",
-  "members": 16,
+  "present": 16,
+  "members": 6,
   "decisions": 3,
-  "scores": 48,
-  "words": 7425
+  "scores": 18,
+  "words": 7425,
+  "to_read": 3096
  },
  {
   "meeting_id": "3",
@@ -38,10 +44,12 @@
   "date": "18 December 1990",
   "set": "main",
   "era": "pre1994",
-  "members": 18,
+  "present": 18,
+  "members": 6,
   "decisions": 4,
-  "scores": 72,
-  "words": 11218
+  "scores": 24,
+  "words": 11218,
+  "to_read": 4749
  },
  {
   "meeting_id": "4",
@@ -49,10 +57,12 @@
   "date": "4 February 1998",
   "set": "main",
   "era": "post1994",
-  "members": 18,
+  "present": 18,
+  "members": 6,
   "decisions": 3,
-  "scores": 54,
-  "words": 7831
+  "scores": 18,
+  "words": 7831,
+  "to_read": 2635
  },
  {
   "meeting_id": "5",
@@ -60,10 +70,12 @@
   "date": "11 February 1987",
   "set": "main",
   "era": "pre1994",
-  "members": 14,
+  "present": 14,
+  "members": 6,
   "decisions": 6,
-  "scores": 84,
-  "words": 9889
+  "scores": 36,
+  "words": 9889,
+  "to_read": 6257
  },
  {
   "meeting_id": "6",
@@ -71,10 +83,12 @@
   "date": "13 March 2012",
   "set": "main",
   "era": "post1994",
-  "members": 17,
+  "present": 17,
+  "members": 6,
   "decisions": 6,
-  "scores": 102,
-  "words": 32674
+  "scores": 36,
+  "words": 32674,
+  "to_read": 13655
  },
  {
   "meeting_id": "7",
@@ -82,10 +96,12 @@
   "date": "10 February 1988",
   "set": "reserve",
   "era": "pre1994",
-  "members": 18,
+  "present": 18,
+  "members": 6,
   "decisions": 6,
-  "scores": 108,
-  "words": 10905
+  "scores": 36,
+  "words": 10905,
+  "to_read": 2668
  },
  {
   "meeting_id": "8",
@@ -93,10 +109,12 @@
   "date": "1 August 2012",
   "set": "reserve",
   "era": "post1994",
-  "members": 19,
+  "present": 19,
+  "members": 6,
   "decisions": 6,
-  "scores": 114,
-  "words": 39021
+  "scores": 36,
+  "words": 39021,
+  "to_read": 11669
  },
  {
   "meeting_id": "9",
@@ -104,9 +122,11 @@
   "date": "30 January 2002",
   "set": "reserve",
   "era": "post1994",
-  "members": 17,
+  "present": 17,
+  "members": 6,
   "decisions": 2,
-  "scores": 34,
-  "words": 12661
+  "scores": 12,
+  "words": 12661,
+  "to_read": 3531
  }
 ]

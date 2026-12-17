@@ -11,7 +11,7 @@
   Python passes (see __init__.py):
     meeting   name of the text; the coder's place in it is remembered under this name
     turns     every statement: [number, speaker, text]
-    people    speaker -> {role, scored}
+    people    speaker -> {role, called, scored, aside}; called is a first name or ""
     member    the member being scored
     marks     speaker -> "partly" or "done"
     show      null or {id, parts: [[statement number, start, end], ...]}: bring this
@@ -20,11 +20,19 @@
   It sends back only {member, nonce} when the coder clicks the name of a member
   who is to be scored.
 
+  What somebody said who is "aside" (neither to be scored nor the Chair) is folded
+  to one line. A click opens it, another one folds it again; "Unfold all" opens
+  everything. The search looks into folded statements too. It opens the one it has
+  come to, and folds it again when it goes on. The last or first name of somebody who
+  speaks leads through this person's statements, not to where others mention them:
+  upwards, to what they said last before the statement that is being read.
+
   The text moves only when the coder scrolls, presses one of the buttons, or asks
-  for a passage ("show"). Its place is the statement at the top of the view and
-  how far it is read. It is kept when the pane changes its size, and in
-  window.localStorage for the case that the component is drawn anew, be it days
-  later: the longest discussions cannot be read in one sitting.
+  for a passage ("show"). Where the coder is, is the statement being read and how it
+  stands in the view. That stays so when the pane changes its size or something else
+  is opened or folded, and it is what "Back" returns to. It is also kept in
+  window.localStorage, with what was unfolded, for the case that the component is
+  drawn anew, be it days later: the longest discussions cannot be read in one sitting.
 -->
 <style>
   * { box-sizing: border-box; }
@@ -45,12 +53,14 @@
   }
   #bar button:hover:enabled { border-color: #1f6feb; color: #1f6feb; }
   #bar button:disabled { color: #b6bcc5; cursor: default; }
+  #bar :disabled { pointer-events: none; }   /* else the click is lost, and with it the keyboard for the text */
   #bar label { display: inline-flex; align-items: center; gap: 5px; cursor: pointer; }
   #bar input[type="checkbox"] { margin: 0; width: 15px; height: 15px; accent-color: #1f6feb; }
   #query { font: inherit; width: 148px; height: 26px; padding: 0 7px; border: 1px solid #d1d5db; border-radius: 6px; }
   #place, #count { color: #4b5563; white-space: nowrap; }
   #place { min-width: 52px; text-align: center; }
-  #count { min-width: 58px; }
+  #count { min-width: 74px; }         /* ... and for what the search says */
+  #only-label { min-width: 130px; }   /* room for the longest name: else the bar breaks, and the text slides, with some names */
 
   /* overflow-anchor: after a change of width the browser would shift the text by itself, and the script would
      take that for scrolling by the coder. The script keeps the place (goToPlace). */
@@ -65,12 +75,34 @@
   .name { font: inherit; font-weight: 700; font-size: 14px; color: #1f2328; white-space: nowrap; }
   button.name { background: none; border: none; padding: 0; cursor: pointer; text-decoration: underline; text-decoration-color: #b6bcc5; text-underline-offset: 3px; }
   button.name:hover { color: #1f6feb; text-decoration-color: currentColor; }
+  .name.hit { background: #fde68a; border-radius: 2px; }
+  .name.now { background: #f59e0b; }
+  .called { white-space: nowrap; }
+  .called:empty { display: none; }
   .mark { color: #4b5563; }
   .role { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .number { color: #9ca3af; }
   .body { overflow-wrap: anywhere; }
   .body p { margin: 0 0 8px 0; }
   .body p:last-child { margin-bottom: 0; }
+  .size { display: none; white-space: nowrap; }
+
+  /* a folded statement: the triangle, the names, the beginning of the text, the number of words */
+  .turn.folded { display: flex; align-items: baseline; gap: 7px; padding-bottom: 0; font-size: 13.5px; line-height: 1.5; color: #6b7280; }
+  .turn.foldable.folded { cursor: pointer; }
+  .turn.foldable.folded:hover { background: #f3f4f6; }
+  .folded .head { display: contents; }
+  .folded .name { font-size: inherit; color: inherit; }
+  .folded .mark, .folded .role, .folded .number { display: none; }
+  .folded .body { flex: 1; min-width: 0; }
+  .folded .body p { margin: 0; }
+  .foldable.folded .body p { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .foldable.folded .body p:not(:first-child) { display: none; }
+  .foldable.folded .size { display: inline; order: 1; }
+  .foldable button.name { text-decoration: none; }
+  .foldable button.name::before { content: "▾ "; }
+  .foldable.folded button.name::before { content: "▸ "; }
+  [hidden] { display: none !important; }
   .end { color: #6b7280; font-size: 13px; text-align: center; padding-top: 14px; height: calc(100vh - 70px); }
   mark { background: #fde68a; color: inherit; border-radius: 2px; }
   mark.quote { background: #e8e2fb; box-shadow: 0 0 0 1px #b7a6ea; }
@@ -88,11 +120,12 @@
     <button id="next" type="button" title="Next statement of this member (key N)" aria-label="Next statement of this member">▶</button>
   </span>
   <label title="Hide what everybody else said"><input id="only" type="checkbox"><span id="only-label"></span></label>
+  <label title="Show what everybody said in full"><input id="all" type="checkbox"><span>Unfold all</span></label>
   <button id="back" type="button" title="Back to where you were before the last jump (key B)">↩ Back</button>
   <span class="group">
-    <input id="query" type="search" placeholder="Find in the text" title="Type, then press Enter to go from match to match (key /)" aria-label="Find in the text">
-    <button id="hit-previous" type="button" title="Previous match (Shift + Enter)" aria-label="Previous match">▲</button>
-    <button id="hit-next" type="button" title="Next match (Enter)" aria-label="Next match">▼</button>
+    <input id="query" type="search" placeholder="Find text or a name" title="Type words, or somebody's last or first name (key /). ▲ leads to what was said before, ▼ to what comes after" aria-label="Find in the text">
+    <button id="hit-previous" type="button" title="The match before (Shift + Enter)" aria-label="Previous match">▲</button>
+    <button id="hit-next" type="button" title="The next match (Enter)" aria-label="Next match">▼</button>
     <span id="count" aria-live="polite"></span>
   </span>
 </div>
@@ -114,12 +147,15 @@ const Logic = (function () {
     });
   }
 
-  // A function that finds a query in a folded text: [[start, end], ...]. null for fewer than two characters.
-  function finder(query) {
+  // A function that finds a query in a folded text: [[start, end], ...]; with ``whole`` only where it is a word of its
+  // own ("don" is not in "don't"). null for fewer than two characters.
+  function finder(query, whole) {
     const wanted = fold(query).trim();
     if (wanted.length < 2) { return null; }
     const pattern = new RegExp(wanted.replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/\s+/g, "\\s+"), "g");
-    return (folded) => Array.from(folded.matchAll(pattern), (match) => [match.index, match.index + match[0].length]);
+    const isWhole = (folded, start, end) => !/[a-z0-9]/.test(folded.charAt(start - 1)) && !/^(?:[a-z0-9]|'t)/.test(folded.slice(end, end + 2));
+    return (folded) => Array.from(folded.matchAll(pattern), (match) => [match.index, match.index + match[0].length])
+      .filter(([start, end]) => !whole || isWhole(folded, start, end));
   }
 
   const PARAGRAPH = 600, REMAINDER = 250;
@@ -177,10 +213,13 @@ const Logic = (function () {
   "use strict";
   const MEMORY = "fomc_stance_reader::";
   const GAP = 110;          // pixels left above a statement the coder was led to: the end of what it replies to
+  const BRIEF = 80;         // characters: a shorter statement is shown whole on its line, there is nothing to unfold
+  const REST = 5000;        // milliseconds: where the text stands still for longer, the coder is reading ...
+  const SCAN = 30000;       // ... but if it is further up than before, and not for longer than this, looking for something
   const MARK = { partly: ["◐", "partly done"], done: ["✓", "done"] };
 
   const element = (id) => document.getElementById(id);
-  const list = element("list"), only = element("only"), query = element("query");
+  const list = element("list"), only = element("only"), all = element("all"), query = element("query");
   const buttons = { previous: element("previous"), next: element("next"), back: element("back"),
                     hitPrevious: element("hit-previous"), hitNext: element("hit-next") };
 
@@ -189,12 +228,17 @@ const Logic = (function () {
   let own = {};             // speaker -> positions of their statements
   let shown = [];           // positions of the statements that are not hidden
   let member = null, marks = {};
-  let place = null;         // where the coder reads: {turn: position, part: share of it above the view}
-  let unfiltered = null;    // "only this member" is on: the place before, and the one it led to
-  let trail = [], landed = null;       // places to go back to; scroll position after the last jump
-  let led = null;                      // the statement to whose beginning that jump led, if it did
-  let hits = [], hit = -1;             // matches of the search, and the one the coder is at
-  let searched = "";                   // what was searched for
+  let place = null;         // where the coder is in the text (placeOf)
+  let movedAt = 0;          // when the text last moved
+  let passing = false;      // a button has moved it: the coder may be going on at once
+  let home = null;          // where the coder was reading before they scrolled away
+  let trail = [];           // the places that "Back" leads to (remember)
+  let unfiltered = null;    // "only this member" is on: the trail at that moment, and the place the switch led to
+  let hits = [], hit = -1;  // the matches of the search, and the one the coder was led to last
+  let searched = "";        // what was searched for
+  let person = false;       // ... is the name of somebody who speaks: the matches are that person's statements
+  let searching = false;    // the coder is going from match to match: the way back is remembered
+  let opened = [];          // the statements that only the search has opened
   let quote = null, waiting = false;   // the passage to show, and whether the pane was hidden when it came
   let size = "";            // of the list, to tell scrolling from resizing
   let tabStops = [], timer = null, searchTimer = null;
@@ -210,69 +254,137 @@ const Logic = (function () {
 
   // ----------------------------------------------------------------- places
   const topOf = (turn) => turns[turn].node.offsetTop;
+  const heightOf = (turn) => turns[turn].node.offsetHeight;
   const isOpen = () => list.clientHeight > 0 && list.clientWidth > 0;   // not in a tab that is hidden
   const currentSize = () => list.clientWidth + "x" + list.clientHeight;
+  // The last statement that begins no more than y pixels below the top of the view, as a position in ``shown``.
+  const lastFrom = (y) => Math.max(0, Logic.lastAbove(shown, list.scrollTop + y, topOf));
+  const isInView = (turn) => topOf(turn) < list.scrollTop + list.clientHeight && topOf(turn) + heightOf(turn) > list.scrollTop;
 
+  // A place: a statement and how it stands in the view. ``above`` is the share of it that is above the view or, as a
+  // number below 0, how many pixels below the top of the view it begins. ``led``: a button has led to its beginning.
+  function placeOf(turn, led) {
+    const above = isOpen() ? list.scrollTop - topOf(turn) : -GAP;
+    return { turn: turn, above: above > 0 ? above / heightOf(turn) : above, folded: turns[turn].folded, led: led };
+  }
+  const beginning = () => ({ turn: shown[0], above: -GAP, folded: turns[shown[0]].folded, led: false });   // of the text
+  // Where the coder is after scrolling. Which statement they read nobody can know. Taken is the one at the reading
+  // line, GAP below the top of the view, or, where that is a folded line, the next one in view that is open.
   function readPlace() {
-    const turn = shown[Math.max(0, Logic.lastAbove(shown, list.scrollTop + 1, topOf))];
-    return { turn: turn, part: (list.scrollTop - topOf(turn)) / turns[turn].node.offsetHeight };
+    if (list.scrollTop < 1) { return beginning(); }
+    const first = lastFrom(GAP), below = shown.slice(first, lastFrom(list.clientHeight - GAP) + 1);
+    const open = below.find((turn) => !turns[turn].folded);
+    return placeOf(open === undefined ? shown[first] : open, false);
   }
-  function goToPlace(target) {
-    list.scrollTop = topOf(target.turn) + target.part * turns[target.turn].node.offsetHeight;
+  // The scroll position that shows a place again. A statement opened or folded since is shown from its beginning.
+  function topAt({ turn, above, folded }) {
+    const beyond = above <= 0 ? above : folded === turns[turn].folded ? above * heightOf(turn) : 0;
+    return Math.max(0, topOf(turn) + beyond);
   }
-  function moved() {
-    place = readPlace();
+  const isAt = (target) => Math.abs(topAt(target) - list.scrollTop) <= 1;
+  function goTo(target) {
+    list.scrollTop = topAt(target);
+    place = target;
+  }
+  // Open, fold, hide or show something. The statement that is being read does not move.
+  function keep(change) {
+    const here = place;
+    change();
+    goTo(here);
+  }
+  function refresh() {
     showCounter();
     clearTimeout(timer);
-    timer = setTimeout(rest, 150);
-  }
-  function rest() {
-    save();
-    updateTabStops();
+    timer = setTimeout(() => { save(); updateTabStops(); }, 150);
   }
   function save() {
     if (!meeting || !place) { return; }
     try {
-      window.localStorage.setItem(MEMORY + meeting, JSON.stringify({ place: place, quote: quote && quote.id }));
+      const open = turns.flatMap((turn, position) => (turn.foldable && !turn.folded ? position : []));
+      window.localStorage.setItem(MEMORY + meeting, JSON.stringify({ place: place, quote: quote && quote.id, open: open, all: all.checked }));
     } catch (e) { /* the place is then kept only while the pane stays on the page */ }
   }
   function remembered() {
     try { return JSON.parse(window.localStorage.getItem(MEMORY + meeting)) || {}; } catch (e) { return {}; }
   }
 
-  // Go somewhere at the coder's request, and remember the way back.
-  function jump(top, turn, toItsBeginning) {
-    if (list.scrollTop !== landed) { trail = trail.concat(readPlace()).slice(-30); }
-    list.scrollTop = top;
-    landed = list.scrollTop;
-    led = toItsBeginning ? turn : null;
+  // ----------------------------------------------------------------- moving, and the way back
+  // The coder has scrolled. Where they had been reading is kept in mind, also when they pause further up.
+  function moved() {
+    const now = Date.now(), pause = now - movedAt;
+    if (pause > REST && (!home || place.turn >= home.turn || pause > SCAN)) { home = place; }
+    movedAt = now;
+    passing = false;
+    place = readPlace();
+    refresh();
+  }
+  // While the pane is hidden or changes its size, the browser moves the text, not the coder.
+  function notice() {
+    if (isOpen() && currentSize() === size && !isAt(place)) { moved(); }
+  }
+  // A place to go back to, with what else made up the view: what the search had opened, whether the others were hidden.
+  function remember(target) {
+    trail = trail.concat({ ...target, opened: opened, filtered: unfiltered !== null }).slice(-30);
+  }
+  // If the coder has scrolled far away from where they were reading, that is a place to go back to.
+  function rememberHome() {
+    if (home && Math.abs(topAt(home) - list.scrollTop) > list.clientHeight) {
+      remember(home);
+      home = null;
+    }
+  }
+  // Before a jump: remember the way back. Once, also if "Back" leads here already.
+  function leave(here = place) {
+    rememberHome();
+    const last = trail[trail.length - 1];
+    if (last && last.filtered === (unfiltered !== null) && isAt(last)) { trail = trail.slice(0, -1); }
+    remember(here);
+  }
+  // The same, but not from a statement to which a button has only just led: the coder was passing through.
+  function pass() {
+    if (!passing || Date.now() - movedAt > REST) { leave(); }
+  }
+  function arrive(turn, led) {
+    place = placeOf(turn, led);
+    movedAt = Date.now();
+    passing = true;
+    searching = false;
+    home = null;
     const node = turns[turn].node;
     node.classList.remove("landed");
     void node.offsetHeight;   // starts the animation again
     node.classList.add("landed");
-    moved();
+    refresh();
+  }
+  function jumpTo(turn) {
+    list.scrollTop = topOf(turn) - GAP;
+    arrive(turn, true);
   }
   function jumpToNode(node, turn) {
     const top = node.getBoundingClientRect().top - list.getBoundingClientRect().top + list.scrollTop;
-    jump(Math.max(topOf(turn) - GAP, top - list.clientHeight * 0.35), turn);
+    list.scrollTop = Math.max(topOf(turn) - GAP, top - list.clientHeight * 0.35);
+    arrive(turn, false);
   }
   function back() {
-    const target = trail.pop();
-    if (!target) { return; }
-    if (turns[target.turn].node.hidden) { showEverybody(); }
-    goToPlace(target);
-    landed = null;
-    moved();
+    if (!trail.length) { return; }
+    const target = trail[trail.length - 1];
+    trail = trail.slice(0, -1);
+    if (unfiltered && !target.filtered) { showEverybody(); }
+    for (const turn of opened) { setFolded(turns[turn], true); }   // what the search has opened since is folded again
+    for (const turn of target.opened) { setFolded(turns[turn], false); }
+    opened = target.opened;
+    goTo(target);
+    movedAt = 0;   // long ago: here the coder has been reading
+    passing = searching = false;
+    home = null;
+    refresh();
   }
 
   // ----------------------------------------------------------------- the chosen member
-  // Where the coder is among the member's statements: at the one a button led to, as long as the text has not
-  // moved since; else at the last one that begins above the reading line, GAP below the top of the view. -1 is
-  // before the first one.
+  // Where the coder is among the member's statements: at the one a button has led to, as long as the text has not
+  // moved since; else at the last one that begins above the reading line. -1 is before the first one.
   function whereAmong(statements) {
-    if (led !== null && list.scrollTop === landed && statements.includes(led)) {
-      return { number: statements.indexOf(led), atItsBeginning: true };
-    }
+    if (place.led && statements.includes(place.turn)) { return { number: statements.indexOf(place.turn), atItsBeginning: true }; }
     const line = list.scrollTop + GAP;
     const number = Logic.lastAbove(statements, line + 2, topOf);
     return { number: number, atItsBeginning: number >= 0 && topOf(statements[number]) > line - 2 };
@@ -281,7 +393,7 @@ const Logic = (function () {
   function showCounter() {
     const statements = own[member] || [];
     const here = whereAmong(statements).number, turn = statements[here];
-    const inView = here >= 0 && topOf(turn) + turns[turn].node.offsetHeight > list.scrollTop;
+    const inView = here >= 0 && topOf(turn) + heightOf(turn) > list.scrollTop;
     element("place").textContent = statements.length ? (inView ? here + 1 : "–") + " of " + statements.length : "";
     buttons.previous.disabled = buttons.next.disabled = !statements.length;
     buttons.back.disabled = !trail.length;
@@ -293,8 +405,8 @@ const Logic = (function () {
     if (!statements.length) { return; }
     const here = whereAmong(statements);
     const wanted = here.number + (direction > 0 ? 1 : here.atItsBeginning ? -1 : 0);
-    const turn = statements[(wanted + statements.length) % statements.length];
-    jump(topOf(turn) - GAP, turn, true);
+    pass();
+    jumpTo(statements[(wanted + statements.length) % statements.length]);
   }
   function setMember(name) {
     for (const turn of own[member] || []) { turns[turn].node.classList.remove("mine"); }
@@ -303,9 +415,9 @@ const Logic = (function () {
     element("only-label").textContent = "Only " + name;
     if (only.checked) {   // what is on screen is replaced: begin with the first statement
       filter();
-      list.scrollTop = 0;
-      unfiltered.ledTo = 0;
-      moved();
+      trail = unfiltered.trail;   // without the places among the other member's statements, which are hidden now
+      jumpTo(shown[0]);
+      unfiltered.place = place;
     }
   }
   function setMarks(wanted) {
@@ -324,6 +436,7 @@ const Logic = (function () {
   function filter() {
     for (const turn of turns) { turn.node.hidden = only.checked && turn.speaker !== member; }
     shown = turns.map((_, position) => position).filter((position) => !turns[position].node.hidden);
+    all.disabled = only.checked;
     search();
   }
   function showEverybody() {
@@ -331,21 +444,51 @@ const Logic = (function () {
     unfiltered = null;
     filter();
   }
+  // Switched on: stay with the statement that is being read if it is the member's, else go to their next one.
+  // Switched off: back, if the coder has not moved in between; else the statement on screen stays where it is, now
+  // with its context, and "Back" leads to where the coder was before.
   function toggleOnly() {
-    const here = readPlace();
     if (only.checked) {
+      const here = place;
+      leave();
       filter();
-      // Stay with the statement on screen if it is the member's, else go to the next one of theirs.
       const next = shown.find((turn) => turn >= here.turn);
-      if (next === here.turn) { goToPlace(here); } else { list.scrollTop = topOf(next || shown[shown.length - 1]) - GAP; }
-      unfiltered = { place: here, ledTo: list.scrollTop };
+      if (next === here.turn) { goTo(here); } else { jumpTo(next === undefined ? shown[shown.length - 1] : next); }
+      unfiltered = { trail: trail, place: place };
     } else {
-      // Back to the place before, unless the coder has moved on: then keep what is on screen.
-      const before = Math.abs(list.scrollTop - unfiltered.ledTo) < 2 ? unfiltered.place : here;
-      showEverybody();
-      goToPlace(before);
+      const before = unfiltered, returns = isAt(before.place);
+      if (returns) { showEverybody(); } else { keep(showEverybody); }
+      trail = before.trail;
+      home = null;
+      if (returns) { back(); }
     }
-    moved();
+    refresh();
+  }
+
+  // ----------------------------------------------------------------- folding
+  function setFolded(turn, folded) {
+    turn.folded = folded;
+    turn.node.classList.toggle("folded", folded);
+    turn.node.title = folded ? turn.role : "";   // else it is written there
+    if (turn.foldable) {
+      turn.name.title = folded ? "Show the whole statement" : "Fold this statement";
+      turn.name.setAttribute("aria-expanded", String(!folded));
+    }
+  }
+  // A click. What is above the statement does not move; if it is folded from its middle, its line comes to the top.
+  function toggleFold(turn) {
+    const position = turns.indexOf(turn), opens = turn.folded;
+    if (opens) { rememberHome(); }   // who has scrolled here from afar is looking something up
+    opened = opened.filter((one) => one !== position);
+    setFolded(turn, !opens);
+    if (!opens) { list.scrollTop = Math.min(list.scrollTop, topOf(position)); }
+    passing = false;
+    if (place.turn === position || !isAt(place)) { moved(); } else { refresh(); }
+  }
+  function toggleAll() {
+    keep(() => { for (const turn of turns) { setFolded(turn, turn.aside && !all.checked); } });
+    opened = [];
+    refresh();
   }
 
   // ----------------------------------------------------------------- search and quoted passages
@@ -370,19 +513,32 @@ const Logic = (function () {
       return paragraph;
     }));
   }
+  // The name of somebody who speaks finds this person's statements. Where others mention the name it is marked, but
+  // the search does not stop there. Anything else is looked for in the whole text, names included.
   function search() {
     clearTimeout(searchTimer);
-    const find = Logic.finder(query.value);
+    const find = Logic.finder(query.value), word = Logic.finder(query.value, true);
     searched = query.value;
     hits = [];
     hit = -1;
-    for (const turn of turns) { turn.hits = []; }
+    searching = false;
+    for (const turn of turns) {
+      turn.hits = [];
+      turn.name.classList.remove("hit");
+      turn.name.classList.remove("now");
+    }
+    person = Boolean(find) && shown.some((position) => word(turns[position].heading).length > 0);
     if (find) {
+      const matches = person ? word : find;
       for (const position of shown) {
         const turn = turns[position];
-        turn.folded = turn.folded || Logic.fold(turn.text);
-        turn.hits = find(turn.folded).map(([start, end]) => ({ turn: position, start: start, end: end }));
-        hits.push(...turn.hits);
+        if (matches(turn.heading).length) {   // the speaker: one match for each of their statements
+          turn.name.classList.add("hit");
+          hits.push({ turn: position, speaker: true, nodes: [turn.name] });
+        }
+        turn.plain = turn.plain || Logic.fold(turn.text);
+        turn.hits = matches(turn.plain).map(([start, end]) => ({ turn: position, start: start, end: end }));
+        if (!person) { hits.push(...turn.hits); }
       }
     }
     turns.forEach((turn, position) => {
@@ -391,27 +547,70 @@ const Logic = (function () {
     });
     showHits();
   }
-  function showHits() {
+  function showHits(none) {
     element("count").textContent = query.value.trim().length < 2 ? "" : !hits.length ? "no match"
-      : hit < 0 ? hits.length + " found" : (hit + 1) + " of " + hits.length;
+      : none || (hit < 0 ? hits.length + " found" : (hit + 1) + " of " + hits.length);
     buttons.hitPrevious.disabled = buttons.hitNext.disabled = !hits.length;
   }
+  function isSeen(node, margin = 0) {
+    const box = node.getBoundingClientRect(), pane = list.getBoundingClientRect();
+    return box.bottom > box.top && box.top >= pane.top + margin && box.bottom <= pane.bottom;
+  }
+  // The statement from which the coder goes looking for something: one in view that names the person they look for,
+  // else any that is open; the one a button has led to, else the last one. If that is too far down, they see it: the
+  // match is below what they read. If it were too far up, a match would be passed over without a sign.
+  function lookingFrom() {
+    const open = shown.slice(lastFrom(0), lastFrom(list.clientHeight) + 1).filter((turn) => !turns[turn].folded);
+    const naming = open.filter((turn) => person && turns[turn].hits.some((range) => isSeen(range.nodes[0])));
+    const read = naming.length ? naming : open.filter((turn) => topOf(turn) <= list.scrollTop + list.clientHeight - GAP);
+    return !read.length || (place.led && read.includes(place.turn)) ? place.turn : read[read.length - 1];
+  }
+  // The match with which a search begins: downwards the first one from the top of the view on, upwards the last one
+  // before the statement that is being read, or in it above the view.
+  function firstHit(direction, reading) {
+    const from = direction > 0 ? shown[lastFrom(1)] : reading, top = list.getBoundingClientRect().top;
+    const isAhead = ({ turn, speaker, nodes }) => {
+      if (turn !== from) { return turn > from; }
+      if (turns[turn].folded && direction > 0) { return true; }   // also a line that the top of the view cuts
+      return speaker || turns[turn].folded ? topOf(turn) >= list.scrollTop : nodes[0].getBoundingClientRect().top >= top;
+    };
+    const ahead = hits.findIndex(isAhead);
+    return (ahead < 0 ? hits.length : ahead) - (direction > 0 ? 0 : 1);
+  }
+  // To the next or previous match. It goes on from the last one while that is in view and no button has led the
+  // coder elsewhere; otherwise it begins anew where they are now. There is no going round at the ends: what was said
+  // later must not pass for what was said before.
   function goToHit(direction) {
     if (!hits.length) { return; }
-    const light = (on) => { for (const node of hits[hit].nodes) { node.classList.toggle("now", on); } };
-    const pane = list.getBoundingClientRect();
-    if (hit >= 0) {
-      light(false);
-      hit = (hit + direction + hits.length) % hits.length;
-    } else {   // begin with the first match from the top of the view on
-      const ahead = hits.findIndex((one) => one.turn > place.turn
-        || (one.turn === place.turn && one.nodes[0].getBoundingClientRect().top >= pane.top));
-      hit = ((ahead < 0 ? 0 : ahead) + (direction > 0 ? 0 : -1) + hits.length) % hits.length;
+    const goesOn = searching && (hits[hit].speaker ? isInView(hits[hit].turn) : isSeen(hits[hit].nodes[0]));
+    const reading = lookingFrom(), next = goesOn ? hit + direction : firstHit(direction, reading);
+    if (!goesOn) { leave(reading === place.turn ? place : placeOf(reading, false)); }   // from match to match the way back stays the same
+    if (!hits[next]) {
+      refresh();
+      showHits(direction < 0 ? "none above" : "none below");
+      return;
     }
+    const light = (on) => { for (const node of hits[hit].nodes) { node.classList.toggle("now", on); } };
+    const left = goesOn ? hits[hit].turn : null;
+    if (hit >= 0) { light(false); }
+    hit = next;
     light(true);
     showHits();
-    const box = hits[hit].nodes[0].getBoundingClientRect();
-    if (box.top < pane.top + 30 || box.bottom > pane.bottom) { jumpToNode(hits[hit].nodes[0], hits[hit].turn); }
+    const { turn, speaker, nodes } = hits[hit], opens = turns[turn].foldable && turns[turn].folded;
+    // The search folds again what it has opened: the statement it goes on from, and any that is out of view. One that
+    // is in view when a new search begins is perhaps being read.
+    const closing = opened.filter((one) => one !== turn && (one === left || !isInView(one)));
+    if (closing.length) { keep(() => { for (const one of closing) { setFolded(turns[one], true); } }); }
+    opened = opened.filter((one) => !closing.includes(one));
+    if (opens) {
+      setFolded(turns[turn], false);
+      opened = opened.concat(turn);
+    }
+    const top = topOf(turn) - list.scrollTop;
+    const inSight = speaker ? top >= 0 && top <= list.clientHeight * 0.6 : isSeen(nodes[0], 30);
+    if (!inSight && speaker) { jumpTo(turn); } else if (!inSight) { jumpToNode(nodes[0], turn); }
+    else if (opens) { arrive(turn, speaker === true); } else { refresh(); }   // what is in view stays where it is
+    searching = true;
   }
   function setQuote(wanted) {
     if ((wanted && wanted.id) === (quote && quote.id)) { return; }
@@ -431,8 +630,11 @@ const Logic = (function () {
     if (!waiting || !isOpen()) { return; }
     waiting = false;
     const first = turns.findIndex((turn) => turn.number === quote.parts[0][0]);
+    pass();
     if (turns[first].node.hidden) { showEverybody(); }
+    if (turns[first].foldable) { setFolded(turns[first], false); }
     jumpToNode(turns[first].quoted[0].nodes[0], first);
+    list.focus({ preventScroll: true });   // the space bar reads on, instead of pressing the button in the app again
   }
 
   // ----------------------------------------------------------------- drawing
@@ -443,38 +645,52 @@ const Logic = (function () {
     return node;
   }
   function drawTurn([number, speaker, text], person) {
-    const node = make("article", "turn"), head = make("header", "head"), body = make("div", "body");
-    const name = make(person.scored ? "button" : "span", "name", speaker);
-    const mark = make("span", "mark");
-    if (person.scored) {
+    const aside = person.aside === true, foldable = aside && text.length > BRIEF, words = text.split(/\s+/).filter(Boolean).length;
+    const node = make("article", foldable ? "turn foldable" : "turn"), head = make("header", "head"), body = make("div", "body");
+    const name = make(person.scored || foldable ? "button" : "span", "name", speaker);
+    const mark = make("span", "mark"), called = person.called || "";
+    const turn = { number, speaker, text, node, name, mark, body, aside, foldable, clickable: person.scored || foldable,
+                   role: person.role, heading: Logic.fold(`${called} ${speaker} ${called}`),
+                   folded: false, hits: [], quoted: [], painted: null };
+    if (turn.clickable) {
       name.type = "button";
-      name.title = "Score " + speaker;
       name.tabIndex = -1;   // see updateTabStops
-      name.addEventListener("click", () => select(speaker));
     }
-    head.append(name, mark, make("span", "role", person.role), make("span", "number", number));
+    if (person.scored) {
+      name.title = "Score " + speaker;
+      name.addEventListener("click", () => select(speaker));
+    } else if (foldable) {  // folded, the whole line is the button; open, only the name is: the text can be selected
+      node.addEventListener("click", (event) => { if (turn.folded || event.target === name) { notice(); toggleFold(turn); } });
+    }
+    head.append(name, make("span", "called", called && `(${called})`), mark, make("span", "role", person.role),
+                make("span", "number", number), make("span", "size", words.toLocaleString("en-US") + " words"));
     node.append(head, body);
-    return { number, speaker, text, node, name, mark, body, scored: person.scored, hits: [], quoted: [], painted: null };
+    return turn;
   }
   function open(args) {
-    save();
+    if (meeting) { notice(); save(); }
     meeting = args.meeting;
     turns = args.turns.map((turn) => drawTurn(turn, args.people[turn[1]]));
     own = {};
     turns.forEach((turn, position) => { (own[turn.speaker] = own[turn.speaker] || []).push(position); });
-    member = quote = unfiltered = landed = led = null;
+    member = quote = unfiltered = home = null;
+    waiting = passing = only.checked = false;
+    movedAt = Date.now();
     marks = {};
     trail = [];
+    opened = [];
     tabStops = [];
-    waiting = only.checked = false;
     query.value = "";
     list.replaceChildren(
-      make("div", "about", "Long statements are broken into paragraphs for reading; nothing else is changed."),
+      make("div", "about", "The members you score and the Chair are shown in full. Click a folded line to read what "
+        + "somebody else said. First names are added and long statements broken into paragraphs; nothing else is changed."),
       ...turns.map((turn) => turn.node), make("div", "end", "End of the discussion"));
+    const memory = remembered(), unfolded = Array.isArray(memory.open) ? memory.open : [];
+    all.checked = memory.all === true;
+    turns.forEach((turn, position) => setFolded(turn, turn.aside && !(turn.foldable ? unfolded.includes(position) : all.checked)));
     filter();
-    const last = remembered().place;
-    place = last && turns[last.turn] ? last : { turn: 0, part: -1 };
-    goToPlace(place);
+    const last = memory.place;
+    goTo(last && turns[last.turn] && Number.isFinite(last.above) ? last : beginning());
     size = currentSize();
   }
   function render(args) {
@@ -486,25 +702,27 @@ const Logic = (function () {
     updateTabStops();
   }
 
-  // With the Tab key, only the names that are in view can be reached: not hundreds of them.
+  // With the Tab key, only the names in view that can be clicked are reached: not hundreds of them.
   function updateTabStops() {
     for (const turn of tabStops) { turns[turn].name.tabIndex = -1; }
-    const first = Math.max(0, Logic.lastAbove(shown, list.scrollTop, topOf));
-    const last = Logic.lastAbove(shown, list.scrollTop + list.clientHeight, topOf);
-    tabStops = shown.slice(first, last + 1).filter((turn) => turns[turn].scored);
+    tabStops = shown.slice(lastFrom(0), lastFrom(list.clientHeight) + 1).filter((turn) => turns[turn].clickable);
     for (const turn of tabStops) { turns[turn].name.tabIndex = 0; }
   }
 
   // ----------------------------------------------------------------- events
-  buttons.previous.addEventListener("click", () => step(-1));
-  buttons.next.addEventListener("click", () => step(1));
-  buttons.back.addEventListener("click", back);
-  buttons.hitPrevious.addEventListener("click", () => goToHit(-1));
-  buttons.hitNext.addEventListener("click", () => goToHit(1));
-  only.addEventListener("change", toggleOnly);
+  // The browser tells about scrolling a little later: notice it before anything else is done.
+  const after = (action) => () => { notice(); action(); };
+  buttons.previous.addEventListener("click", after(() => step(-1)));
+  buttons.next.addEventListener("click", after(() => step(1)));
+  buttons.back.addEventListener("click", after(back));
+  buttons.hitPrevious.addEventListener("click", after(() => goToHit(-1)));
+  buttons.hitNext.addEventListener("click", after(() => goToHit(1)));
+  only.addEventListener("change", after(toggleOnly));
+  all.addEventListener("change", after(toggleAll));
   query.addEventListener("input", () => { clearTimeout(searchTimer); searchTimer = setTimeout(search, 200); });
   query.addEventListener("keydown", (event) => {
     if (event.key === "Enter") {
+      notice();
       if (searched !== query.value) { search(); }   // what was typed last may not have been searched yet
       goToHit(event.shiftKey ? -1 : 1);
     } else if (event.key === "Escape") {
@@ -512,25 +730,28 @@ const Logic = (function () {
       search();
     }
   });
+  // A click of the mouse leaves the keyboard on the button. The space bar, pressed to read on, would press that
+  // button again, though it may be far out of view by then. So the text gets the keyboard, after the browser has
+  // done what it does on a click. A "click" made with the keyboard has no detail.
+  document.addEventListener("click", (event) => {
+    if (event.detail && event.target !== query) { setTimeout(() => list.focus({ preventScroll: true }), 0); }
+  });
   document.addEventListener("keydown", (event) => {
     if (event.target === query || event.ctrlKey || event.altKey || event.metaKey) { return; }
-    const action = { n: () => step(1), p: () => step(-1), b: back, "/": () => query.focus() }[event.key.toLowerCase()];
+    const action = { n: after(() => step(1)), p: after(() => step(-1)), b: after(back), "/": () => query.focus() }[event.key.toLowerCase()];
     if (action) { event.preventDefault(); action(); }
   });
 
-  list.addEventListener("scroll", () => {
-    // While the pane is hidden or changes its size, the browser moves the text, not the coder.
-    if (isOpen() && currentSize() === size) { moved(); }
-  });
+  list.addEventListener("scroll", notice);
   new ResizeObserver(() => {
     if (!meeting || !isOpen()) { return; }
     size = currentSize();
-    goToPlace(place);
+    goTo(place);
     showQuote();
     showCounter();
     updateTabStops();
   }).observe(list);
-  window.addEventListener("pagehide", save);
+  window.addEventListener("pagehide", () => { if (meeting) { notice(); save(); } });
 
   window.addEventListener("message", (event) => {
     if (event.data && event.data.type === "streamlit:render") { render(event.data.args); }

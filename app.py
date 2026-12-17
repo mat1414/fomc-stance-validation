@@ -1,9 +1,10 @@
 """FOMC member-stance coding, one meeting at a time.
 
-A coder reads a meeting's whole policy discussion, exactly as Claude read it,
-and answers for every member and every adopted decision whether the member's
-first choice was easier (-1), the same (0) or tighter (+1) than the adopted
-decision, or not revealed (step 1). When every answer is given they are locked.
+A coder has a meeting's whole policy discussion on the page, exactly as Claude
+read it, and reads what six members, drawn at random, and the Chair said. For
+each of the six and every adopted decision the coder answers whether the
+member's first choice was easier (-1), the same (0) or tighter (+1) than the
+adopted decision, or not revealed (step 1). When every answer is given they are locked.
 Only then does the app open Claude's answers, show where the two differ, and
 ask which answer is right (step 2).
 
@@ -59,7 +60,7 @@ from core.config import (
 from core.reader import READER_KEY, reader
 
 ss = st.session_state
-REMIND_AFTER = 10        # members not yet in a downloaded save file before the button is highlighted
+REMIND_AFTER = 6         # members not yet in a downloaded save file before the button is highlighted: one meeting
 IDLE_LIMIT = 30 * 60     # seconds that the time between two actions counts at most: more is a break
 NOTE_CHARS = 600
 SIDEBAR_WIDTH = 264      # pixels; leaves room for the two panes in a window of 1280
@@ -77,10 +78,11 @@ ANSWER_HELP = "Compared with the adopted decision:  \n" + "  \n".join(
 WELCOME_HTML = """
 <div style="max-width:780px;font-size:1.0rem;line-height:1.65;">
 <p>Thank you for helping with this project. You will read how the Federal Open Market Committee (FOMC)
-decided on monetary policy at {meetings} meetings. For every member who spoke and every decision the
-Committee adopted, you judge whether the member's own first choice was <b>easier</b>, the <b>same</b>, or
-<b>tighter</b> than what was adopted, or whether the member's words reveal <b>no stance</b>.</p>
-<p>An AI model, Claude, has scored the same meetings from the same text. Each meeting has two steps:</p>
+decided on monetary policy at {meetings} meetings. At each meeting you score {members} members, who were drawn
+at random. For each of them and every decision the Committee adopted, you judge whether the member's own first
+choice was <b>easier</b>, the <b>same</b>, or <b>tighter</b> than what was adopted, or whether the member's
+words reveal <b>no stance</b>.</p>
+<p>An AI model, Claude, has scored the same members from the same text. Each meeting has two steps:</p>
 <ol>
 <li><b>Read and score.</b> You give your own answers, without seeing Claude's.</li>
 <li><b>Compare with Claude.</b> When everything is answered, your answers are locked. The app then shows
@@ -570,9 +572,9 @@ def render_welcome(bundle: data.Bundle) -> None:
 
     st.title("FOMC member-stance coding")
     main = [bundle.index[meeting_id] for meeting_id in bundle.ids(SET_MAIN)]
-    st.html(WELCOME_HTML.format(meetings=len(main)))
+    st.html(WELCOME_HTML.format(meetings=len(main), members=main[0]["members"]))
     st.caption(f"One practice meeting, then {ui.plural(len(main), 'meeting')} with "
-               f"{sum(entry['words'] for entry in main):,} words to read and "
+               f"{sum(entry['to_read'] for entry in main):,} words to read and "
                f"{sum(entry['scores'] for entry in main)} scores to give.")
 
     # The last coder of this browser is offered as a button of its own. The name
@@ -778,17 +780,17 @@ def render_step1(bundle: data.Bundle, meeting_id: str, member: str, marks: dict[
             if not any(work.cell(one + decision["id"])["blind_label"] for one in others for decision in decisions):
                 words = round(len(instruction.split()), -2)
                 if info.set == SET_PRACTICE:
-                    first = (f"First read the instructions under “{TAB_EXACT}” (about {words:,} words). They are the "
-                             "rules you apply. Then look")
+                    first = (f"First read the instructions under “{TAB_EXACT}” (about {words:,} words): they are the "
+                             "rules you apply.")
                 elif set(bundle.ids(SET_PRACTICE)) <= done:
-                    first = f"The rules are in the instructions under “{TAB_EXACT}”. Look"
+                    first = f"The rules are in the instructions under “{TAB_EXACT}”."
                 else:
                     first = ("We recommend that you do the practice meeting first. The rules are in the instructions "
-                             f"under “{TAB_EXACT}”. Look")
-                st.html(f'<div class="hint"><b>How to go about it.</b> {first} at the decisions below and read the '
-                        "discussion on the left. When you come to a member's view, click the name there (or choose it "
-                        f"above) and answer for each of the {len(decisions)} decisions. Every click is saved. You see "
-                        "nothing of Claude's answers until you finish step 1.</div>")
+                             f"under “{TAB_EXACT}”.")
+                st.html(f'<div class="hint"><b>How to go about it.</b> {first} Look at the decisions below, then read '
+                        f"on the left what the {len(info.speakers)} members and the Chair said. Open a folded statement "
+                        "when you need it to decide a score. At a member's view, click the name there (or choose it "
+                        f"above) and answer for each of the {len(decisions)} decisions. Every click is saved.</div>")
             for number, (decision, key) in enumerate(zip(decisions, info.cells_of(member)), 1):
                 known = any(work.cell(other + decision["id"])["blind_label"] for other in others)
                 with st.container(border=True, gap="xsmall", key=f"card_{key}"):
@@ -988,7 +990,7 @@ def render_meeting(bundle: data.Bundle, meeting_id: str, claude: dict[str, dict]
             else "Step 1 of 2: Read and score")
     st.html(f'<div class="page-head"><b>{ui.esc(meeting_name(bundle, meeting_id))}</b>'
             f'<span class="step">{step}</span>'
-            f'<span class="meta">{ui.esc(entry["date"])} · {entry["words"]:,} words · '
+            f'<span class="meta">{ui.esc(entry["date"])} · {entry["to_read"]:,} of {entry["words"]:,} words to read · '
             f'{ui.plural(entry["members"], "member")} to score on {ui.plural(entry["decisions"], "decision")}'
             "</span></div>")
 

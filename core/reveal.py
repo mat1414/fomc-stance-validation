@@ -23,6 +23,7 @@ import secrets
 import zlib
 
 _MAGIC = b"FSR1"
+_BLOCK = 8192   # bytes
 
 
 class RevealError(ValueError):
@@ -52,6 +53,7 @@ def _xor(data: bytes, key: bytes, nonce: bytes) -> bytes:
 def seal(content: object, key: str) -> bytes:
     enc, mac = _keys(key)
     data = zlib.compress(json.dumps(content, ensure_ascii=False, sort_keys=True).encode("utf-8"), 9)
+    data += bytes(-len(data) % _BLOCK)   # every file has the same size: the length would be a hint too
     nonce = hmac.new(mac, b"nonce" + data, hashlib.sha256).digest()[:16]
     body = _xor(data, enc, nonce)
     return _MAGIC + nonce + hmac.new(mac, nonce + body, hashlib.sha256).digest() + body

@@ -1400,22 +1400,10 @@
  ],
  "members": [
   {
-   "speaker": "BERNANKE",
-   "role": "Chair",
-   "first": 2,
-   "statements": 77
-  },
-  {
    "speaker": "LOCKHART",
    "role": "President, Federal Reserve Bank of Atlanta",
    "first": 3,
    "statements": 4
-  },
-  {
-   "speaker": "FISHER",
-   "role": "President, Federal Reserve Bank of Dallas",
-   "first": 6,
-   "statements": 21
   },
   {
    "speaker": "KOCHERLAKOTA",
@@ -1424,22 +1412,10 @@
    "statements": 12
   },
   {
-   "speaker": "WILLIAMS",
-   "role": "President, Federal Reserve Bank of San Francisco",
-   "first": 15,
-   "statements": 2
-  },
-  {
    "speaker": "LACKER",
    "role": "President, Federal Reserve Bank of Richmond",
    "first": 17,
    "statements": 26
-  },
-  {
-   "speaker": "DUDLEY",
-   "role": "President, Federal Reserve Bank of New York; Vice Chair of the Committee",
-   "first": 20,
-   "statements": 15
   },
   {
    "speaker": "TARULLO",
@@ -1454,56 +1430,36 @@
    "statements": 2
   },
   {
-   "speaker": "PLOSSER",
-   "role": "President, Federal Reserve Bank of Philadelphia",
-   "first": 41,
-   "statements": 2
-  },
-  {
-   "speaker": "EVANS",
-   "role": "President, Federal Reserve Bank of Chicago",
-   "first": 45,
-   "statements": 6
-  },
-  {
-   "speaker": "BULLARD",
-   "role": "President, Federal Reserve Bank of St. Louis",
-   "first": 47,
-   "statements": 5
-  },
-  {
    "speaker": "PIANALTO",
    "role": "President, Federal Reserve Bank of Cleveland",
    "first": 55,
-   "statements": 2
-  },
-  {
-   "speaker": "GEORGE",
-   "role": "President, Federal Reserve Bank of Kansas City",
-   "first": 57,
-   "statements": 2
-  },
-  {
-   "speaker": "YELLEN",
-   "role": "Vice Chair of the Board of Governors",
-   "first": 61,
-   "statements": 2
-  },
-  {
-   "speaker": "DUKE",
-   "role": "Governor",
-   "first": 63,
-   "statements": 9
-  },
-  {
-   "speaker": "RASKIN",
-   "role": "Governor",
-   "first": 79,
    "statements": 2
   }
  ],
  "words": 32674,
  "meeting_id": "6",
  "set": "main",
- "era": "post1994"
+ "era": "post1994",
+ "called": {
+  "ENGLISH": "Bill",
+  "BERNANKE": "Ben",
+  "LOCKHART": "Dennis",
+  "FISHER": "Richard",
+  "KOCHERLAKOTA": "Narayana",
+  "WILLIAMS": "John",
+  "LACKER": "Jeff",
+  "DUDLEY": "Bill",
+  "TARULLO": "Dan",
+  "ROSENGREN": "Eric",
+  "PLOSSER": "Charlie",
+  "EVANS": "Charlie",
+  "BULLARD": "Jim",
+  "PIANALTO": "Sandy",
+  "GEORGE": "Esther",
+  "YELLEN": "Janet",
+  "DUKE": "Betsy",
+  "RASKIN": "Sarah",
+  "WASCHER": "Bill",
+  "DANKER": "Debbie"
+ }
 }

@@ -3,12 +3,14 @@
 from __future__ import annotations
 
 TOOL = "member_stance_meetings"   # the same name as in data/meta.json
-APP_VERSION = "2.0"
+APP_VERSION = "2.1"
 SAVE_FORMAT = 2
 
 SET_PRACTICE = "practice"
 SET_MAIN = "main"
 SET_RESERVE = "reserve"
+
+ROLE_CHAIR = "Chair"   # as in the packet's list of participants: what the Chair says is always read
 
 # What the coder records for each member and decision. The numeric score is
 # Claude's own scale: -1 easier, 0 same, +1 tighter, none when no first choice

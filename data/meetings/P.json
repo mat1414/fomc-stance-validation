@@ -654,22 +654,31 @@
    "role": "President, Federal Reserve Bank of Atlanta",
    "first": 23,
    "statements": 1
-  },
-  {
-   "speaker": "SANTOMERO",
-   "role": "President, Federal Reserve Bank of Philadelphia",
-   "first": 25,
-   "statements": 1
-  },
-  {
-   "speaker": "GRAMLICH",
-   "role": "Governor",
-   "first": 27,
-   "statements": 4
   }
  ],
  "words": 7576,
  "meeting_id": "P",
  "set": "practice",
- "era": "post1994"
+ "era": "post1994",
+ "called": {
+  "KOHN": "Don",
+  "GREENSPAN": "Alan",
+  "JORDAN": "Jerry",
+  "MCDONOUGH": "Bill",
+  "POOLE": "Bill",
+  "HOENIG": "Tom",
+  "PARRY": "Bob",
+  "MOSKOW": "Mike",
+  "GUYNN": "Jack",
+  "SANTOMERO": "Tony",
+  "GRAMLICH": "Ned",
+  "MINEHAN": "Cathy",
+  "KELLEY": "Mike",
+  "STERN": "Gary",
+  "BROADDUS": "Al",
+  "FERGUSON": "Roger",
+  "MEYER": "Larry",
+  "MCTEER": "Bob",
+  "BERNARD": "Norm"
+ }
 }

@@ -1,7 +1,7 @@
 # Coder manual: FOMC member stance, meeting by meeting
 
 Thank you for helping with this project. Please read this manual once before
-you start. It takes ten to fifteen minutes.
+you start. It takes about fifteen minutes.
 
 ## What you are doing
 
@@ -10,10 +10,10 @@ meeting it adopts one or more policy decisions: a setting for interest rates or
 reserves, a statement, guidance about the future, and so on. Verbatim
 transcripts of the meetings are public.
 
-You will read the whole policy discussion of six meetings. For every committee
-member who spoke, and for every decision the Committee adopted, you decide
-whether the version of that decision the member would have chosen (their
-**first choice** at that meeting) was
+You will work through six meetings. At each of them you score six committee
+members, who were drawn at random from all who spoke. For each of the six, and
+for every decision the Committee adopted, you decide whether the version of that
+decision the member would have chosen (their **first choice** at that meeting) was
 
 | Answer | Meaning |
 |---|---|
@@ -22,7 +22,7 @@ whether the version of that decision the member would have chosen (their
 | **Tighter** | The member's first choice was tighter than the adopted decision. |
 | **No stance** | The member's own words do not reveal a first choice on that decision. The instructions call this `NA`. |
 
-An AI model, Claude, has scored the same meetings from the same material. Each
+An AI model, Claude, has scored the same members from the same material. Each
 meeting has two steps:
 
 1. **Read and score.** You give your own answers. You do not see Claude's.
@@ -53,11 +53,12 @@ most. Three things follow:
    computer rather than a phone. If you share the computer with another coder,
    each of you needs a separate browser or browser profile.
 2. Read the instructions under **Exactly what Claude read**, then do the
-   **practice meeting**. It is short, and you score only eight of its members.
+   **practice meeting**. It works like the others.
 3. Then work through **meetings 1 to 6** in order. You can stop at any time and
    come back.
-4. In each meeting: read the discussion on the left, score every member on the
-   right, press **Finish step 1**, then go through the differences with Claude.
+4. In each meeting: read on the left what the six members and the Chair said, score
+   the six on the right, press **Finish step 1**, then go through the differences
+   with Claude.
 5. Press **Download save file** in the sidebar at the end of every session, and
    each time you have finished step 1 of a meeting. Keep the files. When all six
    meetings are finished, download the save file and the CSV and send both to the
@@ -68,19 +69,30 @@ most. Three things follow:
 **Left: what Claude read.**
 
 - **Policy discussion**: every statement from the start of the policy discussion
-  to the end of the meeting, in order, with each speaker's name and role. The
-  statements of the member you are scoring are tinted. The buttons above the
+  to the end of the meeting, in order. What the members you score and the Chair said
+  is shown in full. What anybody else said is folded to one line, with its number of
+  words at the end. Click the line to open the statement; click the name to fold it
+  again. **Unfold all** opens everything; untick it to fold everything.
+- The statements of the member you are scoring are tinted. The buttons above the
   text take you to that member's previous or next statement (after the last one
-  comes the first), show only that member, lead back to where you were reading,
-  or search for a word or phrase. Click a member's name in the text to score that
-  member. The app remembers your place in the text.
+  comes the first), show only that member, or lead back to where you were reading.
+  Click a member's name in the text to score that member. The app remembers your
+  place in the text.
+- The search box finds words and phrases, also in folded statements. ▲ goes up from
+  match to match, ▼ (or Enter) goes down. If you type somebody's last or first name,
+  it goes through what that person said. Use this box and not your browser's own search
+  (Ctrl+F), which misses most of the folded text.
+- The first names in brackets are our addition, because members call each other by
+  them. Claude was given last names only. Some of the people they mention do not speak
+  in this part of the meeting: "Mike" in meetings 2 and 3 is mostly Michael Prell of the
+  staff, who had presented the forecast, not President Moskow or Governor Kelley.
 - **Decisions and alternatives**: what the Committee adopted, and the policy
   alternatives that staff circulated before the meeting. The alternatives are
   drafts. The Committee often changed them during the meeting, so the adopted
   decision may match none of them exactly. Capitals and `[DEL: ...]` in a draft
   directive mark words added to or deleted from the previous directive. In
-  meeting 1, `{...}` marks words that are new in the statement, and `[ ... | ... ]`
-  offers a choice between two wordings.
+  meeting 1, `{...}` marks words that are new in the statement. In meetings 1 and 6,
+  `[ ... | ... ]` offers a choice between two wordings.
 - **Exactly what Claude read**: the instructions, and the same material as one
   block of text.
 - **Manual**: this manual.
@@ -101,18 +113,36 @@ decision. The list shows which members are done, partly done or not started.
 - The **note** below the decisions is optional: anything that would help someone
   understand a hard call. The app shows it to you again in step 2.
 
-Decision numbers are Claude's own and can skip (d004, d007, ...). No decision is
-missing.
+Decision numbers can skip (d004, d007, ...). The missing ones are about a whole year:
+ranges for the growth of money and debt or, for M1 in meeting 5, the decision to set
+none. They are not scored, and Claude was not given them as decisions either. In
+meeting 5 the members discuss them after the vote. A view on them says nothing about
+the decisions you score.
 
 ## A good way to work
 
 1. Read the **decisions** first, so that you know what you are looking for, and
    skim the **alternatives**.
-2. Read the discussion from start to finish. Most members state their view once,
-   in the go-round on policy (mostly after the Chair's proposal, in meeting 6
-   before it). Score each member when you reach that statement: click the name,
-   answer, read on.
-3. Later remarks can matter: a member may object to a sentence, change their
+2. Go through the discussion from start to finish and read what your six members and
+   the Chair said. Most members state their view once, in the go-round on policy:
+   after the Chair's proposal in meetings 2, 3 and 4, before it in meetings 1 and 6.
+   Meeting 5 has no go-round. Score each of your members when you reach that
+   statement: click the name, answer, read on.
+3. **Open a folded statement when you need it to decide a score.** A member agrees
+   with somebody ("I agree with Governor X"), gives a short reply ("Yes", "That's
+   right") or answers a question: then the other statement shows what the member means.
+   Do not guess. Often it is the line just above: click it. If it stands further up,
+   type the person's name into the search box and press ▲. This opens what they said
+   last before the statement you are reading; ▲ again, what they said before that.
+   **Back** returns to where you were. You need not open what a member only mentions,
+   or read the other folded statements.
+4. For "alternative B" or "the language as written", look under **Decisions and
+   alternatives**. Papers that are not there (such as paragraphs 3.1 to 3.4 in
+   meeting 6) were not given to Claude either.
+5. In meetings 5 and 6, more than half of what you read comes after the vote (from
+   statement 160 and from statement 144 on). Read it like the rest: a member may still
+   say there what they would have wanted on one of the decisions you score.
+6. Later remarks can matter: a member may object to a sentence, change their
    mind, or comment on a late change. Before you press **Finish step 1**, use
    the **next statement** button (▶) to look through everything each member said.
    When every score is given, the app also names the members you marked
@@ -135,7 +165,8 @@ and the instructions seem to differ, the instructions decide. They speak of one
 
 > Not evidence on their own: votes, silence, procedural remarks, questions, descriptions of what others think, and accounts of past decisions.
 
-**"I agree" and other short replies.** Look up what the member is agreeing with.
+**"I agree" and other short replies.** See what the member is agreeing with. If the
+statement is folded, open it.
 
 > Agreement with another participant ("I agree with Governor X," "ditto"), or a short reply to a question or a proposal, is support for the position or proposal it refers to, as the discussion shows it; it counts only when the discussion makes clear what was meant.
 
@@ -200,11 +231,12 @@ choice but you find the call hard, give your best answer and tick **Not sure**.
 
 ## Step 2: comparing with Claude
 
-When every member of the meeting is scored, press **Finish step 1**. Your answers
+When all six members are scored, press **Finish step 1**. Your answers
 are locked; you cannot change them afterwards. The app then shows each score on
 which you and Claude differ, with Claude's answer, the words it quoted and its
-note. Look at the quote in the discussion (**Show in discussion**), go back to the
-rule that applies, and choose one:
+note. Look at the quote in the discussion (**Show in discussion**), open what it
+replies to if it stands in a folded statement, go back to the rule that applies, and
+choose one:
 
 | Verdict | When |
 |---|---|
@@ -214,7 +246,7 @@ rule that applies, and choose one:
 | **Neither; the right answer is ...** | On a second look, it is a third answer. |
 
 Claude makes mistakes, and it can be wrong in a confident tone. So can anyone who
-reads 10,000 words of transcript. Do not give in to it, and do not defend an
+reads thousands of words of transcript. Do not give in to it, and do not defend an
 answer you no longer believe. There is no right number of changes. Your first
 answers stay on record either way.
 
@@ -222,10 +254,11 @@ A short comment helps most when you think Claude is wrong.
 
 ## The practice meeting
 
-The practice meeting works like the others: you score eight members, then compare
+The practice meeting works like the others: you score six members, then compare
 with Claude. It is not part of the study. Use it to learn the screen and to see
-how the instructions apply to real cases. Claude's answers are **not** an answer
-key there either.
+how the instructions apply to real cases. Its six members were not drawn but picked,
+so that you meet different cases; that says nothing about the other meetings.
+Claude's answers are **not** an answer key there either.
 
 ## Saving, stopping and coming back
 
@@ -250,13 +283,15 @@ key there either.
 
 ## How long it takes
 
-The six meetings have 435 scores and about 91,000 words of discussion. Four of
-them run from 7,000 to 11,000 words, one to 22,000 and one to 33,000. We cannot yet
-say how long the whole sample takes. Reading alone takes most people six to eight
-hours at an ordinary pace; with scoring and step 2, plan for twelve to eighteen
-hours in total, spread over several sessions. Try to finish a short meeting in one
-sitting, while you remember who said what. Take breaks. Accuracy matters more than
-speed.
+The six meetings have 162 scores. What your members and the Chair said comes to
+about 38,000 words, out of 91,000 in the six discussions: from 2,600 to 7,500 words
+in five of the meetings, and 13,700 in meeting 6. We cannot yet say how long it
+takes. At an ordinary pace these words take most people about three hours. The
+decisions and alternatives, the folded statements you open, the scoring and step 2 come
+on top: plan for five to eight hours for the six meetings, in several sessions. Before
+that, this manual, the instructions and the practice meeting take about an hour. Try to
+finish a meeting in one sitting, while you remember who said what. Take breaks.
+Accuracy matters more than speed.
 
 ## When you are done
 

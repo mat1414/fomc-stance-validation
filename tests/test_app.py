@@ -325,6 +325,10 @@ def test_sign_in():
     app = new_app()
     assert "Compare with Claude" in page(app) and app.session_state["coder_id"] == ""
     assert "step 2 is ready" in page(app) and not app.warning
+    main = [BUNDLE.index[meeting_id] for meeting_id in MAIN]
+    assert f"at {len(main)} meetings. At each meeting you score {main[0]['members']} members, who were" in page(app)
+    assert (f"{len(main)} meetings with {sum(entry['to_read'] for entry in main):,} words to read and "
+            f"{sum(entry['scores'] for entry in main)} scores to give") in page(app)
     for refused in (" x ", "!!", ""):
         app.text_input(key=BOX_NAME).input(refused)
         press(app, "Start coding")
@@ -566,8 +570,10 @@ def test_what_to_do_first():
     app = sign_in()
     assert hint in page(app) and "First read the instructions under “Exactly what Claude read”" in page(app)
     open_meeting(app, SMALL)
-    info = BUNDLE.catalog[SMALL]
+    info, entry = BUNDLE.catalog[SMALL], BUNDLE.index[SMALL]
     assert hint in page(app) and "The rules are in the instructions" in page(app)
+    assert f"what the {len(info.speakers)} members and the Chair said. Open a folded statement" in page(app)
+    assert f"{entry['to_read']:,} of {entry['words']:,} words to read · {len(info.speakers)} members" in page(app)
     for key in info.cells_of(info.speakers[0]):
         give(app, key, "same")
         run(app)
@@ -837,6 +843,8 @@ def test_the_reading_pane_is_left_alone():
     given = json.loads(first)
     assert [turn[2] for turn in given["turns"]] == [turn["text"] for turn in meeting["turns"]]
     assert {name for name, person in given["people"].items() if person["scored"]} == set(info.speakers)
+    assert {person["role"] for person in given["people"].values() if not (person["scored"] or person["aside"])} \
+        <= {"Chair"}
     assert given["meeting"] == f"ann_lee|{BUNDLE.data_version}|{SMALL}" and given["member"] == info.speakers[0]
     assert set(given) == {"meeting", "turns", "people", "member", "marks", "show", "height", "key", "default"}
     give(app, info.cells[0], "same")
@@ -1048,8 +1056,9 @@ def test_downloads():
     assert downloads(app)["Download save file"].id != old.id, "another file, another button"
     click_download(app, old)
     assert len(work_of(app).undownloaded) == 1 and work_of(app).cells == work.cells
-    # more than a few members: the button stands out
-    for speaker in info.speakers[:11]:
+    # a whole meeting: the button stands out
+    for speaker in info.speakers:
+        assert downloads(app)["Download save file"].type == "secondary"
         pick(app, speaker)
         give(app, info.cells_of(speaker)[0], "tighter")
         run(app)

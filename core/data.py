@@ -16,7 +16,7 @@ from pathlib import Path
 import streamlit as st
 
 from core import reveal, ui
-from core.config import SET_PRACTICE
+from core.config import ROLE_CHAIR, SET_PRACTICE
 from core.storage import Catalog, MeetingInfo, Work
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -72,12 +72,15 @@ def load_meeting(meeting_id: str) -> dict:
 @st.cache_resource(show_spinner=False)
 def load_reader_texts(meeting_id: str) -> tuple[list[list], dict[str, dict]]:
     """The constant part of what the reading pane shows: every statement as
-    [number, speaker, text], and every speaker's role and whether the coder
-    scores them."""
+    [number, speaker, text], and every speaker's role and first name, whether
+    the coder scores them, and whether their statements are folded at first
+    ("aside"): those of everybody else but the Chair."""
     meeting = load_meeting(meeting_id)
     scored = {member["speaker"] for member in meeting["members"]}
     turns = [[turn["n"], turn["speaker"], turn["text"]] for turn in meeting["turns"]]
-    people = {person["speaker"]: {"role": person["role"], "scored": person["speaker"] in scored}
+    people = {person["speaker"]: {"role": person["role"], "called": meeting["called"].get(person["speaker"], ""),
+                                  "scored": person["speaker"] in scored,
+                                  "aside": person["speaker"] not in scored and person["role"] != ROLE_CHAIR}
               for person in meeting["participants"]}
     return turns, people
 

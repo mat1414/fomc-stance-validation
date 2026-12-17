@@ -1,19 +1,4 @@
 {
- "GRAMLICH|d001": {
-  "label": "same",
-  "quote": "I'd rather be redundant than misleading.",
-  "note": "adopted: assessment says growth may be slowing further, risks weighted toward economic weakness; favored: the Chair's recommendation, with \"growth\" changed to \"activity\" in one phrase. The change is a wording clarification with no clear direction, so the adopted wording stands. Gramlich also supports the Chair's proposal, which includes the weakness-weighted risk statement."
- },
- "GRAMLICH|d002": {
-  "label": "na",
-  "quote": "",
-  "note": "adopted: Committee will continue to monitor closely the evolving economic situation; favored: no statement on this wording."
- },
- "GRAMLICH|d003": {
-  "label": "easier",
-  "quote": "the policy you suggested is not my first choice.",
-  "note": "adopted: hold the federal funds rate at 6-1/2 percent; favored: a 25 basis point cut (\"ease fairly soon\"), since the Chair's hold is \"not my first choice\". He would prefer easing now, though a telephone-conference move makes the hold \"morph\" into what he prefers, and he supports it on that basis. His first choice is the easier option."
- },
  "GREENSPAN|d001": {
   "label": "same",
   "quote": "I would encapsulate that into no change in the funds rate, but with a bias toward the down side and the recognition that, if the erosion continues, we very likely will have to move before the next meeting.",
@@ -103,20 +88,5 @@
   "label": "easier",
   "quote": "I would have preferred to reduce the federal funds rate at this meeting by 25 basis points.",
   "note": "adopted: hold the federal funds rate at 6-1/2 percent; favored: cut by 25 bp to about 6-1/4 percent, which is easier than the adopted hold."
- },
- "SANTOMERO|d001": {
-  "label": "same",
-  "quote": "I support your proposal for the reasons you stated, Mr. Chairman.",
-  "note": "adopted: economic assessment with risks weighted mainly toward economic weakness; favored: Santomero supports the Chairman's proposal (no change in rate plus the downside-weighted balance-of-risks statement), which is the adopted wording; same."
- },
- "SANTOMERO|d002": {
-  "label": "same",
-  "quote": "I support your proposal for the reasons you stated, Mr. Chairman.",
-  "note": "adopted: neutral \"continue to monitor closely\" wording; favored: Santomero backs the Chairman's proposal as a whole, which includes this wording; same."
- },
- "SANTOMERO|d003": {
-  "label": "same",
-  "quote": "I support your proposal for the reasons you stated, Mr. Chairman. As President McDonough indicated, it's also important that we recognize what we don't know and not communicate to the marketplace something that we didn't intend to convey by moving at this point.",
-  "note": "adopted: hold the federal funds rate at 6-1/2 percent; favored: hold, as in the Chairman's proposal, and he says not to move at this point; same."
  }
 }

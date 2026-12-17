@@ -598,30 +598,6 @@
  ],
  "members": [
   {
-   "speaker": "GREENSPAN",
-   "role": "Chair",
-   "first": 2,
-   "statements": 26
-  },
-  {
-   "speaker": "JORDAN",
-   "role": "President, Federal Reserve Bank of Cleveland",
-   "first": 3,
-   "statements": 2
-  },
-  {
-   "speaker": "HOENIG",
-   "role": "President, Federal Reserve Bank of Kansas City",
-   "first": 5,
-   "statements": 4
-  },
-  {
-   "speaker": "MINEHAN",
-   "role": "President, Federal Reserve Bank of Boston",
-   "first": 12,
-   "statements": 7
-  },
-  {
    "speaker": "GUYNN",
    "role": "President, Federal Reserve Bank of Atlanta",
    "first": 21,
@@ -634,51 +610,9 @@
    "statements": 2
   },
   {
-   "speaker": "BOEHNE",
-   "role": "President, Federal Reserve Bank of Philadelphia",
-   "first": 30,
-   "statements": 1
-  },
-  {
-   "speaker": "RIVLIN",
-   "role": "Vice Chair of the Board of Governors",
-   "first": 34,
-   "statements": 1
-  },
-  {
    "speaker": "BROADDUS",
    "role": "President, Federal Reserve Bank of Richmond",
    "first": 36,
-   "statements": 1
-  },
-  {
-   "speaker": "KELLEY",
-   "role": "Governor",
-   "first": 38,
-   "statements": 1
-  },
-  {
-   "speaker": "PARRY",
-   "role": "President, Federal Reserve Bank of San Francisco",
-   "first": 40,
-   "statements": 1
-  },
-  {
-   "speaker": "MOSKOW",
-   "role": "President, Federal Reserve Bank of Chicago",
-   "first": 42,
-   "statements": 1
-  },
-  {
-   "speaker": "MEYER",
-   "role": "Governor",
-   "first": 44,
-   "statements": 1
-  },
-  {
-   "speaker": "FERGUSON",
-   "role": "Governor",
-   "first": 46,
    "statements": 1
   },
   {
@@ -694,12 +628,6 @@
    "statements": 1
   },
   {
-   "speaker": "MCTEER",
-   "role": "President, Federal Reserve Bank of Dallas",
-   "first": 58,
-   "statements": 1
-  },
-  {
    "speaker": "GRAMLICH",
    "role": "Governor",
    "first": 66,
@@ -709,5 +637,28 @@
  "words": 7831,
  "meeting_id": "4",
  "set": "main",
- "era": "post1994"
+ "era": "post1994",
+ "called": {
+  "KOHN": "Don",
+  "GREENSPAN": "Alan",
+  "JORDAN": "Jerry",
+  "HOENIG": "Tom",
+  "PRELL": "Mike",
+  "MINEHAN": "Cathy",
+  "GUYNN": "Jack",
+  "MCDONOUGH": "Bill",
+  "BOEHNE": "Ed",
+  "RIVLIN": "Alice",
+  "BROADDUS": "Al",
+  "KELLEY": "Mike",
+  "PARRY": "Bob",
+  "MOSKOW": "Mike",
+  "MEYER": "Larry",
+  "FERGUSON": "Roger",
+  "STERN": "Gary",
+  "PHILLIPS": "Susan",
+  "MCTEER": "Bob",
+  "GRAMLICH": "Ned",
+  "BERNARD": "Norm"
+ }
 }

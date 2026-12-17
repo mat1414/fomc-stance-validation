@@ -1138,22 +1138,10 @@
  ],
  "members": [
   {
-   "speaker": "GREENSPAN",
-   "role": "Chair",
-   "first": 2,
-   "statements": 42
-  },
-  {
    "speaker": "MELZER",
    "role": "President, Federal Reserve Bank of St. Louis",
    "first": 3,
    "statements": 6
-  },
-  {
-   "speaker": "MULLINS",
-   "role": "Governor",
-   "first": 7,
-   "statements": 7
   },
   {
    "speaker": "HOSKINS",
@@ -1168,28 +1156,10 @@
    "statements": 2
   },
   {
-   "speaker": "BLACK",
-   "role": "President, Federal Reserve Bank of Richmond",
-   "first": 31,
-   "statements": 10
-  },
-  {
-   "speaker": "BOEHNE",
-   "role": "President, Federal Reserve Bank of Philadelphia",
-   "first": 39,
-   "statements": 4
-  },
-  {
    "speaker": "ANGELL",
    "role": "Governor",
    "first": 48,
    "statements": 17
-  },
-  {
-   "speaker": "CORRIGAN",
-   "role": "President, Federal Reserve Bank of New York; Vice Chair of the Committee",
-   "first": 51,
-   "statements": 6
   },
   {
    "speaker": "SYRON",
@@ -1198,56 +1168,38 @@
    "statements": 8
   },
   {
-   "speaker": "GUFFEY",
-   "role": "President, Federal Reserve Bank of Kansas City",
-   "first": 62,
-   "statements": 5
-  },
-  {
-   "speaker": "PARRY",
-   "role": "President, Federal Reserve Bank of San Francisco",
-   "first": 75,
-   "statements": 2
-  },
-  {
-   "speaker": "LAWARE",
-   "role": "Governor",
-   "first": 91,
-   "statements": 3
-  },
-  {
-   "speaker": "FORRESTAL",
-   "role": "President, Federal Reserve Bank of Atlanta",
-   "first": 97,
-   "statements": 1
-  },
-  {
-   "speaker": "KEEHN",
-   "role": "President, Federal Reserve Bank of Chicago",
-   "first": 110,
-   "statements": 1
-  },
-  {
-   "speaker": "STERN",
-   "role": "President, Federal Reserve Bank of Minneapolis",
-   "first": 112,
-   "statements": 1
-  },
-  {
    "speaker": "BOYKIN",
    "role": "President, Federal Reserve Bank of Dallas",
    "first": 114,
-   "statements": 1
-  },
-  {
-   "speaker": "KELLEY",
-   "role": "Governor",
-   "first": 128,
    "statements": 1
   }
  ],
  "words": 11218,
  "meeting_id": "3",
  "set": "main",
- "era": "pre1994"
+ "era": "pre1994",
+ "called": {
+  "KOHN": "Don",
+  "GREENSPAN": "Alan",
+  "MELZER": "Tom",
+  "MULLINS": "David",
+  "HOSKINS": "Lee",
+  "SEGER": "Martha",
+  "BLACK": "Bob",
+  "BOEHNE": "Ed",
+  "STERNLIGHT": "Peter",
+  "ANGELL": "Wayne",
+  "CORRIGAN": "Jerry",
+  "SYRON": "Dick",
+  "GREENE": "Gretchen",
+  "GUFFEY": "Roger",
+  "PARRY": "Bob",
+  "LAWARE": "John",
+  "FORRESTAL": "Bob",
+  "KEEHN": "Si",
+  "STERN": "Gary",
+  "BOYKIN": "Bob",
+  "KELLEY": "Mike",
+  "BERNARD": "Norm"
+ }
 }

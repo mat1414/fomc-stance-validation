@@ -1000,22 +1000,10 @@
    "statements": 3
   },
   {
-   "speaker": "DUDLEY",
-   "role": "President, Federal Reserve Bank of New York; Vice Chair of the Committee",
-   "first": 7,
-   "statements": 8
-  },
-  {
    "speaker": "BULLARD",
    "role": "President, Federal Reserve Bank of St. Louis",
    "first": 11,
    "statements": 3
-  },
-  {
-   "speaker": "FISCHER",
-   "role": "Vice Chair of the Board of Governors",
-   "first": 17,
-   "statements": 13
   },
   {
    "speaker": "KOCHERLAKOTA",
@@ -1024,51 +1012,9 @@
    "statements": 5
   },
   {
-   "speaker": "LACKER",
-   "role": "President, Federal Reserve Bank of Richmond",
-   "first": 37,
-   "statements": 2
-  },
-  {
-   "speaker": "WILLIAMS",
-   "role": "President, Federal Reserve Bank of San Francisco",
-   "first": 42,
-   "statements": 13
-  },
-  {
-   "speaker": "BRAINARD",
-   "role": "Governor",
-   "first": 59,
-   "statements": 8
-  },
-  {
-   "speaker": "EVANS",
-   "role": "President, Federal Reserve Bank of Chicago",
-   "first": 101,
-   "statements": 1
-  },
-  {
    "speaker": "MESTER",
    "role": "President, Federal Reserve Bank of Cleveland",
    "first": 105,
-   "statements": 1
-  },
-  {
-   "speaker": "LOCKHART",
-   "role": "President, Federal Reserve Bank of Atlanta",
-   "first": 109,
-   "statements": 1
-  },
-  {
-   "speaker": "GEORGE",
-   "role": "President, Federal Reserve Bank of Kansas City",
-   "first": 113,
-   "statements": 1
-  },
-  {
-   "speaker": "TARULLO",
-   "role": "Governor",
-   "first": 119,
    "statements": 1
   },
   {
@@ -1081,5 +1027,27 @@
  "words": 22013,
  "meeting_id": "1",
  "set": "main",
- "era": "post1994"
+ "era": "post1994",
+ "called": {
+  "LAUBACH": "Thomas",
+  "YELLEN": "Janet",
+  "ROSENGREN": "Eric",
+  "POTTER": "Simon",
+  "DUDLEY": "Bill",
+  "BULLARD": "Jim",
+  "FISCHER": "Stan",
+  "KOCHERLAKOTA": "Narayana",
+  "LACKER": "Jeff",
+  "WILLIAMS": "John",
+  "BRAINARD": "Lael",
+  "PRICHARD": "Blake",
+  "EVANS": "Charlie",
+  "HOLCOMB": "Helen",
+  "MESTER": "Loretta",
+  "LOCKHART": "Dennis",
+  "GEORGE": "Esther",
+  "TARULLO": "Dan",
+  "POWELL": "Jay",
+  "LUECKE": "Matt"
+ }
 }
